@@ -1,0 +1,716 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg688-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. सुन्दर काण्ड - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. सुन्दर काण्ड
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1925-05-05 -Soor Ramayan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीः सूर रामायण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+'सूर-रामायण' महात्मा सूरदास के रामचरित्र विषयक पदों का संग्रह है। महात्मा सूरदास का नाम 'सूरसागर
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सूररामायण की समालोचना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. रामायण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. बालकाण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अयोध्याकाण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. आरण्यकाण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. किष्किन्धा काण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. सुन्दर काण्ड
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. सुन्दर काण्ड
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 सुन्दर काण्ड
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. लंका काण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. उत्तर काण्ड
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 सुन्दर काण्ड
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: सुन्दर काण्ड<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 सुन्दर काण्ड<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>सुन्दर काण्ड।</p>
+<p>1000 मनौं पच्छ को हि लागे उड्यो अका सहि जात॥ चकुत्त स्वकल परस्पर; वानर बीच करी किलकारि। तहां दन अद्भुत देखि निसचरी सुरसा मुख विस्तारि ॥ पवन पुत्र मुख पैठि पधारे तहां छगी कछु बार। सूरदास खामी प्रताप बल उतसो जलनिधि पार ॥ १॥</p>
+<p>[इनुमत- लंका दर्शन अशोक बन प्रवेश]</p>
+<p>रांग धनाश्री ।</p>
+<p>लखि छोचन सेाचे हनुमान ।</p>
+<p>चहुँ दिति लंक दुर्ग दानवदल कैसे पाऊं जान॥</p>
+<p>सौ जोजन विस्गार कनकपुरि चकरी 9 जोजन वील।</p>
+<p>मनो विश्वकर्मा कर अपुने रचि राखी गिरि सीत ॥२॥</p>
+<p>राग मारू। गयो कूद हनुमंत जव सिन्धु पारा। शेष के सी त लागे कमठ पीठ सों धँस्यो गिरिवर सवै तासु भारा ॥ शोच लाग्यो करन यहै द्यौं जानकीकै कोऊ और मोहि नहिं चिन्हारा। लंक गढ़ माहिं अकास मारग गयो चहूंदिश बज्र 3 लागे किंवारा॥ पौरि सब देखि आशोक बन में गयो निरखि सीता छप्यो डारा। सूर अकाश बाणी भई तब तहां ‘‘है यहै’’ ‘‘है यहैं’’ करि जुहारा ॥२॥ [निशिचरी का सीता को समस्ताना और सीता का उत्तर] समुझि अब निरखि जानकी मोहिं। बड़ो भाग्य गुण अगम दशानन शिव बर दीनो तोहिं।।</p>
+<p>१ कौंदी।</p>
+<p>२ दुर्भेध</p>
+<p>सूर रामायण। રૂર केतक राम कृयणता कीनी पितुसातु घटाई कानि १। तेरे पिता जनक की सीता ! कीरति कहौं वखानि ॥ विधि-संयोग' टरत नहिं टास्रो बन दुख देख्यो आनि । अव रावण घर विलसि सहज खुख कद्यो हमारो मानि ॥ इतनो बचन सुनत शिर धुनि कै बोछी सिया रिसाई। “अहो ढीढ ! मति मुग्ध निशचरी ! सन्मुख वैठी आई ॥ तब रावण को बदन देखिहैां दश शिर शोणित न्हाई। के तन देऊँ नध्य पावक के के बिलसें रघुराई।” "जो ये पतिवता वत तेरे जीवन विछुरी काइ ?। तव कि न सुई, कहौ तुम मोसे सुजा गही जव राई ? ॥ अब झठो अभिमान करति लिय अखति ' हमारे ताई। सुख ही रहसि मिलो रावण दो अपने सहज सुभाइ ॥” ‘‘जो तू रामहिं दोष लगावे करों प्राण के घात। तमरो कुल को बेर "न लागे होत भस्म संघात॥ उनके कोध जरे ठंकापति तेरे हदय</p>
+<p>হুদার। तो पै सूर पतिघत साँचो जो देखें। रघुराइ॥'' [निश्वरी का सीता के सत को रावण से प्रगट करना</p>
+<p>श्रोर रावण निज उद्धार का ज्ञान होना ]</p>
+<p>राग घनाओ सुनो क्यों कनकपुरी के राइ। हौं बुधिबल छल करि पर्चिहारी लख्योन शीश उँचोइ॥ डोले गगन सहित सुरपति अरु पुहुमि पलट जग जार ।<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">1</a></sup> नशै धर्म मन वचन काय करि शंभु अचंभु कराइ॥ अचला चलै चलत पुनि थाकै चिरंजीव सो मर्रई । श्री रघुनाथ प्रताप पतिव्रत सीना सत नहिं टरई 🛚 पेसी त्रिया हरति क्यों लाई जाके यह सत माइ । मन बच कर्म और नहिं दूजो तजि रघुनन्दन राइ ॥</p>
+<p>इनके कोध भस्म हैं जैहौ करहु न सीता चाउ १।</p>
+<p>अब तुम काकी शरण उबरिही सो बल मोहिं बताउ॥ जो सीता सत ते बिचले तौ श्रीपति काहि संभारे।</p>
+<p>मोसे सुग्ध महापापी को कौन कोध करि तारे॥</p>
+<p>यह जननी वे प्रभु रघुनन्दन हम सेवक प्रतिहार।</p>
+<p>सीता राम सूर संगम बिनु केन उतारे पार ॥५॥ [ रावण का सीता को फुसलाना और सीता का उत्तर । ]</p>
+<p>राग मारू।</p>
+<p>जनक सुता तू समुभि चित्त में निरखि मोहि तन हेरी।</p>
+<p>चौदह सहस किन्नरी जेती सब दासी हैं तेरी॥</p>
+<p>कहौ तो जनक गेह दे पठवों अर्घ लङ्क को राज।</p>
+<p>तोहि दिखि चतुरानन मोहैं तू सुन्दरि शिर-ताज ॥</p>
+<p>छाड़ि राम तपसी के मोहै उठि आभूषण साज।</p>
+<p>चौदह सहस्र तिया में तोको पटा-वधाऊं ' आज ॥</p>
+<p>कठिन बचन सुनि श्रवन जानकी सकी न बचन सम्हार।</p>
+<p>तृण अन्तर दे दृष्टि तिरोंछी दई नैन जल धार॥</p>
+<p>“पापी जाइ जीभ गलि तेरी अज़ुगत ै वात बिचारी।”<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">2</a></sup> "चौदह सहस्र दुष्ट कर दूषण, रघुपति एकहिं वाण।" “लक्ष्मण राम धनुष सन्मुख करि काके रहिहैं प्राज ॥” "तेरी अवधि " कहत सब कोऊ ताते कहियत यात।" ‘‘यह विश्वास मारिहें तोको आजु रैनि कै प्रात’’॥ “मेरो हरन मरन है तेरो स्यों कुटुंब से मान”। “जरिहैं लंक कनकपुर तेरो ऊदित रघूकुल भान ॥” यह राक्षस की जाति हमारी मोह रन उपजे गात। परत्रिय रमै धर्म यह जानै डोल्त मानुष खात॥ मन में डरी कानि जिन तोरे मोहि अवला जिय जान। नख शिख बसन संभारि सकुचि तनु कुच कपोल गहि पान॥ रे दशकन्ध ! अन्ध मति तेरी आयु तुलानी " आनि । सूर राम की करी अवज्ञा डारै सब मुज भानि ॥६॥</p>
+<p>[त्रिजटा का सीता को समभाना |]</p>
+<p>राग मारू त्रिजटा सीता पै चलि आई। मन में सोच न कर तूमाता यह कहि के समुभाई 🛙 नल कूबर को शाप रावनहिं तो पर बछ न बसाई। सूरदास मनु जरी 8 सजीवन श्री रघुनाथ पठाई १७॥</p>
+<p>[सीता वचन त्रिजटा से ]</p>
+<p>राग कान्हरा सेा दिन त्रिजटा कहि कब ह्वे है। जा दिन चरन कमल रघुपति के हरषि जानकी हृदय लगैहै ॥<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">3</a></sup> कवहुंक लक्ष्मण पाय सुमित्रा माई २ कहि मोहिं सुनैहै। कवहुंक कृपावंत कौशल्या वधू २ कहि मोहि जुलैहै॥ जा दिन राम रावणहि मारें ईशहिं दै दशशीश चढ़ेहै। ता दिन जन्म सफल करि जानो मेरे हृदय की कालिम' जैहे ॥ जा दिन कंचनपुर े प्रभु ऐहें विमल ध्वजा रथ पर फहरेहे। ता दिन सूर राम पर सीता सरबसु वारि बधाई दैहै ॥८॥</p>
+<p>राग सारंग</p>
+<p>में राम के चरणन चित दीनो। मनला वाचा और कर्मनो बहुरि मिलन को आगम कीनौ॥ डुलै सुमेरु शेष शिर कंपै पश्चिम उदै करै वासर "--पति। सुनि त्रिजरी तौहूं नहिं छोड़ों मधुर मूर्ति रघुनाथ गात रति॥ सीता करति विचार मनै मन आजु काल्हि कौशलपति आवै। सूरदास स्वामी करुणामय से। रूपाछ मोहिं क्यों विसरावे॥शा</p>
+<p>[ त्रिजटा का सीता को अपना स्वप्न सुनाना ]</p>
+<p>राग घनाश्रो</p>
+<p>सुनि सीता सपने की बात।</p>
+<p>रामचन्द्र लुछुमन मैं देख्यां ऐसी बिधि प्रमान॥</p>
+<p>कुसुम विमान बैठि वैदेही देखी राघव पास।</p>
+<p>श्वेत छत्र रघुनाथ शीश पर दिनकर किरण प्रकास ॥</p>
+<p>भयो पलायमान 8 दानवकुल व्याकुलता इक त्रास।</p>
+<p>पंजरत ध्वजा पताक क्षत्र रथ मनिमय कनक अवास्थ॥</p>
+<p>गवन शीश पुहुमि पर लोटत मंदोद्रि बिछखाइ।<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">4</a></sup> कुम्भकर्ण तनु खंग ' लग्गई लंक विभीषण पाइ ॥ प्रगट्यो आइ लंकदल कपि को फिरी रघुबीर दुहाई। यह सपने को भाव सखीरी ! क्योंहूं विफल न जाई ॥१ ०॥ [ इनुमान का मुद्रिका देना और सीता इनुमान की बातें ] त्रिजटी वचन सुनत वैदेही अति दुख लेत उसासु। हा हा रामचन्द्र ! हा लछिमन ! हा कौशिल्या सासु !॥ त्रिभुवन नाथ नाह ज्यों पायौ सुन्यौ रहे वनवास। हा कैकयी ! सुमित्रा रानी ! कठिन निशाचर त्रास ॥ कौन पाप मैं पापिन कीनो प्रगट्यो हैं इहि बार। धिग २ जीवन है अब इहि बिनु क्यों न होइ जरि छार ॥ द्वे अपराध मोहिं ये लागे म्हग के हित दीने हथियार। जान्यो नहीं निशाचर के छुल नाखी े धनुह अकार ॥ पंछी एक सुहृद् जानत हो कस्रो निशाचर भंग । ताते विरम रह्यो रघुनंदन करि मनसा मन पंग॥ इतनो कद्दत नैन उर फरके सगुन जनायो अंग। आजु लहैा रघुनाथ संदेशो मिटै विरह दुखसंग ॥ तिहि छिन पवनपूत तंह प्रगटेउ सिया अकेली जानि। श्री दशरथ कुमार दोउ बंधू घरे घनुष दोउ पानि ॥ प्रिया वियोग फिरत मारे मन परे लिंधु तट आनि। तव संदेश हित मोहिं पठायो सकैां न हैं। पहिचानि ॥ वारंचार निरखि तख्वर तन कर मीड़ति 8 पछिताई । देव जीव पशु पक्षी को तू नाम छेत रघुराई ॥ बोलै नहीं रह्यो दुरि वानर दुम में देह छुपाइ। कै अपराध ओट अब मेरो के तू देहि दिखाइ॥ १ घाव २ रलंघन किया। ३ घायस । ४ मीजती।</p>
+<p>सुन्दर काएड।</p>
+<p>રુષ तरुवर त्यागि चपल शावामृग 'सन्मुख बैठघो आइ। माता पुत्र जानि दै उत्तर कहु किहि विधि बिलखाइ ’॥ किन्नर नाग देवि सुर वन्या कासों हित उपजाई। कै तू जनक कुमार जानकी राम वियोगिन आई॥ राम नाम सुनि उत्तर दीनो पिता-बंधु तू होहि। मैं सीता रावन हरि लाया त्राभ दिखावत मोहि॥ अब मैं मरौं लिंधु में बूड़ों चित में आवे कोह। सुना बच्छ जीवन धिग मेरो लच्छिमन राम विछोह 📲 कुशल जानकी जूरघुनंदन कुशल लच्छिमन भाई। तम हित नाथ कठिन वत कीनो नहिं जल भोजन खाई। मुरै न अंग कोउ जो काटै निशि वासर सम जाई। तम घट प्राण देखियत सीता विना प्राण रघुराई॥ वानर वीर चहूँ दिशि धाए दुं हैं गिरि वनचार। सुभट अनेक सवळ दल लाजे परे लिंधु के पार॥ उद्यम मेरो सफल भयो अब मैं देखो तुम आई। अब रघुनाथ मिलाऊं तुमकौ सुन्दरि सेाग 8 लिराई ॥ यह सुनि सिय मन संका उपजी रावन दूत विचारी। श्रवन मूंदि अंचर मुख ढांप्यो ‘‘अरे निशाचर चोर’’। "काहे को छल करि २ आवत धर्म विनासन मार"॥ “पावक परौं सिंधु मह बूड़ों नहि मुख देखों तोर”। “पाली क्यों न पीठि दै मोको पाइन सरिस कठोर”॥ जिय में डस्रो मोहिं मति शांपै व्याकुल वचन .कहंत। जो वर दियो सकल देवन मोहिं नाऊं धस्रो हनुमंत॥ सुग्रीव को तारका "मिलाई वध्यो बाछि भयमंत। ः १ बीनर। २ रोदन करें। ३ वियोग। ४ शोक। तुम्छ। ५ तारा।</p>
+<p>सर रामायण।</p>
+<p>अंजन कुंबर राम को पाइक १ ताके बल गर्जंत॥</p>
+<p>लेहु मातु मुद्रिका नितानी दई प्रीति कर नाथ।</p>
+<p>सावधान है सोक निवारोे ओडहु दक्षिण हाथ॥</p>
+<p>खिन" मुंदी खिनही हनुमत सेां कहति विस्रि विस्रि।</p>
+<p>कहि मुद्रिकै कहां तें छोडे मेरे जीवन मूरि ॥</p>
+<p>कहियो वच्छ संदेशो इतनो जब हम एकत थान।</p>
+<p>सोवत काग छुयो तनु मेरो बाहिर कीनो बान॥</p>
+<p>फोस्रो नयन कांग नहिं छांड्यो सुरपति के विद्यमान ।</p>
+<p>अब वह कोप कहो रघुनन्दन दर्शाशर कंठ बिरान ॥</p>
+<p>निकर बुलाइ बैठाइ निरखि मुख अंचर लेत बलाइ।</p>
+<p>चिर जीवो सुकुमार पचनसुत गहति दीन है पाइ ॥</p>
+<p>बहुत भुजनि बल होइ तुम्हारे ये अमृत फल खाहु।</p>
+<p>अब की बेर सूर प्रभु मिलिवो बहुरि प्राण किन जाहु ॥११॥</p>
+<p>[हनुमान वचन सीता से ।]</p>
+<p>राग मारू। जननी हैां अनुचर रघुपति को । मति माता करि कोध शरापै नहिं दानव धिग मति को ॥ आज्ञा होइ देऊं कर मुंदगी कहैां संदेशो रति को। मति हिय विलखे करौ रिय रघुवर बधिहैं कुल दैयत को ॥ कहौ तु लंक उखारि डारि देउं जहां पिता-सम्पति' को। कहौ तु मारि संहारि निशाचर रावग करों अगति को ॥ सागर तीर भीर बनचर की देखि कटक- रघुपति को ।<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">5</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">6</a></sup></p>
+<p>सुन्दर काण्ड । अनुचर रघुनाथ तेरे दरस काज आयो। पवनपूत कपि खरूप भक्तन में गायो ॥ तपन' जहां तप न करें सोइ वनमें आंक्यो।</p>
+<p>जाकी तुम छांह बैठी सोई द्रुम में राख्यो॥</p>
+<p>आयसु जो होइ जननि सकड असुर मारौँ। लंकेश्वर बांधि राम चरणन तर डारों॥</p>
+<p>चढि चलु जो पीठ मेरी अबहि लै मिलाऊं। सूर श्री रघुनाथ जी के छीला गुन गाऊ ॥१३॥</p>
+<p>[ सीत वचन इनुमान से, मुद्रिका मदान ] तुमहिं पहिचानति नाहीं चीर। यहि नैनां कवहूं नहिं देख्यों राम चन्द्र के तीर ॥ लंका बसत दैत्य अरु दानव उनके अगम सरीर। तोहिं देखि मेरो जिप डरपत नैनन आवत नीर॥ तत्र कर काढि अंगूठी दीनो तत्र जिव उपजी घीर। सूरदाल प्रभु लंका कारन आये सागर तोर'॥ (४॥</p>
+<p>[राम संदेश कथन ]</p>
+<p>राग सारंग। जननी हौं रघुनाथ पठायो। रामचन्द्र आये8 की तुमको देन बधाई आयो || हैां हनुमन्त कपट जिनि समुफो वात कहत समुकाई। मुन्दरी काढि घरी छै आगे तब प्रतीत जिय आई ॥ अति सुख पाय उडाप लई ता बार वार उर में 1ति।<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">7</a></sup> ज्यों मलया गिर' पाइ आपनी जरनि हृदय की मेटति 🕸 लक्षमण पालागन करि पठयो हेतु’ बहुत कर माता। दई अशीश तरनि सन्मुख है चिरजीवो दोउ भ्राता ॥ बिछुरन को संताप हमारो तुम दर्शन सं काट्यो। ज्यों रवि तेज पाइ दशहूँ दिशि दोष कुहर को फाट्यो ॥ ठाढे बिनती करत पवनसुत अब जो आज्ञा पाऊं। अपने देख चले को यह सुख उन हूं जाइ सुनाऊं॥ कल्प समान एक छन राघव कलपि २ करि बितवत 🛙 ताते हैां अकुलात कपानिध ह्वे हैं पैड़ो वितवत ह रावण हति ले चलों साथ ही लंका धरौं अपूठी 🖡 याते जिय अकुलात रुपानिध करेां प्रतिज्ञा भूंठी ॥ इहवां की सब दशा हमारी सूर सो कहियों जाई। बिनती बहुत कहा कहैां रघुपति जेहि बिधि देखहुं पाई ॥१५॥</p>
+<p>[इनुमान बचन सीता से।]</p>
+<p>राग मलार। वनचर कौन देश ते आयो। कहं वे राम कहां वे ल्छिमन क्यों करि मुद्रा पायो ॥ हैां हनुमन्त राम के सेवक तुव सुधि लेन पठायो। रावण मारि तुम्हैं लै जातों राम निदेश न पायो ॥ तुम मति डरियो मेरी मैया। राम जोरि दल ल्यायो। सूरदास रावण कुल खोवन े सेावत सिंह जगायो ॥१६॥<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">8</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">9</a></sup></p>
+<p>[ इनुमान सीता संवाद । ]</p>
+<p>राग सारंग। कहीं कपि कैसे उतसो पार। दुस्तर अति गम्भीर वारिनिधि सत योजन विस्तार ॥ इत उत कोध दैत्य कपि मारत महा अबुधि अधिकार। हाटक पुरी कठिन पथ बानर आये कैान अधार ॥ राम प्रताप सत्य सीता को यहै नाउवकंघार १। बिन अधार छन में अवलंघ्यो रे आवत भई न बार ॥ पृष्टिभाग चढ़ जनकनंदनी पौरुष देख हमार। सुरदास लै जाऊं तढां जहं रघुपति कंत तुम्हार ॥१७॥</p>
+<p>राग माठ इनुमत भली करी तुम आये। बारबार कहती वैदेही दुख संताप मिटाये॥ श्री रघुना थ और लक्षमण के समाचार सब पाये। अब परतीति भई मन मोरे संग मुद्रिका लाये।। क्योंकरि सिंधु पार तुम उतरे क्योंकरि लंका आये। सूरदास रघुनाथ जानि जिय तो बल इहाँ पठाये ॥१८॥</p>
+<p>[सीता संदेश कथन।]</p>
+<p>राग कान्हरा सुनि कपि वे रघुनाथ नहीं। जिन रघुनाथ पिनाक वितान्यों र तोरचो निमिष महीं ॥ जिन रघुनाथ फेरि भृगु पति गति डारी काट तहीं। जिहिं रघुनाथ हार खर दूषण हरे प्राण शरहीं॥ भे कर्ण भार । २ उतरा । ३ चढ़ाया ।</p>
+<p>कै रघुनाथ तज्यो प्रग अपनो योगिन दशा गही।</p>
+<p>कै रघुनाथ दुखित कानन, के नृप भये रघुकुल हीं ॥</p>
+<p>कै रघुनाथ अतुल राझ त वल दशकंघर डरहीं।</p>
+<p>छोड़ो नारि विचार पवनसुत छंक बाग बसंही ॥</p>
+<p>की थौ कुचील कुरूप कु अक्षग तौं कन्तहिं न चहीं।</p>
+<p>सूरदात स्वामी लीं कहियो अब विरमियो ' नहीं ॥१६॥</p>
+<p>राग मारु</p>
+<p>देखे यह गति जात संरेशो कैसे कै जु कहों।</p>
+<p>सुनि कपि इन प्राणन के। पहरो कवलों देति रहीं ॥</p>
+<p>ये अति चपल चल्यो चाहत हैं करत न कछू विचार।</p>
+<p>कहि धैां प्राग कहां लौ राखों रोकि रोकि भुख द्वार ॥</p>
+<p>अपनी बात जनावत तुमसेां सकुचति हों हनुमंत।</p>
+<p>नाहीं सूर सुन्यों दुख कबई प्रभु करुगामय कंत ॥२०॥</p>
+<p>[सीता दुःख निवेदन।]</p>
+<p>राग मःस्त कहियो कपि रघुनाथ राज सेां यह इक विनती मेरी। नाहीं सही परति यह सौपे दाखगत्रात ' निशाचर केरी॥ यह जो अंध वीसई छे:चन छ ठवल करत आन सुख होरी है। आइ नियार निंह बलि मांगत यह मरजाद जात प्रभु तेरी ॥ जेहिभुज परसुराम बल करण्यो 8 ते भुज क्यों न संमारत फेरी। सूर सनेइ जानि करुगामय लेहु छुडात्र जानकी चेरी ॥२१॥</p>
+<p>१ विलंबन करो। २ हर। इ खुशानइ। ४ जीवना।</p>
+<p>सीता का निज अपराध प्रगट करना ।</p>
+<p>मैं परदेसिन नारि अकेली।</p>
+<p>बिनु रघुनाथ और नहि कोऊ मातु पितांन सहेळी ॥</p>
+<p>रावण भेष धरस्रो तपसी को कत मैं भिक्षा मेली।</p>
+<p>अति अजान मूड़मति मेरो रामरेख पाइन मैं पेली 🏽</p>
+<p>विरहताप तन अधिक जरावत जैसे दौ टुम 8 बेळी।</p>
+<p>सूरदास प्रभु वेगि मिलाओ प्राग जात है खेली 🛚 २२ 🏾</p>
+<p>हिनुमत वचन। तू जननी जिय दुख जनि मानहि। रामचंद्र नहि दूरि कहूं पुनि भूलेहूं चित चिंता मति आनहि ॥ अबहि लिबाइ जाऊं सब रिपुहति डरपत हूं आज्ञा अपमानहिं। राख्यो सकल संवारि सान दे कैसे निफल करों वा वानहिं॥ हैं केतिक यह तिमिर निशाचर उदित एक रघुपति कुलभानहिं। काटन दे दस सीस समर मुख अपनो कृत * एऊ जो जानहिं॥ देहिं दर स शुभ नैन निकटनि रिपु को नाश सहित संतानहिं। सुर सपथ माहिं हनहिं दिननि में लैं जो आइहैां रुपा निधानहिं।२३। [वाटिका ध्वसं इन्द्रजीत का ब्रह्मपाश से बाँधना।]</p>
+<p>हनुमत वल प्रगट भयो शीता जव पाई।</p>
+<p>जनक सुना चरग बंदि फूलो न समाई॥</p>
+<p>अगणित तरु फल सुगंध मधुर मीठ खाये।</p>
+<p>मनसा करि प्रभुहि अरपि भोजन को लाये।।</p>
+<p>दुमन महि उपारि लई दै दे किलकारी।<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">10</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">11</a></sup> विह्वल मति हीन भए जारे सब हाथा। बानर बन बिघन कियो त्रिंभुवन के नाथा ॥ हैं निसंक अतिहि ढीठ विडरे नहिं भाजे। मानों बन कदलि मध्य हनुमत गज गाजे॥ भाने 'मठ कूप बाप सरवर को पानी। गौरि कन्त पूजत जहं युवतिन दल आर्ना॥ कांप्यो सुनि असुर सैन शाखामृग जान्यो। मानो जल जीव सिमिटि जालहिं में समान्यो ॥ तरुवर तहँ एक उखारि हनुमत कर ळीनो । किंकर कर पकरि वाण तीन खंड कीनो॥ योजन विस्तार शिला पवनसुत उपाटी ३। किंकर करि लक्षमान अंतरिक्ष काटी॥ आगर इक लौह जरित लीनों बलवंडा। दुहूं करनि असुर हयो भयो मालन पिंडा ॥ दुर्घर परहस्त सँग आह सैन भारी। पवन पूत दानव बल बाहर चल कारी॥ रोस रोम हनुमत के बळ छनक समान । जहां तहां देखत कपि करत राम आन॥ मंत्री सुत पांच सैन अच्छ कुंवर सूरा। धीर सहित सबे हते भपटि के लंगूरा॥ चतुरानन बल संभारि 8 मेघनाद आयो। मानों घन पावस में नाग पति है छायो॥ देख्यो जब दूष्टि बाण निष्ट्रत्रर कर तान्यो। छाड्यो तब सूर हनू ब्रह्म तेज मान्यो ॥ २४ ॥ १ केला। २ रोका, भंग किया। ३ उखाड़ा। ४ स्मरण कर। ५ गतराज ।</p>
+<p>[ इनुमान रावण संबाद ] सीता पति सेवक तोहिं देखन को आयो। काके बल बैर तै जुराम सीं बढायो॥ जे जे तवसूर सुभट कीट सम न लेखों। तेरे दल कंघ अंध प्राणनि बिनु देखों॥ नख लिख ज्यों मीन जाल जड्यो अंग अंगा। अजहुं नाहि संक धरत बनचर मति भंगा॥ जोई सोई मुखहि कहत मरण निज न जानै। जैसे नर सन्निपात हिये बुधि बखानै॥ तब तू गयो सुन भवन भस्म अङ्ग पोते। करितो बिनु प्राण तोहिं लक्ष्मण जो होते॥ पाछे तैं सीय हरी विधि मर्याद राखी। जो पै दशकंध बली रेखा क्यों न नाखी १॥ श्रजहूं सिय सौँपि नतरु रे बीस भुजा भाने । रघुपति यह पैज करी भूतल घरि पानै ॥ ब्रह्म बाण कानि करी चल करि नहिं बांध्यो। कैसे यह ताप मिटै रघुपति आराध्यो॥ देखत कपि बाहुदंड तनु प्रस्वेद 8 छूटे। जै जै रघुनाथ नाथ कहत बंध टूटे॥ देखत बल दैोरि कस्यो मेघनाद गारो १। आपुन भयो सङ्चचि सूर बंधन ते न्यारो॥२५॥ १ल्लंघन किया। २ नहीं तो। ३ पसीना। ४ गला</p>
+<p>[ हनुमान लंका जारन ]</p>
+<p>राग मारू मत्रिन नीको नंत्र विचार्यो। राजन कह्यो दूत काहू को कौन नृपति है मारघो ॥ इतनी कहत बिभीषन चोल्यो बँधू पांइ परों । यह अनरीति सुनो नहिं श्रवणनि अब पै कहा करें।॥ तेल तुल पावक वपु धरिकै देखत तुसै भ जरों । अव मेरे जिय यहै बसी है रघुपति काज करों ॥ हरी विधाता बुद्धि सबनि की आतुर ह्वें धाये। सन अरु सूत चीर पहुँबर लै लगूर बँधाये ॥ बंधनि तोरि मोरि मुख असुरनि ज्वाला प्रगट करी। रघुपति चरण प्रताप सुर प्रभु लंका सकल जरी ॥२६॥ [ इनूमान का पश्चाताप आकाश वाणो, सीता कुशल ]</p>
+<p>राग धनाश्री सोचि जिप पत्रन सुत पछिताई। अगम अपार लिंधु दुस्तर तरि कहा कियो मैं आई ।। सेवक को सेवापन इतनो आज्ञा कारी होई । या भय भीति देखि लंका में सीय जरी मति होई॥ विनु आज्ञा मैं भवन प्रजारे ' अप यश करि है लोइ '। वे रघुनाय चतुर कहियह है अन्तर्यामी सोइ ॥ इतनो कहत गगन वाणी भई ‘‘हनू सोच कत करि है।” “चिरजीव सीता तख्वर तरु अटल न कबद्वं टरिहै ॥”</p>
+<p>आग २ जलाया ३ लोग</p>
+<p>सुन्दर काण्ड ।</p>
+<p>फिर अवलोकि सूर ख़ुख लीजै भुव में रोम 1 न परिहै।</p>
+<p>जाके हिय अन्तर रघुनन्दन हो क्यों पावक जरि है ॥२.९॥</p>
+<p>[ लंका दहन, सिता दर्शन ]</p>
+<p>रागमारु</p>
+<p>लंका हनूमान सब जारी।</p>
+<p>राम काज सीता की सुधि लगि अंगद प्रीति विचारी॥</p>
+<p>जा रावण की शक्ति तिहूं पुर कहुं न आज्ञा टारी।</p>
+<p>ता रावण के अछत ' अक्षय--- खुत पालक सृष्टि पछारी ॥</p>
+<p>पूंछ वुभाइ गये सागर तट है जहं सीता वारी ।</p>
+<p>करि दंडवत प्रेंम पुरुकित ह्रे “सुनिः राधव की प्यारी ॥”</p>
+<p>“तूमही तेज प्रताप रही है तुमरी यही अटारी।”</p>
+<p>सूरदास स्वामी के आगे जाई कहौ सुख भारी ॥ २८ ॥</p>
+<p>[ रामचन्द्र मति सोता संदेस इनुमंत बिदाई ]</p>
+<p>राग सारंग मेरी केती विनती करनी। पहिले करि परणाम पांइ परि मणि रघुनाथ हाथ लै घरनी ॥ मंदाकिनि तट फटिक शिला पर सुख मुख जोरि तिलक की करनी। कहा कहौं कपि कहत न आवै सुमिरत प्रीति होइ उर अग्नी॥ तुम हनुमंत पवित्र पवन सुत कहियो जाइ जोइ मैं बरनी। सूरदास प्र भु आनि मिलावहु मूरति दूसह दुःख भय हरनी॥२१॥<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">12</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">13</a></sup></p>
+<p>[ इनुमान मत्यागमन ]</p>
+<p>रोगमारू हनूमान अंगद के आगे छंक कया सब भाखी। अंगद कह्यो “मली तुन कीनी हम सब की पति राखी ॥” हर्षवंत हूँ चले तहां ते मग में विलम ' न लाई । पहुंचे आइ निकट रघुबर के सुग्रीव आयो घाई॥ सबन प्रगाम कियो रघुपति केा अंगद बचन सुनायो । सूरदास प्रभु पद प्रताप करि हनू सिया सुधि लाया । ३०॥</p>
+<p>[ इनुमान सुग्रीव का प्रशंसा करना ]</p>
+<p>राग मारू</p>
+<p>हन् तें सब को काज सँवारघो ।</p>
+<p>बार बार अंगद यों भाषे मेरो प्राण उवारघो ॥</p>
+<p>तुरतहि गमन कियो सागर ते वीवहि बाग उजारयो ।</p>
+<p>कियो मधुवन को चौर १ चहूं दिशि माली जाइ पुकारघो 🛚</p>
+<p>धनि हनुमंत सुग्रीव कहत है रावग को दल मारंघो ।</p>
+<p>सूर सुनत रघुगथ भयो सुख काज आपनो सारघो ? ॥३१॥</p>
+<p>[ श्रीरामचन्द्र इनुमान गोष्ठी ]</p>
+<p>राग मारू</p>
+<p>कहो कपि जनक सुता कुश नात ।</p>
+<p>आवागमन सुनावहु अपनो देहु हमें सुख गात॥</p>
+<p>सुनो पिता जल अन्तर ह्वै कै रोक्यो मग ३ इक नारि ।</p>
+<p>धर अम्बर धन रुप निशाचरि गरजी बदन पसारि॥<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">14</a></sup> तत्र मैं डरपि कियो छोटो तनु पैठ्यो उदर मभारि। खर भर परी देव आनदे १ जीत्यो पहिली रारि 🥍 🛮 गिरि मैनाक उद्धि में अद्भुत आगे योजन सात। तुव प्रताप पेलि दिशि पहुंच्यो कौन पढ़ावे बात ॥ लंका पौरि पौरि 3 मैं ढूंढी अरुबन उपबन जाइ। तरुबर तर अवलोकि जानकी तब हैां रह्यो छुकाइ ॥ रावण कद्यो सु कह्यो न जाई रह्यो कोघ अति छाई । तवही अवध 8 जानिकै राख्यो, मंदोद्रि समुभाई ॥ तब हों गयो सुफल बारी में देखी दृष्टि पसारी। असी सहस किंकर 'दल जिहिके दौरे मोंहि निहारी ॥ तम परताप देव दिन भीतर ज़ुरत क्ष भई नहि बार। तिन को मारि तुरन्तहि कीनो मेघनाद सों रार °॥ ब्रह्म फांस जब छई हाथ करि मैं चेत्यो कर जोरि । तज्यो कोप मर्यादा राखी बध्यो आप ही मोर॥ रावण पै लै गयो सकल मिलि ज्यों छुब्धक पशु जाल । करुवो - बचन श्रवण सुनिमेरो तव रिस गही भुवाल •॥ आपुन ही मुग्दर लैं घायो करि लोचन बिकराल। चहुंदिशि सूर सोर करि धावै ज्यों केहरिहि 9° सियाल॥३२॥</p>
+<p>राम बचन ]</p>
+<p>राग मारू।</p>
+<p>कैसे पुरी जरी कपिराई ।</p>
+<p>बड़े दैंब्य कैसे करि मारे ईश्वर तुम्हें बचाई ॥</p>
+<p>प्रकर कपार बड़े दीने हैं यहु जोधा रखवारे।<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">15</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">16</a></sup> तैंतीस कोटि देव वश कीने ते तुम से क्यों हारे ॥ तीनि लोक डर जाके कंपै तुम हनुमान न भरंखे १। तुमरे कोध शाप सीता के दूरि जरत हम देखे ॥ हो जगदोश ! कहा कहैां तुम सो तुव वर २ तेज मुरारी। सूरदात सुनों सब संतः अवगति की गति न्यारी॥३३॥</p>
+<p>[ सेना सहित पयान ]</p>
+<p>राग मारू सीय सुधि सुनत रघबीर धाये। चल्यो तब लक्ष्मण सुत्रीव अंगद हनू</p>
+<p>जमवंत नील नल सवै आये ॥ भूमि अति डगमगी जोगनी सुनि जगी</p>
+<p>सह म फन शेश सो शीश कांप्ये। कटक अगणित जुरघो लंक खर भर पत्नो</p>
+<p>म्रर को तेज धर ³ धूर ठाप्यों।। जलघि तट आय रंघराइ ढाढे भये ऋच्छ</p>
+<p>कपि गगजि है ध्वनि सुनायो। सूर रघुराइ चितये हनूमान दिशि</p>
+<p>आइ तिन तुरत ही शीश नायो ॥३४३</p>
+<p>[ इनुमान निज बल कथन ]</p>
+<p>राग केदारा रायव जू कितिक बात तजो चिंत ।</p>
+<p>रावण कुम्भकर्ण दल सुनिहो देव अनंत॥ केतक<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">17</a></sup></p>
+<p>कहो तो लंक लकुट ज्यों फेरों फेरि कहूं लै डारों।</p>
+<p>कहो तो पर्वत चापि चरन तर नीर खार में गारों॥</p>
+<p>कहो तो असुर लंगूर १ लपेटेाँ कहौ तु नखन विदारेां।</p>
+<p>कहो तो शैल उपारि पेड़ ते दै सुमेर सैां मारैां॥</p>
+<p>जेतक शैल सुमेरु धरणि में भुज भरि आनि मिलाऊं।</p>
+<p>सप्त समुद्र देऊं छाती तर इतनक देह बढ़ाऊं॥</p>
+<p>चली जाइ सेना सब मो पर धरों धरग रघुबीर।</p>
+<p>मोहिं अशीश जगत जननी की “तुव तन वज्र शरीर ॥”</p>
+<p>जितक बोल बोले तुम आगे राम प्रताप तुमारे।</p>
+<p>स्रदास प्रभु की सब सांची जन की पैज पुकारे ॥३५॥</p>
+<p>[ इनूमान का निज पराक्रम कथन ]</p>
+<p>राग मारू रावण से गहि केतिक मारों। जो तुम आज्ञा देहु ऋपानिधि तो परसंसा यह पारों।। कहो तु जननि जानकी ल्याऊं कही तु रुंक उपारों। कहो तु अबहि पैठि सुभट हति अनल सकल परजारों।। कहो तु सचिव सबंधु सकल अरि े रामहि एक पछारौं। कहो तु तुम प्रताप श्री रघुवर उद्धि पखाननि कारों।। कहो तु दशो शीश वीतो भुज काटि छिनक में डारौं। कहो तु ताको तृग गहाइ के जीवत पांइन डारौँ॥ कहो तु सेना चारि रचों कपि धरनी व्योम पतारों '। शैल शिला दुम वरषि "व्योम चड़ि शत्रु समूह संहारों॥ बार बार पद परति कहत हों, हों कबहूं नहिं हारों। सूरदास प्रभु तुमरे बचन लगि शिव यचनन का टारों ॥ ३६॥<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">18</a></sup></p>
+<p>राग मारू हों हरि जू को आयसु पाऊं। अबहीं जाइ उपारि लंकगढ़ उद्धि पार लै आऊ ॥ अबहीं जम्बूद्वीप इहां ते लै लंका पहुँचाऊ । सोखि समुद्र उतारों कपि दल तनिक विलंब न लाऊं॥ जब आवै रघुबीर जीति दल तौ हनुमंत कहाऊ । सूरदास शुभ पुरी अयोध्या राघव सुयश वसाऊं ॥३०॥</p>
+<p>[इनुमान विनय राभ से]</p>
+<p>राग सारंग। रघुपति वेगि जतन अब कीजै । बांधैं सिंधु सकल सैना मिलि आपुन आयुस दीजै॥ तब लगि तुरत एक तौ बाधौं दम पाषाननि छाई। दितीय सिंधु सिय नैननीर ह्वै जब छौं मिछेन आई ।। यह बिनती हैां करैां क़पानिधि बार बार अकुलाई । सूरज दास अकाल प्रलय प्रभु मेरेा दरश दिखाई ॥३८॥</p>
+<p>[बिभीषण वचन-रावण प्रति]</p>
+<p>राग मारू</p>
+<p>ऌंका पति को ऋनुज शोश नायो ।</p>
+<p>परम गंभीर रणधीर दशरथ तनय</p>
+<p>कोपि करि सिंधु के तीर अयो ॥</p>
+<p>सीय को ऌै मिलो यह म° तो है भलौ</p>
+<p>रुपा करि सम वचन मानि लीजै।<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">19</a></sup></p>
+<p>ईश को ईश करतार करुणामयी</p>
+<p>तासुपद कमल परशीश दीजे ॥</p>
+<p>कह्यो लंकेश दे शीश पग तिसी के</p>
+<p>जाहि मत मूढ कायर डरोना ।</p>
+<p>जानि अशरण शरण सूर के प्रभु को</p>
+<p>तुरंतहि जाइ द्वारे बुफानो ॥ ३१ ॥</p>
+<p>राग सारंग आइ विभीषग शीश नवायो। देवत ही रघु गीर घीर कहि लंकपती तिहि नाम बुलायो ॥ कह्यो सुबहुरि कह्यों निंरघुवर यहै विरद ‘ चळि आयो। भक्त बछल करुगामय प्रभुको सूरदात यश गायो ॥४०॥</p>
+<p>[ राम वचन सभा में ]</p>
+<p>राग मोरू तब हों नगर अयोध्या जैहेां। एक वात सुन निश्चय मेरी रावण राज्य बिभीषण द्वैहों॥ कवि दल जोरि और सब सेना सागर सेतु बंधैहों । काटि दशो सिर बीस भुजा तग दशरथ सुत जु कहैहों।। छन इक मांह लंक गढ तोरों कंचन काट ठहैहों । स्ररदात प्रभु कहत बिभीषग रिपुहति सोता छैहों ॥४१॥</p>
+<p>[मन्दोद्री वचन रावण प्रति |]</p>
+<p>राग मोरू चे देख आये राम राजा । जल के निकट आइ मये ठाढे दो तत 8 विम त ध्वजा।<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">20</a></sup></p>
+<p>सूर रामायण । सोवत कहा चेत हो रावण में जु कहति कत खात दगा ' ॥ कहति मंदोद्रि सुन पिय रावण मेरी वात अगार॥ तूण दशनन १ लै मिल दशकंघर कंठ ह मेलि पगा १। सुरदास प्रभु रघुपति आये दहपट ' होइ लंका । ४२ ॥ शरण परि मन वच कर्म विचारि। ऐसे। कौन और त्रिभुवन में जो अब लेइ उवारि॥ सुनि शिष कंत दंत तृण घरिकै स्यो परिवार सिधारो। परम पुनीत जानकी संग लै कुल कलंक किन ६ टारो ॥ ये दशशीश चरण तर राखो मेटो सब अपराध। महप्रभु क्रपा करन रघुनंदन रिस न गहें पल आध ॥ तोरि घनुष मुख मोरि नृपनि को सीय स्वयंबर कीनो। दिन इक में भृगुपति प्रताप बल पकरि हृदय धरि लीनो । लीला करत कनकमृग मास्रो बध्योे ° वालि अभिमानी। सेंाइ ध्शरथ कुलचन्द अमित बल आए सारंगपानी ॥ जाके दल सुत्रीव सुमंत्री प्रबल यूथपति</p>
+<p>भारी। महा सुभट रणजीत पचनसुत बड़ेा वज्र वपुधारी॥ करिहैं लंक पंक दिन भीतर वज्र शिला लै घावै। कुल कुटुं व परिवार सहित तुहिं बांधत विलंम न लावै॥ भजहू जिन बल करि शंकर को मान बचन हित मेरो। जाइ मिलो कौशल नरेश को भ्रात विमीषण तेरो॥ कटक सेार अति दूरि दशो दिशि देखत बनचर भीर। सूर समुझि रघुवंश तिलक दोउ उतरे सागर तीर ॥ ४३ ॥<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">21</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">22</a></sup> काहे पर तिरिया हरि आनी '। यह सीता जु जनक की कन्या रमा रे अपुन रघुनंदन रानी ॥ रावण मुग्ध कर्म को हीनो जनक सुता तैं तिय करि मानी। जाके कोध भूमि जल प्रकटे कहा करेगो सिंधुज पानी ॥ मूरख सुखहि नींद नहिं आवै, ते हैं लंक बीस भुज जानी। सूर न मिटत भाग की रेखां अल्प मृत्यु आइ तुलानी '॥ ४४ ॥</p>
+<p>राग मारू तोहि कौन मति रावण आई।</p>
+<p>आजु कालि दिन चारि पांच में लंका होति पराई॥</p>
+<p>लंका कोट देख जिन गर्वहि अरु समुद्र सी खाई।</p>
+<p>जाको नारि सदा नव यौवन से। क्यों हरै पराई॥ जाके हित सीतापति आये राम लपन दोउ भाई।</p>
+<p>सूरदास प्रभु लंका तोरें फेरें राम दोहाई ॥ ४५॥</p>
+<p>[मन्दोद्री गवण प्रश्नोत्तर ]</p>
+<p>राग मारू</p>
+<p>आयो रघुनाथ बली सीख सुनो मेरी।</p>
+<p>सीता ले जाइ मिलो पति 8 जु रहै तेरी ॥</p>
+<p>तैं जु वुरे कर्म किये सीता हरि ल्यायो।</p>
+<p>घर बैठे वैर कियो कोपि राम आयो॥</p>
+<p>चेतत क्यो नाहिं सूढ़ एक बात मेरी।</p>
+<p>अजहूँ सिंधु नहिं बंध्यो लंका है तेरी॥″</p>
+<p>सागर को पाजि “ बांधि पार स्तरि आवैं। "। हर लाया २ लक्ष्मी ३ आ पहुंची ४ इउन्नत ५ पदातिक, पैद्छ सेना।</p>
+<p>देखि त्रिया ! करि कै बल करणी दिखरावे ॥</p>
+<p>रीछ कीश वध करेां रामहि गहि ल्याऊं।</p>
+<p>जानति हैं। बल बालि सों न छूटि पाई ॥</p>
+<p>तुम्हें कहा दोष दीजे काल अवधि आई।</p>
+<p>बालि सेां बहुं यज्ञ करे इन्द्र सुनि सुखायो ॥</p>
+<p>छल करि लई छीनि मही वामन ह्वै धायो।</p>
+<p>हिरण कशिषु अति प्रचंड ब्रह्मा वर पायो॥</p>
+<p>नरसिंह रूप धरे छिन न विलंम लायो।</p>
+<p>पाहन से। बांधि सिंधु लंका गढ़ तोरै॥</p>
+<p>सरदास मिलि विभीषण राम देहि कोरै ॥ ४६ ॥ [सागर से राम का विनय और उनका को ध</p>
+<p>राग घनाश्री रघुपति चन्द्र विचार कस्तो। नातो मान सगर 9 सागर सों कुश साथरी 3 पस्रो ॥ तीनि याम अरु बासर बीते सिंधु गुमान भर्छा । कीन्यो कोप कुवंर कमलापति ३ तब कर घतुष धस्रोता। ब्राह्मण मेष सिंधु तब आयो देख्रो बान डस्रो। द्रुम पषान प्रभु बेगि मंगायो रचना सेतु कस्रा ॥ नँछ अरु नील विश्वकर्मा सुत छुवत पषान तस्रो । सूर दास स्वामा प्रताप ते सब संताप हसो॥ ४७॥<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">23</a></sup></p>
+<p>[ राम सागर संबाद ]</p>
+<p>राग धनाश्रो रघुणति जबै सिंधुतट आये। कुश साथरी बैठि इक आसन बासर तीनि गवाये॥ सागर गर्व घस्यो उर भीतर रघुपति नर कर जान्यों। तब रघुवीर तीर अपने कर अग्निवरण गहि तान्यो ॥ तब जलधर खरभरो ‘ त्रास गहि जन्तु उठे अकुलाई। कह्यो न नाथ बाण मोहिं जास्रो शरण परसो हो आई॥ “आज्ञा होइ एक दिन भीतर जल दश दिश करि डारों। अन्तर मारग होइ सवनि को इहि विधि पार उतारों। और मन्त्र र जो करे, देवमणि बाघं। सेतु बिचार । दीन जार्रन धर चाप बिहंस के दियो कंठ ते हार॥४८॥</p>
+<p>[ सेतु बंधन ]</p>
+<p>रागमारू आपुन तरि तरि औरन तारत । असम अचेत पषान प्रगट पानी में बनचर डारत॥ इहि विधि उपलें * सुतरु पात ज्यों यधपि सैन अति भारत । बुडि न सके सेतु रचना रचि राम प्रताप विचारत ॥ जिहि जल तृण पशु वार अनेकन बुडि 8 संग औरन बोरत । तिहि जल गाजत महाबीर सच तरत अंग नहि मोरत ॥ रघुपति चरण प्रताप सुर व्योम विमाननि गावत। सूर दास क्यों बूड़त कलयू नाउ " न बूडन पावत ॥४१॥</p>
+<p>।। इति सुन्दरकाण्ड ।।<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">24</a></sup></p>
+<p>लंका कारण्ड [ राम की सेना में रावण के दूतों का पकड़ा जाना ]</p>
+<p>राग सारंग शुक सारन ' है दूत पठाये। बानर वेश फिरत सेना में सुनत विभीषन तुरत बँधाये॥ बीचहि मार परी अति भारी राम लक्षण जब दर्शन पाये। दीन देयाल बिहाल देखि कै छोरी भुजा "कहां ते आये" ॥ इम लंकेश दूत प्रतिहारी समुद्र तीर को जात अन्हाये। सूर कृपालु भये करुणा मय आपुन हाथ सो दूत रिहाये थाश [द्त का लंका में पहुंचना और कुम्भकरण का युद्ध मंत्र] यहै मंत्र सबहिन मन भायो सेतु बंध प्रभु कीजै। सब दल उतरि होइ पारंगत ज्यों न कोऊ इक छीजै । यह सुनि दूत गये लंका मंह सुनत नगर अकुलानो । राम चन्द्र प्रताप दशो दिशि जल पर तरत पखानो 8॥ दशशिर बोलि निकट बैठायेा, कहि घावन 👯 सत भाऊ। “उद्यम कहा होत लंका को कैंने कियो उपाऊ "॥ “जामवंत अंगद बन्धु मिलि कैसे इह पुर ऐहैं।” "मो देखत जानकी नयन भरि कैसे देखन पैहैं ॥" “हौंसत भाऊ कहत लंकपति जो जिय उत्तम मानो।” “सकल कहैं। व्योहार कटक को कपि उमहे सो मानो ॥”<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">25</a></sup></p>
+<p><em>Scan pages 57–84 of the <a href="https://archive.org/details/wg688">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p58-1">
+<p>सर शिदा-इज्जत । २ विधि छिखित योग ! ३ कोसना । उदेर 🖕 ‘‘लिंह को भक्ष श्टगाल न पावें, हों समरथ की नारी ॥”&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>इच्छा। २ पटरानी बनाकं। ३ अयुक्त।&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>मृत्यु। २ अमे । ३ पूरी हे। गई । ४ जड़ी ।&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>झालिमा । २ लंका ३ सूर्य्य । ४ भागने वाला । ५ गृह ।&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>लै मिलइ हैां अवहिं सूर प्रभु राम रोष उर अति को ॥१२॥&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>दुन, (पदातिक) २ मिटाओ ३ पहनो ४ क्षण ९ मूज़-जड़ ६ विलाप३ ७ वरुण ८ सेना&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>सूर्य्य २ पास ३ तट किनारे ४ आगमन&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>चंदन २ प्रेम ३ कुपरा ४ रास्ता ५ पीठपर कमजोर ह आज्ञा&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>इन का नाश करने वाला।&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>दानव बिनु प्राण भये देखि चरित भारी ॥&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>दावामि । २ करनी ।&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>एक रोम भी न गिरेगा-तनिक भी कष्ट न होगा। २ होते हुए&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>बाला-सी&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>बिलंब = देरी १ चोरी २ निकाला पूर्ण किया ३ मार्ग में ४ आकाश में&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>आनन्दित हुए २ छड़ाई ३ दरवाजे दरवाजे, घर घर ४ अबध्य&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>चाकर, ६ छड़ते हुए ७ छड़ाई ८ कड़वा ९ राजा रावण १० सिंह पर 🕴&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>डरे २ वळ : घरा के घूलि से।&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>पूछ में २ शत्रु ३ पापाण ४ पाताळ ५ वर्षा कर के।&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>मत, राय, अनुमति ।&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>नियम, मर्थ्यादा २ बत्सल १ गिराजेंगा ४ दिखाई पहला है।&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>श्रोखा २ आगे १ दातें में मूण दाब कर ४ पगडी ५ चीवट।&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>क्यों र ७ मारा ।&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>सगर-रामचन्द्र के पूर्वज २ चटाई ३ विष्णु।&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>डरा, घबड़ाया २ आज्ञा ३ खतराना ४ डून कर ५ नाम ।&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>गुक, सारन नाम के २ हिहा किया, छोड़ाया । ३ क्षय हो, मर्रे ४ पापाण, परधर ५ दूत।&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. किष्किन्धा काण्ड">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. किष्किन्धा काण्ड
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. लंका काण्ड">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. लंका काण्ड
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

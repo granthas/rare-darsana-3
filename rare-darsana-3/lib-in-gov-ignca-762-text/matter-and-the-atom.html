@@ -1,0 +1,817 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-762-text/matter-and-the-atom.html">
+<link rel="prev" href="physics-light-sound-etc.html">
+<link rel="next" href="chemistry.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. MATTER AND THE ATOM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-matter-and-the-atom" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. MATTER AND THE ATOM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Where theosophy and science meet (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="where-theosophy-and-science-meet.html" class="md-nav__link">
+<span class="md-ellipsis">
+WHERE THEOSOPHY AND SCIENCE MEET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-the-editor-s-preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+FROM THE EDITOR'S PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS' NOTE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS NOTE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scheme-of-the-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SCHEME OF THE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I: NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-stimulus-to-modern-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A STIMULUS TO MODERN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-epitome-of-theosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AN EPITOME OF THEOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-theosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. WHY THEOSOPHY ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theosophy-and-modern-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THEOSOPHY AND MODERN SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="microcosm-and-macrocosm.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MICROCOSM AND MACROCOSM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-and-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAN AND THE UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="archaeology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ARCHAEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meaning-of-symbols.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE MEANING OF SYMBOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scientific-corroborations-of-theosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SCIENTIFIC CORROBORATIONS OF THEOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="methods-of-research.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. METHODS OF RESEARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="relativity.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RELATIVITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modern-mathematical-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MODERN MATHEMATICAL THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="physics-light-sound-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PHYSICS (LIGHT, SOUND, ETC.)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. MATTER AND THE ATOM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="matter-and-the-atom.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. MATTER AND THE ATOM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-matter-and-the-atom" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 MATTER AND THE ATOM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-atomic-energy.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE STORY OF ATOMIC ENERGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atomic-bomb-a-challenge-to-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE ATOMIC BOMB: A CHALLENGE TO MAN?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-occult-chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. A NOTE ON OCCULT CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="evolutionary-biology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. EVOLUTIONARY BIOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-mineral-to-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. FROM MINERAL TO MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="whither-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. WHITHER SCIENCE?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publications-of-the-adyar-library.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLICATIONS OF THE ADYAR LIBRARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-matter-and-the-atom" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 MATTER AND THE ATOM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-matter-and-the-atom">Chapter 17: MATTER AND THE ATOM<a class="headerlink" href="#chapter-17-matter-and-the-atom" title="Permanent link">&para;</a></h1>
+<h2 id="171-matter-and-the-atom">17.1 MATTER AND THE ATOM<a class="headerlink" href="#171-matter-and-the-atom" title="Permanent link">&para;</a></h2>
+<p>By G. MONOD-HERZEN</p>
+<p>INTRODUCTION THIS Series of monographs is intended to indicate the points where</p>
+<p>Theosophy and Science meet. Properly speaking they ene should meet everywhere, for both are disinterested inquires after Truth. But neither of them is yet complete: they are alive and so possess one concomitant factor of progressan infinite succession of ignorances. °</p>
+<p>But as the objects and methods of these two schools of inquiry are different, it follows that Theosophy is acquainted with many things of which Science as yet knows little or nothing and vice versa.</p>
+<p>The department in which this disparity is most obvious is probably that which deals with the physical world and with matter. This is a pity, because this department is necessarily the one to be first investigated by those who wish to base their studies on objective knowledge. However spiritual a theory may be, it must necessarily admit the existence of a physical world, and in some measure explain it.</p>
+<p>Theosophical knowledge has not failed in this respect, but it has touched upon it only incidentally. For Theosophy, Matter, Field of matter is primarily the field of human evolution, That Human Evolution explains the comparatively small amount of information on the subject found in theosophical classic literature. On the other hand, western Science has spent twenty-five centuries on the study of matter, while it has concerned itself with human evolution only during the last twe hundred years. Obviously then, we shall find few points of contact between Science and Theosophy in this department of knowledge.</p>
+<p>This monograph deals with Matter and the Atom from the theosophical and scientific points of view. No definite conclusion is possible; for only one is useful—an outline of the unknown territories which it is urgent to explore. I will not fail to give this.</p>
+<p>The evolution of Science is seen reflected in the progressive idea scholars have had of the Atom, changing from the indestructible atom of the Greek philosophers to the modern vortex of waves.</p>
+<p>We now wish to place side by side the theosophical and scientific conceptions of Matter, in order to show where they coincide and where they differ. —</p>
+<p>Science considers Matter as a datum of actual observation. The atoms of which this matter consists have been taken as pees en endowed with such characteristics as were required to account for the physical and chemical phenomena in which they took part. Only in the twentieth century, since the discovery of radioactivity and the study of the evolution of the stars, has the question of the evolution of matter and of a derivative relation between the atoms been posited.</p>
+<p>But Theosophy considers Matter as essentially not only subject to, but also as a means of, evolution. It posits many different types of matter, of which only a small part is accessible to our senses and as such studied by Science. It is only recently that theosophists have concerned themselves with the study (by their own methods) of the states of matter known to Science, Their methods are observational ones, that is, these theosophists claim to know by direct observation the form and structure of the fabric of the atom. We have thus quite another field from that of the scientist, for the latter does not perceive in any way the atoms themselves, but strives to imagine their shape and structure so as to explain their characteristics, which characteristics alone are within his perception.</p>
+<p>Starting from such different points of view, it is not astonishing that Science and Theosophy should finally reach conceptions differing equally in aspect. We shall now try to summarize these conceptions, stressing their essential features.</p>
+<p>THE THEOSOPHICAL FIELD</p>
+<p>Father-Mother spin a Web, whose upper end is fastened to Spirit, the Light of the One Darkness, and the lower one to its shadowy end, Matter; and this Web is the Universe, spun out of the Two Substances made in One, which is Svabhavat.' ;;</p>
+<p>The idea of evolution dominates the whole of theosophical teaching.</p>
+<p>f In this teaching matter is considered on the one hand oe sing as the result of an evolution suitable to it, and on the other hand as the medium in which other lines of evolution manifest. In order therefore to understand the nature of matter, it is advisable to try to reach ag far as possible towards the “ origin ” of matter.</p>
+<p>Now matter itself is eternal, but in any given part of the universe its manifestation has a beginning. We shall deal with that part of the universe containing our solar system, with which alone most of the theosophical observations deal..</p>
+<p>Before this solar system arose, there existed Primordial Matter, described as being composed of innumerable Bubbles, empty and homogeneous (called in several theosophical works Koilon) and existing in the Womb of Space.</p>
+<p>All matter is composed of groups of these bubbles. Matter is thus a kind of foam, depending for its existence on the Creative Power, which shapes and sustains these primordial bubbles—actual units of creative energy.</p>
+<p>The Creative Power which functions at the genesis of the solar system thus finds this Primordial Matter available and organizes it ; that is, it submits this Matter to the play of various kinds of Energy and this brings about definite groupings of bubbles of varying structure, which serve as types of “ bricks” to be used in the building of the solar system.</p>
+<p>There are seven main types of such matter, each having seven sub-types, or forty-nine types in all.</p>
+<p>In order to refer to them, we shall use Mr. Jinarajadasa’s notation. Each main type will have a number according to its order, and to show the sub-type we shall affix to this a number as index. Thus 1, represents the first sub-type of the first type of matter ; 7, represents the fourth sub-type of matter of the seventh type, and so on.</p>
+<p>The totality of a type of matter is called a Plane (or World) and the totality of matter in a sub-type is called a Sub-Plane. The seven planes and their sub-planes can be represented thus;</p>
+<p>'S. D., the Stanzas of Dzyan, III 10,</p>
+<p>Planes</p>
+<p>442s! 34/41/51/ 61! 74</p>
+<p>1222|32| 42/52! 62! 72</p>
+<p>1323|33|4s |536s| 7s</p>
+<p>Sub-Planes</p>
+<p>1s|2s|3s|45|5a/65|7s) reaeat nom</p>
+<p>15/25 |3s|4s|5s|6s| 7s</p>
+<p>16|26|36|46|5e|66| 7s</p>
+<p>17|27|37|47| 5767/77</p>
+<p>Two hypotheses have been brought forward as to the way in which this matter has been formed. They have the following Two Hypotheses idea in common. These different types of matter are due to two successive actions of the same Creative Agency (the Third Aspect of the Divine Power).</p>
+<p>The first action brings about the groupings of bubbles of six different types, which, with a certain number of the original bubbles, left free and unchanged, will make the seven fundamental types of matter, one for each plane. The second action brings about in each of the planes a modification analogous to thé one which has already taken place, and these two actions bring about the required result. ©</p>
+<p>The two hypotheses differ as to the mechanism of these modifications.</p>
+<p>First Hypothesis—We shall state this hypothesis first, although it is the most recent, because of its simplicity. It has been set out by Mr. Jinarajadasa in his First Principles of Theosophy.</p>
+<p>According to him, the Divine Power in its first phase of activity produces the atoms of the first sub-plane of all the planes. At this stage</p>
+<p>Planes</p>
+<p>2; 31|41| 5:</p>
+<p>Ti |21|31]41|51)61]71</p>
+<p>PARACEL</p>
+<p>SPT URPACAEACAL SLA</p>
+<p>Result of first phase of F: 1,)2) 31|41| 51 6: A</p>
+<p>Divine Activity. B 11) 21|31)41|51/61| 71</p>
+<p>1, 2) 31 4, 51 61/7;</p>
+<p>21/31 /41|51| 61/71 the whole space to be occupied by the solar system is filled with a mixture of these seven types of atoms. In the second phase of its activity, the Creative Power forms the other sub-plane atoms by modifying these seven primitive types. We are not told anything of the mechanism of this change.</p>
+<p>Second Hypothesis —According to this hypothesis the first types of the atoms of the seven sup-planes are not those of the first sub-plane, but those of the sub-plane corresponding in number to the number of the plane, i.e., 1,, 29, 39, 44, 55) 6g. 77, What we may call the fundamental types.</p>
+<p>Planes</p>
+<p>Sub-Planes po Fig. 3</p>
+<p>5 sate Fundamental Types.</p>
+<p>And the atoms of the other sub-planes will be formed by the interaction of these fundamental atoms amongst themselves.</p>
+<p>A sketch of this hypothesis is to be found in The Evolution of Life and Form by Annie Besant. This hypothesis is based on the Hindu theory of Tanmitras.</p>
+<p>At the beginning, the space to be later occupied by the solar system (represented by the total square of the diagram) only contains bubbles, that is, matter of type 1,. The Creative Energy then causes Matter of type</p>
+<p>]; 21 Fic, 4 x Action of the second fundamaenial</p>
+<p>—— j typé and reaction of the first</p>
+<p>N fundamental type on</p>
+<p>12. 2 the former, of 2, to appear by radiating out on that space a new kind of Energy which we may call 2, The action of this energy on matter 1, will be twolold (a) it will form atoms of matter of type 2,; (6) it will form atoms of the type of 1,. But by a reaction equal and opposite to this action, the energy of type 1 will disintegrate some of the 2, atoms and thus create 2, atoms.</p>
+<p>SUB-PLANES</p>
+<p>Fig. 5</p>
+<p>Formation of the seven planes and their seven sub-planes</p>
+<p>It is obvious that this process repeated seven times will bring about the existence of the forty-nine types of matter (see fig. 5). 49 Types of Matter</p>
+<p>It will be seen that the characteristic atoms of each plane, ie. 11, Zo, 35s 441 gs Ons 772 are in this theory considered as direct expressions of a definite type of Energy, this Energy having as its essential nature the power to group the bubbles in a definite way. Every particle of Matter is indissolubly connected with the kind of Energy to which it corresponds, And this is necessarily so, for each group of bubbles only exists and remains in existence through the continuance of that energy. It will be seen that in this hypothesis the two phases of activity of the Divine Power do not act successively in the same way as in the first theory. In this theory the first activity is limited to the bringing forth of the types of energy called 2,, 35, etc., and this has, as a secondary result, the formation of the groups 1g, 2;, 31, 35, 15, 25, etc. (fig. 6).</p>
+<p>It is noticeable that the atoms of each plane, apart from the fundamental type belonging to it, are formed entirely by the reactions on it of the other fundamental types, whereas a sub-plane is due to the action of its own fundamental type on the other types.</p>
+<p>Fig. 6 shows the process for plane 3 and sub-plane 3. Whichever hypothesis we may have accepted we have the material basis of our world. But this matter is as yet far from being that which actually surrounds us; the particles thus formed are inert, incapable of combining into compounds. The appearance of affinity amongst these particles is the result of the activity of the Second Aspect of the Divine Power, and as to this activity we have no information except that, after its action, matter such as it actually exists and with its physical and chemical laws is completely formed.</p>
+<p>When choosing one of these two hypotheses we must not forget that one reality may have several different appearances ; even contradictions between them do not prove that they are wrong or that one is wrong and the other true. They may be different symbols or aspects, equally useful, of a unique inexpressible reality.</p>
+<p>PLANES<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">1</a></sup></p>
+<p>PLANES</p>
+<p>P SE mia aN eae :</p>
+<p>L esnips vripeitag</p>
+<p>A spinel</p>
+<p>Na fe</p>
+<p>E ee</p>
+<p>S La</p>
+<p>Fic. 6B</p>
+<p>Formation of the third sub-plane</p>
+<p>* MEANING OF THE PLANES</p>
+<p>How in this framework of planes and sub-planes do the objects we know fit in ?</p>
+<p>The matter of type 7, corresponds to matter as we know it in the solid state; the matter of type 7, corresponds to our matter in the liquid state, and that of type 7, to that in the gaseous state. This includes all the matter we perceive with our senses, and constitutes the physical world. For this reason the seventh plane is called the Physical Plane.</p>
+<p>The matter of types 6,, 6,, 6,, can affect us, but instead of this effect being one of sensation, which is apparently determined by an exterior object, it seems to be a state of consciousness, springing spontaneously (apparently) within the observer. These states of consciousness will be feelings, and hence the name given to the sixth plane is the Emotional Plane. In an analogous manner the matter of type 5,, 5,, 5, is manifested to us by the appearance of thoughts, and this fifth plane is called the Mental Plane.</p>
+<p>This limitation of the bounds of our knowledge is not absolute. It is not difficult to find individuals capable of consciousness resulting from the action of the type of matter belonging to the fourth or Intuitional Plane, or to the fourth sub-planes of the mental and emotional planes. As to sub-planes 4, 3, 2, 1 of the physical plane, they are more or less accessible objectively to us all in certain circumstances. In consequence, if we wish to be accurate, we should in fig. 7 replace the heavy lines limiting the areas of our consciousness by a thin line taking in about one more row of squares both above and to the left of the area enclosed, Individual differences scarcely account for more. But there are exceptional cases, generally the result of long training, in which the individual becomes capable of experiencing a sphere of objective and subjective consciousness of much greater extent. These cases are very rare indeed and we can consider the larger unenclosed space of fig. 7 as symbolical of all our latent possibilities of consciousness and of development which will constitute our future evolution.</p>
+<p>PLANES ss Fic, 7</p>
+<p>P Bounds of the objective if; and subjective knowledge</p>
+<p>A 55 G. Z of an average man.</p>
+<p>ne 36|Gel</p>
+<p>Ss 52 67</p>
+<p>THE SCIENTIFIC FIELD</p>
+<p>The field of natural and physical science is essentially that of the physical plane, and more especially of sub-planes 7, 6, 5. The other planes only touch us subjectively and are in consequence a matter of psychology. . This is not the place to discuss them, as we are only dealing with the Matter of the physicist.</p>
+<p>We must however state that from the theosophical point of view, which is the traditional one of the whole Orient, the Theosophical essence of scholarship consists in the development of</p>
+<p>Viewpoint consciousness, so as to be able to know other types of matter and to perceive their corresponding energies. Thus the scholar’s own self will be both the matter with which he works and also the instrument of his observations. To reach this goal, he must submit toa dis- © cipline—his consciousness must be indissolubly bound to an ethical system.</p>
+<p>The scientific point of view is quite different. It is a static one as far as the field of consciousness is concerned. This Scientific Viewfield, especially the objective field, is considered as fixed, point and even as unchangeable. Even so, it is an advantage to the scholar to possess delicate and well-trained senses, but this is not essential, for the physical plane will furnish him with instruments, extending greatly the limited powers of his senses. The knowledge which he obtains in this way will be deeply within the physical plane, and not as that of the oriental along the surface of the other planes. It is clear that facts about the saree object gathered by these different methods may differ. This is why a comparison between them is so valuable.</p>
+<p>Whereas theosophical science has only a little information on the regions beyond the solar system, scientific knowledge Island Universes in this direction far exceeds it. It knows that in boundless space Island-Universes float, nebulous, in the form of spirals, moving with speeds of the order of thousands of kilometres per second. Immense distances separate them, since light takes at least a million years at the rate of ten billion kilometres per year to pass from one universe to another.</p>
+<p>But it takes on an average only about 50,000 years to pass from one extremity to another of such a universe, then the average distance between these island-universes is one-hundredth of their own size; they are relatively near bodies.</p>
+<p>Amongst the two million or so of such universes, known to science one is ours. Unusually large, it has the usual shape—a disc ten times less thick than wide, shaped as a spiral. It includes about 50,000 million stars of which’our sun is one. When we lift up our eyes on a clear night, we see, in the long ribbon of the Milky Way, the multitude of stars belonging to our nebula.</p>
+<p>The rank of our Solar System is of the humblest. But analysis of the light which reaches us from the stars has brought The Unity of to our knowledge a material fact—the unity of Matter.</p>
+<p>Matter</p>
+<p>It can now be stated that we know of no chemical element present in the stars which is not also present on the earth. The converse is not true: we know of many elements present on the earth which do not appear in the stars.</p>
+<p>This gives us the hope of obtaining some facts as to the genesis of the elements. We have no certain knowledge on this dis: Se he subject. But we have some valuable facts as to the</p>
+<p>; evolution of the stars. In fact we have so many that, like a traveller in a forest, we can see at one and the same time individuals of all ages. The problem is to know how to place these individuals in the right order and to know in which direction evolution has travelled along them. As far as the stars are concerned, the first part of the problem is solved, and to the second part we have a satisfactory answer.</p>
+<p>Obviously we know neither the beginning nor the end of the process. A star is only visible to us when its tempere- High Temperature is at least 2,700 degrees, and the youngest as well tutes as the oldest stars are cold. In their youth they are gaseous, very large—their diameter being sometimes one hundred times that of the sun—and of very low density. This huge globe evolves by contracting, which increases its density and raises its temperature ; the latter may rise to 30,000 degrees on the surface of the star, and to some millions at its centre.</p>
+<p>Now all energy, more especially light, has mass, and the radiation of the stars makes them diminish in mass, and although their density does not alter much, their temperature decreases, and in time the star becomes invisible.</p>
+<p>To this increase and decrease of temperature correspond changes in chemical composition. Their light changes colour and this shows us the appearance and disappearance of certain chemical elements. It is only in the larger stars, the younger ones, that molecules, that is, chemical compounds, are found.</p>
+<p>As soon as the temperature rises to 4,000 degrees, only elements are found, metals predominate, but hydrogen is already Formation of present. As the temperature rises, the metals progres-</p>
+<p>Elements sively lose their importance and hydrogen attains the first rank, Then the heavier metals disappear, the lighter ones follow, and at the highest temperature only hydrogen and helium, the two lightest elements, remain. As the temperature decreases, the elements reappeat in the inverse order and finally carbon, the basis of living matter, is present:</p>
+<p>One is tempted te deduce from these facts that heat, as its temperature increases, disintegrates the heavier elements into the lighter ones, and then as its temperature decreases allows them to reunite. Thus at every temperature (and at every pressure) matter would be composed of a definite number of different atoms. This hypothesis is all the more attractive because the masses of the atoms are very approximately integral multiples of the mass of the hydrogen atom.</p>
+<p>From this it would not bea great step to conclude that this light atom, which is almost the only one in the hottest stars, is the element which by combining with itself produces all the other atoms.</p>
+<p>But to admit this would be to believe that an element does not exist when we do not seeitina star. This is far from being always the case. An atom, when it is surrounded by a rising temperature, begins to emit light at a certain temperature and continues to do so, with definite changes of colour, as the temperature rises; it ceases to give out any light at all when the temperature has been so much raised as to make the atom undergo certain modifications. We can then choose between two hypotheses.</p>
+<p>First Hypothesis—The chemical elements present in a young star are destroyed in the course of the evolution which raises its temperature. This destruction consists in the heavy elements breaking up into the lighter elements, hydrogen and helium. When the heated star cools, the chemical elements are re-formed from the elements hydrogen and helium.</p>
+<p>Second Hypothesis.—The chemical elements present in a young star remain intact throughout its evolution ; during such period their atoms undergo modifications which do not alter their specific character.</p>
+<p>We are not in any way obliged to choose one of these hypotheses to the exclusion of the other as they are not incompatible. It is quite possible that both of them are applicable at the same time. One set of atoms in a young star might be disintegrated into hydrogen, while another set remained almost unaltered.</p>
+<p>In order to understand the reason of such uncertainty, we must remember that the state of matter in the interior of the stars is not only unknown to us but unknowable, because we cannot reproduce the conditions in our laboratories. Indeed the characteristics of this interior are the pressure, due to the universal forces of gravity acting on all the atoms of the star, and the temperature, due to the contraction of the star, through this same agency of gravity.</p>
+<p>The admirable work of Eddington has made known to us both the pressures and the temperatures at the centre of the stars. High Pressures</p>
+<p>The former are of the order of millions of kilograms per Square centimetre and the latter are some millions of degrees. Now the highest pressures and temperatures we can obtain in our laboratories are a hundred times lower. By carefully using the colossal quantity of heat liberated by atomic disintegration, we can hops to obtain new information about that problem. Our knowledge of the formation of atoms is thus very uncertain, but we know more about their disintegration.</p>
+<p>First of all, nature has furnished us with elements that disintegrate spontaneously—the radioactive bodies. The products of Radioactive Elesuch disintegrations are lighter than the original bodies.</p>
+<p>ments</p>
+<p>The breaking up of the atom is never by halves or thirds. There is always, on the one hand, a large fragment which will be a new atom, often itself radioactive, and on the other hand electric charges, and sometimes very light atoms—atoms of helium. In addition an emission af light—a radiation invisible to the eye—nearly always accompanies this transformation.</p>
+<p>The history of a “ family" of radioactive elements is fairly easy to describe. It begins with a very heavy “ ancestor" of which the unstable atom undergoes a first change. This change may be only electrical—the expulsion of an electron—without a change of mass, or there may be a breaking up—the expulsion of an atom of helium. If the remaining atom is stable, the process ceases, but if it is unstable, the process repeats itself, the mass of the atom progressively diminishes until at last the atom acquires a stable structure.</p>
+<p>We must note that we are completely ignorant as to what it is that causes an unstable atom to break up at any given moment. This phenomenon is neither caused nor modified by any physical energy available to 15.</p>
+<p>In face of these facts it was natural to think that the electrons and atoms of helium were part of the constituents of the ib mecca New heaviest elements., This. was the position until we were able to obtain in our laboratories new elements, many of them radioactive. The method of this process was fairly simple. Some known atom was taken as a target and streams of atoms of hydrogen or helium were directed against it. When the process succeeded, the target and one of the projected atoms coalesced forming a new atom. If this latter was stable, the matter ended. But sometimes it happened that the new atom was unstable and then a new kind of radioactivity was observed.</p>
+<p>‘Some further developments in this subject are given in a pill Story of Atomic Energy "’ later on in this Part—Ep. given in a separate Note on e These artificial radioactivities have revealed to us new constituents of the atoms such as : i</p>
+<p>(a) corpuscles electrically neutral, weighing the same as a hydrogen atom, and called neutrons;</p>
+<p>(b) hydrogen atoms;</p>
+<p>(c) positive electrons.</p>
+<p>Finally, quite recently, a specially light atom has been disintegrated by merely lighting it up with a suitably coloured light.</p>
+<p>THE ‘‘ SHAPE” OF ATOMS</p>
+<p>In order to draw from these facts some conclusions as to the evolution of the atoms, we must indicate what idea we have of the atoms.</p>
+<p>We do not know/the shape of the atoms, we cannot make any diagram of them which would have the slightest chance of being accurate. Too much stress cannot be laid on this fact—our idea of the atom is a mere symbol]. Every time a model of the atom has been constructed, it has had to be admitted that such an atom would not obey some physical law or other. And these models have only been retained because they were of practical use to the theorists.;</p>
+<p>Without having a detailed idea, we can however describe the main outline of the structure of the atom. All the atoms are The Structure in fact built on the same plan. They are approximately of the Atom spherical, and their mass is concentrated at their centre as a nucleus charged with positive electricity, and very small compared with the total volume of the atom. On all sides this nucleus is surrounded by an electrical field. This field is formed of negative electrons in such a way that the net result of the nucleus and its surrounding field is always electrically neutral. We can make the electrons in this field vibrate by playing on the atom a light of a suitable wave-length. This action results in an absorption and an emission of lights of characteristic wave-lengths, resulting in a definite spectrum for that atom.</p>
+<p>If the light playing on the atom is suitably chosen as to its wave-length, it may even expel an electron far from its atom. The latter, deprived of one of its negative charges, becomes positively charged and is indeed a positive ion. The electrons of this ion are in their turn capable of vibrating under the influence of light of a suitable wave-length, but the spectrum of the ion is totally different from that of the atom which gave rise to it.</p>
+<p>It is possible in this way, by a succession of such actions, to take away, one by one, each of the negative electrons of an atom and to leave it with only its positive nucleus. Any matter formed by a majority of such ions of such naked nuclei would have very different properties from matter built up from neutral atoms, such as we know it. We can see matter of this type in special cases, such as in the neon tubes used to light up certain buildings, and more easily by looking at the sun the matter of which is just in this condition.</p>
+<p>Now the sun is a star, and we glimpse what recent research has confirmed—that the matter of the stars is not in the same condition as the matter on our earth. The former is in a state of ions. It is the bombardment of these atoms, bombardment of which the energy is characteristic of the temperature of the star, which sets their electrons in motion—an emission of light takes place which brings about the transformation of a large number of its atoms into ions.</p>
+<p>Can this ionization attack the nuclei themselves ? We have stated above that this phenomenon has been once produced in a laboratory. We do not know whether it takes place in the interior of the stars. Neither do we know whether the tremendous pressures (which would increase the frequency of the atomic bombardment) or the enormous temperatures (which would increase the energy of the bombardment), which exist in the interiors of the stars, are sufficient to integrate the light atoms into heavy ones. But both these phenomena are possible.</p>
+<p>If such phenomena are accepted, then the first phase of the evolution of the stars would no longer be considered as the the eveomen Ft beginning but as the end—a disintegration, complete or the Stars gration, comp partial, of a star, in which its matter is gradually brought to the condition of its elementary particles. According to the highest temperature of which the star was capable (and this temperature depends only on its initial mass), the atoms would be more or less completely ionized or disintegrated into lighter nuclei.</p>
+<p>The maxitnum temperature would correspond with the critical point of this evolution, at the genesis of the formation of a new world. The temperature, which causes ionization and therefore disintegration, then diminishes, but the pressure continues and combinations of atoms result (by aggregation) of not only the hydrogen nuclei, but of other kinds of light elements.) All the atomic nuclei thus formed by chance bombardments are not stable; some, like those formed artificially in the radioactive experiments in our laboratories, disintegrate at once ; others more stable give rise to radioactive “ families" which slowly die out ; yet others are stable and will form the permanent matter of the new star.</p>
+<p>The latter soon passes out of our ken, and from that moment our ignorance is complete. What happens to the dark stars? Is there a way, by which they may one day be brought back to the condition of a giant star? What part do the nebule play in this evolution ? The answers to these questions lie in the future.</p>
+<p>FURTHER THEOSOPHICAL VIEWPOINT</p>
+<p>It is difficult to compare the two viewpoints which we have just summarized, on account of the double evolution outlined in theosophical teaching. First of all the formation of different types of matter by the emanation of creative energy on the Primordial Substance, then the vitalization of these types of matter by the emanation within them of the Second Aspect of the Divine Power.</p>
+<p>Now it is very difficult to conceive this matter as amorphous and inert before its vitalization. The physical properties such as crystalline structure and the chemical properties of an atom are now separable from its structure, since the latter has just been devised to include and explain its properties. But we can try to give their scientific names to the sub-planes of the physical plane of the theosophists.</p>
+<p>One theory has been that the first sub-plane, 7,, is the plane containing matter in the state of isolated atoms, and sub-plane 7, contains the most complicated compounds found in living creatures. This is an ingenious idea, but is contradicted by what we have stated above—that sub-plane 7, existed before matter had any chemical affinity.</p>
+<p>Nothing compels us to reject this statement, and itis thus easier to think that sub-planes 7; 7, 7, represent respectively the three states of matter which we call solid, liquid and gaseous, and that the three “elements of the ancients—“ earth”, “ water”, “ air ’—correspond to matter in these sub-planes. The easiest way of passing from one to another of these sub-planes is by using heat, for a rise of temperature brings about the transformation.</p>
+<p>Now if a gas were sufficiently heated, it would become ionized and, Radiant Staie as we have seen, have different properties. To this of Matter ionized state, which was then barely known, Crookes gave the name of “radiant” state, and this would correspond to sub-plane 74. It is worth noting that this sub-plane corresponds to the element of “fire’’, and that gases present in flames are ina strongly ionized condition.;</p>
+<p>We may state that scientific knowledge as to the presence of ionized matter jn the stars is only a few years old. Now in October 1882, the Master K. H., writing to Mr. Hume on the subject of the coronal line (that is, the line in the spectrum of the sun’s corona which was adjacent to, but not identical with, one of the lines of the iron spectrum), said</p>
+<p>The coronal line may not seem identical through the best “ grating spectroscope, nevertheless, the corona contains iron as well as other vapours. To tell you of what it does consist is idle, since I am unable to translate the words we use for it, and that 20 such matter exists (not in our planetary system, at any rate)—but in the sun. [The italics are ours, and show the rigorous truth of these last lines—a truth which at the time no western scientist was in a position to state.]</p>
+<p>We have spoken above of the case when the atomic nuclei might be deprived of all their electrons, and have indicated that the properties ot such matter rope be surprising. Not only would such matter probably give out no light, even at high temperatures, but its density would be enormous, comparable in fact with that of the dark companion of Sirius, a litre of which matter has a mass of more than sixty tons.</p>
+<p>One is tempted to consider this as a fifth state of matter. But this does not seem to us justifiable. The atomic nuclei including that of hydrogen or proton, are ionized atoms. On the other hand, neutrons are not in this class. They are the only neutral element in</p>
+<p>Neutrons the atomic nuclei. Having no chemical affinity, neutrons pass very easily through the nuclei bringing about transmutations among them. If brought together in large numbers, they would form matter of an incredible density, as one cubic centimetre might have a mass of 10° tons. And yet such matter would be a gas of which the particles would be without any action one on the other except the repulsions due to their mutual collisions. Moreover, it would be impossible to keep such a gas in any container; the neutrons having no electric charge would pass through matter without any difficulty. They are only checked when meeting nuclei, a rare event, as in a dense solid like gold, the nuclei only occupy 10 ** of the volume of the atom. For neutrons all matter is pervious, in the same way as a thin fog might be. This being so, it seems to us that the neutron might be taken as representing matter of the third sub-plane of the physical plane. We have yet to finda otic tg home for the electrons, both positive and negative. They are mere electric charges and quite different from any matter so far discussed. They might be placed as belonging to the second sub-plane, 7,. Some authors have considered them as 7,, but if so, we should have to consider the ionized state as belonging to 7, and 7.</p>
+<p>The above ascriptions are only suggested as hypotheses for future work by theosophical observers.</p>
+<p>THE ATOMS OF THE PHYSICIST AND CHEMIST</p>
+<p>It has been stated above that we cannot draw the atom. But we can measure the properties of atoms, classify them and decide to which part of the atom any property is due. Thus all spectroscopic and chemical properties of the atom are due to its atmosphere of electrons, As to the number of electrons and their arrangement, these depend on the electric charge of the nucleus. On its charge and not on its mass; and so we can have two atoms with the, same electric charge, and therefore atoms of the same chemical element, but with different masses. Such atoms are isotopes. The mass of an atom and its stability depend directly and solely on its nucleus.</p>
+<p>If one places the atoms in order of the increasing electric charge of the nucleus (which is nearly the same order as that of the increasing mass), one notices a very clear periodicity in nearly all the chemical and physical properties of the atoms. In considering more especially the chemical properties, one arrives at the celebrated Periodic Law of the Elements. Each atom is therein defined by the properties of its outer electrons and by their total number.</p>
+<p>The atoms having similar chemical properties will appear in the diagram of this Law in the same vertical column, and one can express this fact by imagining that the structures of their electrons form structures of the same type. The latter statement is not an experimental fact, but a simple and useful hypothesis to indicate similarities of properties which are known facts.</p>
+<p>In each atom the following are measurable;</p>
+<p>(a) the number of electrons;</p>
+<p>(6) the varying amounts of energy required to dissociate these electrons;</p>
+<p>(c) the mass of the nucleus,</p>
+<p>If we limit ourselves to the stable and non-radioactive atoms, then a knowledge of (a) and (c) above is sufficient to determine the atom completely. That is why any attempt to explain the theosophical observations of atoms will have to explain these results in terms of these two fundamental numbers of an atom.</p>
+<p>THE ATOMS OF THE CLAIRVOYANT</p>
+<p>Annie Besant and C. W. Leadbeater began their observations of atoms in 1895, then, after a break, continued them in 1905, and again in 1909.’ A few isolated researches, such as the structure of molecules and of solid bodies, have appeared since as articles in the pages of The Theosophist. We will not refer to these.;</p>
+<p>The two observers were neither chemists nor physicists. They limited themselves to describing and drawing what they observed. Then they tried to give to each drawing the name of the chemical element to which it corresponded.</p>
+<p>At the time when the greater part of this research work was done— 1905—the general scientific opinion was that each chemical element was defined by a single atomic weight (the existence of isotopes not being known) which was very approximately an integral multiple of the atomic weight of hydrogen.</p>
+<p>Consequently, the first abject of the observers was to see if the atoms were built up of hydrogen atoms. This was found not to be so. Neither directly nor indirectly were the atoms which they examined built of atoms or nuclei of hydrogen. Moreover, the structures they observed contained nothing which could be compared to the nuclei of physical atoms or to their electrons. Under these conditions it might be considered rash to try and find the atomic weights of these bodies. This however is just what was done.</p>
+<p>All the atoms observed were made up of tiny bodies of two types, symmetrical to one another, which the observers called ultimate physical atoms, and stated them to be matter of the first sub-plane, 7,. As the hydrogen atom contained eighteen of these ultimate atoms, the observers<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">2</a></sup> proceeded by counting the number of these ultimate atoms in each atom to be identified, then divided the total number by eighteen, and then the number thus obtained was compared with the chemical atomic weight of the atom. The agreement was good and remarkable, although not perfect. We must at once state that this method pre-supposes that the ultimate physical atoms had mass, that they all had the same mass, and that this mass did not vary when they were united to form complex bodies.</p>
+<p>The observers had then two methods of classification available</p>
+<p>(a) the numbers obtained as indicated above, which were the numerical weights of the atoms;</p>
+<p>(6) the whole shape of the atoms.</p>
+<p>Except for a certain number of important and light atoms (hydrogen, helium, nitrogen, oxygen, fluorine) the shapes of which were unique, the observers were able to distinguish seven types’of shapes: stars, points, dumb-bells, tetrahedra, cubes, octahedra and bars. With the help of this classification and that of the numerical weights, the observers obtained the well-known periodic classification (see fig. 8).</p>
+<p>But this classification was not exact, there were a few extra elements. For example—for neon, there were two atoms of different numerical weights, but of the same shape. In 1912 it was discovered by scientists that there were two kinds of neon, having atoms of very nearly the same mass as the numerical weights indicated by these theosophical observers.</p>
+<p>The same thing happened in the case of other gases of the argon family; but at the present moment scientists know of a greater number of isotopes than those seen by these theosophists. It is moreover fairly easy to name the greater number of the atoms they observed.</p>
+<p>It is most interesting to state that the theosophists indicated, without being able to name, a group of three very similar atoms with numerical weights between 148 and 151, which seemed analogous to the well-known triplets—iron, cobalt, nickel; ruthenium, rhodium, palladium; osmium, iridium, platinum. It is very likely that these three bodies are isotopes of samarium. In the same way, at the other end of this series of atoms, those called “rare earths”, it is.most likely that the atoms analogous to xenon are isotopes of ytterbium.</p>
+<p>Theosophical observers thus revealed the existence of the ionized state and of isotopes before the physicists did s0._ If the matter was not pursued further, it was because of an insufficient number of competent observers, !</p>
+<p>DIAGRAM OF THE PERIODIC LAW Star) Dumb: hedron CP hedron C®P® hedron Damb- Bar fliers Ta He| Li Be Bp {'c [POS Rae Sorry ie</p>
+<p>Ne| Na me a si P s,. |e a] x |.ca se], 7 v cr Mn| Fe| Co| Ni</p>
+<p>|. Jou] zn} |ca| |ce{ {as| {se} jar ingen</p>
+<p>Kr Rb| [se{ |x| [ze] [xp Mo| Ma Ru Rh| Pd</p>
+<p>4i| ca in| |so| |sb te] 1 xe|cs| [Ba] [ta] [ce] rr Na 2 sm| Ea ca| 7 |py| [Ho er tof [ve] [ral |e Ta| |wl] |Re|] |os|ir| Pr jax] jue [m| fro]. [pil [re mn</p>
+<p>Em]? Ra |oae th fe Pe] oo of a</p>
+<p>Fig, 8 fe The first line gives the number of each column. The second line gives the type of shape '’ seen by clairvoyance. Notice the irregularity due to the ‘* rare earths’ (from La to Lu within the two thick lines).</p>
+<p>HYPOTHESES</p>
+<p>We have said that in the drawing representing the theosophical observations, there was nothing to indicate the nucleus and its surrounding electrons. Now we know that both of these exist in the atom. They exist, but they are of very different dimensions. The atomic nucleus has a diameter a thousand times smaller than the distance which separates it from its nearest electron. Thus we may suggest that the bodies seen</p>
+<p>‘A Note on Occult Chemistry giving further i ill be cams tata bie Perio. 8 particulars from another angle wi. by the theosophical observers were the atomic nuclei and not the complete atoms themselves.!</p>
+<p>We must remember that according to recent developments of physics, that is, wave-mechanics, the electrons have no individual existence inside the atom, their electrical charges being melted in a “ field" which is a complex of waves. Theosophical observers have insisted on the pulsating appearance of the atoms.</p>
+<p>PRACTICAL CONCLUSION</p>
+<p>Every one after reading this comparison of the scientific and theosophical results of studying the atom will draw his own conclusions. We wish simply to stress the great importance of making clairvoyant observations of the following</p>
+<p>(a) The scientific names of the sub-planes; the structure of the solid state, of the liquid state and of the molecules.</p>
+<p>(b) The difference between the atom of hydrogen and the proton.</p>
+<p>(c) The appearance of the electron.</p>
+<p>(d) The study of the atoms belonging to “ rare earths”.</p>
+<p>(e) The study of the atoms which have no isotopes.</p>
+<p>Sctentefic JEAN PERRIN: Les Atomes, Alcan, Paris.</p>
+<p>Les Eléments de la Physique. Albin Michel, Paris.</p>
+<p>Grains de Matiére et de Lumiére. Hermann, Paris. PAUL COUDERE: L'Architecture de UUnivers. Gauthier-Villars,</p>
+<p>Paris. JEAN EBOSLER: L'Evolution des Etoiles. Albert Blanchard, Paris,</p>
+<p>1923, JAMES JEANS: * L'Univers. Payot, Paris.</p>
+<p>Les Nouvelles Bases Philosophiques de la Science. -</p>
+<p>Hermann, Paris.</p>
+<p>‘it may be noted in connection with this suggestion that the data collected by the theosophical observers were those obtained by actually seeing the inner working of the phenomena in their normal condition and not by the observation of their external behaviour under excited conditions of experiment, as is dona by science. (See p.2, Part I, and A Note on Occult Chemistry, this Part.—Eo.</p>
+<p>Theosophical H. P. EBLAVATSEY: The Secret Doctrine. Theosophical Publishing</p>
+<p>House, London, 1928. ANNIE BESANT: The Evolution of Life and Form. T, P. H., London.</p>
+<p>The Ancient Wisdom. T.P.H., London. C, JINARAJADASA: First Principles of Theosophy. T. P.H., Adyar.</p>
+<p>The Mahatma Letters. T. Fisher Unwin, London.</p>
+<p>By D. D. KANGA</p>
+<p>There is but one science that can henceforth direct modern research into the one path which will lead to the discovery of the whole, hitherto Occult, truth, and it is the youngest of all—Chemistry, as it now stands re-formed, There is no other, not excluding Astronomy, that can so unerringly guide scientific intuition, as can Chemistry.”</p>
+<p>Chemistry and Physiology are the two great magicians of the future,</p>
+<p><em>Scan pages 321–343 of the <a href="https://archive.org/details/in.gov.ignca.762">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p327-1">
+<p>Wr aiGs Aas a eo</p>
+<p>3, ‘i</p>
+<p>Fic. 6a Formation of the third plane&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>Observations were carried on a5 circumstances permitted till 1932,—Ep,&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="physics-light-sound-etc.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. PHYSICS (LIGHT, SOUND, ETC.)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. PHYSICS (LIGHT, SOUND, ETC.)
+</div>
+</div>
+</a>
+<a href="chemistry.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. CHEMISTRY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. CHEMISTRY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

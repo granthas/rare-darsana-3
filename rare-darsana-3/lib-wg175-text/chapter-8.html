@@ -1,0 +1,692 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. चौथा ऋध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 चौथा ऋध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 चौथा ऋध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: चौथा ऋध्याय<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 चौथा ऋध्याय<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>चौथा ऋध्याय</p>
+<p>सप्तसिन्धव देश</p>
+<p>इस प्रश्न पर और विचार करने के पहिले उचित प्रतीत होता है कि उस देश का जिसको वैदिक आर्य्य अपना घर सममते थे क़छ वर्णन कर दिया जाय । वर्णन भी उन्हीं के, अर्थात् वेद के, शब्दों में होना चाहिये। जब भारतीय आर्य्य लोग अपने प्रंथो में कहीं और से त्राने की ओर संकेत नहीं करते-और यह स्मरण रखना चाहिये कि वेद पृथ्वी की सव से पुरानी पुस्तक है-तो फिर जो कोई भी मत स्थापित किया जाय उसको यह देखना पड़ेगा कि वह वेदों के साथ भी साम अस्य कायम कर सकता है या नहीं।</p>
+<p>सप्तसिन्धव आय्यों को वहुत ही प्यारा था। यहां ही उनकी संस्कृति का विकास हुआ। ऋग्वेद के प्रथम मएडल के ३२ वें सुक्त में कहा गया है.</p>
+<p>इन्द्रस्यानुवीर्यांगि प्रवोचं यानि चकार प्रथमानि वजी अर्थात् में उन पराक्रमशील कार्यों का वर्णन करूँगा जिनको इन्द्र ने सव से पहिले किया । इसके पीछे के २४ मंत्रों में यह वर्णन है । संद्वेप में यह वतलाया गया है कि इन्द्र ने अहि को मारा। अहि कहते तो हैं सर्प को । इस अहि का नाम भी दिया है । यह वही वृत्र है जिसकी पुराणों में वृत्रासुर के नाम से लम्ची कथा आयी है। विलत्तरण वात यह है कि यहां उसके लिये 'देव' शब्द का प्रयोग हुआ है । इससे यह प्रतीत हुआ कि वह इन्द्रादि का सजातीय था श्रीर प्रकाशमान शरीर वाला था। उसका एक विशेषण चाया है प्रथमजामहीनाम्-जो अहियो में सब से पहिले पैदा हुआ । इन्द्र ने इस ऋहि को अपने वज से मारा ।</p>
+<p>त्रसायकं मधवा दत्त वज्रमहत्रेनं प्रथमजामहीनाम्</p>
+<p>बुत्र के मरने पर क्या हुआः</p>
+<p>दास पत्नीरहिगोपा अतिष्ठचिरुद्धा आपः पणिनेव गावः ।</p>
+<p>त्रपाम् विलमपिहितं यदासीद्वृत्रं जघन्वॉ अपतदवार ॥</p>
+<p>अश्रच्योवारो अभवस्तदिन्द्र सुकेयन्त्वा प्रत्यहन्देव एकः ।</p>
+<p>अजयोगा अजयः शूर सोममवासृजः सर्तवे सप्त सिन्धून् ॥</p>
+<p>अर्थात, उसके द्वारा रक्षित जो उसकी पतिया, जलधारे, थीं उनका द्वार जिसको उसने बन्द कर रक्खा था खुल गया और वह मुक्त हो गयीं। इन्द्र ने गीओं को जीता, सोम को जीता और सप्तसिन्धुओं के प्रवाह को मुक्त कर दिया ।</p>
+<p>इस गाथा मे. निरुक्त के अनुसार, जल से भरे हुए बादलों का गरजना, उन पर बिजली का कड़कना, उनसे जल धारा का फूट पड़ना श्रौर फिर उस जल का सप्तसिन्धुओं ( सातों नदियों ) में प्रवाह रूप से हुछा है। यहां पर दो वातें विचारएगिय हैं। बादल से निकली हुई जल- धारा से नदियों का सर्वत्र ही पोषण होता है परन्तु मंत्र ने सप्तसिन्धु ( सात नदियों ) का ही नाम लिया है । उसकी दृष्टि मे इनका ही महत्त्व है। द्सरी वात यह है कि सूक्त के प्रथम संत्र के अनुसार यह इन्द्र का प्रथम पराक्रम है। इसका अर्थ यह हुआ कि जहां तक आय्यों की स्मृति काम करती थी, जहां तक उनकी जनश्रुतियां थी, वहां तक यह इन्द्र के वीर्य्य का पहिला निदर्शन था। आय्यों की स्मृति वहुत पुरानी थी इसमें कोई सन्देह नहीं। ऋग्वेद की भाषा की प्रौढ़ता यह वतलाती है कि वह गंवारों की बोली न थी वरन कई हज़ार वर्षों के परिष्कार के वाद श्रपने तत्कालीन रूप को पहुँची थी। फिर जव वैदिक ऋषि अपने से भी पहिले काल की आर संकेत करते हैं तो निःसन्देह ही वह हमको बहुत पीछे की ओर ले जा रहे हैं। ऋग्वेद के प्रथम संडल के प्रथम<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">1</a></sup></p>
+<p>श्रमि की डपासना नूतन ऋपि भी करते हैं और पूर्व ऋषि भी करते थे। ऐसे ही और भी कई संत्रों में अपने से पहिले के ऋषियों का जिक है। अतः यह संकेत वहुत काफी पुराने काल की ओर होगा, दो चार सौ वर्ष तो ‘नूतन के ही अन्तर्गत हो सकता है। तो उन पूर्व ऋषियों को भी इन्द्र का कोई इस वृत्रवध से पुराना विकम ज्ञात न था।</p>
+<p>वेदमंत्रो का समय क्या है इस विपय में भी वहुत मतमेद रहा है। यूरोपियन बिद्वान तो आज से प्राय: ३५००-४००० वर्ष से पीछे जाने को तैयार नही थे। अब भी उनमें से कई इसी के लगभग या कुछ थोड़ा सा और पीछे जाते हैं। वहुत पहिले तो एक कठिनाई यह थी कि वाइविल के छनुसार सृष्टि को कोई ८५०० वर्ष हुए । फिर तो मनुष्य के विकास का सारा इतिहास इसी काल के भीतर घटाना था। अव यह आपत् तो टल गयी। भूगर्भवेत्ता करोड़ों वर्ष की वात करते हैं पर यूरोप वालों ने अपनं लिये कुछ दीवारे खड़ी कर ली हैं, उनके वाहर निकलने में उनको कठिनाई होती है। एक दीवार मिश्र की सभ्यता है जिसके व्यवशेष हमको विशालकाय इमारतों के रूप में मिलते हैं । इसका इतिहास अब से लगभग ६००० वर्ध के भीतर का है। कोई दूसरा देश अपने इतिहास को इससे भी पीछे ले जा सकता है यह मानने में जो आयास पड़ता है उसको कुछ यूरोपियन विद्वान नहीं सह पाते । लोक- मान्य तिलक ने यह दिखलाया है कि वेदो के कुछ मंत्रों से ऐसे संकेत हैं जिनसे वह लगभग १०,००० वर्ष पुराने प्रतीत होते है ।</p>
+<p>यहाँ पर हम उनके तर्क का दिग्दर्शन सात्र करा सकते हैं। भगवद्- गीता क दशम अध्याय में जहाँ श्रीकृष्ण ने अर्जुन से अपनी विभूतियाँ वतलायी हैं यह स्रोकार्ध आता है :---</p>
+<p>मासानाम् मार्गशीर्पोऽहम्, ऋत्र्यां कुसुमाकरः ।</p>
+<p>में महीनों में मार्गशीर्ष हूं और ऋतुओं में वसन्त ।</p>
+<p>वसन्त को तो ऋतुराज कहते हैं। उसका विभूतियों में गिना जाना तो स्वाभाविक है परन्तु मार्गशीर्प की कोई विशेषता समम मे नही श्राती । किसी टीकाचार ने इस ओर ध्यान नहीं दिया ! लोकमान्य तिलक तथा क्षुत्र और दिद्यानें का खियाल इस ओर गया और वहुत खोज के बाद वह इस परिएाम पर पहुँचे कि ऋग्वेट के कुछ मंत्रों की रचना देसे सर.य में हुई थी जद वसन्त सम्पात मृगशिरा नजत्र में होता था। यह आज से लगभग ६,५०० वर्ष की वात है। इस सम्वन्य में ऋग्वेद के तृतीय सरडल के २९ वें सूक्त के २ रे मंत्र का यह कयन भी ध्यान देने योग्य हैं :--</p>
+<p>दिगरिचढा एवर्न जायमाना विलागृविधिदवे रान्यमाना ।</p>
+<p>भद्रा भनारपर्छना चनाना रोयमत्मे सनजा पित्रयाधीः ॥</p>
+<p>अर्थात् वेद के मंत्रो को बहुत प्राचीन काल ने पूर्वज लोग गाया करते थे और वह तभी से चले आ रहे हैं। इससे यह वात निक्ली कि यदि कुछ मंत्र ६,५०० वर्ष पुराने हैं तो इन्द्र इससे वहुत पुराने हैं। अग्रियेद के दराम मं. ल के ८६ वे नक को अपालपि नक कहते हैं। कुछ लोग उसको १८,००० दर्प पुराना नानते हैं। इसी प्रकार ऋग्वेद, द्शम मरडल के ८५ वे नुक्त का १३ वो संत्र १७,००० वर्ष का पुराना माना जाता है। इन नंत्रों का पुरानापन इनमें दिये हुए ज्यांतिप नंकेतों से निश्चित किया जाता है। जैसे ऋकु १०-८५,१३ इस प्रकार है :--</p>
+<p>मर्याना वहरः प्रागालवितायनवान्त्रता ।</p>
+<p>यघास हत्यन्ते गावोर्जुन्योः पर्इतते ॥</p>
+<p>पिछली पक्ति का ऊर्थ है मया नज़त्र मे सूर्य्य की वी हुई गौएँ सोमगृह ले जाने के लिये फाल्गुनियों में ( पूर्वा तथा उत्तरा फाल्गुनि में ) दुएडों से प्रताड़ित होती है । वस यही ज्यौतिप आधार इस संत्र के रचनाकाल का पता देता है।</p>
+<p>हिन्दू लोग वेद को अपौर्ऐंग मानते हैं अर्थात उनका क्ती कोई मनुष्य नहीं है। वह ईस्वर कृत और ग्रनादि है। फिर भी यह तो वेदसंत्रों के देखने से ही स्पष्ट है कि सब मंत्र एक ही समय के नहां हैं। ऐसी दशा में 'रचना काल' मे तात्पर्य उस काल से होगा जब वह मंत्र पहिले पहिले किसी ऋषि के द्वारा आदि- र्भुत हुन्त्रा ।</p>
+<p>इन बातों से यह निष्कर्ष निकलता है कि वेदों के रचयिताओं की जनश्रति तथा स्मृति काफी लंबी थी फिर भी उनका यह कहना था कि वृत्र को मार कर सप्त सिन्धुओं में जल को प्रवाहित कराना इन्द्र का प्रथम पराक्रम था। इससे यह स्पष्ट है कि इनको किसी भी दूसरे देश की समूति नहीं थी।</p>
+<p>सप्तसिन्धव देश की सातों नदियों के नाम थे सिन्ध, विपाशा ( ज्यास ), शुतुद्रि या शतद्रु ( सतलज ), वितस्ता ( मेलम ), श्रसिक्री ( चनाब ), परुष्णी ( रावी ) और सरस्वती । इन्हीं सात नदियों के कारण इस प्रदेश का नाम सप्तसिन्धव पड़ा था। इसके अतिरिक्त और भी नदियाँ थीं । सरस्वती के पास ही दृषद्वती थी । सिन्धु में वृष्टामा, सुसर्तुं, रसा, श्वेती, कुमा. गोमती, मेहल् और कुमु गिरती थीं। सिन्धु का नाम सुषोमा और विपाशका आर्जिकीया भी था। ऋक् १०-७५,५ में गंगा यमुना का नाम भी आया है पर यह नामोद्देश मात्र है। इससे इतना ही प्रमाखित होता है कि मंत्रकार को इनका पता था। यों यह सप्तसिन्धव के बाहर थी।</p>
+<p>आज कल हिन्दुओं में गड़ा और यसना का महत्त्व है। गंगा का माहात्म्य छन्य सभी नदियों से बढ़ा चढ़ा है । गंगा इस लोक में अभ्युदय और मृत्यू के उपरान्त मोत्त देती हैं। गंगा, गंगा ऐसा कहने से ही सद्गति प्राप्त होती है। गंगातट से सौ योजन, चार सौ कोस, पर पड़ा हुआ व्यक्ति भी गंगा को पुकारने से विष्णुलोक को जाता है। वैदिक काल में यह बात न थी। उन दिनों सिन्ध्र और सरस्वती का ही यशोगान होता था। उन्हीं के तट पर आय्यों की बस्तियां थीं और ऋषियों के तपोवन थे। सिन्धु और सरस्वती ही ऐहिक तथा आमुम्भिक उन्नति की सोपान थीं। ऋग्वेद के दशम मएडल का ७५ वां सूक्त सिन्धु की महिमा गाता है। इसके पहिले ही मंत्र में<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">2</a></sup></p>
+<p>प्रतेरदद्वरुगो यातवे पथःसिन्घोः----</p>
+<p>हे छिन्धु आरम्भ में वरुणु ने तुम्हारे गमन के लिये मार्ग खोदकर बनाया । सातवें मंत्र मे कहते हैं :---</p>
+<p>ऋजीत्येनी रुशती महित्वा परिजयांसि भरते रजांसि ।</p>
+<p>ग्रदच्धा सिन्धुरपसामपस्तमाश्वा न चित्रा वपुषीव दर्शता ॥</p>
+<p>सिन्ध सीधे बहने वाली श्वेत वर्श दीप्यमाना वेगवती अहिंसिता नदियों में अपस्तमा ( अष्ठ नदी ) है। वह घोड़ी की भाति चित्रा ( प्रशसनीया ) और सुन्दर स्त्री की भाति दर्शनीया है।</p>
+<p>सरस्वती की प्रशंसा में तो क़लम ही तोड़ दिया है। जो वेद मंत्र इस सम्बन्ध में मिलते हैं वह काव्य के उत्कुष्ट उदाहरण हैं । उदाहरण के लिये इन खवतरणों को देखिये :---</p>
+<p>चोदयित्री सुनृतानां चेतन्तीसुमतीनाम् । यज्ञं दधे सरस्वती</p>
+<p>( ऋक् १-३,११)</p>
+<p>सरस्वती ने जो सूरतो ( सत्य बातों ) की प्रेरिका है और सुमतिमान मनुष्यों की शिक्षिका है. इमारे यज को धारण कर लिया है ( स्वीकार कर लिया है)</p>
+<p>इयम् शुष्मेमिर्बिसखा इवारुजत्सानु गिरीणां तविषेमिरूर्मिमिः।</p>
+<p>पारावतभीमवसे सुवुक्तिमिः सरस्वती मा विवासेम धीतिभि</p>
+<p>( ऋक् ६-६१,२)</p>
+<p>नदी के रूप में प्रकट होकर सरस्वती ने ऊँचे पहाड़ो को अपनी वेगवान् बिशाल लहरों से इस प्रकार तोड़ फोड़ डाला है जैसे जड़ों का खादने वाले मिडी के देरों या टीलों का तोड़ डालते हैं। आवा हम लोग इस किनारों के तोड़ डालने वाली की अर्चा करें और अपनी रक्षा के लिये स्तृतियों और यज्ञों से इसका तष्ट करें।</p>
+<p>लिषधस्था सप्तधातुः पञ्चजाता वर्धयन्ती । वाजे वाजे हव्यामृत</p>
+<p>( अहक ६-६१,१२)</p>
+<p>त्रिलोक में निवास करने वाली सतधातु (सात अवयवों वाली) पंच जाति केा वृद्धि देने वाली सरस्वती का हर युद्ध में आहान किया जाय।</p>
+<p>उत स्यानः सरस्वती जुपागोप श्रवत्तुभगा यज्ञे यस्मिन् ।</p>
+<p>मितन्मिर्ममत्यैरियाना राया युना चिटुत्तरा सखिभ्यः ॥</p>
+<p>( 現明 いく9.8)</p>
+<p>शोभनधना सरस्वती इस यश्च में कृपा करके हमारी त्तुतियों का उने। वह श्रव्यय भन से सम्पन्न है और अपने मित्रों के लिये उन्ह्रष्टतरा ( वहुत सुख देने वाली ) है । देवगए धुटने टेक कर उनके पात आवें ।</p>
+<p>सप्तसिन्धव की चारों ओर की सीमाओं के विषय में विद्वानों में बड़ा सतमेद रहा है और अब भी कोई सर्वसम्मत सिद्धान्त स्थिर नहीं हुआ है। बात तो यह है कि यदि सप्तसिन्धव के तत्कालीन भूगोल का स्वरूप निश्चित हो जाय तो स्यात आय्यों के निवास स्थान की समस्या स्वतः सुलम जाय । मैं स्वयं प्रायः उस विचार से सम्मत हूँ जिसे ए० सी० दास ने ' ऋग्वेदिक इग्डिया ' में प्रकट किया है । इसमे उन्होने इस प्रश्न का विस्तृत विवेचन किया है । यहाँ पर वह तर्क वहुत संचेप में दिये जा सकते है।</p>
+<p>इस मत के अनुसार सप्तसिन्धव के उत्तर में हिमालय पहाड़ था झौर उसके वाद एक समुद्र था जो वर्तमान तुर्किस्तान के उत्तरी सिरे से आरन्भ होता था और पश्चिम मे कृष्णुसागर तक जाता था। इस समुद्र के उत्तर में फिर भूमि थी जो उत्तर ध्रव प्रदेश तक चली जाती थी। दुच्चिए में भी एक समुद्र था। उस जगह आज राजपुताना है। यह समुद्र वहाँ तक चला जाता था जहाँ आज अर्वली पहाड़ है। पश्चिम में यह अरब सागर से मिला हुआ था। पूर्व में भी एक समुद्र था। यह समुद्र हिमालय की तलहटी के नीचे नीचे प्रायः सारे युक्तप्रान्त<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">3</a></sup> श्रौर विहार को ढॅकता हुआ आसाम तक चला गया था ! पश्चिम में सुलेमान पहाड़ था। इस ओर भी पहाड़ के नीचे समुद्र की एक पतली गली थी।</p>
+<p>यह सारा वर्णन विलच्च प्रतीत होता है। सप्तसिन्धन प्रायः वही प्रदेश है जिसका नाम आज कल पजाव-कश्मीर है। उसके आस- पास कहीं समुद्र का पता नही है। परन्तु इस प्रकार तो वह उत्तर, पूर्व और दचिए में समुद्र से घिर जाता है और पश्चिम में भी थोड़ा सा समुद्र आ जाता है। पुस्तक में दिये नक्त्रो से यह सूरत स्पष्ट हो जायगी। इसका ताप्तर्य्य यह है कि पिछले २५-५०,००० वर्ष में भारत की सौगोलिक बनावट में बड़ा उलट फेर हो गया है।</p>
+<p>भूगमें शाख इस वात का समर्थन करता है। उस सारे शाखार्थ का यहाँ देना अनावश्यक है पर यह बात सान ली गयी है कि विन्ध्य- तथा और कई पहाड़ो की अपेत्ता हिमालय नया पहाड़ है। जब हिमा- लय उठा तो उसके नीचे गहिरा गड्ढा वन गया। वह कई हजार वर्षों मे भरा । तब तक गंगा यमुना छोटी छोटी नदियाँ थीं । गड्ढे के भरने पर ज्यों ज्यों समुद्र हटता गया त्यों त्यों यह भी ज्यागे वढ़ती गयी, यहाँ तक कि यसना गंगा में आ मिली और गंगा समद्र मे मिलने के लिये गंगासागर तक चलो गयी। समुद्र के हटने के वाद ही ब्रह्मपुत्र आसाम के मार्ग से बंगाल में ज्याकर गंगा से मिली। इघर राजपुताने का समुद्र भी सूखा। पहिले सरस्वती इसी समुद्र में गिरती थीं। ज्यों ज्यो समुद्र सूखा उसकी जगह रेतने ली। पूर्व मे जो नदियाँ हिमालय से मिट्टो लाती थीं, डससे युक्तप्रान्त, बिहार श्रौर बंगाल वने परन्तु दत्तिण मे ऐसी कोई चीज न थी। इसलिये मिट्टी न पड़ सकी और पानी के नीचे का बाळ् रह गया। उस समुद्र की यादगार अब सॉमर मोल रह गयी है। सरस्वती जो किसी समय महा नदी थी छाज एक छोटी सी नदी रह गयी है। वह राजपुताने की रेत में आकर समाप्त हो जाती है। अब सरस्वती नाम तक का लोप हो गया है। घम्घर नाम रह गया है जो स्यात् दृशद्वती के लिये भी आता है। हिन्दू लोग अपने चित्त</p>
+<p>স্মা০ হ को यों सन्तोष दे लेते हैं कि सरस्वती की गुप्त धारा प्रयाग में त्रिवेगी संगम में विद्यमान है। उत्तर का समुद्र भी अब सूख गया। उसकी यादगार कास्पियन सागर, अरल सागर तथा उस प्रदेश की दूसरी बडी बड़ी भीलों की बदौलत बनी हुई है। जहाँ पश्चिम का समुद्र मुले- मान पहाड़ तक जाता था वहाँ आज सिन्ध प्रान्त का एक साग वस गया है। इस संबंध में प्रथम परिशिष्ट अवश्य देखना चाहिये।</p>
+<p>भूगर्म शास्त्र के अनुसार यह परिवर्तन पिछले २५ से ५० हजार वर्ष के भीतर हुए है। देखना यह चाहिये कि वेदों, में इन वातो की श्रोर कहीं संकेत है या नहीं। यूरोपियन विद्वानों ने इन संकेतों को ढंढना अनावश्यक सममा। किसी ने प्रमाख उनके सामने रखने का प्रयत्न किया भी तो उन्होंने अपना अस्वारस्य दिखलाया। इसका कारए यह था कि एक तो वह वेद्मंत्रों को इतना पुराना मानने को ही तैयार नहीं होते थे, दूसरे यह वातें उनके मध्य एशिया वाले मत के विरुद्ध जाती थीं।</p>
+<p>वह तो यहाँ तक मानने को तैयार नही थे कि वैदिक आय्यों को समुद्र का प्रत्यच ज्ञान था। उनका यह कहना था कि या तो वेदों में समुद्र का कहीं उद्देख नहीं है, या यदि है तो वह सुनी सुनायी वातों के आधार पर । स्वयं आय्यों के देश में समुद्र नहीं था । उनको ऐसा कहने का ग्रवसर यों मिल जाता है कि सिन्ध शब्द समुद्रवाची होने के साथ ही सिन्ध नदी का नाम है और सामान्य नदी के भी अर्थ में आता है। इसलिये प्रसङ्घ के अनुसार टीका करनी होगी। ऋग्वेद के १ ले मंडल के ४६ वें सुक्त का दूसरा मंत्र अश्विनों को सिन्धुमातरा कहता है। यहाँ सिन्धु का अर्थ समुद्र ही हो सकता है, क्योंकि सूय्योंद्य के पहिले दोनों अश्विन पूर्व समुद्र से उसी प्रकार निकलते हैं जैसे बचा माता के गर्भ से निकलता है। यहाँ समुद्रमातरा का अर्थ है 'समुद्र है माता जिनकी '। परन्तु ३ रे मंडल के ३६ वें सुक्त के ७ वें मंत्र में स्पष्ट ही इस शब्द का प्रयोग नदी के अर्थ में हुआ है। ‘ समुद्रेग सिन्धनो याद- माना इन्द्राय सोमं सुषुतं भरन्तः ' जैसे समुद्र से संगति की याचना करने वाली सिन्धुएं उसको जल से भरती हैं, वैसे ही जम्बर्य आदि यज्ञ करने वाले इन्द्र को सोम से तुष्ट करते हैं। ऋक्, मं० ५, सूक्त ८५ का ६ वां मंत्र कहता है :---</p>
+<p>इमामुनु कवितनत्त्व मायां महीं देवस्य न किरादधर्ग ।</p>
+<p>एक यदुद्ना न पृग्रन्त्येनीरा सिजन्तीस्वनयः रामुटम् ॥</p>
+<p>यह महाप्रच देव वरण की महती माया है कि इतनी नगरती नदिया मिलकर भी समद्र को जल ने नहीं भर नकती।</p>
+<p>यावहहान बचग्ध नावं प्रवतनुद्वदिगान गन्गन् ।</p>
+<p>अधियदपाल्तुनिञ्चगत पेप इंग्रेगवन जुनेवन ॥</p>
+<p>जब बरुए के प्रयत्त होने पर में उनके माथ नाव में संगढ़ के मन्त्र में गया तो वर्टी और भी नावे चल रही थी उनके माथ एम नले आर ममुद्र की लहरों में भूले का या नुख मिल रता था।</p>
+<p>प्रथम मएडल के ११९ वे सुक्त के ४ थे और ५ वे मंत्र में यह कथा है कि सुच्यु घ्यपने साथियों के साथ नमुट्र में नीन दिन रात तक इधर उधर भटकता रहा। उसमा अश्विनों ने वहाँ में वचाया। वहाँ पर समुद्र के विशेषणों में आलंबन रहित, भृप्रदेश रहित, सहारे के लिये पकड़ने योग्य शाखा श्रादि से रहित ऐसे शब्द आये हैं। आश्विनों की नौका को शतपद कहा है। सौंपद का अर्थ सम्भवत सौ डांहो से खेयी जाने वाली होगा। कम से कम यह वड़ी नाद, जहाज का सूचक है।</p>
+<p>इन अवतरणों से यह तो स्पष्ट हो जाता है कि इन आखाँ को समुद्र का परिचय था श्रौर ऐसा मानने के लिये कोई कारए नहीं है कि यह वाते सुनी सुनायी कहानियो के श्राघार पर कही गयी हैं। अव यह देखना है कि जिन समुद्रो का उनको पता था वह डनके देश के किस छोर थे। दशम मगडल के १३६ वें सूक्त का ५ वां मंत्र कहता है :---</p>
+<p>वानञ्गारचो वायोः सलायो द्वेगितो मुनिः ।</p>
+<p>उभास ] द्वावाद्वेति यरचपूर्व उतापरः ॥</p>
+<p>वायुभोक्ता, द्योतमान सूर्य्य जैसे रूपवाले, वायु के खला मुनि ( करिकत नाम के ऋषि ) दोनों समुद्रो के पास जाते हैं। कौन दोनो समुद्र, वह जो पूव° में है और दूसरा जो पश्चिम में है।</p>
+<p>यह स्पष्ट है कि पश्चिम का समुद्र वही होगा जिसमें सिन्धु गिरती थी और पूर्व का समुद्र वह जिसमें उन दिनों गंगा यमुना गिरती थीं। यह शब्द बंगाल की खाड़ी के लिये नहीं आ सकता। ऋग्वेद में गंगा की पूर्व की न तो किसी नदी का नाम है न किसी स्थान का। पूर्वी समुद्र तो उन दिनो वहाँ था जहाँ आज युक्तप्रान्त बसा है। कहीं कहीं पर चारों त्रोर के समुद्रों का भी उल्लेख है। उदाहरण के लिये :--</p>
+<p>रायः समुद्रॉश्चतुरोस्मम्यं सोमविश्वतः । आपवस्य सहरित्रणः</p>
+<p>( ऋक ९--३४,६)</p>
+<p>हे सोम धनपूर्ण चारों समुद्र तथा सहस्रों ( अर्थात् अपरिमित ) कामनायें हमको पूर्णतया दो।</p>
+<p>जहाँ जहाँ सरस्वती के समुद्र में गिरने का जिक आया है वहाँ वहाँ द्चि एस्थ समुद्र की ओर तो साफ ही संकेत है। पर्वत का कितना अच्छा वर्णन है :---</p>
+<p>भूना एव वः पितरो युगे पुगे च्रेमकामासः सदसो न युआते ।</p>
+<p>श्रजुर्यांसो हरिपाचो हरिद्रन या द्यां रवेगा पृथिचीमगुश्रुवुः ॥</p>
+<p>( ऋक् १०--९४,१२)</p>
+<p>युग युग यह पहाड़ ध्रुव अचल खड़े हैं। ऐसा प्रतीत होता है कि इनकी समी इच्छाए परिपूर्श हो गयी हैं और इन्हे कहीं आने जाने की आवश्यकता नही है। इन्होंने सोम का मोग किया है, जराहीन हैं। हरियाली से भरे हुए हैं और पृथिवी को मधुर रब से (चिड़ियों के कलगान या पेड़ो में से बहने वाली हवा की आवाज़ से ) परिपूर्ण करते हैं।</p>
+<p>उस समय भौगर्भिक उपद्रव भी हुये थे, उनकी च्योर इस प्रकार संकेत है :---</p>
+<p>यः पृितीं चादमानापरहमः पर्वताचकुपिता अरम्मत् ।</p>
+<p>गो नग्तरिज विभने वर्शयों यो घागस्तप्रात्त जनास इन्द्रः ॥</p>
+<p>(現明 マー १२,२)</p>
+<p>हे लोगो, इन्द्र वह है जिउने न्यांथत (हिलती डोलती ) पृथिवी को हड किया, जिसने कुपित ( इतस्ततः चचल) पर्वतो को शान्त किया, जिसने विस्तृत अन्तरिक्ष को फेलाया, जितने आकाश को स्थिर किया !</p>
+<p>उसी प्रचार २ रे मंडल के १७ सूक्त का ५ वां मंत्र कहता है:---</p>
+<p>स ग्राचीनान्पर्वतान् हहदोजसा धराचीनमलम्गादपागपः ।</p>
+<p>ग्रधारयत्प् थिवीं निञ्चधाय समस्तःनान्गायया गागवरासाः ॥</p>
+<p>उसने प्राचीन इधर उधर चलनेवाले पर्वतों का श्रपने वल से दढ किया, वादलो के जलका नीचे गिराया, विश्ववारिगी पृथ्वी को स्थिर किया और एुलोक, आकाश, का स्तम्भन किया।</p>
+<p>प्रत्यच ही इन मंत्रों में उस काल की स्पृति है जय कि हिमाल- यादि पर्वत भूगर्भ से ऊपर उठ रहे थे, भूकम्प परावर आते थे, ज्वालामुख विस्फोट होता था। भूगर्भ शास्त्र के छनुसार उस समय पुथ्वी पर यही सब परिवर्तन हो रहे थे।</p>
+<p>सप्तसिन्धव के सम्यन्ध में यह तो लिखा जा ही चुका है कि वह शीतप्रधान था। सर्दी कड़ी पड़ती थी इसका वड़ा प्रमाश यह है कि साल की गणना हिमो से करते थे। साथ ही वर्षा भी खूव होती थी। एक अवतरण इम दे चुके हैं। दो एक और देना पर्य्याप्त है:---</p>
+<p>यदर्दरुत्तमसूजी विसागित्वमर्गुवान्वदद्भानो यरमगुः ।</p>
+<p>पहार्ग्तयिन्ड पर्वतं थियहः तुर्जानिघारा यगदानन हन् ॥</p>
+<p>( ऋक ५-३२,१)</p>
+<p>हे इन्द्र तुमने वादलो को फाड़ टाला, तुमने जल के प्रवाह के द्वार खोल दिये, तुमने अवरुढ धाराश्रां को मुक्त कर दिया और दानव ( वृत्र ) को मार कर जल को गिराया।</p>
+<p>इसी प्रकार प्रथम मण्डल के ५४वें सूक्त का १०वां मंत्र कहता है:---</p>
+<p>त्रपामतिष्ठबरुणह्वरं तमोन्तर्वृत्रस्य जठग्पु पर्वतः ।</p>
+<p>अमीमिन्द्रो नद्यो वन्निणा हिता विश्वा अनुष्टाः प्रवणेषु जिन्नते ॥</p>
+<p>जल की धारा को अँधेरे ने रोक लिया था। वृत्र ने अपने पेट में वादल रख लिया था । इन्द्र ने उसको मार कर जल को पृथ्वी के नीचे से नीचे भागों पर गिरा दिया ।</p>
+<p>इस प्रकार के मंत्र यह दिखलाते हैं कि वर्षा-सामान्य वर्षा नहीं, वरन् गहिरा जलपात—उन लोगों का वहुत ही परिचित दुग्विषय था जिसका वर्णन वह लोग वारंवार उसी प्रकार करते हैं जैसे पीछे के कवि वर्षा के वर्र्शन में मुग्ध हो जाते हैं। यह भी ध्यान देने की वात है कि श्रीष्म का इस प्रकार उल्लेख नहीं आता। इससे यह अनुमान होता है कि वहाँ वहुत गर्मी नहीं पड़ती थी। आज उस प्रदेश में यह वात नहीं है। पंजाब में जाड़ों में तो कड़ी सदी पड़ती है परन्तु गर्मियों में गर्मी भी उत्तनी ही कड़ी पड़ती है। वर्षो साधारण होती है। इस ऋतु परिवर्तन का कारण यह है कि इस प्रान्त के चारों छोर का समुद्र सूख गया और एक ओर पानी की जगह विस्तृत मरुभूमि ने ले ली है। इन समुद्रों से भाप बनकर वर्षा भी होती थी झौर पहाड़ों पर वर्फ भी जमा होती थी। खब दोनों वातों में कभी हो गयी है। इसलिये जलवायु सूखा हो गया और नदियों में भी उतना जल नहीं रह गया।</p>
+<p>यही वह प्रदेश था जिसमें वेदों के अनुसार आर्य्य लोग रहते थे। इसको देवछतयोनि-ईश्वरनिर्मित देश मानते थे । इसके पहाड़, इसकी भूमि, इसकी नदियां, उनको व्यारी थीं। यही उनकी संस्कृति का उदय और विकास हुआ। यहीं उनका अभ्युदय हुआ और यहीं उनको निःश्रेयस की दीचा मिली। यह पुनः पुनः स्मरण रखने की बात है कि वेद कहीं इस वात का संकेत भी नही करते कि इस प्रदेश में वसने के पूर्व आर्ग्यों के पूर्वज कहीं अन्यत्र वसते थे। उनको न तो गंगा से पूर्व के भूभाग का पता था न अफगानिस्तान के पश्चिम के किसी देश का परिचय था। छतः वह इसी को अपना आदि निवास ।मानते थे श्रीर श्राज तक भी हिन्दू लोग परम्परया ऐसा ही मानते श्राये हैं।</p>
+<p><em>Scan pages 53–65 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p54-1">
+<p>सूक्त का दूसरा मंत्र कहता है ग्रग्निः पूर्वेभिर्श्वृपिमिरीड्यो नूतनैरुत&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>कहा है :--</p>
+<p>प्रसृत्वरीयामतिसिन्धुरोजसा सिन्धु नदियों में सबसे श्रोजस्वती हैं। दूसरे मंत्र में कहते हैं :---&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>सातत्रवयव---सात नदो या गायत्री त्यादि सात वैदिक छन्द । पंचजाति---आर्थ्य सम्भवत. पाच समुदायों में विभक्त थे। वेदों में पंचजना बहुत आता है।&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. तीसरा अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. तीसरा अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. पाँचवाँ ऋध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

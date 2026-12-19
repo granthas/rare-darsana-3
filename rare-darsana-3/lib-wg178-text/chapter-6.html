@@ -1,0 +1,841 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>संक्षिप्त ऐतिहासिक विवरण - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">संक्षिप्त ऐतिहासिक विवरण<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">संक्षिप्त ऐतिहासिक विवरण<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>७०४० मनुष्य, बड़ोदा-राज्य में २४१५३९६, मैसूर राज्य में ४९४३६०४, कश्मीर में २५४- ३९५२, ट्रावंकोर मे २५५७८४०, जयपुर राज्य मे २८२४४८०, पार्टियाला-राज्य में १५३८- ८१०, जोधपुर-राज्य में २५२४०३०, उद्यपुर-राज्य में १८३२४२० भरतपुर-राज्य में ६४०- ६२०, अलवर-राज्य मे ७६९०८०, बीकानेर-राज्य मे ८३१२१०, बहावलपुर-राज्य मे ६४- ८९००, रामपुर-राज्य में ५५८२७६, कोचीन-राज्यमें ७१५८७०, टोंकराज्य में ३७९३३०, कपुरथला-राज्य में २९९५९०, मोखी-राज्य में ८६९६४, धौलपुर-राज्य में २७९८८०, नाभा- राज्य में २८२७६०, किसुनगढ़ राज्य मे १२५५१६, फरीद, कोट-राज्य मे ११५०४०, मलि- यर कोठला-राज्य में ७५७५० मनुष्य थे।</p>
+<p>कपुरथला के महाराज को पंजाब के राज्य की मालगुजारी के अलावे अवध की मिल- कियत से ८००००० रुपये मालगुजारी आती है और टिपरा के राजा को अपने राज्य की मालगुजारी के आतिरिक्त अंगरेजी राज्य की जिमीदारी से २५०००० रुपये की आमदनी है।</p>
+<p>ऊपर लिखे हुए देशी राज्यों के अलावे हिंदुस्तान में अंगरेजी रक्षा के अधीन मनीपुर, पटना, पाछीटाना, माइहर, रायगढ़, सोनपुर, सारनगढ़, सरगूजा, बामरा, गंगापुर, शिकम,धोरार्जी इत्यादि बहुतेरे छोटे देशी राज्य हैं।</p>
+<p>स्वाधीन राज्य।</p>
+<p>अंगरेजी और करद राज्यों के अतिरिक्त हिदुस्तान में नैपाल और भूटान दो हिन्दुस्ता- नी स्वाधीन राज्य है,--( १ ) नैपाल-राज्य तिव्वत और भारतवर्ष के अंगरेजी राज्य के कीच मे हिमालय पर्वत के दक्षिणी सिल सिले पर स्थित है। इसकी लंबाई पूर्व से, परिचम तक लग- भग ५०० मील और चौड़ाई उत्तर से दक्षिण को ७० मील से १५० मील तक और इसका क्षेत्रफल लगभग ५४००० मील वर्गमील है। इस राज्य मे करीव ३०००००० मनुष्य बसते है और १००००००० रुपये मालगुजारी आती है। (२) भूटान-राज्य हिमालय और आसाम के वीच में हिमालय पर है इसका अनुमानिक क्षेत्रफल १९००० वर्गमील और इसकी अनुमा- न से मनुष्य संख्या १५०००० है।</p>
+<p>फ्रांसीसियों और पोर्चुगोजियों का राज्य। अंगरेजी और हिंदुस्तानी राज्यो के अलावे, जिनका वर्णन होचुका, हिंदुस्तान में कुछथोड़ा सा राज्य परदेशी बादशाह फ़्रांसीसियो और पोर्चुगीजों के अधिकार म है,-( १ ) फ़्रांसी- सियों का राज्य मद्रासहाते के दक्षिण अर्काट में पांडीचरी, तंजोर में कारीकाल, गोदावरी मे यानामें, और मलेवार में माही और बंगाल हाते के हुगली जिले में चंदरनगर है । संपूर्ण राज्य का क्षेत्रफल २७८ वर्गमील है, जिसमें सन् १८९१ मे २८२९२३ मनुष्य थे। (२) पोर्चु- गीजो का राज्य बंबईहाते के रतनागिरि और उत्तरी किनारे के मध्य मे गोआ, सूरत और थानाके मध्य में दमन और काठियावाड़ के दक्षिण मे डयू है। इसके संपूर्ण राज्य का क्षेत्रफल १०-<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">1</a></sup> परचात् गौतम बुद्ध ने, जिसका जन्म ईशा से६२३ वर्ष पहले हुआ था, बौद्ध मत नियता किया, जो १००० वर्ष से अधिक समय तक हिंदू मत का मुकाविला करता रहा। सन् ईस्वी की नवीं शताव्दी में वौद्ध मत के लोग हिंदुस्तान से जवर्दस्ती निकाल दिए गए परंतु एशिया मे अभी तक इस मत के लोग ५० करोड़ हैं ( भारतभ्रमण-तीसराखंड के बुद्ध गया में देखेा )</p>
+<p>भारतवर्ष का बाहरी इतिहास यूनानियों की चढ़ाई से आरम होता है। सन् ईस्वी के ३२७ वर्ष पहले, वर्ष के आरंभ में यूनान का सिकंदर हिंदुस्तान में आ पहुंचा और अटक के नदी को पार करके झेलम की ओर चला । उस समय पंजाब भे छोटे छोटे अनेक राजा थे, जो एक दूसरे से डाह करते थे, इनमे से हिंदू राजा पोरस ने झेलम नदी पर सिकंदर का मुकाबिला किया। अंत मे वह परास्त हुआ, उसका पुत्र मारा गया और वह जखमी होकर भागा, परंतु जब पोरस ने अधीनता स्वीकार की, तब सिकंदर ने उसका राज्य वापस देकर उसको अपना सित्र बना लिया । इसके पद्मचात् वह दक्षिण- पूर्व को अमृतसर की ओर वढा और फिर पडि़चम की ओर पीछे को हटा और संगठा पर कथेई की कौम की परास्त करके व्यासा नदी पर पहुंचां । पोछे वह कई कारणों से लाचार होकर झेलम को लौट गया । वहां से उसने नदी की राह से नौकाओं पर ८ हजार फौज भेजी और वाकी को २ भगोमें विभक्त करके स्थल मार्गसे नदी के किनोर किनारे कूच किया। मुलतान से, जो उस समय भी दक्षिणी पंजाव की राजधानी था, सिकंदर को माली भी कौम से वडी लडाई हुई, जहर के छेने के समय सिकंदर जखमी होगया, इसलिये उसके सिपाहियों ने कोध में आकर मुलतान के संपूर्ण वासिरों को तलवार से काटडाला। सिकंदर ने वहांसे जाकर चनाव और सतलज के संगम के पास शहर इस्कंदरिया की नेव दी, जो अब उच कहलाता है। आस पास की रियासतो ने उसकी अधीनता स्वीकार की, इसके उपरांत वह सिध प्रदेश मे होकर नदी की राह से दक्षिण ओर सिंध के मुहाने तक गया। डेलटा की चोटी पर उसने पटाला शहर को नए सिर से वनवाया, जो अब सिध मे हैदरावाद के नाम से प्रसिद्ध है। सिकन्द्र पंजाव और सिध देश मे दो वर्ष तक रहा परंतु इसके वीच उसने कोई सूवा फतह नहीं किया, वरिक उस देश की रियासतों से अहदनामा किया और किले में फौज नियत की। उसने अपने सहायक सर्दारे। को वहुत मुल्क देदिया और पश्चिम अफगानि- स्तान की सीमा से लेकर पूर्व ज्यास नदी तक और दक्षिण मे डेल्टा तक जगह</p>
+<p>जगह सिपाहियों को रक्खा उसने अपनी फौज का एक भाग पारस की खाड़ी के किनारे किनारे रवाना किया और वाकी फौज को वलुचिस्तान और पारस होकर खूरसूसा को लेगया मार्ग मे बहुत तकलीफ उठाते हुए सन् ईस्वी के ३२५ वर्ष पहले वह सुसा म पहुँचा। सिकंदर की मृत्यु होने के पीछे सन ईस्वी के ३२३ वर्ष ण्हले, जव उसका राज्य वाँटा गया तव बलख और हिंदुस्तान का मुल्क सेऌ्कस निकेटर के हिस्से में पड़ा, जिमने ज्ञाम का राज्य नियत किया।</p>
+<p>जिस समय सिकंदर पंजाव में था, उस समय हिदुस्तान के बहुत मरदार उसके दरवार मे हाजिर रहते थे, उनमें से चंद्रगुप्त नामक सरदार पर किसी कारण से सिकंउर नागन होगया, तव वह ( सन् ईम्बी से २२६ वर्ष पहले ) लउकर से जान लेकर भाग</p>
+<p>गया उसके कई एक वर्ष पीछे चद्रगुम ने डाकू और लुटेरों की सहायता में मगधके राजा नन्द को पाटालिपुत्र पर जिसको अब पटना कहते हैं, अधिकार करके गंगा के संपूर्ण मैदान में अपनी हुकूमत कायम की और उत्तर और पश्चिम की यूनानी और देशी रियासतों को अपने अधीन बनाया । सिकंदर के मरने के पीछे जब उसका सेनापति सेल्युकस ११</p>
+<p>वर्ष तक शाम के राज्यके प्रबंध में लगा रहा, उसी समय चंद्रगुप्त उत्तरीय हिंदुस्तान में एक राज्य कायम करने मे लगा था. इन दोनों का राज्य बढते बढते एक दूसरे से मिल गया। अन्तमे सेल्युकस ने यूनानियो का विजय किया हुआ सुल्क जो काबुल की बादी और पंजाब के मुल्क मे था, चंद्रगुप्त के हाथ बेच डाला और अपनी पुत्री का विवाह भी उससे करदिया। एक यूनानी एलची सन् ईस्वी के ३०६ वर्ष एहले से २९८ वर्ष पहले तक चंद्रगुप्त के द्रबार मे तैनात रहा।</p>
+<p>- सिकंदर के वाद यूनानियो की हिंदुस्तान मे कोई बडी विजय नहीं हुई। सेल्युकस के पोते एटियोकस ने सुप्रसिद्ध बौद्ध राजा अशोक से जो चंद्रगुप्तका पोता था, सन् ईस्वी के २५६ वर्ष पहले अहद नामा किया । यूनानियों ने हिमालय के पाईचमोत्तर बाकटिया में अपना राज्य कायम किया था। १००वर्ष तक यूनानी बादशाह पंजाब पर आक्रमण करते रहे और इनमेसे कोई कोई सन ईस्वी से१८१ वर्ष पहले से सन्१६१वर्ष पहले तक पूर्व मथुरा और अवध तक और दक्षिण सिंध और कच्छ तक पहुंचे परंतु उन्होने कोई बादशाहत कायम न की यूनानी लोग सिवाय ज्योतिष और जमदे संगत राशों के हिन्दुस्तान में अपने आने का कुछ निशान नहीं छोड़ गए।</p>
+<p>सिदिया वाले सन् ईस्वी के करीब १०० वर्षे पहले से सन् ५०० ईस्वी तक हिंदुस्तान \~ पर आक्रमण करते रहे । सिद्यिन लोग मध्य एशिया से आए, उनका कोई खास नाम न होने के कारण उनको सिदियन कहते है, उनके मोखतलिफ फिरके थे। कहते है कि सू नामक एक तातार या सिदियन'के फिरके ने सन् ईस्वी के १२६ वर्ष पहले यूनानी खांदान के वेक्.ट्रिया के राज्य से जो हिमालय के पश्चिमोत्तर था, निकाल दिया । उसके चंद रोज बाद संदियन लोग पर्वतों के दरों में होकर हिंदुस्तान में आने लगे और उन्होंने उन आबादिया को जो वेक्ट्रिया के युनानियों ने कायम की थी,फतह कर लिया। सन् ईस्वी के आरम्भ में उत्तरीय हिंदुस्तान और उससे आगे के मुल्कों में सिदियने। का एक जबरदुस्त राज्य कायम होगया । सिदियनों में कनिइक बहुत प्रसिद्ध बादशाह था, जिसने सन् ४० ईस्वी में बौद्धों का चौथाजलसा मुर्कार किया था। उसकी राजवानी काइमीर था और उसका राज्य दक्षिण में आगरा और सिन्ध से लेकर हिमालय के उत्तर आरकंद और कोहकन्दतक फैला था । इस बड़े अरसे में हिन्दुस्तान के राजाओ ने सिदियनों को अपने मुल्क से निकालने में बड़ी वहादुरी दिखलाई इन मे उज्जैन के राजा विक्रमादित्य बहुत प्रसिद्ध है, जिन्होने सन् ईस्वी से ५७ वर्ष पहले सिदियनो को परास्त कर के उस विजय की यादगार में संवत् वांधा, जिससे हिंदुस्तान में वर्ष गिनने की रीति नियत हुई ।</p>
+<p>सौ वर्ष के पीछे शालवाहन नामक राजा सिदियनों का अत्रु हुआ, जिसके नाम स सन् ७८ ईस्वी मे शालवाहन शाका ( शक ) जारी हुआ, नीचे लिखे हुए हिटुस्तान छे ३ वढ़े राजो के वंशधर फिर ५ सदियों तक सिंदियनों से लड़ते रहे। (१) शाह वंशके राजाओं ने सन् ६० ईस्वी से सन् २३५ तक वंवई के उत्तर और पश्चिम में और ( २ ) गुम-वंश के राजाओं ने सन् ३१९ से सन् ४७० ईस्वी तक अवध और उत्तरीय हिंदुस्तान में राज्य किया और इसके बाद वे सिदियन के नये आए हुए दुले से हार गए । वहर्भा-तंज के राजा सन् करते रहे । सरहदी सूचों के निवासियों मे अब तक भी बहुत सिदियन है । सहाभारत और पराणों में सिदियन लोग ‘शक’ करके प्रसिद्ध है, जिनके सम्वन्ध से विक्रमादित्य का दूसरा नाम ज्ञकारी भी पडा था।</p>
+<p>महरूमद साहब ने, जो सन् ५७० ईस्वी में अरव में पैदा हुए थे, एक मजहब जारी किया, जिसकी गरज मुल्को के विजय करने की थी। सन् ६३२ ईस्वी मे उनका देहांत ष्टोगया । उसके १५ वर्ष पीछें खलीफा उसमान ने दारियाई फौज अरबसे बंबई के किनारेजी ओर थाना और भड़ौच को भेजी । इसके अलावे अरव के मुसलमानो ने सन् ६६२ और ६६४ ईस्वी में हिन्दुस्तान पर आक्रमण करके लूट सार की, परन्तु उन आक्रमणो से कोई मतीजा नहीं निकला । हिन्दुस्तान के लोगो ने हिंदुस्तान के वंदरगाह मे जव अरव के लोगोका एक जहाज ऌट लिया, तव अरव के महम्मद कासिम ने सन् ७१२ ईस्वी मे सिन्ध देश पर आक्रमण किया । वह उस देश पर विजय प्राप्त करके सिन्ध नदीके दरें मे रहने लगा; जो सन् ७१४ ईस्वी में मरगया । लोग ऐसा भी कहते है कि राजपूतो ने सन् ७५० में मुसल- सानो के सूबेदार को निकाल दिया था, परन्तु सिन्ध के मुल्क पर सन् ८२८ ईस्वीतक हिन्दुओं की दोबारा हुकूमत नही होने पाई थीं।</p>
+<p>मुसलमानों के विजय के पहले हिंदुस्तान के हिंदू सरदारों के मुल्कों से फौजी ईतजाम धहुत अच्छा था, जिसके कारण मुसलमान लोग आगे नहीं वढ सके । विन्ध्याचल पहाड़ के उत्तर ३ राजे हुकूमत करते थे। पश्चिमोत्तर सिंध नदी के मैदानोमें और यमुना के ऊपर के भाग के मुल्कों में राजपूत लोग हुकूमत करते थे और मुल्कका वह भाग, जिसको पूर्व काल में मध्यदेश कहते थे. वलवान राज्यों में वटा हुआ था और इन सवका हाकिम कन्नीज का राजा था, विहार से लेकर नीचे तक गंगा के नीचे दुरें से पालयानि वुद्ध खांदान के राजा लोग कहीं कहीं राज्य करते थे। विन्ध्याचल पहाड़ के उत्तर और दक्षिण के दोनो हिस्सो के पूर्वी और विचली जमीन में पहाड़ी और जंगली लोग रहते थे, उनके पश्चिम ओर मालवा का हिन्दू राज्य था, वहां बडे वडे जागीरदार वर्तमान थे। विन्ध्याचल पर्वत के दक्षिण द्राविड मे बहुत लंकाके राजा थे, जो पांडिया चोला और चेराखांदान के आधीन हुकूमत करते थे, पांडिया अर्थात् पाड्य राज्य की राजधानी मदरास हाते में मदुरा थी। यह राज्य सन् ईसी से पहले चौथी सदी में कायम हुआ था, जिसको सन् १३०४ ई० में मुसलमान मलिक काफ़र ने वरबाद किया, चोला की राजधानी 'काम्वेकोनम्' और चेरा की राजधानी ताल कंद थी, जिसमें सन् २८८ ई० से सन् ९०० ई० तक चेरा खांदान के लोग राज्य करते रहे। अब वहझहर मैसूर राज्य में कावेरी नदी के वालू मे ढक गया है।</p>
+<p>लाहौर के राजा जयपाल ने सन् ९७७ ईस्वी में अफगानों की ऌटसे तंग होकर अफगा- निस्तान के अंतरगत गजनी की वादशाहत पर आक्रमण किया । गजनी-खांदान के शाह जादे सुवुकतगीने वड़ी लड़ाई के पश्चात् उलके। परास्त किया. तव वह १० लास दिरहम अयीन ढाई लाख रुपये देने का वादा करके अपनी फौज के साथ लौट आया, उसके पथान जन राजा ने सुचुकतगी को दि्रहम नही दिया, नव उसने हिंटुम्नान में आफर जयपाल को फिर परास्त किया और पेशावर के किले में एक अफसर के अधीन १० इजार सवार तनान किया। सन् ९९७ ईग्नी में सुचुकतगी के मर जाने पर उसका २६ वर्ष ना पुत्र महमृद्गजनी के तरन १३ हमले पंजाबके अनेक शहरों के विजय करने के लिये हुए थे, परन्तु कश्मीर के आक्रमण में उसकी विजय नही हुई और बाकी ३ हमले जो कन्नौज, ग्वालियर और सोमनाथ, दूर के शहरों पर हुए, वे बहुत बड़े थे । प्रत्येक इमलोंमें मुसलमानों का कव्जा हिटुस्तान पर बढ़ताही गया। महमूद थानेसर, नगर कोट कोट और सोमनाथ के मन्दिरोंसे बहुत दीलत लेगया। उसका सोलहवां हमला जो सन् १०२४ ईस्वी मे गुजरात सोमनाथ पर हुआ था । बहुत प्रसिद्ध है। १७ इमलो का नतीजा यह हुआ कि पंजाव के पश्चिम के शहर गजनी के राज्यमें मिला लिए गए महमूद गजनवी ने हिंदुस्तानमं रह कर वादशाहत करने की इच्छा कभी नहीं की थी, वह सन् १०३० ईस्वी में मरगया, उसके वाद के गजनी के बादशाहो के अधीन करीन १५० वर्ष तक पंजाब मुसलमानों के राज्य का सूवा बना रहा ।</p>
+<p>गोर और गजनी जो अफगाने। के २ शहर हैं इनमें बहुत दिनों से दुइमनी चली आती थी। सन् १०१० ईस्वी में महमूद गजनवी ने गोर को जीता था, परंतु सन् १०५२ में गोर ने गजनी को लेलिया और खुसरों, जो महमूद की नसल का पिछला बादशाह था, भागकर अपने हिटुस्थान के राज्य की राजधानी लाहौर मे छिपा, परंतु सन् ११८६ ईस्वी में यह मुल्क भी उसके हाथ से निकल गया और गोरियों का सरदार शहाबुद्दीन जो महम्मद गोरी के नाम से आधिक प्रसिद्ध है, हिन्दुस्तान को फतह करने छगा।</p>
+<p>सन् ११९१ ईस्वी में महम्मद गोरी ने दिछी पर आक्रमण किया, जो थानेसर में हिंदुओं से परास्त हुआ और कठिनता से छडाई के मैदान से जान लेकर भागा, परंतु उसने लाहौर मे पहुंच कर अपने छितर चितर सिपाहियों को फिर इकट्ठा किया और मध्य एशिया से नई फौँज की सहायता पाकर सन् ११९३ ईस्वी में फिर हिंदुस्तान पर चढाई की । चौहान राजपूत. पृथ्वीराज अजमेर और दिझी का राजा था और राठौर राजपूत जयचद कन्नौज में राज्य करता था। उस समय राजपूत राजाओं में परस्पर एका न था, इस कारण वे लोग इकडे होकर महम्मद्गोरी से नही छड सके । कन्नौज के राजा जयचंद्की दिल्लीके राजा पृथ्वीराज से दुइमनी थी, इस लिये वह दिली पर आक्रमण करने के लिये अफगानों को दिली पर चढा लाया । पृथ्वीराज और महम्मदगोरी से दृपद्वती नदी के किनोर पर वडा संग्राम हुआ, अंत में पृथ्वीराज मारा गया। दिछी पर मुसलमानो का अधिकार हुआ। इसके पद्रचात् _ सन् ११९४ ईस्वीमे महम्मद गोरीने कन्नौजके राजा जयचंदको परास्त किया राजा मारागया। यूथ के यूथ कन्नौज के राठौर राजपूत और उत्तरी हिंदुस्तान के दूसरे राजपूत अपने अपने देश को छोड कर उस देश मे चले गए, जो सिन्न नदी के पूर्वी रेगिस्तान से मिला है । वहां जाकर उन्हों ने लडने की जगहा की नेव दी, जो अव तक राजपूताने के नाम से प्रसिद्ध हे।</p>
+<p>महम्मद गोरी खुद बनारस और ग्वालियर तक गया, उसके सेनापति वख्तियार खिल- जी ने सन् ११९९ में बगाले को डेल्टा तक लेलिया। महम्मद गोरी कभी अफगानिस्तान में लडता था और कभी हिन्दुस्तान पर इमला करता था। उसको ऐसा सावकाग नहीं मिलता था कि वह अपने विजय किए हुए हिंदुस्तानके मुल्कोका प्रबंध करे वह संपूर्ण उत्तरी हिन्दुस्तान को सिंध नदी के डेल्टा से लेकर के गंगा के डेल्टा तक अपने सिपहसालारों के हवाले करके अपने देश को चला गया । सन् १००६ मे उसके मरने के वाद धसके सिपहसालारों ने अपने अपने आधीनके देशोंपर अपना अपना अधिकार कर लिया। छुतवुद्दीन दिझीका वादशाह वन गया।</p>
+<p>.روت است</p>
+<p>यह सींधा था । इसके राज्य के समय माळवा और उज्जैनजीता गया । अलाउदोन ने इसको मार डाळा ।</p>
+<p>ळ्ळो के निकट ‘कुतबुळ इसलाम’ मसजिद बनवाई ।</p>
+<p>यह वडा मूर्ख था, लोगो ने इसको कैद कर लिया।</p>
+<p>गाल, मुलतान, कच्छ, सिंध, कन्नोज, वरार,और ग्वालियर दिही के राज्य मे मिल गए थे। विचरण</p>
+<p>दारों ने इसको मार डाला</p>
+<p>यह मसऊद का चचा था। दिल्लीके मुसलमान वाद्याह,--सन् १२०६ मे १८५७ ई० तक ।</p>
+<p>उतार दिया ।</p>
+<p>मार बाला</p>
+<p>हाला । राज्य आरंभ</p>
+<p>0826 30.55</p>
+<p>3236</p>
+<p>3036</p>
+<p>3266</p>
+<p>のひんと</p>
+<p>0828</p>
+<p>2252</p>
+<p>2825</p>
+<p>3280</p>
+<p>3288 सन् इं० गुलाम</p>
+<p>વિલ્લનો</p>
+<p>पठान जाति वाद्शाह के पिता</p>
+<p>शमसुद्दीन अ-</p>
+<p>कुतचुद्दीनऐवक</p>
+<p>ल्तमहा</p>
+<p>फीरोज्शाह</p>
+<p>तथा</p>
+<p>तथा</p>
+<p>कुराखां</p>
+<p>गलालुहोन फीरोज</p>
+<p>गयासुद्दोन चल्वन</p>
+<p>रामसुद्दीन अल्तमश</p>
+<p>नासिम्होल महमूद</p>
+<p>नकनुहोन फीरोज सुतवुद्दीन ऐवक</p>
+<p>रजिया वेगम वादशाह</p>
+<p>वहराम शाह</p>
+<p>र्श-हर</p>
+<p>मसऊद्शाह्</p>
+<p>साह</p>
+<p>आरामशाह</p>
+<p>कैरुवाद नंगर यह जलाउद्दोन का भतीजा था, जो अपने चाचाको मारगद्दी पर वैठा । यह वडा निदंधी था । इसने गुजरात</p>
+<p>तख्त पर बैठा और बहाही मारा गया</p>
+<p>इसने मुचारक शाह को मार कर चार महीने सिक्कालाया । यह हिंदू से मुसलमान हो गया था ।इसने दिल्ला और कुतवमीनार के वीच मे तुगलक</p>
+<p>वहा</p>
+<p>इसने अनेक धर्मार्थ काम किए और सीरोजावाद</p>
+<p>यह ५ महीते राज्य करते के पश्चात् सारा गया</p>
+<p>इसने दिल्लो के निकट आदिलावाद वसा कर</p>
+<p>पर बैठा और वहांही मरा इसका खुसरो खां ने मार डाला ।</p>
+<p>केवल ४५ दिन बादगाह रहा</p>
+<p>का किंह्या चनवाया</p>
+<p>दिछी में तख्त</p>
+<p>किला बनवाया</p>
+<p>यह कैद में सरा</p>
+<p>को बसाया ।</p>
+<p>दिली में व 3258 2395</p>
+<p>2324</p>
+<p>5258</p>
+<p>१२५१</p>
+<p>2320</p>
+<p>8358</p>
+<p>8390</p>
+<p>3393</p>
+<p>3888</p>
+<p>5555</p>
+<p>१३९५</p>
+<p>0083</p>
+<p>3828</p>
+<p>8888</p>
+<p>तुगल्फ</p>
+<p>सेयद</p>
+<p>फिरोजराहिकापो०</p>
+<p>हुमायूसिकंदरशाह</p>
+<p>महम्मद् आदिल</p>
+<p>मलिक सुमान</p>
+<p>फिरोजशाह</p>
+<p>तथा</p>
+<p>सिजिरशाह</p>
+<p>नासिहहीन अलाउद्दीन</p>
+<p>गयामुद्दोन</p>
+<p>बरामदुखा</p>
+<p>महमुद्खा</p>
+<p>ायामुद्दीन तुगलक दूसरा</p>
+<p>बार</p>
+<p>हुमानू सिकंदरशाह</p>
+<p>नासिरुद्दीनमहम्मद</p>
+<p>गयासुद्दीन तुगलक</p>
+<p>मुवारकगाह हुसरा</p>
+<p>महमूदशाहदूसरीदौलत खांलोदी</p>
+<p>महम्मद आदिल</p>
+<p>तुगलक अलाउद्दोन</p>
+<p>अनुनकरशाह मुवारकगाह</p>
+<p>फीरोजशाह</p>
+<p>रेवजिरशाह</p>
+<p>महमुद्शाह</p>
+<p>खुसरोखां</p>
+<p>नसरतशाह इसके समय दिही का राज्य नाम मात्र रह गया था।यह वहलोल लोदी को दिही का राज्य दे कर कमाऊं</p>
+<p>यह कालिंजर के किले के नीचे बादशाह बनाया</p>
+<p>चला गया और मरने पर वहांहीं गाड़ा गया।</p>
+<p>और मरने पर सहस राम भे दफन किया गया</p>
+<p>मारे जाने के परचात् पानींपत में गाड़ा गया।</p>
+<p>झेरशाह ने सन १५४० मे इसको खदेर दिया ।</p>
+<p>कर के दिली का बाद्शाह बता। विवरण बठा और वहांही गाडा गया।</p>
+<p>पर यह दिली में गाड़ा गया।</p>
+<p>गाडा गया राज्य आरंभसन् ई०</p>
+<p>39.25</p>
+<p>9430</p>
+<p>99229</p>
+<p>3848</p>
+<p>9480</p>
+<p>22,25 8585</p>
+<p>የሄሄላ</p>
+<p>8288</p>
+<p>अफ़गात</p>
+<p>1110</p>
+<p>लेदी जाते</p>
+<p>उमरसेख मिर्जा वाद्शाह का बाप</p>
+<p>सिकंद्रलोदी</p>
+<p>कालावहाहुर</p>
+<p>मह्मदुशाह</p>
+<p>शरजाह</p>
+<p>हसनद्या फरोद्खा</p>
+<p>वाचर</p>
+<p>जलालरा नामातर</p>
+<p>रमिलामसाह उपनाम</p>
+<p>ସहତोल छोदी</p>
+<p>इत्राहिमलोदी</p>
+<p>-1116</p>
+<p>सिकंट्रलोही मह्म्मद्दाह આત્રમશાह वाद्याह</p>
+<p>हुमाचूजेरजाह</p>
+<p>सलोम</p>
+<p>चात्रर नंचर</p>
+<p>इसके राज्य के समय कंघार का सूबा मुगल-राज्य से अ-लग हों गया,परन्तु इसने दक्षिण मे राज्य बढ़ाया औरजत्ती हिंद में वेजोड़ आलीशान इमारतें बनवाई।सन १९५८ ई॰ में इसके पुत्र औरंगजेव ने इसको केंद</p>
+<p>वादशाहों मे कोई नहीं हुआ है। अकवर आगरे मे र-हता था। और मरने पर सिंकंदरे में दफ्त किया गया।</p>
+<p>यह दूसरी वार हिंदुस्तान मे आकर शेरशाह की संतानको परास्त करके आगरे मे तख्त पर वैठा, और ६ मास</p>
+<p>यह आगरे में गईी पर बैठा, इसके राज्य के समय राज्यकी वह्ती नहीं हुई। यह मरने पर आहौर के निकट</p>
+<p>यह शेरशाह का चचेरा भाई था। यह दिहों में तरूत पर बैठा।</p>
+<p>शाहदर मे गाड़ा गया । हाला</p>
+<p>वैठा</p>
+<p>3604</p>
+<p>2635 5443</p>
+<p>3229</p>
+<p>5556 १५५३</p>
+<p>8448 अफगान</p>
+<p>मुगल इसलामगाह</p>
+<p>अकवर शाह निजामह्या</p>
+<p>जहांगीर</p>
+<p>हुमार्यु</p>
+<p>वाबर</p>
+<p>हुसैन मुहम्मदुआदिलशाह</p>
+<p>सुलतानइत्राहिमसूर</p>
+<p>हुमार्थु दूसरीवार फीरोजगाह</p>
+<p>सिकदरशाह</p>
+<p>जहांगीर</p>
+<p>शाहजह।</p>
+<p>अफवर इसने अपने बाप को कैद किया, अपने भाइयो को मारडाला, हिन्हुओ के। बहुत सताया और उनके बहुतेरे देवमदिरों को तोड़ दिया । इसके राज्य के सम दक्षिणके अनेक राज्य फतह हुए और मुगल-राज्य का सबसे</p>
+<p>महम्मद शाह के राज्य के पहले लगभंग एक वर्ष से ४ वा-दशाह हो चुके थे । इसके राज्यके समय मुगलों का राज्यबहुत घट गया और नादिरशाह ईरानी ने दिल्ली में आम</p>
+<p>इसके राज्य के समय दुल राजपुताना मुगल राज्य से अ-लग हो गया हो सैयहों ने सन १७१९ मे इस को मार</p>
+<p>दिहों के राड्य को हर तर्फ से द्वाना आरंभ कियाआजमशाह हुइमनों के हाथ से मारा गया।</p>
+<p>आज़मशाह का भाई सुअजिम वहादुरशाह की पदनीगहो पर वैठा।</p>
+<p>औरंगजेब के मरतेही सिक्ख, राजपुत और महाराष्ट्रों</p>
+<p>यह फ़र्रुखांसियर की बगावत में मारा गया</p>
+<p>मरा और औरगॉबाइ मे गाड़ा गया। विवरण ताजमहल मे गाड़ा गया।</p>
+<p>कतल करनाया।</p>
+<p>बाला राज्य आरंम 2535</p>
+<p>9096</p>
+<p>9098 सन्ई०</p>
+<p>2023</p>
+<p>2993</p>
+<p>3650 जाति वाद्शाह का वाप</p>
+<p>अज़ीमउल-शा (व-</p>
+<p>हाहरशाहका वेटा)</p>
+<p>जहांदार शाह</p>
+<p>वहादुरगाह</p>
+<p>आरंगजेन शाहजहा</p>
+<p>आरंगजेव</p>
+<p>आजमगाह महम्नद्</p>
+<p>वहाररगाह उपनाम</p>
+<p>शाह आलम पहला वाद्शाह</p>
+<p>रताहिन</p>
+<p>जहादारशारफर्रतस्मियर</p>
+<p>महम्मद्रगाह आरंगजेव નંત્ર.</p>
+<p>ري.جري मार्गको त्याग जहां बलदेवजी थे, वहां बहने लगी और जब शरीर धारणकर कहने लगी कि मुझको छोड़ दो, तब बलदेवने पृथ्वीमे छोड़कर उसको फैला दिया। बलदेजी व्रजमें दो मास रहकर द्वारिकामें लौट आए, उन्होंने रेवत राजाकी रेवतीनामक पुत्रीसे व्याह किया।</p>
+<p>( ८९ वां अध्याय ) विदर्भ देशके कुंडिनपुरके राजा भीष्मकका रुक्मीनामक पुत्र और रुक्मिणी पुत्री थी । रुक्मिणीने श्रीकृष्णसे विवाहकी इच्छा की, पर रुक्मीकी अनुमति न होनेसे राजाने उसका संबन्ध ऋष्णके साथ स्वीकार नहीं किया । जरासंधकी प्रेरणासे शिशुपालसे उसके विवाहकी बात ठहरी । शिशुपालके साथ जरासंध आदि राजा आए । कृष्णभी बलदेव आदि याद्वोंके साथ वहां आगए । विवाहसे एक दिन पहले श्रीकृष्ण भगवान् उस कन्याको हरकर बलदेव आदि बंधुओंमें आ मिले । पौड़क, दंतवक, विदृरथ, शिशुपाल, जरासंध, शाल्व आदि राजागण कृष्णको मारने दौड़े। कृष्णने चतुरंगिनी सेनाको मार रुक्मिणीसे विवाह किया।</p>
+<p>रुक्मिणीसे कामदेवके अंशसे प्रद्युम्न जन्मा, जिसको शम्बर दैत्य हरछे गया था। ( ९० वां अध्याय ) प्रद्युन्नका पुत्र अनिरुद्ध हुआ, जिसका विवाह रक्मीकी पोतीसे हुआ, उस समय बलदेव आदि यादन कृष्णके संग रुक्मांके नगरमे गए। वहां बलदेव और रुक्मी जुआ खेळने लगे । जब जुआमे रुक्मीने छल किया, तब बलदेवने उसको मारडाला ।</p>
+<p>( ९१ वां अध्याय ) कृष्ण गरुडपर सत्यभामाके संग प्राग्ज्योतिषपुरमें गए । उन्होने वहां वड़ा युद्ध करके मौमासुर (नरकासुर)को चक्रसे मारा तथा नरकासुरके भवनमे सोलह सहस्र एक सौ कन्याओंको देख उनको द्वारिकामे भेज दिया।</p>
+<p>(९२ वां अध्याय) नरकासुरके गृहसे लाई हुई स्नियोंसे द्वारिकामें कृष्णका विवाह हुआ ।</p>
+<p>( ९३ वां अध्याय ) रुक्मिणकि प्रद्युस्न आदि, सत्यभामाके भानु आदि, रोहिणीके दीप्तिमंत इत्यादि, जाम्बनतीके सांब आदि, नामजितीके कई पुत्र, शैव्याके संप्रामजित् आदि पुत्र हुए और लक्ष्मणा और कालिंदीके भी अनेक पुत्र हुए । इसी प्रकार आठों रानियोमे हजारो पुत्र जन्मे । सबसे बड़ा रुक्मिणीका पुत्र प्रद्युन्न था । प्रदुन्नका पुत्र अनिरुद्ध और अनिरुद्धका पुत्र वज्र हुआ । अनिरुद्धने बलिकी पोती थाणासुरकी पुत्री ऊषासे व्याह किया । उस समय कुष्ण और शिवका घोर युद्ध हुआ इत्यादि।</p>
+<p>( ९६ वां अध्याय ) जव स्वयंवरमें सांबने राजा दुर्योधनकी पुत्रीको हर लिया,तव कर्ण दुर्योधन, भीष्म, द्रोण, आदिने युद्धमें जीतकर सांवको वांध लिया। वलदेवजीने हस्तिनापुरमे आकर कौरवोंसे कहा कि उमसेन राजाकी आज्ञा ऐसी है कि सांवको तुम लोग जल्द छोड़ दो। भीष्म, द्रोण, कर्ण, दुर्योधन आदि वाले कि ऐसा कौन यादव है, जो कुरुवंशीको आज्ञा देगा । उम्रसेनकी आज्ञासे हम सांबको नहीं छाड़ेंगे । उस समय बलदेवजीने कोध करके हल अहणकर हस्तिनापुरको खैंचा, जब सब कौरव दु:खित हो कहने लगे कि हे राम आप क्षमा कीजिए, तब वलदेवजी शांत हुए। अब भी हस्तिनापुरका घूणित आकार देख पड़ता है। अनंतर कौरवोंने सांवको धन और मार्थ्या सहित बलदेवको देदिया।</p>
+<p>( ९८ वां अध्याय ) यादवोके कुमाराने पिंडारक तीर्थमे स्थित विश्वामित्र, कण्व, नारद आदि ऋषियोंके आगे जाम्वयतीके पुत्रको स्त्रीका वेष यनाकर कहा कि यह स्त्री पुत्र जनेगी या कन्या? । ऐसा कपट वचन सुन मुनिगण योठे कि यह खी मूसछ जनेगी । हे राज कुमारो !</p>
+<p><em>Scan pages 68–78 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p68-1">
+<p>वर्गमील है, जिसमे सन् १८९१ ई० मे ५६१३८४ मनुष्य थे।</p>
+<p>संक्षिप्त ऐतिहासिक विवरण ।</p>
+<p>भारतभ्रमण में स्थान स्थान पर इतिहास लिखे गए हैं, इस लिये यहां वहुत संक्षिप्त लिखा जाता है।&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: संक्षिप्त-प्राचीन कथा">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

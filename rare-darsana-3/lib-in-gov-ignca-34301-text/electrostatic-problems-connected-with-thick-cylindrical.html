@@ -1,0 +1,748 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-34301-text/electrostatic-problems-connected-with-thick-cylindrical.html">
+<link rel="prev" href="the-distribution-of-electricity-on-two-cylinders.html">
+<link rel="next" href="the-resistance-of-cylindrical-conductors-at-high-frequencies.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-electrostatic-problems-connected-with-thick-cylindrical-shells" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brain-and-skull-of-a-paleoniscid-fish-from-the-early.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BRAIN AND SKULL OF A PALEONISCID FISH FROM THE EARLY PALEOZOIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quantum-counter-amplifiers-for-gamma-ray-detection-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. QUANTUM-COUNTER AMPLIFIERS FOR GAMMA RAY DETECTION, AND APPLICATIONS TO ROUTING EXAMINATION OF RADIOACTIVE PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-chytridiaceous-inhabitants-of-submerged-insect-exuviae.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SOME CHYTRIDIACEOUS INHABITANTS OF SUBMERGED INSECT EXUVIAE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="postnatal-growth-of-the-external-nose.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. POSTNATAL GROWTH OF THE EXTERNAL NOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="human-typogeny.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. HUMAN TYPOGENY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-mexican-puzzle-yucca-howard-smithii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A MEXICAN PUZZLE (YUCCA HOWARD SMITHII)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="race-a-factor-in-human-metabolism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. RACE: A FACTOR IN HUMAN METABOLISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-significance-of-certain-oriental-plant-names-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ON THE SIGNIFICANCE OF CERTAIN ORIENTAL PLANT NAMES IN RELATION TO THEIR GEOGRAPHIC DISTRIBUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-biological-study-of-the-sub-arctic-mollusca.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A BIOLOGICAL STUDY OF THE SUB-ARCTIC MOLLUSCA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-distribution-of-electricity-on-two-cylinders.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="electrostatic-problems-connected-with-thick-cylindrical.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-electrostatic-problems-connected-with-thick-cylindrical-shells" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-resistance-of-cylindrical-conductors-at-high-frequencies.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illusions.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ILLUSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-paleocene-rodent-paramys-atavus.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. A PALEOCENE RODENT, PARAMYS ATAVUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-some-species-of-marine-mollusks-occurring-in-both.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. A NOTE ON SOME SPECIES OF MARINE MOLLUSKS OCCURRING IN BOTH POLYNESIA AND THE AMERICAN PACIFIC COAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="francois-andre-michaux-the-botanist-and-explorer.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FRANCOIS ANDRE MICHAUX, THE BOTANIST AND EXPLORER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="neolithic-sites-in-the-yugoslavian-portion-of-the-lower.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. NEOLITHIC SITES IN THE YUGOSLAVIAN PORTION OF THE LOWER DANUBIAN VALLEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-study-of-the-electrical-responses-of-the-ear.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. A COMPARATIVE STUDY OF THE ELECTRICAL RESPONSES OF THE EAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correlation-of-frequencies-of-seismic-disturbances-with-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CORRELATION OF FREQUENCIES OF SEISMIC DISTURBANCES WITH THE HOUR ANGLE OF THE MOON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war-complex-of-the-plains-indians.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE WAR COMPLEX OF THE PLAINS INDIANS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-electrostatic-problems-connected-with-thick-cylindrical-shells" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-electrostatic-problems-connected-with-thick-cylindrical-shells">Chapter 11: ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS<a class="headerlink" href="#chapter-11-electrostatic-problems-connected-with-thick-cylindrical-shells" title="Permanent link">&para;</a></h1>
+<h2 id="111-electrostatic-problems-connected-with-thick-cylindrical-shells">11.1 ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS<a class="headerlink" href="#111-electrostatic-problems-connected-with-thick-cylindrical-shells" title="Permanent link">&para;</a></h2>
+<p>Henry Professor of Physics, Princeton University</p>
+<p>(Read April 22, 1937)</p>
+<p>AnsTRACT</p>
+<p>The problem of determining the distribution of electricity on an infinitely long cylindrical shell, the cross-section of which is an are of a cirele, was solved by Bickley in 1926. In the present paper the solution is given for a shell of finite thickness, that iz, an infinitely long evlinder the cross-section of which is bounded by two concentric circular arcs and two radii. The distribution of electricity on the shell iz determined when it is freely charged, and the distribution of the induced charge is found when the shell is placed in &amp; uniform electric field.</p>
+<p>The solution of the problem for a single thick shell is then modified 20 as to apply to two equal, symmetrically placed thick shells. This is one of the very few problems for which an exact solution has been obtained by means of which the effect of finite thickness of the plates of a cylindrical condenser can be evaluated. A table is given to show the amount of this effect in a number of condensers of different dimensions.</p>
+<p>1. The problem of the distribution of electricity on an infinitely thin cylindrical shell, the cross-section of which is an are of a circle, was solved by Bickley.! The problem of a thick cylindrical shell, that is, an infinitely long cylinder, the cross-section of which is bounded by two concentric circular ares and two radii, is solved in this paper. The solution obtained for this problem is then modified so as to apply to the problem of two equal symmetrically placed cylindrical shells of finite thickness.</p>
+<p>Fig. 1 shows the cross-section of the shell in the z-plane. On account of symmetry it is necessary to consider only the upper half of the plane. The radii of the two ares are a and b with b &gt; a, and 2« is the angle they subtend at the center 0. Taking w = log = log, + 48,<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">1</a></sup></p>
+<p>Fig. 1. the w-plane is shown in Fig. 2. The w-plane is transformed to the upper half of the {plane by means of the Schwarz- Christoffel method. With the differential equation for the transformation is ih 5 Aft — PB t — n!} There is a jump in w of ix when { passes from + = to — =, and so A = 1. There is a jump in w of — ix when { passes through 0, and therefore on = mr. (2) Equation (1) is integrated by means of the substitution, mn —r) — nlm —r) sn?) a</p>
+<p>THICK CYLINDRICAL SHELLS 247 with m—rn—p a p—rm—n</p>
+<p>St AER SL FM 2H WL k n—rm-—p’ k n—rm—p 4) It follows that corresponding values of { and A are given by t= r i n m</p>
+<p>A= K K + iK' iK' 0 If we put</p>
+<p>2 Br gh i</p>
+<p>&#36;n? gms snty =</p>
+<p>Fira. 2. we see that § and + are real, with ¥ &gt; 5. The origin in the z-plane corresponds to ¢ = 0, and for this value A = v¥. The point at infinity in the z-plane corresponds to t = =, and for this value A = 5. The relation (2) now gives</p>
+<p>Shyeny sndcnd dny = dnd and since y must be greater than § it follows that y= K — 8, with § less than K/2. The following relations, derived from the substitution (3) when é + v = K, will be found useful in making the required transformations in the sequel.</p>
+<p>&#36;i vient § — dn® &amp; sn* A nn dn®d (sn*s — sn)’ (5)</p>
+<p>cnt § fi] a Ek” ant 8 J, Lil ht JE la No n snédn®s’ n dn'd’ n entddn®s Equation (1) may now be written dw 4sn*den®den 2d dx sn 26 dn? A (6)</p>
+<p>X (snd — sn® A)(en® dé — dn® dsn*)’ and its integral is where B is a constant, and</p>
+<p>A dA</p>
+<p>IL 8) =sndenddni Cp—Cmy- In terms of the Jacobian functions, we have</p>
+<p>M(x, 8) = — Log ZY — AZ(8).<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">2</a></sup><sup id="fnref:p281-2"><a class="footnote-ref" href="#fn:p281-2">3</a></sup></p>
+<p>THICK CYLINDRICAL SHELLS 249 With the proper choice of the modular angle and with values of &amp; lying between 0 and K/2, it is possible to give the ratio b/a any value between unity and infinity, and the angle « any value between zero and =. For large values of b/a the modular angle must be large, and for large values of «, § must be small. The Smithsonian Tables of Elliptic Functions may be used to evaluate (7), and then « is given by (8). Or we can use the Fourier series for the Zeta function so that (7) may be calculated from</p>
+<p>BZ = 2nzd log . = 8x Zi mL a (9) where</p>
+<p>The quadratic substitution (3) that has been used is suitable for moderately thick shells. For very thick shells the modular angle is large and the series in (9) does not converge rapidly. We can make use of a different quadratic substitution that will give thick shells for small modular angles, or we may transform the elliptic functions to the complementary modulus. For large modular angles the ratio b/a may be determined from the equation b =K 7? — togl="2 lr ~ og = Jo 1-28-42 d+) + 7?)</p>
+<p>; a 1 1</p>
+<p>—2% (=1) 1— LE Ce Ji where g = 8K and gf =er, Since 3 is less than } the infinite series in this expression will not contribute appreciably to the result if the modular angle is greater than 89°. These problems may be solved in a little simpler way by using a linear instead of a quadratic substitution. For example, the linear substitution snk + snd</p>
+<p>=X — snd’ with &amp; lying between zero and K, will be found to solve the problems. The advantage of the quadratic substitutions is that they lead directly to more rapidly converging series.</p>
+<p>We can now write the integral of (1), that satisfies the given conditions, in terms of the Jacobian Theta functions, log; = log al ET rt (10)</p>
+<p>1 bY b z - 2a + NIG +N (4 (11)</p>
+<p>b= H.(3 — NH( — A</p>
+<p>At infinity, z= =, A =35. Put A=8 —¢« Then as e approaches zero we have It therefore follows from (11) that xbH(20)H(25) Ly</p>
+<p>Linisze= oKkk" a At the origin, z=0,and A =K — 46 PutA=K — d+ e We now get from (11)</p>
+<p>Limit 2 = — 20Kkk CY</p>
+<p>NAL io ¢ TH1(20)H(25) (13)</p>
+<p>Along the convex surface, DC, in Fig. 1, A = iv, where v varies from 0 at D to K' at C. With</p>
+<p>2 = hee</p>
+<p>THICK CYLINDRICAL SHELLS 251 we find from (10) that v and # are connected by the relation</p>
+<p>1, Hi(5 + iv)H(5 + iv)</p>
+<p>v bh</p>
+<p>=e = HG —w) — K'%a (14) Along the concave surface, AB, r = a, and A = K + iv, where v varies from 0 at A to K' at B. The relation between v and # on this surface also is given by (14). It follows that any radius of angle # meets the concave and convex surfaces at the same value of v. Along the end, BC,</p>
+<p>A=iK'+u, and z = re‘ and therefore along the end the relation between r and u is given by r 0,8 + uO + u) (bY E b cork El (15) where u varies from 0 at to K at B, and r from b to a.</p>
+<p>For numerical computation we may make use of the developments of the Theta functions in series. By the transformation theory of the Theta functions we have</p>
+<p>HH = (BE) Hew, 0), (16) in which the Eta function on the right is to be formed with ¢* replacing the ¢ that is used in the Eta functions on the left, but keeping K the same. Similarly,</p>
+<p>2KE'</p>
+<p>owe = (21) eu, ¢). a7) We therefore get from (14)</p>
+<p>6 =2tan~ L — log, (18) where L is given as the quotient of two rapidly converging series,</p>
+<p>3 (= 1)*g*+? cos (2n + 1) ™? sinh (2n + 1)</p>
+<p>z (— Dre gin (2n + 1) *2 cosh (2n + 1) 3 From (13) we find, by using (17), r bh —k i=) "nm (20) where M is given by<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">4</a></sup><sup id="fnref:p285-2"><a class="footnote-ref" href="#fn:p285-2">5</a></sup><sup id="fnref:p285-3"><a class="footnote-ref" href="#fn:p285-3">6</a></sup></p>
+<p>THICK CYLINDRICAL SHELLS 253 with » varying from 0 at A to = at B = (. For the infinitely thin shell (22) reduces to</p>
+<p>HON) = lana, (25)</p>
+<p>2. Let now the thick cylindrical shell have a charge @ on unit length. Taking with ¢ as the real potential, the x-plane is shown in Fig. 3, and to transform it to the t-plane we have</p>
+<p>Coo io A</p>
+<p>Fic. 3.</p>
+<p>dx C dt (t—r-t—m} (26) As there is a jump in x of — 27{Q when { passes from + = to — =, the constant ¢ = — 2Q). A solution of (26) that satisfies the conditions, x =0fort =r, x = 2xiQ for t = m, may be written x = 4iQ cos (= . (27) Using the substitution (3) this may be put in the form, vidi contr SST (28) The values of ¢ at the four points, D, C, B and A, are given by i= m mn P r</p>
+<p>¢ = 2x0 40) cos en &amp; 40) cos™! of 0 If @, be the charge on unit length of the convex surface, Q, on the concave surface, and J; on both ends of the shell, these charges are given by</p>
+<p>= o(1 ~2eosiend),</p>
+<p>© = Loos 2, : (29)</p>
+<p>2 fi</p>
+<p>20 end + kK santé</p>
+<p>@ = T cog dn &amp;</p>
+<p>The electric intensity at any point of the z-plane may be obtained from (1) and (26). These give dy eee 120) t</p>
+<p>Pedal Gf fo Bader pom em (30) By the use of the substitution (3) this becomes dx _ 2Qdn cn 8 — dn® ssn) 31 dz ~~ z dnlen'd — dn*ésn® (31) At z = =, where A = §, this approaches the correct value, dx _ _ 20 dz2~ ~ z If #, be the surface density on the convex surface where A = 1, a: on the concave surface, where A = K + iv, and o, the surface density on the end where A = u + iK’, we find</p>
+<p>&#36;8 sn 28 1 —sntédn™v t “Sxben26sndend en vdnv</p>
+<p>_Q sn2 dns —ensdn”v</p>
+<p>“dxacn25sndend ken’ vdn'v</p>
+<p>_Q sn 28 dn®é — ken? dsnu</p>
+<p>* “4xren2snden Fsnuenu</p>
+<p>THICK CYLINDRICAL SHELLS 255 The accents on the elliptic functions indicate that they are to be formed with the complementary modulus, &amp;'.</p>
+<p>From the results just obtained those for the infinitely thin shell may be derived by going to the degenerate case, k = 0. We must replace sn, en by sin, cos; dn by 1; sn’ by tanh, and en’ and dn’ by sech. vis given in terms of # by (24) and § is defined by (23). The surface density on the infinitely thin shell of radius b is then given by</p>
+<p>Q cos 5 (costs - cost )</p>
+<p>a f i ra K</p>
+<p>0 At</p>
+<p>COS~5 — COS o where the upper sign refers to the convex and the lower sign to the concave surface. The given charge, ), divides between these two surfaces in the ratio, obtained from (24), These results agree with those found by Bickley for the infinitely thin shell.</p>
+<p>3. When the thick shell is placed in a uniform electric field along the x-axis the y-plane is shown in Fig. 4. The</p>
+<p>Ajlm point of equilibrium upon the shell is given by ¢t = 5s. To transform the x- to the t-plane we have the differential equation,</p>
+<p>\: dx C(t — s)</p>
+<p>dt (t—r-t—m (33) A solution of this equation that satisfies the conditions, x=0 for t=r andfor (=m, is given by x =C(t—m-t—r) (34) together with</p>
+<p>Ln (35) Using the substitution (3) we may write (34)</p>
+<p>cn 26 sn Aen x = 2nC (36)</p>
+<p>dn §sn26sn* 8 — sn A</p>
+<p>The constant C must be determined so that the potential at infinity shall be ¢ = — Fr + const., for a field F in the direction of the positive z-axis. If we put A = § — ein (36), and let e approach zero, we find, with the aid of (12),</p>
+<p>_ #bFH(25)H (23) dn? sn 25 ( b LY.</p>
+<p>2K kk" en 26 (37) The values of ¢ at the four points D, C, B and A are now given</p>
+<p>&#36;= m n P Tr y= 0 2 cn 28 L' en 28<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">7</a></sup></p>
+<p>THICK CYLINDRICAL SHELLS 257 (5) and (35)</p>
+<p>MINE i</p>
+<p>\~ sn*é — cnt On the convex surface, A = iv, and so if the point of equilibrium is on this surface we must have ry 8 This equation can be satisfied for a value of » between 0 and K'if snd &lt; ens. On the end, A = iK’ + u, so that if the point of equilibrium lies upon the end we must have cn db smuy=—- This equation can be satisfied for a value of u between 0 and K if end &lt;sné. In the limiting case, snd = cn, or sn*s = 1, and the edge C is the point of equilibrium. For every modular angle there is one value of &amp; less than K/2 that satisfies the condition sn 6 = en §; with this value of é and the given modular angle, equations (7) and (8) determine the dimensions of the shell for which the edge (' is the point of equilibrium in a field along the z-axis. The hydrodynamical interpretation of this is that if the shell is placed in an infinite fluid flowing at infinity along the y-axis, the stream will divide at the edge C. The point of equilibrium can never lie upon the concave surface. For an infinitely thin shell the point of equilibrium lies upon the convex surface at an angle 6 determined by tan; = sin 2"</p>
+<p>The electric intensity at any point in the z-plane is determined by dx nC(sn*dcn + en*dsn®N)(en*d — dn? dsn®X) dz ~~ 2z snéen®ddn dn (sn®d — sn®)) By giving A its appropriate values on the three surfaces, the surface density of the induced charge may be found from this expression. Since at z = = we must have the constant nC, given by (37), may also be found by putting A = 5 — ein (39), and taking the limiting value, with the aid of (12) when ¢ = 0.</p>
+<p>4. When the thick cylindrical shell is placed in a uniform electric field along the y-axis the complex potential is given by x = — iC. The constant C must be determined so that the potential at infinity shall be ¢ = — Fy + const. Proceeding just as before, we find eal cnt d — dn® 5 sn® A</p>
+<p>X= ~— Whats (sn? — smi)’ where Cn is again given by (37).</p>
+<p>The charges induced on unit lengths of the upper halves of the three surfaces are now given by en 28 en é</p>
+<p>Qu = = 200 Gy en dnb”</p>
+<p>470; = — 20n op I § (41)</p>
+<p>sn2ben ddn®s’</p>
+<p>Fen25sndend</p>
+<p>4zQ;, = — 2Cn sn 28 dn’ § These charges are all positive for a field in the direction of the positive y-axis. The electric intensity at any point in the z-plane is determined by dx i'n smhcn end — dn dsm dz “z snoenddnddnh snié — sn®h (42) Since at z = = the electric intensity is given by dz iF ¥</p>
+<p>THICK CYLINDRICAL SHELLS 259 the constant nC in (42) may be determined by putting A = 8 — e and taking the limiting value, given by (12), when € = 0. The surface densities of the induced charge on the three surfaces may be expressed by substituting the appropriate values for A in (42). The points A and D, where A = K and 0, are the only points of equilibrium.</p>
+<p>5. For the infinitely thin shell corresponding results are given by going to the degenerate case, k = 0. The constant nC, given by (37), becomes, with the use of (23) and (25), nC = — bF cos* 5. Then the charge induced on unit length of the convex surface of the infinitely thin shell in a field along the z-axis is, from (38), given by</p>
+<p>= -—sin a with an equal and opposite charge induced on the concave surface. The surface density of the induced charge is, from (39), given by</p>
+<p>F (4 ; sins cos ) (4 — cosy)’</p>
+<p>TF = 4 A 3</p>
+<p>4x cos® 5 where the upper sign refers to the convex and the lower to the concave surface, and A is an abbreviation for</p>
+<p>A= (sine5 sin’ ). The surface density vanishes at the point of equilibrium, determined by tang = sing</p>
+<p>In a field along the y-axis the charge induced on unit length of the upper half of the infinitely thin shell is given by</p>
+<p>Q = orang (1 £5ing), where the upper sign refers to the convex and the lower to the concave surface. The surface density of the induced charge is given by</p>
+<p>SedY</p>
+<p>F Cosg =x £ Jig aq = iz 4 "Mug:</p>
+<p>6. We shall next consider the problem of two equal thick cylindrical shells when they are placed symmetrically as shown in Fig. 5. The y-axis is now an axis of symmetry, as</p>
+<p>Fig. 5. well as the z-axis, and so we need consider only the region of the z-plane enclosed within the dotted lines. If the dotted lines consist entirely of equipotentials and lines of force we can solve the electrostatic problems connected with the two shells. This will be the case when the two shells have equal and opposite charges and also when they have equal charges at the same potential.</p>
+<p>The transformation of the w- to the t-plane is given by equation (11), but as the jump in w at 0 and = is now —+ ir/2 instead of + ix, the constant A in that equation has the value</p>
+<p>THICK CYLINDRICAL SHELLS 261 1 instead of 1. The relation (2) still holds. Instead of (7) and (8) we now have and</p>
+<p>25 Ei, b Accordingly, in order to calculate log b/a from the series (9) the right-hand side must be divided by 2. Instead of (11) we now have</p>
+<p>(3 pee EN oyE i</p>
+<p>5b) TH.(s—NHGE-N a 8 Putting A = é — ¢, we find</p>
+<p>BH (28) H (25) ( Ly</p>
+<p>Limit ez == . rE ' (46)</p>
+<p>pr 2Kkk" and putting A = K — é + ¢ we find</p>
+<p>Limit 5 — — 20 KEE" (2) x</p>
+<p>= e ~ =H, (20)H(25) a These must now be used in place of (12) and (13).</p>
+<p>On the convex and concave surfaces the relation between # and v, taking the place of (14), is</p>
+<p>1 HE +i)H(8 +40) vb</p>
+<p>0 = oe fs — i) H.(s — 0) ~ KB (48) This may be ai from</p>
+<p>§ =tant L —xlog (49) where L is given by (19). In place of (15) and (20), on the end, we have where M is given by (21).</p>
+<p>The electrostatic problems connected with two equal infinitely thin shells were solved in a recent paper in these Proceedings,’ and the results there obtained may be derived from those in this paper by going to the degenerate case, k = 0. For the infinitely thin shells (44) gives</p>
+<p>248 3 &amp; (49) and (19) give tan 8 = tan « tanh 2p, while (22) is now</p>
+<p>HEH 30) = Sin 2a.</p>
+<p>7. We shall first suppose that the shell on the right has a charge @ per unit length, at potential V, and the shell on the left a charge — @ at potential — V. The y-axis is now the equipotential ¢ = 0, and the z-axis is a line of force. We shall take ¢ = 0 from 0 to 4, and ¢ = 220Q from D to =. The x-plane is shown in Fig. 6, and to transform it to the co D<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">8</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">9</a></sup></p>
+<p>THICK CYLINDRICAL SHELLS 263 with a modulus k, determined by kt? = iin (53) The subscript 1 is used to indicate that the elliptic functions are to the modulus k, in order to distinguish them from those to the modulus k that are used in defining the shells. A solution of (51) satisfying the conditions l= m r 1} ce</p>
+<p>Ar = K, + ik, K, 1] iK,</p>
+<p>X= V + 2xiQ V 0 2mQ The constant C has the value given by</p>
+<p>3 a3</p>
+<p>C= — mips and</p>
+<p>V 22K, Since the difference of potential between the two shells is 21 the capacity of unit length of the condenser formed by them is</p>
+<p>K/ 1 1 hot =5K,~ ig" (55) where f= g Ki From (54) and (5) we find for the relation between the modulus ki and the complementary modulus, &amp;’,</p>
+<p>PET ky =k os: (56) For two infinitely thin shells this gives l—sina ky “1 +sinea’ which, in the previous paper, was denoted by k.</p>
+<p>The following table shows the effect of finite thickness on the capacity of a condenser consisting of two equal shells. The first and second columns give the modular angle and the value of §/K used in defining the shells. The third and fourth columns give the ratio b/a and the angle «. These are computed from equations (43) and (44). The fifth column gives the capacity of unit length of the condenser formed of the thick shells, and the last column that for infinitely thin shells.</p>
+<p># 8K ba a ] 5° 89° 1/00 1.2300 MT H'3 0.5597 0.3792 89° 2/90 1.5004 T° 100.9 A803 S091 8 1/3 4.6485 4°33'2 A644 D638 88° 1/90 1.1533 85° 15.6 A384 3020 88° 2/00 1.3328 80° 32'8 ABR0 S228 87° 1/80) 1.1192 857 3.6 S266 A019 ri 2/90 1.2515 81° 20°56 A565 3318 87° 3/90 1.3967 wm 30 A153 2008 85° 1/90 1.0812 86° 9'8 A136 A144 85° 5/00 1.4605 71° 5.1 3498 2518 7a" 1/80 1.0249 87 11'.2 A015 A458 75° 5/90 1.1277 76 1'4 3280 2829 75° 2/9 1.3938 ae 11 A810 1446 60° 1/80 1.0066 87° 42'4 A834 A665 45° 1/90 1.0016 bil A811 ATHT 45° 5/00 1.0081 T° 32'3 3178 A125</p>
+<p>On all the surfaces of the shell the value of A, is</p>
+<p>Ay = K, + ivy, where v; = Oat A and v; = K,"at D. Let vr," be the value of vy at C, where ¢ = n, and v," its value at B where { = p. Then we get, from (53) and (5), dn’ -(: ) - “enbdnd’</p>
+<p>k'snad dn’ vy" -(Z ) - SALE It follows that n' 3 dd — KE.</p>
+<p>THICK CYLINDRICAL SHELLS 265 and since »," is less than »," we must have »,"’ less than K,’/2. We now find for the four points, D, CC, B and 4, in Fig. 5</p>
+<p>= m mn ju r</p>
+<p>M= K, + 1K, K+ in K, in" K,</p>
+<p>= 5) a ov’ oy Lo</p>
+<p>W 270 2x0 K/ 2:0 57 0 If we call the charges on unit lengths of the convex and concave surfaces, ¢, and @:, and on the two ends, @;, we find</p>
+<p>Q: - 957 ©</p>
+<p>Q = Ql = KE’ When the two thick shells form a condenser the charges on the convex and concave surfaces are equal; this same property was found for the infinitely thin shells.</p>
+<p>In order to calculate »,"" we may use the series dn’ 1, = 3K. sech 57</p>
+<p>LT me EL a : wl</p>
+<p>—F z( 1) = gi cosh (2n — 3g," By writing dn’ 0” = a, we get as a first approximation cosh 1, a a Li Tr Since v,” is less than K,’/2 this will be a good approximation if the modulus k, is very small. For larger values of the modulus %, the method of successive approximations may be used.</p>
+<p>The following table shows the distribution of the charges on the three surfaces for some of the shells used in the former table.</p>
+<p>ba = o -% Q</p>
+<p>1.0016 87° 54'4 0.482 0.036</p>
+<p>1.0066 87° 424 A464 072</p>
+<p>1.0081 d 70° 323 AT3 054</p>
+<p>1.0249 87° 11.2 : 430 140</p>
+<p>1.0812 86° 08 380 240</p>
+<p>1.1277 76° 1.4 397 206</p>
+<p>1.2300 84° 34°.3 317 366</p>
+<p>1.4605 71° 5.1 327 346</p>
+<p>The electric intensity at any point of the z-plane is given by dx . ac i i This may be written, using the substitution (3) and the relations given in (5), dx 7 sn28 dz ~ zK,/sn'6en 2s</p>
+<p>(en* 8 — dn®* 8 sn®* A) (sn? d — sn? A)!</p>
+<p>x dn On the convex surface, A = iv; on the concave surface, A = K + iv; and on the end, A = {K’ + u. The electric intensity vanishes only at z = «, where A = 4. The surface density at any point of the shell may be found from this expression for the electric intensity. At the points where any radius meets the concave and convex surfaces the surface densities are inversely proportional to the radii of these surfaces.</p>
+<p>On the end, BC, of the shell, A = {K’ + uw. From (50) we find that the point on the end corresponding to u = K/2 is that for which r = (ab)!, the geometric mean of the radii of the two surfaces. The surface density at this point is given by gs Q sn 28 1—(1—k")sns<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">10</a></sup></p>
+<p>THICK CYLINDRICAL SHELLS 267</p>
+<p>When the two shells are at the same potential they have equal charges, @, of the same sign. The y-axis is now a line of force, as is the z-axis. The transformation of the x- to the t-plane is given by (26), with the same value, C = — 20, for the constant. The solution of this equation is given by (27). Equations (29) give the distribution of the charges on the three surfaces.</p>
+<p>In place of (31) the electric intensity is now given by dx _ 29 an 25 end — dnt § sn?)</p>
+<p>dz z snden den 25 dn i At z = =, where A = 3, this gives dy _ _4Q dz hg which is the right value for a charge 2Q within a finite distance of the origin. The electric intensity vanishes at the origin where = K — &amp;.</p>
+<p>For any charges, Q, and Q., on the two shells the solution may be obtained by addition of the two solutions that have been given. We merely need to add the solution for the case of two equal and opposite charges, + (Q, — Q.)/2, to that for two equal charges of the same sign, (Q, + @.)/2. The difference of potential between the two shells is now 2V, the same as that in the first case.</p>
+<p>8. When the two thick shells are placed in a uniform electric field along the z-axis there are two cases to consider. We shall first suppose that the two shells are insulated from each other and that 2V is the difference of potential between them. We consider only the induced charges. The x-plane is similar to that shown in Fig. 4 except that we have only one quadrant of the whole plane. To transform the x- to the i-plane we have the equation idx Ct — 3) a dt t—71 I~ (59) Using the substitution (52) the solution that satisfies the conditions i= 0 r m</p>
+<p>Mo= 0 K, K, + ik, xX = 0 —¥ -V</p>
+<p>X= 20m! SK.K,M Ruse Z(M) E (60) For the point of equilibrium, { = s, we find s _ LE m ry KEK," and the difference of potential between the two shells is given</p>
+<p>2V = — 20m! 5 - The constant C, determined so that the potential at infinity shall be ¢ = — Fz + const., is given by rae sn 26 ) 2Cn! oF dn s (og;</p>
+<p>fe ( 2Kkk"* a 5)</p>
+<p>wH.(26)H (25) ) &amp; E The electric intensity is given by iy 2Cn! {en® 8 — dn® 8 sn® A)! dz zK,"sn*d (ens — dn*dsn® 8) dn A (sn®d — sn )!</p>
+<p>¥ [Ky — E/)sn*éent</p>
+<p>— (Ki'sn*édn*s — E," en® 8) sn* x], and from this the surface density of the induced charge upon the shell may be determined.</p>
+<p>For the point of equilibrium, we can write<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">11</a></sup></p>
+<p>THICK CYLINDRICAL SHELLS 269 equilibrium. If s/n be less than unity the point of equilibrium lies on the end, BC; and if it be greater than unity it lies on the convex surface, CD. Since s_ Elensdns p K' k*snts’ and this is always greater than unity, the point of equilibrium can never lie upon the concave surface nor at the edge B.</p>
+<p>In order to find the charges induced on the three surfaces from y¢, the imaginary part of x, in (60), we have, on the shell,</p>
+<p>M=K, + wy, and », varies from 0 at A to K," at D. Its values at B and C have been found in Art. 7. In order to evaluate Z();) on the shell with the aid of the tables, we write</p>
+<p>Z(K: + iv) = 2K — vi by) — gp gr Or we may use the series</p>
+<p>(Ky + in) = 25 (~ 1) 2 sink nth to compute the value of Z(,).</p>
+<p>We next assume that the two shells are at the same potential in the field along the z-axis. The equation for transforming the x- to the ¢-plane is again (59), but the conditions to be satisfied are now f= m r 0</p>
+<p>A= K, +iK/ K, 1]</p>
+<p>xX = 0 — 2miQ — 2miQ The solution is given by x = — 2miQ — 4K.,QZ()). @ is the charge induced on unit length of the right-hand shell and an equal and opposite charge is induced on the other shell. Q is given by the equation The constant C' is given by (61). The point of equilibrium, t = s, is given by This may be written Since s/r is always less than unity, the point of equilibrium lies on the z-axis between the origin and the point A. There is another point of equilibrium at an equal distance from the .origin on the negative z-axis.</p>
+<p>The electric intensity when the two shells are at the same potential is given by dx 2Cn} (en? § — dn® 6 sn? )} dz” zK,sn*6(en*8 — sn®6dn®d) dn (sn® 6 — sn)!</p>
+<p>X[Eisn*éen*s — [K,sn*ddn?é</p>
+<p>— (Ks = E,) ent dé} sn?) From this the surface density of the induced charges may be determined.</p>
+<p>The complex potential for a field along the y-axis is given by</p>
+<p>2iCn! (en 8 — dn? é sn? A)} x =—2Ct = — dns (sn®é — sn N)! In order that the potential at infinity shall be ¢ = — Fy + const. the constant C must have the value given by (61). The electric intensity is now given by dx Cnt (en*d — dn* ssn X)isn Xen)</p>
+<p>dz zsndenbd (sn®d — snd)! dn The points A and D are the only points of equilibrium. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT</p>
+<p>HIGH FREQUENCIES</p>
+<p>Henry Professor of Physics, Princeton University</p>
+<p>(Read by title, April 22, 1037)</p>
+<p>ABSTRACT</p>
+<p>When plane electric waves of very high frequency are guided by any system of cylindrical conductors, the axes of the cylinders being normal to the plane of</p>
+<p><em>Scan pages 278–303 of the <a href="https://archive.org/details/in.gov.ignca.34301">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p278-1">
+<p>Philosophical Magazine, 35, p. 396, 1918. [Skt.] OF THE AMERICAN PHILOSOPHICAL SOCIETY, voL. 78, xo, 2, DECEMBER, 1937 o 245&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>H(i =) The conditions to be satisfied are given by the scheme</p>
+<p>i = m 1 ji] r</p>
+<p>A= 0 1K’ K + iK' K</p>
+<p>w= log. log b + ia log : + io log [Skt.] For these four values of X the elliptic integral of the third kind, II;(A, 4), has the values</p>
+<p>I1,(0, 8) = 0,</p>
+<p>IL(K + iK', 8) = — (K + iK')Z(5) — 5x + in</p>
+<p>[Skt.] 5) = — iK'B(3) — ge [Skt.] - We therefore find that the constant b has the value log b/e, and the dimensions of the shell are given by the equations</p>
+<p>log = 2K [Skt.] — Z(K — 3), (7)</p>
+<p>[Skt.] -xlog_ - (8)&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-2">
+<p>K' b&#160;<a class="footnote-backref" href="#fnref:p281-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>(= Drgeos 7 T(5+ u)&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-2">
+<p>y (— 1)7g**cos 22” (6 — u) In order to use equations (12) and (13) we have the expansion, obtained by the aid of (16), H(28)H (28)&#160;<a class="footnote-backref" href="#fnref:p285-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-3">
+<p>[Skt.] 2g! x (— 1)q tnintl) gin (2n te 1) Zeb, (22)</p>
+<p>For the infinitely thin shell, a = b, and the points B and C in Figs. 1 and 2 coincide. Therefore n = p, and from (4),</p>
+<p>k=10, k=1. It follows that for the infinitely thin shell,</p>
+<p>K=3, K' = oo qg=0. From (8) we get and from (18) and (19),</p>
+<p>tan 5 = tan 5 tanh 20, (24)&#160;<a class="footnote-backref" href="#fnref:p285-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>at 2</p>
+<p>Tia Pe hEimn 0 The charges induced on unit lengths of the convex and concave surfaces and the two ends may therefore be written</p>
+<p>cn'2é</p>
+<p>220 = — 20 sem 2</p>
+<p>cn 28</p>
+<p>25Q: = 2nC [Skt.] sn 25° (38)</p>
+<p>220: = 2nC Eu</p>
+<p>cn 26(dn2 é — k'</p>
+<p>For the position of the point of equilibrium we find from&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>Fia. 6. t-plane we have the differential equation</p>
+<p>dx Cc</p>
+<p>dt (t-t—7r-t—m In order to integrate this equation we shall use the substitution</p>
+<p>t=rsnth,, (52)&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>Proceedings American Philosophical Society, LXXVI, p. 251, 1986.&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>T 3K,'(ab)isn* Gdn’ 6 cn 25 (1 — &amp;) This becomes infinite only for £* = 1, that is, for an infinitely thin shell. At the edges, B and C, the surface density is infinite,&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>5s E' cn</p>
+<p>n K/)sn*ddns s/n may be equal to, greater than or less than unity. If it be equal to unity then the edge C, where A = {K’, is the point of&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-distribution-of-electricity-on-two-cylinders.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</div>
+</div>
+</a>
+<a href="the-resistance-of-cylindrical-conductors-at-high-frequencies.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

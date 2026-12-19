@@ -1,0 +1,642 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>प्रंथ संख्या– ८० - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या-- ८०
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या-- ८०
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">प्रंथ संख्या-- ८०<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">प्रंथ संख्या-- ८०<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>प्रंथ संख्या-- ८०प्रकाशक तथा विक्रेता भारती-भएडार लीहर प्रेस, इलाहाबाद<sup id="fnref:p1-1"><a class="footnote-ref" href="#fn:p1-1">1</a></sup></p>
+<p>नुरुग्भुद</p>
+<p>' কালে জন</p>
+<p>भारत</p>
+<p>976 र्मि जीव सर्</p>
+<p>रिक्षाल</p>
+<p>LAN PROPERTY</p>
+<p>SALE TON THE T E 10 21 21 जिल नान)</p>
+<p>समु दू गोर हे जा-गा महाहीप</p>
+<p>ॐ त्रम्ने व्रतपते व्रतच्चरिष्यापि तच्छकेयं तन्मे राष्यताम् ।</p>
+<p>इदमहमनृतात्सत्यमुपैमि ॥</p>
+<p>ज्राय्रीय व्रह्मसाराय, निधीनाम्यतये नमः ।</p>
+<p>नमो व्रात्याय रुद्राय, विवशूलविनाशिने ॥</p>
+<p>इस पुस्तक का विषय नया नहीं है। एक स्रोर वह लोग हैं जिनको थोड़ी या वहुत आधुनिक शित्ता मिली है। इनकी यह धारणा है कि ञ्चार्य्य लोग इस देश में ज्ञाज से लगभग ३५००--४००० वर्ष पूर्व उत्तर- पश्चिम की ओर से आये । इसके पहिले वह लोग मध्य एशिया में रहते थे। वहां संख्या की वृद्धि और खाद्य सामग्री की तज्जनित कमी के कारण सव आर्थ्यों का रहना कठिन हो गया। इस लिये उनकी टोलियां इघर डधर जाने लगीं। जो टोलियां सुदूर पश्चिम की त्रोर गयी उनके वंशज श्राज कल के यूरोपियन राष्ट्र हैं। जो लोग ईरान और भारत की ओर आये उनकी संतान ईरानी और भारतीय आर्थ्य हुए । भारत की विशेष परिस्थिति में जिस संस्कृति और सभ्यता का विकास हुआ वही पीछे चलकर हिन्दू संस्कृति और सभ्यता कहलायी । इस भारतीय शाखा की सवसे वड़ी निधि वेद, विशेषतः ऋग्वेट, है । यह आय्यों का ही नहीं, ष्टथिवी का सवसे पुराना प्रंथ है। इससे हमको प्राचीन आर्य्य समाज, अर्थात् आय्यों के आज से चार हजार वर्षे पुराने जीवन, के विषय में वहुत सी वातें अवगत होती हैं।</p>
+<p>प्रामीण पाठशालाश्रों से लेकर विश्व-विद्यालयों तक यही वात पढ़ायी जाती है। वेदो मे क्या लिखा है इसके सम्वन्ध मे मतभेद हो सकता है. वैदिक सभ्यता की प्राचीनता में दो चार सौ वर्ष घटाने बढ़ाने की वात सुन पड्वी है परन्तु आय्यों का वाहर से आकर भारत पर आक्रमण करना श्रौर धीरे धीरे यहां के आदिम निवासियों को जीत कर स्वयं उन का स्थान ले लेना धुवसत्य माने जाते हैं। घ्राय्यों का मूल देश कौन था इस पर भी कुछ शास्त्रार्थ होता रहता है पर यह भी पाश्चात्य विद्वानों का ही वाग्विलास है। अधिक मत इस पत्त मे है--- और हम भारतीयों को यही पढाया जाता है-कि छाय्यों का प्रवास मध्य एशिया से हुछा था । वर्त्तमान दूषित वातावरण मे इस शिचा का कुपरिणाम राजनीतिक चेत्र मे भी अवतरित हुआ है। हिन्दू समाज के उस श्रंग के, जो दलित या अस्पृश्य कहा जाता है, कुछ प्रमुख व्यक्ति इस वात पर जोर देने लगे हैं कि द्विजों के पूर्वज वाहर से आये थे अतः त्रासणादि उच वर्ण उसी प्रकार विदेशी हैं जिस प्रकार पठान या सुगल या अंग्रेज । अपने को आदिवासी या आदि हिन्द्र कहलाने का भी थोड़ा वहुत आन्दोलन है।</p>
+<p>दूसरी श्रोर हमारा परिडत समाज है। इसने कभी इस प्रश्न पर विचार करने का कष्ट ही नहीं किया कि सचमुच आर्थ्यों का आदि निवास कहां था। यह धारएा तो टढ़ है कि आर्य्य इसी भारत के रहने वाले थे परन्तु इस मत की पुष्टि में कोई प्रमाग नहीं दिया जाता । जो प्रमाए दूसरे लोग अपने अपने मत के समर्थन में पेश करते हैं उनके खरडन करने का भी कोई प्रयास नहीं किया जाता। इस लिये इस प्राचीन मत की जड़ खोखली होती जा रही है। हमारी वात सत्य है, इतने से ही काम नहीं चलता, यह भी आवश्यक है कि दूसरे लोग उस की सत्यता को स्वीकार करें । इस समय तो दशा यह है कि प्रमाग देना तो दूर रहा, परिडत समाज कोई मत रखता भी है या नही, इसका भी किसी को पता नही है।</p>
+<p>आधुनिक युग में एक ही आरतीय विद्वान ने इस प्रश्न पर स्वतंत्र रूपसे विचार किया है । वह थे लोकमान्य वाल गड़ाधर तिलक । उन्होंने प्राचीन भारतीय मत का समर्थन नहीं किया परन्तु प्रचलित पाश्चात्य मत का खण्डन किया। जिस मत का उन्होने प्रतिपादन किया उसका सारांश यह है कि किसी समय पृथिवी का वह भाग जो उत्तरीय ध्रव के पास है मनुष्यों के वसने योग्य था। आर्थ्य लोगों का आदि देश वही था। जब वहां हिम और सर्दी का प्रकोप वढ़ा तो आर्थ्य लोगों को हटना पड़ा। कुछ यूरोप में वसे, कुछ ईरानी हुए, कुछ भारत में आये। जन्होंने यह भी दिखलाने का प्रयत्न किया कि वैदिक सभ्यता की प्राची- नता लगभग दस हजार वर्ष तक्ष जाती है।</p>
+<p>यूरोपियन विद्वानों ने तिलक के प्रगाढ़ पारिडत्य की श्लाघा तो की परन्त उनके यत को प्रायः स्वीकार नहीं किया। यह कोई आश्चर्य्य श्रौर दःख की वात नहीं थी। वादे वादे जायते तत्ववोधः । सत्य का निर्णय एक ही दिन में नहीं होता। दुःख की वात यह है कि भार- तीय परिडत समाज ने भी इस ओर ध्यान नहीं दिया । तिलक ने क्या कहा यह सममने की न तो उसमे चमता थी, न उसने कोई प्रयास किया। मैने ऐसा सुना है कि एक विद्वान् ने कहा था-वाल- सिद्धान्तस्त वालसिद्धान्त एव-वाल (गङ्गाधर तिलक) का सिद्धान्त तो वालको का ही सिद्धान्त है। यदि यह कथन सत्य भी हो तव भी शास्त्रीय ढंग से गम्भीरता के साथ समीचा करनी थी-हॅसी उड़ाने से श्वपनी ही वात हल्की पड़ती है। इस पुस्तक में सुके तिलक का कई अध्यायों मे खराडन करना पड़ा है। इसका तात्पर्य्य यह नहीं है कि मैं उनके पाण्डित्य की वरावरी करने का दुःसाहस करता हूँ। यदि उनके ही निर्दिष्ट पथ का अनुसरण करके मै उनसे भिन्न परिणाम पर पहुंचा हूँ तो इससे उनके प्रति जो मेरी श्रद्धा है उसमें कोई कमी नहीं होती।</p>
+<p>तिलक के वाद जिन सारतीयों ने इस प्रश्न पर विचार किया है, उनमे स्वर्गीय अविनाशचन्द्र दास का नाम विशेष रूप से उल्लेख्य है। उन्होने इस प्राचीन भारतीय मत का ही सनर्थन किया है कि आर्थ्य लोग भारत के ही निवासी थे। अपनी पुष्टि में उन्होने भूगर्भ शास्त्र के अनु- सन्वानो का अच्छा उपयोग किया है। प्रसङ्गतः उनको पाखात्य विद्वानों और तिलक का भी खएडन करना पड़ा है।</p>
+<p>दास के इस अनुशीलन का भारतीय, दिशेषत: परिहत, समाज में जो सगादर होना चाहिये था वह न हुआ। ऐसा प्रतीत होता है कि यहां कोई इस अश्न के महत्त्व को सममतता ही नहीं । पाश्चात्य विद्वानों ने इसका प्रकुत्या विरोध किया । मुझे ‘प्रकुत्या’ कहते चोभ होता है पर विवश होकर ऐसा करता हूँ। यह एक कटु सत्य है। विद्वन्मगडली में भी कई रूढियों का दुर्भेदा आधिपत्य है। इन्ही रूढियों मे यह भी है कि आर्थ्य लोग सारत के बाहर से आकर यहां वसे। दूसरी रूढ़ि जो उतनी ही प्रबल है यह है कि भारतीय सभ्यता मिश्र या इराक़ की परानो सभ्यताओं को अपेचा पोछे की है। इन रुढियों के विरुद्ध कोई तर्क पश्चिमवालों के मन में कम ही जमता है। आव्य लोग भारत के निवासी थे, ऐसा मानने में तो उन्हें और भी कठिनाई पड़ती है। सैकडों वर्षों के सांस्कृतिक, श्रौर राजनीतिक मूढ़याह जो श्वन्तःकरण के अन्त- स्तल में छिपे पड़े है ऐसा मानने से रोकते हैं। यदि यह वातें भौतिक विज्ञान से सम्बन्ध रखतीं तो आचेप करने वाला प्रत्यच प्रयोग द्वारा निरुत्तर किया जा सकता था परन्तु प्राधीन इतिहास के चेत्रों में जहां यूरोप के विद्वानों ने अपना कुछ मत बना लिया है किसी भारतीय का उनके विरुद्ध चल कर मान्यता प्राप्त करना इस समय तक असम्भव नहीं तो कठिन अवश्य रहा है।</p>
+<p>जो कुछ भी हो, मैंने इस पुस्तक में उसी प्राचीन मत का प्रतिपादन किया है। मेरा दृढ़ विश्वास है कि अब तक एतद्विषयक जो कुछ सामग्री उपलब्ध हुई है वह इसी पत्त का समर्थन करती है कि आध्य सप्त- सिन्धव के तिवासी थे।</p>
+<p>पुस्तक की शैली के विषय में मुक्ते दो एक वातें कहनी हैं। मध्य- एशियाबाद के खरडन में मैंने बहुत विस्तार नहीं किया है क्योकि सुमे वह सव से दुर्बल और अल्पप्रमाए प्रतीत होता है । यदि उसके पत्त में पुष्ट प्रमाण होते तो खरडन भी उसी मात्रा में करना पड़ता । तिलक के मतका खरहन कई अध्यायों में किया गया है। इस विषय में मैंने दास का अनुकरण किया है, जिनकी पुस्तक से मुक्ते पदे परे वड़ी सहा- यता मिलो है । मैं उनका वस्तुत: ऋगो हूँ । यदि 'ऋग्वेदिक इण्डिया' मेरे सामने न होती तो मेरा श्रम दस गुना बढ जाता । अस्त, तिलक के मत के विस्तृत विवेचन का एक कारण और है। वही एक ऐसे विद्वान हैं जिन्होंने अपने मत के समर्थन में वेदों के विश्लेषण करने की आवश्यकता का चतुभव किया। हम उनकी व्याख्याओं से भले ही सहमत न हों पर उनकी निरुक्तिशैली की विशेषताओं को तो स्वीकार करना पड़ेगा। उनके मत की विवेचना करने में वेदमंत्रों के अर्थों पर विचार करने का ग्रवसर मिलता है। सामान्यतः पढी लिखी जनता भी यही सममती है कि वेदों में कम्मेकाएड या पूजापाठ की ही बातें होंगी । ऐसे लोगों को वेद मंत्रों में से हजारों वर्ष पहिले का इतिहास निकलते देख कर आश्चर्य्य होगा । उनका कुञ्च-कुछ इस बात का भी परिचय मिलेगा कि पूजा पाठ श्रौर कर्म्सकारुड के सिवाय वेदों में और क्या क्या है।</p>
+<p>वेदों में अगाध ज्ञानसामग्री भरी पड़ी है। उनमें हमारे धन्में का भएडार तो है ही, अन्य विषयों पर भी जिनका ऐहिक जीवन से संबंध है, गहरा प्रकाश पड़ सकता है। खेद की बात है कि वेदों के पठन- पाठन का क्रम उठ सा गया है। विद्रत्समाज वेदों के स्वतः प्रासाएय की दुहाई तो देता है पर उनको पढ़ता नहीं। मुँह से अले ही नाम लिया जाय परन्तु समाज में वेदो का आदर नहीं है। 'यह हीरा है इसे सबके सामने मत खोलो, पेटी में बन्द करके रक्खों' कहते-कहते हीरे के रचकों ने पेटी स्रोलना ही बन्द कर दिया। यदि यही दशा रही तो ओड़े दिनों में उन्हें हीरे की पहिचान ही न रह जायगी । यह कम ग्लानि की वात नही है कि अब भी इसको कई प्राचीन प्रंथों के विदेशों में मुद्रित संस्क- रणों से सहायता लेनी पड़ती है। यदि इस पुस्तक के द्वारा मैं कुछ लोगों में वेदों के अध्ययन का प्रेम जगा सकूँ तो अपने को धन्य मानूंगा।</p>
+<p>मेरा यह दावा नहीं है कि अब इस प्रश्न का अन्तिम निर्एय हो गया । मैने तो अपनी वुद्धिके अनुसार अब तक प्राप्य सामग्री की विश्ले- पए किया है और इस परिएाम पर पहुँचा हूँ कि ज्यार्थ्य लोग भारत के ही निवासो थे। इसमे मेरा कोई दुरायह नही है। हमको सदेव अनु- सन्धान का स्वागत करना चाहिये।</p>
+<p>ऋग्वेद से जो अवतरण लिये गये हैं उनमें सुविधा के लिये मण्डल. सुक्त श्रौर मंत्र की रूंख्या दे दी गयी है। जैसे ऋक १-१०,५ का अर्थ हंच्या ऋग्वेद प्रथम के मण्डल के दुशम सूक्त का पांचवाँ मंत्र। इस पुस्तक में समयनिर्देश प्रायः विक्रम संवत् के अनुसार हुआ है। यदि श्रंप्रेजी सन् जानना हो तो दिये हुए श्रंक में से ५७ घटा लेना चाहिये । विक्रम संवत् के आरम्भ से पहिले का काल विक्रमपूर्व के रूप में निर्दिष्ठ किया गया है।</p>
+<p>मेरा ध्यान तो इस विषय की त्रोर उसी समय त्राकुष्ट हुत्रा जब मैं स्कूल में पढ़ता था । इसारी इतिहास की पोथी में हिन्दू काल समूचे आयतन का स्यात् दशांश भी न था। उसमें इमारे पूर्वजों के संबंध में इतना ही निश्चित रूप से बतलाया गया था कि वह लोग लगभग ३५०० वर्ष पूर्व सध्य एशिया से आये थे और आग, पानी, बिजली, वादल को पूजते थे । मुझे यह दोनों ही बातें निराधार जॅंचती थीं, यद्यपि अपनी धारणा के लिये उस समय सेरे पास कोई पुष्ट प्रमाण न था। कई वर्ष बाद लोकमान्य तिलक की 'श्रोरायन' और 'श्राक्टिंक होम इन दि वेदुज' देखने में आर्यी । इससे अभिरुचि और बढ़ी । तबसे यथावकाश इस विषय का अनुशीलन करता रहा हूँ और अपना मत निश्चित करने के उपरान्त हिन्दी में इस सम्बन्ध में एक पुस्तक लिखने के विचार से उपयुक्त सामगी का भी संग्रह करता रहा हूँ। परन्तु अनेक वाधाएं पडती गयीं और पुस्तक आरम्भ न हो सकी। गत वर्ष कांग्रेस मंत्रिमंडल के त्यागपत्र देने पर कुछ अवकाश मिला तो मैंने इस काम में हाथ लगाया। परन्तु समुचित एकामता फिर भी न मिल सकी। मेरी पत्नी का देहावसान हुए तीन चार मास ही हुए थे और मेरी बड़ी लड़की ऐसी रोगशय्या पर पड़ी थी जो उसकी मृत्युशय्या होकर ही रही। सत्यायह श्रान्दोलन का छिड़ना आलन था, इसलिये समाप्त करने की भी जल्दी थी। ऐसी अवस्था में बहुतसी त्रुटियों का रह जाना स्वाभाविक है। प्रुफ देखने की व्यवस्था कर देने के लिये मैं जेल के सुपरिन्टेखडेख, डा० यशोदा नन्दन श्रीवास्तव्य, का अभारी हूँ। परन्तु जेल में सब आधार-पुस्तकें नही पहुँच सकती थीं । इसलिये बहुत सम्मव है कि इन्छ भूलें जो अन्यथा शुद्ध कर दी जातीं, यों ही रह गयी हों। आशा है विज्ञ पाठक इसके लिये चमा करेंगे।</p>
+<p>अन्तिम प्रूफ को देखने में मुफे डा० कैलासनाथ काटजू से बड़ी सहायता मिली है। इस छपा के लिए मैं उनका ऋगी हूँ। सेप्टूलप्रिज्रन, फतहगढ़१३ फाल्गुन ( सौर ),१९९७</p>
+<p>सम्पूर्यानन्द</p>
+<p>समर्पगा</p>
+<p>अपनी स्वर्गीया पत्नी</p>
+<p>सावित्री को, जिनकी स्मृति पिछले चिन्ताव्याप्त महीनों में रोरी सततसङ्गिनी रही है</p>
+<p>अपनी स्वर्गीया पुत्री</p>
+<p>मीनाची को, जिसकी रोगशय्या के पास बैठ कर ही इसका अधिकांश लिखा गया है</p>
+<p>में</p>
+<p>यह पुस्तक समर्पित करता हूँ।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0002.jpg" alt="Page 2 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="857">
+<figcaption><strong>Scan page 2.</strong> Page 2 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0003.jpg" alt="Page 3 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="857">
+<figcaption><strong>Scan page 3.</strong> Page 3 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0011.jpg" alt="Page 11 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="857">
+<figcaption><strong>Scan page 11.</strong> Page 11 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0013.jpg" alt="Page 13 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="857">
+<figcaption><strong>Scan page 13.</strong> Page 13 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–13 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p1-1">
+<p>प्रथम संस्करण</p>
+<p>संवत्, १९९७</p>
+<p>मुद्रकसुरुग्धाराम मेहता</p>
+<p>त्तीहर प्रेस, इलाहाबाद,&#160;<a class="footnote-backref" href="#fnref:p1-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: विषय-सूची">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+विषय-सूची
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

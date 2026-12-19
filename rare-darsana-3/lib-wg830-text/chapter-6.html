@@ -1,0 +1,547 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg830-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. तृतीय अध्याय / सामवेद के भाष्यकार - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1931 -Vaidik Vangmaya Ka Itihas Part 1 Vol 2 Of 2 Vedon Ke Bhashykar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास / (प्रथम भाग - द्वितीय खण्ड : वेदों के भाष्यकार)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आचार्य स्कन्द्स्वामी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ग्रहम ग्रध्याय / निरुक्त के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+मन्त्र-प्रतीक-सूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: तृतीय अध्याय / सामवेद के भाष्यकार<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 तृतीय अध्याय / सामवेद के भाष्यकार<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>तृतीय श्रध्याय</p>
+<p>सामवेद के भाष्यकार</p>
+<p>(१) माधव</p>
+<p>माधवाचार्य के भाष्य का नाम विवरण है। सामवेद के दो भाग हैं, पूर्व और उत्तर । पूर्व भाग को छन्द आर्थिक और उत्तर को उत्तर आर्थिक कहते हैं । माधव पूर्वभाग के भाष्य को छन्दसिकाविवरण और उत्तर भाग के भाष्य को उत्तरविवरण त्रादि कहता है ।</p>
+<p>सब से पहले इस भाष्य का परिचय सत्यवतसामश्रमी ने दिया था । सायरा भाष्य सहित सामवेद संहिता की भूमिका में वह लिखते हैं -</p>
+<p>सम्प्रति बहुयत्नतो माधवीयविवरणाख्यस्यैवैकमात्रस्याति- जीर्णाशुद्धपुस्तको कमर्द्रश उभयस्थानादासादितम् । तचापीह शर- लेशाभ्यां टीप्पन्याकारेण मुद्रितम्।</p>
+<p>अर्थत् - माधवीय विवरण का अति जीगे और अशुद्ध एक पुस्तक श्राधा त्राधा दो स्थानों से बड़े यल से प्राप्त किया । उस के भी सर्वोत्तम भाग इस सायगा भाष्य के साथ टिप्पर्गारूप से छापे गए हैं ।</p>
+<p>इस के पश्चात् सन् १८८६ में वैंबर ने बर्लिन के सूची भाग दो खराड प्रथम के पृ० १७ २० तक इस का विस्तृत वर्णन लिखा। तदनन्तर किसी विद्वान् ने अपना ध्यान इस माध्य की ओर नहीं लगाया। यह श्रेय डा० कूहनन्राज को ही है कि उन्होंने भिन्न भिन्न पुस्तकालयों से इस भाष्य के पूर्व और उत्तर भाग के सात कोश प्राप्त कर लिए हैं । वे इस भाष्य के सम्पादन करने का विचार रखते हैं।</p>
+<p>१-सन् १०७४ का संस्करण, १० ३।</p>
+<p>काल</p>
+<p>(१) द्वराजयज्वा अपने निघरदुभाष्य की भूमिका में जिस माधवदेव को उद्धृत करता है, वह सामविवर एकार ही प्रतीत होता है।</p>
+<p>(२) डा० राज ने बताया था कि माधव का मङ्गलश्लोक कादम्बरी का भी मङ्गलश्लोक है। इस बात की ओर पहले भी पृ० १९ पर संकेत किया जा चुका है। इस विषय में एक और बात भी ध्यान देने योग्य है। इस मङ्गल- रलोक में त्रयीमयाय पद विचारणीय है। एक वेदभाष्य के आरम्भ में यह पद युक्त प्रतीत होता है, परन्तु एक काव्य के आरम्भ में यह उतना उचित नहीं है। इस से माधव बाएा का समाकालीन या उम का पूर्वज हो जाता है।</p>
+<p>(३) मंगलश्लोक के अन्न्तर माधव लिखता है --</p>
+<p>षट्त्रिंशत्प्रकारा मन्त्राः । प्रैषाः । करणाः । क्रियमाणानुवा- दिनः । स्त्रोत्रशस्त्रगताः । जपानुवचनगताश्त्र । एते पश्चप्रकारा ऋग्व्याख्यायां भवन्ति । श्रन्ये सामव्याख्यायामुच्यन्ते-</p>
+<p>प्रस्तावश्चोद्वीथः प्रतिहारो अपद्रवस्तथा।</p>
+<p>निधनं पश्चमं चाहुहिंङ्कारं प्रख्वमेव च ॥</p>
+<p>श्राशास्तिः स्तुतिसंख्यानं प्रलापः परिदेवनम् ।</p>
+<p>प्रैषमन्वेषणं चैव सृष्टिराख्यानमेव च ॥</p>
+<p>सप्तधा गेयमेकेषामन्ये षड्धा विदुः ।</p>
+<p>पञ्चविधं तु सर्वेषामध्वरार्थं प्रचत्नते ॥</p>
+<p>त्रर्थात् -- छत्तीस प्रकार के मन्त्र हैं। उन में से प्रैषादि पांच प्रकार ऋग् व्याख्या में होते हैं, और रोष प्रस्ताव आदि साम व्याख्या में कहे जाते हैं। इन में से प्रेष आदि पांच प्रकारों का वर्गन स्कन्दखामी ने अपने ऋग्वेद भाष्य की भूमिका में किया है। माधव और स्कन्द के इन प्रकारों के वर्णन में इतनी समानता है कि यह सन्देह हढ़ हो जाता है कि इन में से कोई एक दूसरे की सामग्री ल रहा है। डा० राज का ऋनुमान है कि सम्भवतः माधव का पिता नारायण ऋग्वेदभाष्य में स्कन्द का सहकारी नारायणा था । यदि यह बात ठीक सिद्ध हो जाए, तो माधव का काल विकम की सातवीं शताब्दी मानना पड़ेगा। परन्तु यह बात आमी आनुमानमात्र ही है। इस विषय में आधिक खोज की बड़ी आवश्यकता है।</p>
+<p>भाष्य</p>
+<p>माधव का विवरण मध्यमकाल के भाष्यों में एक उत्कृष्ट स्थान रखता है। माधव सामसम्प्रदाय क। अच्छा जानने वाला प्रतीत होता है । जहां पर सामवेद के अनेक मन्त्रस्थ पदों का आर्च पाठ मान कर सायगा उनका ऋग्वदानुसारी अर्थ करता है, वहां पर माधव बहुधा साम सम्प्रदाय की ही रत्ता करता है। 'माधव लुप्तनिघराटु प्रन्थों से भी प्रमारा देता है। यथा---</p>
+<p>वि इत्याकाशनाम ।</p>
+<p>ऋचीष इति कर्मनाम ।3</p>
+<p>विः का अन्यन्न भी वह अन्तरित्त अर्थ करता है। ४ एे पद से वह प्राचीन भाष्यकारों का मत उपस्थित करता है।*</p>
+<p>सामवेद के उत्तरार्चिक में निम्नलिखित एक मन्त्र है---</p>
+<p>त्रामन्द्रमावरेएयमाविप्रमामनीषिण्यम् । पान्तमापुरुस्पृहम् । ६</p>
+<p>इस मन्त्र के अर्थ में सायण के अनुसार किया की आवृत्ति पूव मन्त्र से त्राती है। सायगा उस पूर्वमन्त्रस्थ वृगीमहे पद से न्ना उपसर्ग को जोड़ता है। परन्तु माधव का श्रर्थ भिन्न प्रकार का है। वह लिखता है ---</p>
+<p>श्रामन्द्रम् - श्रानुपूर्व्येण मन्द्रं बलम् । श्रावरेण्यम् - श्राभि- मुख्येन वरेएयं तत्। आविप्रम् - अतिशयेन विपश्चितम् ।</p>
+<p>१ - माग ४, ५० ११६</p>
+<p>२---माग ४, ५० २३८</p>
+<p>३---माग ४, ५० १६४।</p>
+<p>४---माग ४, १० ४१४, माग ४, ५० १६२</p>
+<p>५---भाग ४, ५० २७१।</p>
+<p>६ --- माग ४, ४० १२१, १२२ ।</p>
+<p>इत व्याख्या के अनुसार माधव दो उदात एक पद में एकत्र करता है। उस के पास इस के लिए कोई प्रमाख हो ही गा ।</p>
+<p>माधव जिन मन्त्रों का छन्द आर्चिक में विस्तार से अर्थ करता है, उन की उत्तर म्राचिक में संचिप्त व्याख्या ही करता है यथा --</p>
+<p>तरत्स मन्दी धावतीति चतुर्ऋचः छन्दिसिकाभाष्ये विस्त- रेगोकाः सप्रयोजनं तथाप्यत्र संत्तेपेगोच्यते ।</p>
+<p>कभी कभी वह पूर्व व्याख्यात मन्त्रों का व्याख्यान नहीं भी करता-</p>
+<p>प्र व इन्द्राय-म्नर्चन्त्यर्कम् - उप प्रदे - एषस्तृचश्छन्दसिका- भाष्ये उक्रार्थः । र</p>
+<p>इस भाष्य के शोघ्र सम्पादित होने की बड़ी 👘 ः कता है ।</p>
+<p>(२) भरतस्वामी ( संवत् १३६० के समीप )</p>
+<p>भरतस्वामी का सामवेदभाष्य भी अभी तक अमुद्रित ही है। उस के भाष्य के कोश तज्जोर, मद्रास, मैसूर, बड़ोदा और हमारे पुस्तकालय में हैं भरतस्वामी अपने भाष्य के आरम्भ में लिखता है-</p>
+<p>नत्वा नारायणं तातं तत्प्रसादादवाप्तधीः ।</p>
+<p>साम्नां श्रीभरतस्वामी काश्यपो व्याकरोत्युचम् ॥</p>
+<p>होसलाधीश्वरे पृथ्वीं रामनाथे प्रशासति।</p>
+<p>व्याख्धा कृतेयं चेमेणु श्रीरङ्गे वसता मया ॥</p>
+<p>श्चर्थत्-पिता नारायण को नमस्कार कर के, उस की कृपा से प्राप्त- बुद्धि कश्यपगोत्री श्रीभरतस्वाभी सामगत ऋचात्रों की व्याख्या करता है । होसलाधीश्वर रामनाथ के राजत्व-काल में श्रीरंगपटम में निवास करते हुए मैं ने यह व्याख्या की हैं। होसलाधीश्वर राम का काल बर्नल के कथनानुसार सन् 1202-9390 E13<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">1</a></sup></p>
+<p>भाष्य के घ्रान्त में भरतस्वामी लिखता है---</p>
+<p>इत्थं श्रीभग्तस्वामी काश्यपो यझदासुनः ।</p>
+<p>नारायगार्यतनयो व्याख्यत्साम्नामृचोखिलाः ॥ साम की सम्पूर्ण ऋचात्रों का व्याख्यान किया !</p>
+<p>भरतस्वामी का माष्य बहुत संचिप्त हैं। भरतस्वामी माधव की पर्याप्त सहायता लेता है। बर्नल का विचार है कि ‘‘भरतस्वामी ने छन्द आर्चिक, त्रार्रा संहिता और महानाम्री पर ही अपना भाष्य किया है, उत्तर आर्चिक पर नहीं, क्योंकि उत्तरार्चिक के भाष्य का अभी तक कोई कोश प्राप्त नहीं हो सका।” हमारा ऐसा विचार नहीं है। भरतस्वामा ने सामविधानादि बाह्य गों पर भी त्रापने भाष्य लिखे हैं। संहिता को समाप्त किए विना ही, उस ने बाह्य भाष्य त्रारम्भ कर दिए हों, इस पर विश्वास नहीं होता।</p>
+<p>वेदभाष्य में भरतस्वामी ऐतरेय बाह्य श्रांर आश्वलायन सूत्र को बहुत उद्धृत करता है।</p>
+<p>(३) सायग ( संवत् १३७२-१४४४)</p>
+<p>तै॰संहिता और ऋग्वेद का व्याख्यान करके बुक प्रथम के काल में सायरा ने सामवेद का व्याख्यान किया था। सामभाष्य के आरम्भ में सायगा ने एक विस्तृत भूमिका लिखी है। उस में साम सम्बन्धी अनेक विषयों पर विचार किया गया है। भाष्य में सायगा निदानादि प्रन्थों को बहुत उद्धृत करता है। कैसा पहले पृ० १३४ पर लिखा जा चुका है, सायण इस भाष्य में कई स्थलों पर सामपाठ के स्थानों में आर्च पाठ का व्याख्यान करता है । सामवेद के सायगा भाष्य के सम्पादक पं० सत्यवतसामश्रमी ने ऋपनी टिप्पणी में व सब स्थान निर्दिष्ठ कर दिए हैं। किसी किसी स्थान में सायगा ऋषि दवता सम्बन्धी किसी श्लोकमयी श्रनुकमग्री का पाठ भी देता हूँ। २</p>
+<p>१--- भाग २, पृ० ३६६ ।</p>
+<p>२---भाग २, पृ० ३१३। कोश हैं। इस समय सायणमाष्य के कोई बीस और कोश सुप्राप्य है, अतः भावी सम्पादक को उनका ध्यान रखना चाहिए ।</p>
+<p>श्वरएयसंहिता को सायएा छन्दः संहिता के श्वन्तर्गत मानता है। भूमिका के श्रन-तर वह भाष्यारम्भ में लिखता है----</p>
+<p>योऽयं छन्दोनामकः संहिता-प्रन्थः सोऽयमारएयकेनाध्यायेन षद्-संख्यापूरकेश सह षड्भिरध्यायैरुपेतः।</p>
+<p>त्रर्थात्--- यह छन्द स्राचिक छः श्रध्यायों से युक्त है । छठा अध्याय श्रारएय का है। १ सत्यवत ने श्रापनी भूमिका के श्रान्त में लिखा है कि यह बात विवरणकार माधव श्रौर सामसम्प्रदाय के विरुद्ध है।</p>
+<p>(४) सूर्य दैवज्ञ ( संवत् १४६० के समीप )</p>
+<p>स्य देवज्ञ का परिचय पूर्व पूर्व ५३, ६४ पर दिया जा चुका है। उसी सूर्य ने एक सामभाष्य लिखा था। वह लिखता है-</p>
+<p>श्रथ वामदेवस्य साम्नः प्रवृत्तिरापस्तम्बशाखायाम्-विश्वे- भिदेंवैः पृतना जयामि जागतेन छुन्दसा सप्तदशेन स्तोमेन वामदे- व्येन साम्ना वषद्कारेण वज्रेण इति । श्रत्र सामगायने स्तोभस्तो- मादिलत्त एमस्माभिः सामभाष्ये प्रोक्तम् ।*</p>
+<p>त्रार्थात्---तैत्तिरीय संहिता ३।४।३।२॥ के मन्त्र में भी वामदेव के साम की प्रवृत्ति है । इस विषय में सामगान के स्तोभादि लच्च ए हम ने सामभाष्य में कहे हैं</p>
+<p>बहुत सम्भव प्रतीत होता है कि यह सामभाष्य सामवेदभाष्य ही हो । स्र्यपरिडत के साममन्त्रभाष्य का एक नमूना नीचे दिया जाता है---</p>
+<p>कया नश्चित्र आधुवद्ती सदा वृधः सखा।</p>
+<p>कया शचिष्ठया वृता ॥</p>
+<p>१-माग १, पू• ११ ।</p>
+<p>२---गीताभाष्य १९१३ 🏻 चित्रश्वायनीयः पूजनीयः यद्वा विचित्राकृतिमयः सखा मित्रभूतः परमात्मा कथा उती ऊत्या संतर्पणेन कर्मणा वा नः अस्मान् आभुवत आभिमुख्येनाभ- वत् । अनुभवगोचरोऽभवत् । १</p>
+<p>अर्थात्—भक्तिविशेष से वह पूज्य और अद्भुत परमात्मा, जो सदा ( भक्नों के हृदय में ) बढ़ता है, हमारे अनुभवगोचर होता है ।</p>
+<p>सूर्यपरिडत अपने गीता भाष्य में सामवेद सम्बन्धी अनेक प्रन्थ और मन्त्र उद्वृत करता है। ३ इस से निश्चय होता है कि वह सामसम्प्रदाय का श्रच्छा जानने वाला था। गीता १०।३४॥ के भाष्य में वह जिस कागवसंहिता भाष्यकार के गायत्री मंत्र का भाष्य उद्भुत करता है, वह सायरा नहीं हैं । कारवसंहिता के तीसर अध्याय के तीसरे अनुवाक के २०वें मन्त्र में सायरा वह अर्थ नहीं करता । वह आनन्दबोध हो सकता है ।</p>
+<p>सूर्यपरिडत का रावरणभाष्य पर वड़ा विश्वास था । अपने गीता भाष्य के अन्त में वह लिखता है---</p>
+<p>विदित्वा वेदार्थ दशवदनवाणीपरिणतं</p>
+<p>शतश्ठोकव्याख्यां परमरमगीयामकरवम् ।</p>
+<p>ततो गीताभाष्यं निखिलनिगमार्थैकनिलयं</p>
+<p>विधिझार्यः सूर्यो नृहरिकरुणापाङ्गशरगः ॥६॥</p>
+<p>अर्थात् - रावराभाष्य से वेदार्थ जानकर परमरमर्गाय शतश्लोकव्याख्या रच कर दैवज्ञ स्य ने सारे शास्त्रों का अर्थ एक स्थान में रखने वाला गीता का भाषय किया ।</p>
+<p>स्यपरिएडत के सामभाष्य में मन्त्रों का आध्यात्मिक अर्थ ही रहा होगा क्योंकि गीताभाष्य में जितने साममन्त्रों का अर्थ उस ने किया है वह सारा अध्यात्मिक रीति का ही है।<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">2</a></sup></p>
+<p>आपर्ट के मुचीपत्र के द्वितीय भाग में संख्या ६४३५ के अन्तर्गन एक मामसंहिता भाष्य प्रविष्ट है। इस का कर्ता महास्वामी बताया गया है।</p>
+<p>एक महास्वामी का भाषिक सुत्रभाष्य भी इस समय मिलता है । इस का सम्पादन वैबर ने किया था। अझनन्त ने भी भाषिकसूत्र पर अपना भाष्य किया था । यह पहले पृ० १०२ पर लिखा जा चुका है । श्रनन्त का भाष्य महास्वामी के भाष्य की छायामात्र है। व्यतः यह महास्वामी ३०० वर्ष से पहले का होगा। यदि इसी महास्वामी ने सामवेद पर श्रापना भाष्य लिखा था, तो वह भी इतना ही पुराना होगा। महास्वामी के सामवेदभाष्य का उल्लेख हम ने अन्यत्र नहीं देखा ।</p>
+<p>(६) शोभाकर भट्ट ( संवत् १४६४ से पूर्व )</p>
+<p>शोभाकर भट के आरएयकविवरण के कोश संस्कृत कालेज कलकत्ता, एशियाटिक सोसाइटी कलकत्ता, अलवर, बड़ोदा और पूना आदि स्थानों में विद्यमान है । आरएयविवरएा के आरम्भ का श्लोक निम्नलिखित है ---</p>
+<p>वेदाख्यगानव्याख्यानं सम्यगेतत्कृतं मया।</p>
+<p>श्रारएयगानव्याख्यानं तथैवाथ विभाव्यते ॥</p>
+<p>पूना और अलवर की सूची में वेदाख्य के स्थान में वेयाख्य पाठ शोधित कर के लिखा गया है। अस्तु इस से यह पता लगता हैं कि आरएय की व्याख्या करने से पहले शोभाकर और भाष्य भी कर चुका था। सम्भवतः इसी शोभाकर का नारदीय-शिला-विवरण भी इस समय मिलता है।</p>
+<p>काल</p>
+<p>शोभाकर संवत् १४६४ से पहले हो चुका था । पूना के नए सूचीपत्र में संवत् १७०६ का आरएय-विवरण का जो कोश है, उस का मूल संवत् १४६% का था। यह बात उसी कोश के अन्त में लिखी है। डा० कीलहार्न लिखते हैं--- work would appear from the fact that a नारदीय शिज्ञाविवरण टीका is quoted already in the भरतभाष्य (P. 16b of my ms.)</p>
+<p>श्चर्थात्-नारदीय शित्ताविवरण बहुत नया प्रन्थ नहीं है, क्योंकि एक नारदीयशित्ता विवरण टीका भरत भाष्य में उद्धृत है।</p>
+<p>कीलहार्न का संकेत किस भरतभाष्य की स्रोर है, यह भें नहीं जान सका। भरतस्वामी के सामवेद भाष्य में ऐसी पंक्ति मेरी दृष्टि में नहीं आई।</p>
+<p>इस अवस्था में हम अभी तक यही कह सकते हैं कि शोभाकर संवत् १४६५ से पूर्व का है।</p>
+<p>गुराविष्यु ( १३ शताब्दी विक्रम का पूर्व भाग )</p>
+<p>गुएाविष्णु के प्रन्थ का नाम छान्दोग्यमन्त्रभाष्य है। इस का एक सुन्दर संस्करण कलकत्ता से गत वर्ष निकला था । उस के सम्पादक हैं श्री दुर्गामोहन भटाचार्य एम० ए०। उन्हीं की भूमिका के आधार पर अगली पंक्तियां लिखी गई हैं।</p>
+<p>छान्दोग्यमन्त्रभाष्य साम की कौथुम शाखा के मन्त्रों पर है। इन मन्त्रों में अधिकांश मन्त्र साममन्त्र बाह्यण के ही हैं । हां कुछ मन्त्र ऐसे भी हैं, जो उस में नहीं हैं। श्री दुर्गामोहन भट्टाचार्थ का अनुमान है कि इन मन्त्रों का श्राधार कोई लुप्त साममन्त्रपाठ होगा ।</p>
+<p>१--- इण्डियन एण्टीकरी, जुलाई सन् १८७७ १० १७४</p>
+<p>हलायुधेन ये कारगे कौथुमे गुराविष्णुना ।</p>
+<p>ख्याता न मन्त्रा व्याख्यातास्तान् व्याख्यातुमिहोधमः ॥</p>
+<p>अर्थात्--- गुणविष्णु ने कौथुम मन्त्रों की व्याख्या की है।</p>
+<p>एशियाटिक सोसायटी बङ्गाल कलकत्ता का सूचीपत्र, बैदिक प्रन्थ भाग २,</p>
+<p>सन् १६२३, १० ६६०। उस के प्रन्थ का वहां अब तक बड़ा प्रचार है।</p>
+<p>इस इतिहास के दूसरे भाग के ४८ में पृष्ठ पर गुएविष्णु पर लिखने हुए हम ने लिखा था कि स्टोन्तर महाशय के विचारानुसार गुणविष्णु सायण से पहले हो चुका था। यही विचार श्रीदुर्गामोहन का है। उन्हों ने मन्त्र- ब्राह्मण के सायगाभाष्य के कतिपय स्थलों की तुलना गुणविष्णु के मन्त्रबाह्मण भाष्य के तत्सम्बन्धी स्थानों से की हैं। उस को देख कर पूर्ण निश्चय होता है कि एक प्रन्थकार दूसरे के वाक्य के वाक्य काम में ला रहा है । श्रीदुर्गामोहन का विचार है कि हलायुध भी गुराविष्णु के प्रन्थ को काम में लाता है, अतः सायरा से पूर्व होने से गुराविष्णु सायराभाष्य को काम में नहीं जाता, प्रत्युत सायग ही गुणविष्णु से सहायता लेता है। श्रीदुर्गामोहन की यह भी धारणा है कि गुएाविष्णु महाराज बल्लालसेन और लद्दमरासेन के काल में राजपरिडत थे। इस प्रकार वह विक्रम की बारहवीं शताब्दी के अन्त या १३ वीं के आरम्भ में हुन्द्रा होगा।</p>
+<p>षष्ठखराड के अन्त में गुराविष्णु प्रत्येक वद के आदि मन्त्र</p>
+<p>का भाष्य करता है। ऋग्वेद के प्रथम मन्त्र के सम्बन्ध में वह लिखता है---</p>
+<p>विनियोगो ब्रह्मयन्ने।</p>
+<p>आर्थात्-इस आगिनमीडे मन्त्र का विनियोग ब्रह्मयज्ञ में है ।</p>
+<p>यजुर्वेद के सम्बन्ध में वह शुक्ल यजुर्वेद का प्रथम मन्त्र पढ़ता है। तथा सामवेद के प्रथम मन्त्र को पढ़ के वह निम्नलिखित मन्त्र पढ़ता है----</p>
+<p>शन्नो देवीरभिष्टये शन्नो भवन्तु पीतये ।</p>
+<p>शंयोरभिम्नवन्तु नः ॥</p>
+<p>इस के सम्बन्ध में वह लिखता है---</p>
+<p>श्वयर्ववेदादिमन्त्रोऽयं पिप्पलाददृष्टः । वरुण्दैवतः । छुन्दो • गायत्री । अत्र च शन्नो भवन्तु इत्यत्र आपो भवन्तु इतिपठ्यते ।</p>
+<p>अर्थात् --- यह अर्थववेद का प्रथम मन्त्र है। इस का द्रष्टा पिप्पलाद है। मन्त्र था।</p>
+<p>इस प्रन्थ के अतिरिक्त गुराविष्णु ने मन्त्रबाह्मण पर भी भाष्य किया था। उस के कोश लाहौर, बड़ोदा आदि स्थानों में है। गुएाविष्णु ने पारस्कर- गृह्य पर भी ऋपना भाष्य रचा था। पं० परमेश्वर भा छान्दोग्यमन्त्र भाष्य के त्रपने संस्करण की भूमिका में लिखते हैं---</p>
+<p>पतत्कृतं पारस्करगृह्यभाष्यमप्यस्ति तच चन्दनपुराग्रामवा- सिनो मृतवैदिकजयपालशर्मणः सविधेऽन्तिमभागे कतिपयपत्र- विकलं मयावलोकितमासीत् । 3</p>
+<p>अर्थात्-में ने गुएाविष्णुकृत पारस्करगृह्यसूत्रभाष्य का एक कोश जिम के झौतिम कुछ पत्र त्रुटित थे, चन्दनपुराग्रामवासी परलोकगत जयपाल शर्माके घर देखा था। गुराविष्गु का भाष्य बड़ा सरल है।</p>
+<p>१---श्रीदुर्गामोइन सम्पादित झान्दोग्यमन्त्रभाष्य की भूमिका, १० ३५ की</p>
+<p>ढिप्पणी ।</p>
+<p><em>Scan pages 143–153 of the <a href="https://archive.org/details/wg830">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p146-1">
+<p>१--- भाग ४, पू० १७। २---भाग ४, १००। ३---- बर्नलकृत तओर का स्चीपत्र, प्रथम भाग ।&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>१-गीतामाध्य १११३॥</p>
+<p>२----गीता भाष्य ५/२=॥६/३२/१६/३३/१९/३३/१९/१८०//३१४२ इत्यादि। १-- इण्डीश स्ट्डीन ।&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. तैत्तिरीयसंहिता के भाष्यकार">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

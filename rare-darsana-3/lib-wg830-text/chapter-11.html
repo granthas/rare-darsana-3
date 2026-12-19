@@ -1,0 +1,1370 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg830-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>शब्द-सूचि - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1931 -Vaidik Vangmaya Ka Itihas Part 1 Vol 2 Of 2 Vedon Ke Bhashykar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास / (प्रथम भाग - द्वितीय खण्ड : वेदों के भाष्यकार)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आचार्य स्कन्द्स्वामी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ग्रहम ग्रध्याय / निरुक्त के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+मन्त्र-प्रतीक-सूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">शब्द-सूचि<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">शब्द-सूचि<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>शब्द-सूचि</p>
+<p>त्रमरकोश</p>
+<p>85, 888</p>
+<p>श्चरएयसंहिता</p>
+<p>१३६, १३७ ग्रगस्त्य</p>
+<p>ञ्चरविन्द्घोष</p>
+<p>99, 58 श्रज्ञातरुद्रभाष्यकार</p>
+<p>श्चर्चनाना ग्रज्यार</p>
+<p>२४६ ऋधर्वपरिशिष्ट</p>
+<p>૨૩૪, ૨૪૮</p>
+<p>श्रलङ्कारसुधानिधि ४४, ६२ શ્રચર્વવેદ્ય ૭૪, ૧૪૨, १६२, ૨૪૪</p>
+<p>२१२</p>
+<p>अष्टादशाध्याय श्रथर्ववेदभाष्य</p>
+<p>श्रष्टाध्यायी ५४, १६६, २१३ श्रथर्वसंहिताभाष्य</p>
+<p>श्रष्टाध्यायीकाण्ड</p>
+<p>१०२ श्रध्यापक</p>
+<p>श्रस्यवामसूक्र</p>
+<p>200</p>
+<p>Et, 200, 202,</p>
+<p>ग्रस्यवामीयसूक्त २२, ४६, १७७ ग्रनन्त</p>
+<p>१०२, १२५, २५०</p>
+<p>त्रहोवल</p>
+<p>१२७ श्रनन्ताचार्य १००, २०८, २१०</p>
+<p>श्रा त्रानुकमग्री</p>
+<p>४=, २३०</p>
+<p>त्राख्यानदर्शन</p>
+<p>રકર त्रनुकमणिकाकार</p>
+<p>શ્દર, શ્દર</p>
+<p>त्राग्रायण ग्रनुकमणिकाभाष्य</p>
+<p>श्राङ्गिरसकल्प</p>
+<p>१८८</p>
+<p>श्राचार्यपाद् त्रनुवाकानुकमणी</p>
+<p>કર, કર</p>
+<p>388 श्रनुव्याख्यान</p>
+<p>म्रात्मज्ञान</p>
+<p>म्रात्मानन्द १, २२, ४६, ४०, ४२</p>
+<p>१२२ ग्रपाला</p>
+<p>४३, ४४, ६४, ९७० श्रभिधान श्रभिधानकोश</p>
+<p>१७६, १७७</p>
+<p>२३४</p>
+<p>220, 240, 272 श्रभिनवशङ्कर</p>
+<p>રરપ, શ્રદ્</p>
+<p>मात्रेय म्रार्थवण परिशिष्ट</p>
+<p>१६२</p>
+<p>ग्राश्वलायनमन्त्रभाष्य श्रादित्यदर्शन १०६, १०७ ग्राश्वलायनश्रौत</p>
+<p>२०६ श्रानन्दतीर्थ ४३, ४४, ४४, ४६, आश्वलायनश्रौतभाष्य</p>
+<p>४७, ४८, ४६, ६७, २४६ आश्वलायन श्रौतवृत्ति २०, २१ ग्र।नन्दबोध ६८, १८०, १४८ ग्राश्वलायनसूत्र</p>
+<p>१३६ श्रानन्दबोधभट्ट ८८, १९ श्राह्निककाएड श्रानन्दश्चति त्रापस्तम्ब ४∽, ८६, १२० इगिडयन् एएटीकेरी</p>
+<p>32.2% श्रापस्तम्बगृह्यभाष्य ११४</p>
+<p>इग्डियन् हिस्टारीकल</p>
+<p>कार्टरली आपस्तम्बगृह्यसूत्र.</p>
+<p>व्याख्या ( श्रनाकुला ) ७१</p>
+<p>इग्डिया आफिस श्रापस्तम्ब धर्मसूत्र व्या० ७१</p>
+<p>इत्सिङ्ग</p>
+<p>१४, २३१ श्रापस्तम्बमन्त्रपाठ</p>
+<p>१२२</p>
+<p>इष्टकापूर्श श्रापस्तम्बश्रौत</p>
+<p>११६, १४८ श्रापस्तम्बसूत्र</p>
+<p>ईशावास्पोपनिषत् ५५,६८,१०० त्रापिशलि</p>
+<p>२२५ श्राफ्रेस्ट</p>
+<p>१०३ मारएयक</p>
+<p>उज्ज्वल म्रारएयविवरण</p>
+<p>१३९</p>
+<p>उ खादि 👘 👘 मार्चाभ्यासाय</p>
+<p>उर्णादिवृत्ति</p>
+<p>२०१</p>
+<p>∀ઽ, ૨૧૨ દ્યાર્યમદ્</p>
+<p>११४</p>
+<p>उत्तरविवरण</p>
+<p>132 श्रार्यभद्टीय</p>
+<p>११४</p>
+<p>उद्रीथ ४, ६, ११, १२, १३, श्रार्यमुनि</p>
+<p>१४, १४, २२, २३, श्रार्षानुकमणी</p>
+<p>२५, २३०</p>
+<p>28, 24, 88, 88, म्राभ्वलायनगृह्यविवरण् २१, २२</p>
+<p>६०, ६६, ७२, १६७, अश्विलायनगृह्यभाष्य</p>
+<p>સ્ટ્ર</p>
+<p>રરર, રષ્ઠદ श्राश्वलायनगृह्यसूत्र व्या० ७६</p>
+<p>उद्गीथ भाष्य २२, २२८ २३३, श्राश्वलायन मन्त्रपाठ</p>
+<p>্বহুও</p>
+<p>ऋग्वेदभाष्य २५, ४४, ६३, ६६,</p>
+<p>१६७ उपमन्य उपवर्ष</p>
+<p>२०६</p>
+<p>EE, 00, 92, 52, उपवर्षभाष्य</p>
+<p>UE, 296, 200, उपेन्द्रभट्ट</p>
+<p>208, 882, 889,</p>
+<p>250 उपोद्घात</p>
+<p>२३३ उवट ६४, ६९, ७०, ७१. ऋग्वेदसंहिता</p>
+<p>દદ્</p>
+<p>=१, ६०, ६३, १०६, ऋग्वेदादिभाष्यभूमिका</p>
+<p>१२०, १२४, १२६. ऋजुभाष्य</p>
+<p>937, 850, 888.</p>
+<p>२०४ एकवीर</p>
+<p>६२, १०४, १०६, एकाग्निकाएड</p>
+<p>११४, १२२ उवटभाष्य</p>
+<p>१२३ धकाझिकाएडभाष्य</p>
+<p>222 उवटयजुर्वेदभाष्य</p>
+<p>१६४ एकाझिकाएडव्याख्या</p>
+<p>पकात्तरनिघएट</p>
+<p>त्र ऋक्प्रातिशाख्य ७१, १४६ १७६ पकात्तरमाला ऋक्मातिशाख्यभाष्य ९०</p>
+<p>एगलिङ्ग ऋक्संहिता</p>
+<p>१७२ ऋक्सर्वानुक्रमणीभाष्य</p>
+<p>६० ऐतरेय</p>
+<p>इह, ६० ऋग्भाष्य १४, ६०, ६१, ६२, ६७, ऐतरेयब्राह्मण</p>
+<p>25, 238</p>
+<p>६४, १६४ ऐतरेयब्राह्मणभाष्य</p>
+<p>88, 30 ऋग्वेद ४, २४, ४३, ६३, ६८, ६८, पेतरेयभाष्य</p>
+<p>=४, ९४, ६७, ऐत रेयारएयकभाष्य</p>
+<p>१३३, १६२, १६८, पेतरेयोपनिषद्दीपिका</p>
+<p>१८०, १८६, १८७, ऐतिहासिक</p>
+<p>१२२</p>
+<p>पेपित्राफिया इरिडका</p>
+<p>१६७, २००, २४० ऋग्त्रेर्कमपाठ</p>
+<p>१७६ पेपिम्राफिया कार्शाटिका</p>
+<p>न्न्रो</p>
+<p>काठक गृह्यसूत्र</p>
+<p>808 त्रोरिएएटेलिया</p>
+<p>काठकसंहिता</p>
+<p>याँ</p>
+<p>काएडानुक्रमणी</p>
+<p>१११ श्रौदुम्वरायस १६२, १६७</p>
+<p>कारव श्रौषमन्यच १६२, १६६, १६७,</p>
+<p>कारग्व ब्राह्मरा</p>
+<p>१८, १८४ काएवयजुर्भाष्य श्रौर्णवाभ ३⊏, १६२, १७७, १७≍ –</p>
+<p>काएवशतपथव्राह्मण्</p>
+<p>कारवसंहिता ६३, ९३, १०१, कठग्रह्यसूत्रविवरण १०६</p>
+<p>10%, 120, 135, कडमन्त्रपाठ १०८, १०७, १०६</p>
+<p>रे४८ कठसंहित।</p>
+<p>308</p>
+<p>काएवसंहिताभाष्य १६, १८, १९ करावकराठाभर गा १००, १०२, १२६</p>
+<p>कातन्त्रवृत्तिभाष्य १३० कएवथुति</p>
+<p>कात्थक्य १६२, १८०, १८१ कपर्दी स्वामी ६१, १२२</p>
+<p>४०, ७१</p>
+<p>कात्यायन</p>
+<p>X7, X.O</p>
+<p>कात्यायन श्रोत क∓पण</p>
+<p>દર, દદ્દ</p>
+<p>कात्यायनश्रौतभाष्य -६, १० कम्पराज कर्क</p>
+<p>१०, २४६ कात्यायनसर्व नुक्रमणी २०४</p>
+<p>१≍३, १६२ कात्यायनसूत्र कर्मकर</p>
+<p>२०१</p>
+<p>२०६ कात्यायनस्मार्तमन्त्रार्थ- कल्प</p>
+<p>दीपिका २४० कल्पतरु</p>
+<p>कात्यायनोक्ससर्वानुक्रमणी ९६ कल्पविज्ञान</p>
+<p>88X - कवीन्द्राचार्य २४, १२६, २४०</p>
+<p>कादम्वरी</p>
+<p>२६, १३३</p>
+<p>२२३ कापिष्ठल कश्मीर</p>
+<p>१४९, २२१ कश्यपप्रजापति १८४, १८४. कालनाथ १०२, १८३, २६३</p>
+<p>१६०, १६२</p>
+<p>कावेरी</p>
+<p>ર્પ</p>
+<p>ર્રદ</p>
+<p>কাথিকা</p>
+<p>४≂, ११४ काठक</p>
+<p>१०६ काठकगृह्यपश्चिका</p>
+<p>220</p>
+<p>कुरिडन</p>
+<p>कृष्मारहप्रदीषिका काठकगृह्यभाष्य</p>
+<p>158, 250, 203 केशवस्वामी ४, २०, ३०, ३२,</p>
+<p>328</p>
+<p>११०,१११ गालव बाह्य ग</p>
+<p>गीता</p>
+<p>४६, २३० केशवाचार्य</p>
+<p>गीताभाष्य ५६, ६३, ६८ कैयट</p>
+<p>ଧ୍ୟଙ୍କ</p>
+<p>गुराविष्णु १२३, १४०, १४१, कैवल्योपनिषत् कोश</p>
+<p>શ્કર</p>
+<p>33.83 कौटल्य अर्थशास्त्र</p>
+<p>गुरे डा० कौएिडन्य</p>
+<p>१२०</p>
+<p>गुरु [ भास्कर ] कौत्स</p>
+<p>१९९, २१८</p>
+<p>गुहदेव कौत्सव्य १६२, १६१, २४४</p>
+<p>गुहस्वामी</p>
+<p>રક્રદ</p>
+<p>803</p>
+<p>गृह्यप्रकाश कौशिक (गोत्र)</p>
+<p>गृह्यप्रदीप कौशिक भट्टनास्कर</p>
+<p>११३</p>
+<p>गृह्यविवरण कोशिकसूत्र</p>
+<p>१४४</p>
+<p>585</p>
+<p>गोपाल काँगीतकि</p>
+<p>રે દેવ</p>
+<p>गोपालिका</p>
+<p>२१६ कमपाउ</p>
+<p>१८०</p>
+<p>गोभिलगृह्यवृत्ति कौण्टुकि</p>
+<p>१६२, १८०</p>
+<p>गोभिलगृह्यसूत्र त्तीरस्वामी</p>
+<p>205. 208</p>
+<p>38, 38</p>
+<p>गोमान्</p>
+<p>358 चुर</p>
+<p>गोविन्द</p>
+<p>399 नुरभाष्य</p>
+<p>गोविन्दस्वामी</p>
+<p>गौतमधर्मसूत्रव्याख्या</p>
+<p>११५, ११६ गएकार</p>
+<p>मिताज्ञरा गदाधर</p>
+<p>કર. કર, રંતર</p>
+<p>गौरधर गर्भोपनिषद्</p>
+<p>ग्रहलाघव गार्ग्य १४२, १६२, १६८. १६८.</p>
+<p>१७४, २२६ चतुर्वेदस्वामी</p>
+<p>६३, ६⊏</p>
+<p>चतुर्वेदाचार्य गार्ग्यसहिता</p>
+<p>१४२</p>
+<p>१०३, १४२</p>
+<p>શ્કર</p>
+<p>जयपाल चन्द्रिका</p>
+<p>जयपुर</p>
+<p>205 चन्द्रिकाकार</p>
+<p>जातवेद भद्दोपाध्याय चन्द्रिकाकार त्राह्निकग्रन्थ ५०</p>
+<p>जातवेदसे सूक्त</p>
+<p>१७४</p>
+<p>जीवानन्द</p>
+<p>२२४ चम्पराज</p>
+<p>जैमिनि</p>
+<p>≂ઽ, १६७</p>
+<p>हइ, २४४ चरक</p>
+<p>जैमिनीयगृह्यसूत्र</p>
+<p>३६, ६०, २२६</p>
+<p>રક્ષર चरकबाह्यण</p>
+<p>जैमिनीयन्यायमालाविस्तर ६०</p>
+<p>રરદ चरकमन्त्र</p>
+<p>जैमिनीयमीमांसा</p>
+<p>કર, કર, રદ્દ૭ चरणव्यूह चारायग्रीयमन्त्रपाठ</p>
+<p>308</p>
+<p>ज्ञानयज्ञमाष्य</p>
+<p>११४, ११⊏ चारायगीय मन्त्रविवृत्ति १०७</p>
+<p>ज्ञानराज चारायणीयशाखा</p>
+<p>१०७</p>
+<p>ज्वालादत्त चूर्णिकार</p>
+<p>१४, २३० चोल</p>
+<p>રર, રર, ર૪</p>
+<p>११२, २०६</p>
+<p>रङ्ग</p>
+<p>टिप्पगकार</p>
+<p>କ୍ତ छुन्दः संहिता</p>
+<p>१३७ छन्दसिकाविवरण</p>
+<p>१३२</p>
+<p>तओर</p>
+<p>११⊏, १३४ छन्दोगमन्त्रभाष्य</p>
+<p>१२३</p>
+<p>तत्त्वविवेक</p>
+<p>१४म छन्दोनुकमणी</p>
+<p>રપ્રદ્</p>
+<p>२२०</p>
+<p>तरन्त छन्दोविश्वान</p>
+<p>१४४</p>
+<p>રપૂષ્ઠ</p>
+<p>तलवकार छान्दोग्यभाष्य ४८, १४०, १४२</p>
+<p>३६, ६०</p>
+<p>ताराज्य</p>
+<p>ताराड्यव्राहाराभाष्य</p>
+<p>338</p>
+<p>तुरश्चति</p>
+<p>ષ્ઠદ जगद्धर</p>
+<p>तैरीकि</p>
+<p>१६२, १७⊏ जगदर भट्ट जन्मेजय</p>
+<p>तैत्तिरीय ३६, ५०, ६०, ६६, ६७</p>
+<p>तैत्तिरीयप्रातिशाख्य ६१ १५०,</p>
+<p>રરર ં जम्बू जयतीर्थ ४४, ५६, ४७, ४८, ४८</p>
+<p>848</p>
+<p>तैत्तिरीयबाह्यण् जयतीर्थटीका</p>
+<p>१८७, १८८,</p>
+<ol>
+<li>तैत्तिरीयभाष्य</li>
+</ol>
+<p>२१६,</p>
+<p>२१७, २१६, तैत्तिरीयशाखा</p>
+<p>રરૂર.</p>
+<p>રરદ્ર,</p>
+<p>રરષ્ઠ, तैत्तिरीयसंहिता ६०, ६०, ११०,</p>
+<p>રરૂષ્ઠ</p>
+<p>११२ ११७,११८, दुर्गभाष्य</p>
+<p>१२०,१३७,१५०, दुर्गवृत्ति</p>
+<p>૬, ૨૨૬, ૨૨૫</p>
+<p>१७७, २०४, २२० दुर्गसिंह</p>
+<p>રરર तैत्तिरीयसंहिताभाष्य११२, ११८, दुर्गसिंहविजय</p>
+<p>રરષ્ઠ</p>
+<p>१२२, १२६ देवग्रभट्ट</p>
+<p>११२ देवताकार</p>
+<p>२३० तैत्तिरीयारएयक तैत्तिरीयारग्यकभाष्य ६१, ११४ देवतानुकमणी</p>
+<p>206, 205</p>
+<p>देवपाल तोलोक</p>
+<p>१०३</p>
+<p>209</p>
+<p>देवपालभाष्य त्रिकाग्डमण्डन २० ११०, १११</p>
+<p>देवमित्र</p>
+<p>રક્રપ્ર, રકદ્ त्रिवन्द्रम्</p>
+<p>१८. ३७</p>
+<p>देवयान्निक</p>
+<p>देवराज १,३,५,७,८, ४, दत्तिणापथ</p>
+<p>રૂપ્ર दयानन्दवेदभाष्य</p>
+<p>११, ૨૨, ૨૪, ૨૬, दयानन्द सरस्वती ७२,७३,७४,</p>
+<p>२७, २८, २६, ३०,</p>
+<p>७५, ८२, ८४,</p>
+<p>३२, ३३, ७०, ७१,</p>
+<p>ह्य, १=५, २१६</p>
+<p>११२, ११३, १२३,</p>
+<p>१३३, १७०, २०८. दावने</p>
+<p>२१०, २११, २१२, दिवाकर दुर्ग</p>
+<p>११, १२, १३, १४, २४,</p>
+<p>२२८, २३४</p>
+<p>३२, ३३, १६१, १६२, देवस्वामी २०, २१, ६८, ७०,</p>
+<p>२०६</p>
+<p>200, 208, 200,</p>
+<p>दैवझस्र्य</p>
+<p>६३, १३८</p>
+<p>१⊏१, १⊏२,</p>
+<p>१८६, १८७, द्रमिड</p>
+<p>११२, २०६</p>
+<p>१=६, १६२, १६५, द्रविडस्वामी</p>
+<p>निघरादु १७, २४, २६, ३५, ४०,</p>
+<p>४८, ५०, ५४, ६१, धन अय</p>
+<p>50, E8, E8, 80E, धन्वयज्वा</p>
+<p>११२, ११५, १६२, धातुपाठ धातुवृत्ति</p>
+<p>४८, ५५, ६०, ६१,</p>
+<p>१६३, १६४, १६५,</p>
+<p>१६६, १६६, १७०,</p>
+<p>399 धानुष्क्तयज्वा</p>
+<p>१७१, १७२, १=१.</p>
+<p>પ્રર धुवसेन</p>
+<p>१=३, १=४, १=4,</p>
+<p>१=६, १= ७. १=६. नत्तत्रकल्प</p>
+<p>180, 182, 188,</p>
+<p>888 नरसिंह</p>
+<p>१९५, २०२, २०६,</p>
+<p>૨૦, ૪૭, ૪⊏, ૪૯ नरसिंह वर्मा</p>
+<p>२३४, २४०, २४२, नरहरि</p>
+<p>830</p>
+<p>288 नरहरि सोमयाजी</p>
+<p>निधरादुनिर्चचन २२८, २३४ नागदेव</p>
+<p>१०१</p>
+<p>निघरदुभाष्य ७, २३, २८. २८. नःगस्वामी</p>
+<p>69, 999, 923. नागेशमह</p>
+<p>208</p>
+<p>10018 नानार्थार्श्ववसंत्त्रप</p>
+<p>निदान</p>
+<p>ક, રર</p>
+<p>१३६ नारदीयपुराग</p>
+<p>निदानसूत्र</p>
+<p>20, :08 नारदीयशित्ताविववरण १३६,</p>
+<p>নিযন্ত</p>
+<p>4. 80, 89, 28, 80.</p>
+<p>880</p>
+<p>85, 40, 48, 43, नारायण ४, ६, १४, १=, १६,</p>
+<p>二子、 20二、 2年?,</p>
+<p>२०, २१, ४६, ५६,</p>
+<p>(E?, 8EE, 8ES.</p>
+<p>१११, १३३, १३६,</p>
+<p>१६=, १७१, १७२.</p>
+<p>388</p>
+<p>१८३, १८६, १७७. नारायणवाजपेयी</p>
+<p>29=, 258, 1=0, नासिक</p>
+<p>ミニン、 ミニリ、 ミニュ</p>
+<p>૨૪૮ नासिकत्तेत्र</p>
+<p>188, 184, 184,</p>
+<p>र्ष्टन निरुक्त</p>
+<p>98=, 982, 207,</p>
+<p>पञ्चरात्र</p>
+<p>२ ६, २२६, २२८, पञ्चशिख</p>
+<p>२२१</p>
+<p>१३१</p>
+<p>्रद, २३६ पट्टन</p>
+<p>२०० परडरीदीत्तित निषक्षटीका</p>
+<p>२४५, २४६ परिडतसर्वस्व নিযুদ্ধনিঘয়ে</p>
+<p>१०६</p>
+<p>पतअलि १४, १४=, १६=, २१३ निरुक्रपरिशिष्ट</p>
+<p>853 निरुक्तभाष्य १४, १०, १६६, पदमअरी</p>
+<p>२११</p>
+<p>१७०, १८१, १८२, पदार्थप्रकाश</p>
+<p>१०२</p>
+<p>શ્હદ, રરૂપ્ર</p>
+<p>पद्मनाभ</p>
+<p>परमार्थप्रपा</p>
+<p>દર, દર निरुक्तभाष्यरीका</p>
+<p>१०, ११,</p>
+<p>पराशरस्मृति</p>
+<p>રર્ક, રરૂક,</p>
+<p>२४२ पाटलिपुत्र</p>
+<p>२१३</p>
+<p>पाणिनीयाष्ट्रक</p>
+<p>308 निरुक्तवार्ति ह ३४, १७०, २१३,</p>
+<p>पारहरङ्गवामन कारे २०, ४०</p>
+<p>२१६, २१९, २३६</p>
+<p>पातञ्चलव्याकरणमहाभाष्य १६४ निरुक्तत्रुत्ति</p>
+<p>पारस्करगृह्यकर्कभाष्य निरुक्रसमुचय १६५, १८३, २३,</p>
+<p>१०६</p>
+<p>पारस्करमन्त्रभाष्य १०४, २६४</p>
+<p>२३=, २४३</p>
+<p>पार्थसारथिमिश्र</p>
+<p>203 निरुक्तालोचन</p>
+<p>१८३</p>
+<p>पिङ्गलनाग</p>
+<p>208 नृसिंह</p>
+<p>१२७</p>
+<p>पितृभूति</p>
+<p>२०६ चृसिंहमन्त्र कल्प</p>
+<p>पितृशर्मा</p>
+<p>१दे नौकाटीका</p>
+<p>२२६</p>
+<p>पुराकल्प न्यङ्कसारिणी</p>
+<p>२०५ न्यायपग्रियुद्धि</p>
+<p>पुराग्</p>
+<p>२०, ११३</p>
+<p>२११</p>
+<p>पुरुषकार न्यायमदामिए</p>
+<p>१२७</p>
+<p>೪೪, ೯೯, ೯೯</p>
+<p>पुरुषसूक्र न्यायसुधा</p>
+<p>पुरुषार्थसुधानिधि</p>
+<p>पुष्करोक्तकल्प x0, x3</p>
+<p>१०३ पञ्चनद् पैङ्गिरहस्य</p>
+<p>१२२</p>
+<p>बालकृष्ण पैक्निश्चति</p>
+<p>बालशास्त्री (श्रागाशे) पैप्पलाद</p>
+<p>बालशास्त्री</p>
+<p>200</p>
+<p>बालसुब्रह्मएय प्रकाशात्माचार्य</p>
+<p>१२७</p>
+<p>44, हइ, १२०</p>
+<p>बुकप्रथम प्रपञ्चहृदय</p>
+<p>ब्रहदेवता १७, २४, ३३, ३४, प्रपदवासण</p>
+<p>१२७</p>
+<p>80, 87, 28, 988, प्रभाकरमिश्र प्रशंसा ( वेदप्रशंसा ? )</p>
+<p>१६६, १७१, १७३,</p>
+<p>१७४, १७६, १७७, प्राचीनव्याख्यान</p>
+<p>१२६ प्रातिशाख्यभाष्य</p>
+<p>30E, 80E, 8EO,</p>
+<p>250 प्रायश्चित्तसुधानिधि</p>
+<p>१८१, १८=, २०३, प्रायश्चित्तसुधानिधि ग्रथवा</p>
+<p>२०४, २१४, २१६,</p>
+<p>२२०, २३०, २३७,</p>
+<p>कर्मविपाक प्रैष</p>
+<p>રક્ષ્ક, રપૂદ્</p>
+<p>१३३</p>
+<p>बृहदारएयकवार्तिक</p>
+<p>२१३</p>
+<p>ब्हदेवताकार फिर्ज एडवर्ड हाल</p>
+<p>६२, ६५</p>
+<p>ब्हद्यजुर्वेदभाष्य फोर्टविलियम</p>
+<p>१२२</p>
+<p>बेखोराय</p>
+<p>129</p>
+<p>बेलवेल्कर</p>
+<p>83, 888 बड़ोदा</p>
+<p>१२५, १३५</p>
+<p>बैजनाथ काशीनाथ राजवाडे बर्क श्रुति बर्बरस्वामी</p>
+<p>રરપ્ર</p>
+<p>२१७</p>
+<p>बोधायन</p>
+<p>પ્રદ, बल्लालसेन</p>
+<p>888</p>
+<p>बोधायनगृह्यसूत्र</p>
+<p>880 बह्वचारएयक</p>
+<p>बौधायन</p>
+<p>१२० बाग्</p>
+<p>१३३</p>
+<p>बौधायनकारिका</p>
+<p>999 बाएभट्ट</p>
+<p>मीचायन प्रयोगसार</p>
+<p>२०, १११ बादरायण</p>
+<p>बौधायन श्रौत</p>
+<p>208, 2=0 बाभ्रव्य बौधायनसूत्र</p>
+<p>भर्हधव</p>
+<p>898 बौद्धग्रन्थ</p>
+<p>भर्त्तृयज्ञ</p>
+<p>રર્ટ</p>
+<p>205</p>
+<p>भर्तृहरि ब्रह्मगीता</p>
+<p>२०६, २३१</p>
+<p>भवगोल ब्रह्मदत्तन्नमपूरि बह्याराडपुरार १४५, १७६, २३७</p>
+<p>२५३</p>
+<p>भवत्रात द्मोपनिपत्परिशिष्ट</p>
+<p>भवदेव</p>
+<p>{ 30, 83?</p>
+<p>४०, ६०, ६८, १२० भवदेव ठक्कुर व्राह्मर्ग</p>
+<p>830</p>
+<p>८. १६५ भवदेव मिश्र ब्राह्मराग्रन्थ</p>
+<p>१३०</p>
+<p>१०६, १०७ भवदेवस्वामी ११०, १११, ११२, व्राह्मरावल ब्राह्मणसर्वस्व १०५, १०६, १२३</p>
+<p>883</p>
+<p>भवानीशङ्कर भक्तिशत</p>
+<p>मागीरथी</p>
+<p>દુષ્ઠ</p>
+<p>808</p>
+<p>भागुरि भगवद्गीता</p>
+<p>४⊏, ५०, ६२ ६३ भगवत्पाद</p>
+<p>भामह</p>
+<p>२३१ भट्ट ( कुमारिल )</p>
+<p>प्रद, ६१, ११५</p>
+<p>भारद्वाज भट्ट भारकर ६८, ७०, १११, भारद्वाजसूत्र</p>
+<p>११५, ११६, ११७, भारुचि</p>
+<p>११२</p>
+<p>११८, ११९, १२०, भारतवि</p>
+<p>१२१, १२५, १२६, भावप्रकाशन</p>
+<p>१५०, १५२, १६५, भावरत्नप्रकाशिका</p>
+<p>१७७ भावार्धदीपिका</p>
+<p>202 भट्टमास्कर मिश्र ६०, ११२, १९४ आपिकसूत्रभाष्य १०२, १३६ भद्दाचार्य ( कुमारिल )</p>
+<p>भारकर भट्टिकाव्य</p>
+<p>३ भास्करभाष्य</p>
+<p>199, 99=</p>
+<p>२० भास्करवंशी</p>
+<p>129 भएडारकर</p>
+<p>१४० कवि भोगनाथ</p>
+<p>पूर् भरतभाष्य भरतस्वामी६०, १३५, १३६, २५१ भोज ५०, ७० ८६, ८७, २११ भोजनिघएटु</p>
+<p>महाभारत १६२, २०७, २२०</p>
+<p>महाभारततात्पर्यं निर्णय ३४ भौवायन</p>
+<p>१२१</p>
+<p>महाभाष्य ४८, ८४, १६२, मंगल</p>
+<p>१०३</p>
+<p>१६८, १७६, २१३ मंगलदेव</p>
+<p>२३१</p>
+<p>802</p>
+<p>महामह मराडनमिश्र</p>
+<p>282</p>
+<p>महायोगशास्त्र</p>
+<p>१८, १३५ मद्रास</p>
+<p>महाराजदेव</p>
+<p>१०३</p>
+<p>309 मधुक</p>
+<p>महार्ग्य ११३, ११७, ११⊏, मधुसूदन</p>
+<p>१२६ मधुसूदन सरस्वती १८४, १७०</p>
+<p>महास्वामी</p>
+<p>358</p>
+<p>038</p>
+<p>महिम्नस्तोत्र</p>
+<p>254 मध्व</p>
+<p>महीघर ३४, ५२, ५८, ४०, मध्वभाष्य</p>
+<p>हर, हर, १०२, मनमोहनचकवर्ती रा० ब० १०५</p>
+<p>285, 288 मनु</p>
+<p>महीधरभाष्य मन, मध, १२न मनुस्मृति</p>
+<p>१७, द३</p>
+<p>महेश्वर ५, ६, ८, १०, ११,</p>
+<p>१२७, २७० मन्त्रब्राह्मण</p>
+<p>१३, १५, १६, २३४</p>
+<p>EY, EO मन्त्रभाष्य</p>
+<p>माठरवृत्ति</p>
+<p>२२१ मन्त्रमहोद्धि</p>
+<p>83, 53</p>
+<p>माधव २०, २६, २७, ३०, ३४, मन्त्रार्थदीपिका शत्रुघ्नकत १२३,</p>
+<p>રૂપ, રૂદ, રૂ=, ૪૦, ૪१,</p>
+<p>१२४</p>
+<p>89, 28, 80, 83, मन्त्रार्थमञ्जरी</p>
+<p>8=, 88</p>
+<p>१३२, १३४, १३५, मयूरेश</p>
+<p>१२८, २६७</p>
+<p>કુરૂદ, રદ્દ मल्लारि</p>
+<p>माधवदेव ३७, १३३ महाभागवत</p>
+<p>माधवभट्ट १८, १८, २६, ६० महाभारत ५०, ७०, १७६,</p>
+<p>माधवभाष्य</p>
+<p>१८०, १८४, १९०, माधवरात</p>
+<p>20'9 माधवसायग्</p>
+<p>मैत्रायखीय माधवाचार्य</p>
+<p>४, ६६, १०१ मैत्रायगीय-संहिता</p>
+<p>288, माधवीयविवरण</p>
+<p>१५०, २२४ माधवीयाधातुवृत्ति</p>
+<p>.१३२</p>
+<p>मैसूर</p>
+<p>१२४, १३४</p>
+<p>मैसूरपुरातत्त्वविभाग रिपोर्ट ५६ माधवीयानुकमर्णी</p>
+<p>३६, २१२</p>
+<p>मौद्रल्य माध्यन्दिन</p>
+<p>देय माध्यन्दिनशाखा माध्यन्दिनसंहिता १४७ १४८ यज्ञतन्त्रसुधानिधि</p>
+<p>४४, ६२ माध्यन्दिनसंहिताभाष्य</p>
+<p>यञ्चदा</p>
+<p>१३६ माध्यन्दिनीयावान्तरशाखा ६६५ यज्ञपार्श्व</p>
+<p>305</p>
+<p>११३, ११७ यहेश्वर मान्धाता</p>
+<p>288, 220</p>
+<p>४६ यजुःप्रातिशाख्य मान्युश्रुति</p>
+<p>५૬, ૪૭</p>
+<p>यजुर्मञ्जरी १०२, १०४, १३६ मायरण</p>
+<p>यजुर्वेद ६३, ६४, ७३, ८१, मालतीमाधव मीमांला</p>
+<p>23, 24, 922 मीमांसासर्वस्व १४६, २४२</p>
+<p>यजुर्वेदभाष्य</p>
+<p>८६, ८६, ६२, मुकुन्द्देव</p>
+<p>ES, EY, 844, मुगुडाचार्य वेदभाष्य १०३</p>
+<p>338</p>
+<p>यजुर्वेदमाध्यन्दिनसंहिता मुद्रल</p>
+<p>हु७, ६८, १७४ मुद्गलभाष्य मुरारिमिश्र १०४, २४०, २४१,</p>
+<p>यमस्मृति</p>
+<p>यशोदाकिशोर</p>
+<p>રદ્ધ</p>
+<p>દરૂ</p>
+<p>याजुषप्रातिशाख्य मेरूत्तर</p>
+<p>ક્ષર 👘</p>
+<p>१०२ मैकडानल</p>
+<p>याजुषभाष्य मैक्समूलर २३, २४, ४६, ४२,</p>
+<p>याजुषशाखा ४७, ६२, २३७</p>
+<p>८, ४१, ६० याजुषसर्वानुक्रमणी ८६, १००, मैत्रायणी उपनिषद्</p>
+<p>200,208 याजुषसंहिता</p>
+<p>१२५</p>
+<p>रलमाला</p>
+<p>१३१</p>
+<p>१४५, १४७ रत्नशास्त्र याञ्चवेल्कय</p>
+<p>४० रथवीति याझवल्क्यस्मृति</p>
+<p>રષ્રદ્</p>
+<p>६, १३, ४७, ४०, रथीतर १७१, १७२, १७४, यास्क</p>
+<p>४१, १४२, १६२,</p>
+<p>१७६</p>
+<p>१६३, १६४, १६४, राघवेन्द्रयति ४४, ४८, ४६</p>
+<p>१६७, १६=, १६९, राज १=, २६, २७, २=, २८,</p>
+<p>१९४, १७६, १७७</p>
+<p>37. 34, 38. 30</p>
+<p>१८४, १८२</p>
+<p>१७६, १८१, १८२, राजाराम</p>
+<p>राजेन्द्र वर्मा</p>
+<p>१२१</p>
+<p>१८३, १८४, १९४,</p>
+<p>803. 832</p>
+<p>850, 980, 989,</p>
+<p>राम</p>
+<p>१३४</p>
+<p>१६२, १६४, १६७,</p>
+<p>रामनाथ</p>
+<p>२२६</p>
+<p>१६६, २०४, २०४, रामप्रपन्न</p>
+<p>२०६, २०७, २१८,</p>
+<p>रामराम</p>
+<p>रामानुज ३२. ७२, ११२, ११४-</p>
+<p>278, 280 याकीयनिघरदु १०७, १८७,</p>
+<p>रायमुकुट</p>
+<p>१३०</p>
+<p>રકદ</p>
+<p>रामायग</p>
+<p>२२० यास्कीयनिरुक्त ६१, मध, १६५,</p>
+<p>रावण ६२, ६४, ६४, ६६, ८२,</p>
+<p>શ્દર, શ્દક, રઽ≍૨</p>
+<p>દર, રેઇ૭ यास्कीयसर्वानुकमणी २०४</p>
+<p>रावराभाष्य ६३, ६४, ६७, ६२, योगग्रन्थ</p>
+<p>१३म योगमित्र</p>
+<p>रावणमन्त्रभाष्य योगयाश्ववल्क्य</p>
+<p>रावणाचार्य योगशास्त्र</p>
+<p>হন্দ্রকল্प</p>
+<p>१२६</p>
+<p>रुद्रप्रयोगदर्पंग</p>
+<p>रुद्रभाष्य ११७, ११८, १२८,</p>
+<p>२१० रङ्गेशपुरी</p>
+<p>888 रलकरठ</p>
+<p>वर्गविभाग</p>
+<p>७३, ११७, ११न रुद्राध्याय</p>
+<p>वलभी</p>
+<p>१२४, १२७</p>
+<p>११३</p>
+<p>वल्लाल रुद्राध्यायपद्पाठ रुद्रोपनिषद्भाष्य</p>
+<p>वाक्यपदीय</p>
+<p>२३१, २५४</p>
+<p>११४</p>
+<p>१०३</p>
+<p>वाघर रेगु</p>
+<p>40, 908</p>
+<p>वाचस्पति रेखुकृतकारिका रेखुदीत्तित</p>
+<p>वाजसनेयक</p>
+<p>वाजसनेयसंहिता रोथ</p>
+<p>୧୫७</p>
+<p>१६२</p>
+<p>वाजसनेयिसं० भाष्य रोथपरिडत</p>
+<p>१८३</p>
+<p>२२०</p>
+<p>वात्स्यायन</p>
+<p>वामदेव</p>
+<p>230</p>
+<p>३०, ४२, ४३, ११३, लदमरा</p>
+<p>185 लदमणसेन</p>
+<p>वामन</p>
+<p>वाररुच-निरुक्त-समुचय २३४, लदमण्सेनदेव</p>
+<p>808 लदमर्गस्वरूप डा० ३, ४, ६, ७</p>
+<p>200</p>
+<p>वार्तिक लद्मीधर</p>
+<p>288</p>
+<p>वार्तिककार</p>
+<p>४०, २१३, २१४ लद्मीधराचार्य</p>
+<p>वार्ष्यायणि</p>
+<p>१६२, १६=</p>
+<p>१७०, १७८ लघुपाठ</p>
+<p>वासिष्ठरामायण</p>
+<p>X0 88 लाहौर</p>
+<p>वासिष्ठवेदान्तकारिका लीलावती</p>
+<p>દર, દઇ</p>
+<p>विक्रम</p>
+<p>१३४ लीलावतीरीका</p>
+<p>विजयेश्वर</p>
+<p>308 लुप्तनिघएटु</p>
+<p>विज्ञानेश्वर</p>
+<p>१२२, २७० लुप्तशाखा</p>
+<p>विदग्धशाकल्य</p>
+<p>१४६</p>
+<p>800 लेख</p>
+<p>विद्यातीर्थ</p>
+<p>219</p>
+<p>विद्यारएय</p>
+<p>219</p>
+<p>ಷಅ, ಷಷ वज्रह</p>
+<p>विद्यारएय श्रीपाद वररुचि २४, ४८, १६४, १९६,</p>
+<p>विद्यारएय स्वामी</p>
+<p>२३६, २४०, २४१, २४२ विमलबोध</p>
+<p>वेङ्कटमाधव ४९, ४=, ७२, ६३,</p>
+<p>33,00 विरजानन्द सरस्वती</p>
+<p>20, 184, 958 विवरग्</p>
+<p>वेङ्कटमाधवार्य विवरणकार</p>
+<p>૨૭, કછ</p>
+<p>वेङ्कटार्थ विवरणग्रन्थ</p>
+<p>8વે</p>
+<p>वेङ्कटेश</p>
+<p>१२१, १२६, २६६ विश्व</p>
+<p>वेङ्कटेश्वर</p>
+<p>१२१ विश्व कर्मा भौचन</p>
+<p>र्२२</p>
+<p>वेददीप</p>
+<p>९२, ९४, १०२ विश्वरूप दीत्तित</p>
+<p>वेददर्शन</p>
+<p>२४२</p>
+<p>2019 विश्वेश्वर</p>
+<p>वेदनिघराटु</p>
+<p>१२६</p>
+<p>७०, २३६ विश्वेश्वर सह ११३, ११७</p>
+<p>वेदभाष्य ७६. ८२, ११२, २३४ विष्णुधर्मोत्तर</p>
+<p>20. 23</p>
+<p>वेदभाष्यसारसंग्रह</p>
+<p>१२१ विष्णुपुराग</p>
+<p>वेदभूषग् विष्णुप्रकाशक</p>
+<p>वेदमित्र विष्णुरहस्य</p>
+<p>वेदमिश्र</p>
+<p>१०४, २४१, २४२ वीरचोल</p>
+<p>ર્શ</p>
+<p>वेदविलास वीरपाल</p>
+<p>903</p>
+<p>वेदविलासिनी</p>
+<p>१२३ वीरराजेन्द्र</p>
+<p>वेदाचार्य</p>
+<p>३०, १:३, ११४ वृत्तिकार</p>
+<p>वेदान्तदर्शन चृद्धमनु</p>
+<p>वेदान्तदेशिक</p>
+<p>३०, ११३ वृद्धशौनक</p>
+<p>वेदान्तसूत्र</p>
+<p>888 वेङ्कट</p>
+<p>वेदान्तस्त्रभा० [श्रुतप्रकाशिका] बेङ्कटनाथ १२१, १२४, १२६, १२७ वेङ्कटमाधब ४, ६, ११, १८,</p>
+<p>वेदान्ती</p>
+<p>२२, २४, २६, २७,</p>
+<p>वेदान्तार्थसंग्रह</p>
+<p>११२, १२१</p>
+<p>२६, ३०, ३१, ३२,</p>
+<p>वेलङ्कर</p>
+<p>३३, ३४, ३६, ३≍,</p>
+<p>वैतान</p>
+<p>883</p>
+<p>वैतानसूत्र</p>
+<p>₹६, ४०, ४१, ४२,</p>
+<p>શ્કષ્ઠ वैयाकरणसिद्धान्तमञ्जूषा २३४ शाकल्य १४४, १४६, १४७, वैष्णवसर्वस्व</p>
+<p>१०६</p>
+<p>१५०, १७६, १८६,</p>
+<p>8,82,89 व्यास</p>
+<p>278</p>
+<p>शाकल्यसंहिता হাহ্লহ</p>
+<p>પ્રર, ૬૪</p>
+<p>शाखान्तरपाठ</p>
+<p>884 शङ्कराचार्य</p>
+<p>Rx, xo</p>
+<p>शांखायनगृह्य</p>
+<p>્રર হাঁন্দু</p>
+<p>शाट्यायन</p>
+<p>28, 80, शत्रुघ्न (मिश्र) १७, ९०, १२३,</p>
+<p>शाट्यायनव्राह्मण्</p>
+<p>शान्तिकल्प</p>
+<p>१रेष्ठ</p>
+<p>१४४ शतपथ १, २, ३. ३९, ५४, ६०,</p>
+<p>शाबरगृह्य</p>
+<p>१२२</p>
+<p>८४, ८६, ८६</p>
+<p>হাৰেৰ্মাণ্য</p>
+<p>કર, રરવ</p>
+<p>१०१, २३१ शतपथत्राह्मण</p>
+<p>१२२</p>
+<p>शाम्बव्यगृह्य</p>
+<p>१०२ शतपथब्रह्मसमाप्य</p>
+<p>शारदातन्त्र</p>
+<p>કર, કર शतपथभाष्य</p>
+<p>द्द</p>
+<p>शास्त्रदीपिका</p>
+<p>१०३ शतश्लोकभाष्य</p>
+<p>દ્દપ્ર</p>
+<p>शिता</p>
+<p>209 शबरस्वामी ६, १६, ७०</p>
+<p>शिङ्गग् शशीयसी</p>
+<p>રપ્રદ્</p>
+<p>शिवदत्त म० म०</p>
+<p>રરપ્. शाकटायन १७४, १७६, १६६</p>
+<p>शिवधमोंत्तर शाकपूर्णि ५०, ४१, ५४, ११=,</p>
+<p>शिवनाथ श्रसिंहोत्री राय</p>
+<p>१६२, १६९, १७०,</p>
+<p>शिवरहस्य</p>
+<p>११७</p>
+<p>१७१, १७२, १७४,</p>
+<p>शिवशङ्कर काव्यतीर्थ पं०</p>
+<p>१७४, १७६, १०७,</p>
+<p>शुक्लयजु</p>
+<p>१७६, १८८, २२६,</p>
+<p>शुक्लयजुर्वेद</p>
+<p>રુષ્ઠ</p>
+<p>२४०, २४२</p>
+<p>शुद्धिदीपिका</p>
+<p>804 शाकपूरिएपुत्र</p>
+<p>शैवसर्वस्व</p>
+<p>338</p>
+<p>१०६</p>
+<p>शोभाकर হাকল</p>
+<p>દ્દષ્ઠ</p>
+<p>१३९</p>
+<p>રર, ૪૮, ૬૬,</p>
+<p>शौनक ४०, ४१, ४१, ८४, शाकल्य</p>
+<p>२७, १३६, १६०,</p>
+<p>२२०, २७१</p>
+<p>२२४ शौनकभाष्य</p>
+<p>ದಸ್ರ ದ೯</p>
+<p>सत्यवतसामश्रमी</p>
+<p>१=३/११२ श्यावाश्व</p>
+<p>२५६</p>
+<p>सन्ध्यावन्दनमन्त्रभाष्य श्वावाश्वाख्यान</p>
+<p>सम्प्रदायन्न श्रीकएठ</p>
+<p>११३</p>
+<p>सम्प्रदायविद</p>
+<p>१२० श्रीकराउनाथ</p>
+<p>सर्वन्न श्रीनिवास</p>
+<p>१८५, २३४</p>
+<p>सर्वानुकमणी ४०, ६४, श्रीनिवासाचार्य</p>
+<p>884</p>
+<p>२०४, २०५, २४० श्रीपदरुष्णवेलवेल्कर</p>
+<p>251</p>
+<p>सहदेव</p>
+<p>१०३ श्रीमती</p>
+<p>सांख्य (कारिका)</p>
+<p>219 श्रीमायी</p>
+<p>ક્ર</p>
+<p>सांख्यदर्शन</p>
+<p>242 श्रीरंगपट म</p>
+<p>सामदर्पण</p>
+<p>१३४</p>
+<p>દ્દષ્ઠ श्रीराम त्रानन्त रूष्णशास्त्री ११७</p>
+<p>सामपद्पाठ</p>
+<p>१६८ श्रीस्वामी</p>
+<p>सामव्र ह्मण् श्रौतवृत्ति</p>
+<p>सामभाष्य</p>
+<p>६१, ६३, १३७ श्वेतकेत्</p>
+<p>309</p>
+<p>सामविवरण</p>
+<p>१=, २६९ श्वेताश्वतर</p>
+<p>सामवेद</p>
+<p>૨૭, ૬૨૬, ૬૨૬</p>
+<p>૧૪૪, ૧૬૨ षडङ्गरुद्र</p>
+<p>१३०</p>
+<p>सामवेदभाष्य</p>
+<p>१६, १३७</p>
+<p>सामसंहिता</p>
+<p>१२४ सङ्कर्षगु</p>
+<p>साम्बशिव</p>
+<p>३१, ३२, ३७ सङ्गम</p>
+<p>219</p>
+<p>सायग १, २, १७, २३, २४, संगम</p>
+<p>२५, २६, ३०, ३२, संहिताविधि</p>
+<p>१४४</p>
+<p>૪૭, ૪૮, ૬૨, ૬૨, सङ्गमद्वितीय</p>
+<p>६०, ६१, ६४, ६५, संग्रहश्लोक</p>
+<p>७२, ७३, ८२, ९६,</p>
+<p>सायरा</p>
+<p>६७, ६८, ९९३, सोमरस</p>
+<p>२६२</p>
+<p>११८, ११८, १२०, सोमानन्दपुत्र</p>
+<p>308</p>
+<p>१२१, १२३, १२४,</p>
+<p>सौगत</p>
+<p>212</p>
+<p>१२७, १३२, १३४, सौत्रामगी</p>
+<p>२६२</p>
+<p>१३६, १३७, १२८, सौपर्णी श्रुति</p>
+<p>१४२, १४३, १६४, स्कन्द म, ६, १०, २४,</p>
+<p>१८६. २१०, २१२,</p>
+<p>१२, १३, १५, १६,</p>
+<p>ર૪૬</p>
+<p>१७, २४, ३१, ४८. सायण ऋग्भाष्य</p>
+<p>રહર</p>
+<p>×£, १६=, १७७, सायण काण्वसंहिताभाष्य ८२</p>
+<p>१९४, २००, २१६, सायग्रभाष्य २≖, ५९, ६४,</p>
+<p>२३३, २३४, २४०,</p>
+<p>६७, ६८, २०,</p>
+<p>રકર, રક્ષ્ટ</p>
+<p>⊏२, ६३, ६६, स्कन्दऋग्भाष्य</p>
+<p>२२७, २२=, सायण माधव</p>
+<p>हर, हह, २००</p>
+<p>રરઠ सायणाचार्य</p>
+<p>७५ स्कन्दरीका २२६ २३०, २३४ सावित्रहोम</p>
+<p>२६७ स्कन्दपुराख</p>
+<p>40, 229 सिद्धेश्वर</p>
+<p>ペロピ</p>
+<p>स्कन्दभाष्य</p>
+<p>१=, ४६ सुदर्शनमीमांसा</p>
+<p>३०, ११३ स्कन्द-महेश्वर ६, ८, ८, ११ सुदर्शनसूरि ( वेदव्यास ) ७२</p>
+<p>१३, १४, २३, सुव्रह्मएयन् वलियराज</p>
+<p>રષ્ઠ, રૂર, ૧૬૮, सुभाषितसुधानिधि ५५, ६२</p>
+<p>१७०, १७६, सुरेश्वर</p>
+<p>२१३</p>
+<p>१=५, १८६, सूत्रसंग्रह</p>
+<p>१८६, २११, सूर्यदैवज्ञ</p>
+<p>१३७</p>
+<p>રશ્પ્ર, રરર. सूर्यनारायग्</p>
+<p>888</p>
+<p>२२६, २३१, सूर्यपरिडत</p>
+<p>६२, ६४, ६८</p>
+<p>રરર, ૨૪૨, सेतलूर स्कन्दमहेश्व (निरुक्तभाष्यटीका</p>
+<p>हरदत्ताचार्य</p>
+<p>२२८ हरप्रसादशास्त्रो म० म० १२४ स्कन्दस्वामी रे, २, ४, ५, ७, हररात</p>
+<p>288</p>
+<p>१८, २२, ३०, हरिपाल भट्ट</p>
+<p>205</p>
+<p>४७, ६०, ७३, हरि भडकम्कर</p>
+<p>રરપ્ર</p>
+<p>१३३, १७०, १७४, हरिवंश</p>
+<p>१७६, २११, २१२, हरिश्चन्द्र</p>
+<p>203</p>
+<p>हरिस्वामी १, २, ३, ४, ७३,</p>
+<p>રર્ફેંટ स्तुतिकुसुमाअलि</p>
+<p>≈६, २३१, २४६</p>
+<p>F3.83</p>
+<p>१६२. १८० हरिहर महाराज स्थौलाष्ठीवि</p>
+<p>२१५ हरिहर द्वितीय स्फोटसिद्धि</p>
+<p>हरिहरि स्थविरशाकल्य</p>
+<p>૧૪૬</p>
+<p>રેકર स्मार्तमन्त्रार्थदीपिका</p>
+<p>१२६</p>
+<p>हलायुघ १०५, १०६, १२३, स्मृति</p>
+<p>१४१, २४२ स्मृतिचन्द्रिका</p>
+<p>हस्तसेख</p>
+<p>१०२</p>
+<p>१०३ स्वयम्भूभट्ट</p>
+<p>हस्तामलक स्वरूप डा० १, २६, ३३, ३७.</p>
+<p>208</p>
+<p>हारलता</p>
+<p>રરદ</p>
+<p>हाग्द्रिविकव्राह्मण्</p>
+<p>દરૂ</p>
+<p>हालमहाशय</p>
+<p>१०३ हंसपाल</p>
+<p>हृदयधरभट्ट हरदत्त ७१, ११५, १२२, १२३</p>
+<p>हृषीकेश</p>
+<p>208</p>
+<p>होलीरभाष्य</p>
+<p>808 हरदत्तमिश्र</p>
+<p>१२७</p>
+<p><em>Scan pages 287–306 of the <a href="https://archive.org/details/wg830">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: परिशिष्ट">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+परिशिष्ट
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: मन्त्र-प्रतीक-सूची">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+मन्त्र-प्रतीक-सूची
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

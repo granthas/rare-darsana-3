@@ -1,0 +1,744 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg169-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. सिराखण्डम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. सिराखण्डम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1941 -Pratyaksha Shariram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pratyaksha-shariram.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRATYAKSHA-SHARIRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रत्यक्षशारीरस्य द्वितीयभागारम्भे ग्रन्थकर्त्तुर्निवेदनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. धमनीखण्डम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. सिराखण्डम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. सिराखण्डम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 सिराखण्डम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. रसायनीखण्डम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. आशयखण्डम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 सिराखण्डम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: सिराखण्डम्<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 सिराखण्डम्<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>प्रत्यज्ञशारीरम्</p>
+<p>सिराखण्डम् ।</p>
+<p>प्रथमोऽध्यायः ।</p>
+<p>अथातः सोपक्रमशाखासिरावर्णनोयमध्यायं व्याख्यास्यामः।</p>
+<p>इह खलु सर्वासां सिराणामाशयो हृद्यं समुद्र इवाऽपगानाम् । अतश्च सर्वा अपि सिराः हृदयाभिमुख्यः *। अविशुद्धरक्तवहाश्च ताः, अन्यत फुस्फुस- प्रभवाभ्यः सिराभ्यः। फुस्फुसप्रभवा हि ताः फुस्फुसान्तर्विष्णुपदामृत 'स्पर्शेन विशोधितं रक्तं हृदयं प्रापयन्तीत्युक्तपूर्वम् । सर्वासां च सिराणामारम्भो जालकेभ्यः । तेभ्यो हि संगृह्यते जालकान्तरीयं रक्तं सुक्ष्मैः सिराप्रतानैः । तैश्च मिलितैः सम्भवन्ति सिरास्तन्व्यः । तासां परस्परसंमेलनेन क्रमशः परिणाम उत्तरोत्तरस्थू लासु सिरासु । स्थूलसिराणां च काएडसिरासु प्रवेशः । काएड- सिराणां च उत्तराऽधरमहासिरयोः । तयोश्च ह्रदयस्य दक्षिणालिन्दे । हार्दिको मूलसिराऽपि तत्नैव प्रविष्टा। सोऽयं सिरापरिणामकमो व्याख्यातः। विपरीतश्च तदुवर्णनकमो धमनीवर्णनकमस्य, सिराधमन्योयंधाक्रमं संयोगविभागाभ्यां? परिणामात्।</p>
+<p>सन्ति च शिरःकपालानामभ्यन्तरतः मस्तिष्कबहिवृ तेः स्तरद्वयान्तरालेषु अस्थिपरिखाश्रिताः आयतसिरामार्गाः तेषां .सिरासरित्, सिराकुल्या'<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">1</a></sup></p>
+<p>दिविधाश्च सिराः- उत्तानाः गम्भीराश्च। तत उत्तानाः त्वचोऽधस्ताद् बाह्यप्रावरण्याः स्तरद्वयान्तरालेषु तिष्ठन्ति, ताश्च न धमनीनामनुचर्यः-इति पृथक्संज्ञाः । दूश्यन्ते च ता अस्थूल-गौरदेहानां त्वगधस्तात् सर्वतैव प्रायः, विशेषतश्च शाखासु। परिणामे तु ता अपि गम्भीरसिराः प्रविशन्ति। गम्भीर- सिराः पुनः प्रायेण धमनीसहचर्यः, तत्संज्ञाश्च। तासां स्थूल-गम्भीरधमनीनां सहचर्यः स्थूलाः, प्रायेण एकाकिन्यश्च । शाखाधमनीनां सहचर्यस्तु तन्व्यो युग्मरूपाश्च प्रायशः । *</p>
+<p>सिराचकाणि च सर्वकायेषु संख्याधिकानि धमनीचक्रेभ्यः।</p>
+<p>वहवश्च सिराः प्रतिपुरुषं भिन्नकमेण संयोगमापधन्ते, विभिधन्ते च बहुधा अवस्थानभेदात्। तस्मादिहोक्तं सिरासंयोगावस्थानवर्णनं प्रायिकमवगन्तव्यम्।</p>
+<p>वर्णनीयाश्चातःपरमादौ शाखासिराः, ततः शिरोत्रीवायाः सिराः, ततश्च मध्यकायसिराः । शाखा-शिरोष्रोवीयाभिः सिराभिर्मध्यकायसिराणामापूरणात् ।</p>
+<p>अच ऊर्ध्वशाखीयाः सिराः।</p>
+<p>तताऽदौ उत्तानसिराः । ताश्च पकैकस्यामूध्वेशाखायाम् बहवः । तासु द्वे प्रधानभूते--बहिःसीम्नि बहिर्वाहुका, अन्तःसीम्नि अन्तर्बाहुका चेति । तत्सह- कारिण्यों च मुख्यसिरे द्रे-मध्यप्रकोष्टिका, मध्यबाहुका योजनी चेति। तत-</p>
+<p>वहिर्बाहकाः नाम सिरा (११७ चितम्) प्रायेण अंगुष्टमूलादारभ्य प्रकोष्छवहिःसीमानुक्रमेण गत्वा कूर्परसन्धेः पुरस्तादधश्च दृश्या । ततश्चोध्वं प्रगएडबहिःसीम्नि दूश्याऽसौ कमेण अंसमूलपुरोभागमुलुंध्य तदन्तःसीमानुकमेण अक्षकाऽस्थनोऽधस्तले प्रस्तता, क्रमेण अंसच्छदोरश्छद्योः पेश्योरन्तराले गम्भीरं प्रविष्टा च। अन्ते चाऽसौ कक्षाधराख्यस्थूलसिरायां मिलिता।</p>
+<p>अन्तर्बाहुका ' नाम सिरा (११७ चितम् ) कनिष्टाम् लादारभ्य तिर्दक् प्रकोष्ठपृष्ठान्तः सीमानुकमेण गत्वा कूर्परान्तः सीभिन पुरस्ताद् दूश्या।</p>
+<p>ततः सा प्रगएडान्तःसीम्नि प्रसृता प्रगएडमध्यभागे बाहुकञ्चुकां निर्भिद्य गम्भीरप्रविष्ठा बाहवी-संज्ञाया धमन्याः सहचरीभ्यां सिराभ्यां मिलिता। कक्षायां तु ते एव सिरे कक्षाधरा नाम एकाकिनीं स्थूलसिरां सम्पादयतः ।</p>
+<p>🛞 यथा बाहवी-धमन्याः तत्स्थूलशाखानाझ सहचर्यः। १। बहिर्बाहुका सिरा-- Cephalic Vein, २1 ज्रन्तबोहुका सिरा-Basilic Vein.</p>
+<p>अनयोश्च सिरयोः परस्परसंयोगाः प्रकोष्टस्य पुरस्तात् पृष्टतश्च बहुभिः सिराभिस्तियैक् प्रस्ताभिर्दर्शनीयाः । विशेषतश्च-</p>
+<p>मध्यबाहुका योजनी' नाप स्थूलतिरश्चीना हस्वसिरा कूर्परसन्धेः पुरस्तात् पूर्वोक्तसिरयोः संयोजनो।</p>
+<p>मध्यप्रकोष्ठिका ' नाम सिरा तु (११७ चित्रम् ) प्रकोष्ठपुरस्तादन्तर्बहि- र्बाहुकयोः सिरयोर्मध्ये ऋजुप्रायं प्रस्ता। सा कूर्परसन्धेरधोमागे अन्तर्बाहुकां सिरां प्रविष्टा। संयुक्ता चाऽसौ प्रकोष्ठपुरस्तादन्तर्वहिर्बाहुकाभ्यां सिराभ्याम्।</p>
+<p>अथामीषां सिराणामापूरणमित्थं सम्पद्यते। करपृष्ठे अङ्गुलीपृष्टिकोदि- सिराभिरापूरितानि सिराजालानि करपृष्टिकानि नाम। करतले च अंगुली- तलिकादिसिरारचितानि सिराजालानि करतलिकानि नाम। अस्ति च तद्योजनं सिराजालमंगुलीमूलानामन्तरालस्थम्। तत करपृष्ठिकानि उत्तानसिराजालानि मणिबन्धोपकण्ठे स्वल्पसंख्यासु सिरासु परिणम्य बाहुल्येन बहिर्बाहुकायां सिरायां प्रविशन्ति। अन्तःसीमस्थानि तु कानिचिदन्तर्बाहुकायाम् । करतलिकानां पुनः सिराजालानामन्तर्वाहुकायामेव भूम्ना प्रवेशः, मध्यप्रकोष्ठिकायां च। बहिःसीमस्थानां च कासाञ्चित् सिराणां बहिर्बाहुकायाम्।</p>
+<p>सर्वासाञ्च प्रकोष्ठ-प्रगएडीयानामुत्तानसिराणाम् अन्तर्बाहुका-बहिर्बाहुकयोः सिरयोर्यथासम्भवं प्रवेशः । अंसपृष्ठोद्गतानां तु कासाश्चिद् बहिर्बाहुकाया- मंसोपकण्ठे।</p>
+<p>इदञ्चात स्मत्तंव्यम्। रक्तमोक्षणाथम् ,अन्तर्वाहुका-बहिर्वाहुका-मध्य- बाहुकेति सिराणामेकतमाया व्यधो विशेषेण सुकरः। तयाऽन्यया सिरया कालातिसारादौ म्रियमाणस्य रोगिणो रक्तस्याऽप्यभागपूरणाय लवणजलं प्रस्थमानमधिकं वा लोलयैव रक्तस्रोतसि निःक्षिपन्ति कुशलाः, जीवयन्ति च तेन सपदि मुमूर्षूमपि रोगिणमिति । भेषजप्रवेशनमपि कियते तत्पथेनैव बहुशः '।</p>
+<p>अथ गम्भीरसिराः । सर्वा अप्यूध्वंशाखीया गम्भीरसिराः प्रायेण धमनीनां सहचर्यः, युग्मरूपाश्च। तासां द्वे द्वे एकैकस्या धमन्याः पार्श्वयोद्व श्ये, ते च अनुप्रस्थगाभियोंजन्याख्यसिराभिः यतस्ततः संयोजिते परस्परम् । १। मध्यबाहुका योजनी सिरा-Median Cubital Vein, २। मध्यप्रकोष्टिका सिरा- Median Ante-brachial Vein. ३। यथा फिरङ्गरोगादिषु।</p>
+<p>बहिर्वाहुका सिरा द्विशिरस्का कएडरायाः कर्त्तितांशः</p>
+<p>म्रान्तर्बाहुका सिरा मध्यबाहुका योजनी सिरा द्वितीया</p>
+<p>( कचिद् दृषा )</p>
+<p>मध्यबाहुका योजनी सिरा</p>
+<p>पुरोबाहुका त्वाची नाड़ी</p>
+<p>मध्यप्रकोष्ठिका सिरा</p>
+<p>बहिर्बाहुका सिरा</p>
+<p>मध्यबाहुका त्वाची नाड़ी</p>
+<p>अङ्गुः ध्वेष्टनं सिराचकम्</p>
+<p>कनिष्टावेष्टनं सिराचक्रम् अधःशाखीया उत्तानसिराः।<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">2</a></sup></p>
+<p>संज्ञाश्च तासां धमनीवदेव। यथा - अंगुलीपार्श्विक्यः ', करतलधानुषी उत्ताना, सेव गम्भोरा?, अरत्निमध्या? चेति। तासां करसिराणां प्रकोष्ठसिरासु, प्रकोष्ठसिराणाञ्च बाहवी-सिरान्तः प्रवेशः । तत बाहव्या धमन्याः पार्श्ववर्त्तिन्यौ द्वे सिरे सम्मिलिते कक्षाधरासंज्ञामेकाकिनीं, स्थूलसिरां सम्पादयतः ।</p>
+<p>भवति च गम्भोरसिराणामुत्तानसिराभिरपि संयोगः संयोजनीभिः सिराभिः बहुशः । विशेषतश्त्र अन्तर्बाहुका नाम उत्तानसिरा बाहव्या धमन्याः पार्श्वे गम्भीरं प्रविष्ठा तत्सहचरोभ्यां सिराभ्यां मिलिता ।</p>
+<p>कत्ताधराः नाम स्थूलसिरा तु तत्संज्ञाया धमन्याः पार्श्ववर्त्तनी एकाकिनो च । सा अक्षकास्थ्नोऽधस्तात् प्रथमपर्शुकाया बहिःसीमानं यावत् तथासंज्ञा । तस्याञ्च प्रविशन्ति तदाख्यधमन्याः शाखासहचर्यः सिराः, अंसकपालिन्यंसवेष्टनिकाद्याः । सिराश्च ताः पररूपरमेलनेन तिचतुरासु सिरासु परिणमन्ति। अक्षकास्थ्नोऽधश्च कक्षाधरायां प्रविष्टा बहिर्बाहुका नाम उत्तान- सिराऽपि। सेयं कक्षाधरा नाम सिरा प्रथमपर्शुकामधिरूढ़ा अक्षाधरेति संज्ञां लभते। साच-</p>
+<p>अन्धरा नाम स्थूलसिरा (१२३ चित्रम्) अक्षकास्थनोऽधस्तात् तियेग् वकीभूय अक्षकोरःफलकयोः सन्धानपृष्ठं यावत् प्रसृता अनुमन्याख्यया काण्डसिरया प्रोवागतया मिलित्वा गलमूलिका नाम अधोमुखी स्थूलसिरा सम्पद्यते । सा उरस्यसिराणां वर्णने पुनर्वर्णनीया ।</p>
+<p>अक्षाधरां च सिरां प्रविशतः--पुरोष्रीविका, अधिमन्या चेति प्रीवादेशतः समागते द्रे सिरे प्राधान्यतः। अधिमन्याख्यसिरासंयोगस्थले च तां प्रविशति दक्षिणतो लसीकाकुल्या, वामतश्च रसकुल्येति विशेषः स्मर्त्तव्यः।</p>
+<p>ता पता ऊर्ध्वशाखोयाः सिरा व्याख्याताः ।</p>
+<p>अथ अधःशाखोयाः सिरौः।</p>
+<p>ततादौ उत्तानसिराः । एकैकस्यामधःशाखायामुत्तानसिरासु द्वे प्रधान- भूते-दीर्घोत्ताना, हस्वोत्ताना चेति (११८ चित्रम् )।</p>
+<p>१। ग्रङ्ग लोपार्धिवक्यः सिराः-Digital Veins. २। करतलधानुषी सिरा- उत्ताना, गम्भीरा च Superficial &amp; Deep Palmar Arches (Venous). ३। ग्रारतिमध्या सिरा-Inter-osseous Vein. 81 कत्ताधरा सिरा-Axillary Vein. ४। अत्ताधरा सिरा-Subclavian Vein.</p>
+<p>दीर्घोत्ताना' नाम सिरा (११८ चित्रम्) दीर्घतमा सक्थिसिरासु । सा पादान्तःसीम्न आरभ्य जङ्गान्तःसीमां यावत् प्रसृता, ततो जानुसन्धिपृष्टान्तःसीमां संस्पृश्य पुनरूरौ तिर्यग्रध्वं पुरस्तादागता कमशः स्थूलीभूता अनुवंक्षणीयेन ठकार- च्छिर्रेण औवीं सिरां प्रविष्टा। सेयं कचिद् युग्मरूपा निम्नार्धे।</p>
+<p>ह्नस्वोत्तानाः नाम सिरा (११८ चित्रम् ) बहिर्गुल्फस्य पश्चिमदेशादारभ्य तिर्थग् जानुसन्धिपृष्ठं गता सन्धिपृष्ठखातस्याच्छादनीं गभ्भोरप्रावरणों निर्भिध ऊरुजानुपृष्टिकां जाम गम्भोरसिरां प्रविष्टा । सा तत्वैव गम्भोरप्रवेशात् पूर्वम् ऊर्ध्वमुखीम् उत्तानयोजनी-संज्ञां सिरां द्वारीकृत्य दार्घोत्तानया मिलिता ।</p>
+<p>अनयोश्च सिरयोरापूरणमित्थं सम्पद्यते । पादपृष्ठे धानुष उत्तानं सिरा- जालं पादांगुलोपृष्ठिकादिसिराभिरारब्धं पादपृष्ठिकं नाम । पादतले च तादूशं तत् पादांगुल्यादिगतसिराभिरारव्धं पादतलिकं नाम। तयोश्च परस्परसंयोजनं सिराजालमंगुलोमूलानामन्तरालस्थं तद्न्तर्वहिःसीम्नोरवस्थितम् ।</p>
+<p>तल पाद- पृष्ठीयानां पादबहिःसोमस्थानाञ्च सिराणां प्रवेशो हृस्वोत्तानायाम् । अपरासान्तु दीर्घोत्तानायाम् । जङ्घायामूरौ च अन्या अपि उत्तानसिराः परस्परसंयोजनैः सिराजालैबैर्धमानाकृतयो हस्व-दीर्घयोरुत्तानसिरयोरापूरण्यो भवन्ति । दीर्घीत्तानां प्रविष्टाश्च काश्चिटुद्र-जघनोपस्थगता उत्तानसिराः उत्तानौद्रिकी प्रभृतयः । अस्ति चालैका दीर्घसिरा उत्तानौद्रिक्याः उरःपार्श्विकसिराभिः सह संयोजनी- औदरौरसी नाम, सा दीर्घोत्तानां नाम सक्थिसिरां परम्परया कक्षाधराख्य- सिरया संयोजयतीति वैचिध्यम्।</p>
+<p>अथ गम्भीरसिराः । गम्भीरसिरास्तावद्धःशाखाया ऊर्ध्वशाखावदेव भूस्रा, प्रायेण युग्मरूपाः, धमनीसहचर्यः, तत्संज्ञाश्च। तासु पादतलगानां संप्रहः पश्चिमजंघिकयोः सिरयोः । पादपृष्ठिकानान्तु पुरोजंघिकयोः । पुरः-पश्चिम- जंघिकानां सिराणां पुनः प्रवेशः ऊरुजानुपृष्ठिकाख्यायां गम्भोरसिरायाम् ।</p>
+<p>ऊरुजानुपृष्ठिका च मांसं निर्मिद्य पुरोगता अहीवी नाम एकाकिनो स्थूल- सिरा सम्पद्यते । ऊर्ध्वं च वंक्षणाद् उरोगुहां प्रविष्टा तु सैव अधिश्रोगिका बह्या नाम सिरा भवति तदाख्यधमन्याः पार्श्ववर्त्तिनो (११२।१२३ चित्रयोः)।</p>
+<p>१। दीर्घोत्ताना सिरा-Long Sapheneus Vein. २। ह्रस्वोत्ताना सिरा-Short Sapheneus Vein. 31 अधिश्रोणिका सिरा-The External Iliac Vein.</p>
+<p>द्वितीयोऽध्यायः ।</p>
+<p>अथातः शिरोग्रीवीयसिरावणैनीयमध्यायं व्याख्यास्यामः ।</p>
+<p>शिरोव्रीवीयाः सिराश्चतुर्धा विभज्य व्याख्येया वर्णनासौकर्याय। तद्- यथा-स-मुखमएडलीयाः शिरोबाह्याः सिराः, प्रीवासिराः, शिरोऽभ्यन्तरीयाः सिराः, नेत्रगुहान्तरीयाः सिराश्चेति ।</p>
+<p>अथ समुखमएडलीयाः शिरोबाद्याः सिराः । •</p>
+<p>एतासु बाह्यसिरासु-शिरस एकैकार्धे नव मुख्याः (११६ चित्रम्)। ताश्च ललाटिका, अधिभ्रुवा, नासामूलिका, अग्रिमवक्तिका, अनुशङ्खा, अन्तर्हानघ्या, पश्चिमकर्णिका, पश्चिमवक्तिका, कपालमूलिका चेति-संज्ञाः । ताभिर्यथासम्भवं परस्परसंयुक्ताभिः स-मुखमएडलस्य शिरसो बहिःस्थानां सिरावलीनां रक्तमभि- प्रवर्त्तते ग्रीवासिरासु। तासां- ललाटिका, अधिभ्रुवा चेति सिराद्वयं पर्केकतो ललारस्य नासामूलस्य च पार्श्वस्थं केषाश्चित् ललारे दीर्घोर्ध्वेषुण्डवद् दूश्यते।</p>
+<p>नासामूलिका ' नाम सिरा पूर्वीक्तयोः संयोगसम्भवा नासामूलात् तिर्यगधः प्रसृता ।</p>
+<p>सैव गएडकूराऽधस्ताद् अग्रिमवक्तिकाः नाम सिरा सम्पद्यते । तदापूरणं च नेताधरप्रदेश-नासापार्श्व-गएडाऽधरोष्ठादिस्थानेभ्यः समागताभिः सिराभिः। सा हनुकोणाऽधःप्रदेशे पश्चिमवक्त्रिकाख्यसिराया अग्रिमशाखया मिलिता, ततो प्रीवायामनुमन्यां नाम स्थूलसिरां प्रविष्टा।</p>
+<p>अनुशंखाः नाम सिरा शङ्खदेशस्थैः सिराजालैरापूरिता कर्णपालि- पुरस्ताद् दृश्या । सा कर्णमूलाऽधो गम्भीरं प्रविश्य अन्तर्हानव्यया सिरया मिलिता ।</p>
+<p>अन्तहोनठया8 नाम सिरा स्वसंज्ञाया धमन्याः सहचरी अन्तर्हानव्यैः सिराजालैरापूरिता । सा अधोहनुसन्धानाधस्ताद् अनुशङ्खया सिरया मिलिता ।</p>
+<p>पश्चिमकर्णिका नाम सिरा कणेपश्चिमदेशाधः पश्चिमवक्तिकां सिरां प्रविशति ।</p>
+<p>१। नासामूलिका सिरा-Angular Vein. २। ग्राग्रिमवक्तिका सिरा-Anterior Facial Vein. ३। अनुराङ्घा सिरा-Superficial Temporal Vein. ४। अन्तर्हानव्या सिरा-Internal Maxillary Vein. ४ । पश्चिमकर्णिका सिरा-Posterior: Auricular Vein.</p>
+<p>पश्चिमवक्तिका' नाम सिरा तु (११६ चितम्) कर्णमूले अनुशङ्खाऽन्त- र्हानव्याख्ययोः सिरयोमेलकसम्भवा हनुकोणपृष्ठस्था, सा पुरस्ताद् अग्रिमवक्त्रिकया सिरया मिलिता । त्रीवायामधः प्रसृता तु सैव अधिमन्या नाम सिरा सम्पधते ।</p>
+<p>कपालमूलिका नाम सिरा (११६ चित्रम्) करोटिपश्चिमस्थस्य सिराजालस्य मेलकेनाऽरचिता पश्चिमकपालमूले निबद्धं पृष्ठच्छदाख्यपेशांमूलं निर्भिद्य पकैंकतः कपालमूलिकाख्ये तिकोणे प्रविष्टा। सा गम्भीरप्रीवीयाभिः सिराभिः संयुज्यते, प्रविशति वा अनुमन्याख्यां स्थूलसिराम् ।</p>
+<p>अथ मीवासिराः।</p>
+<p>पञ्च पञ्च हि सिरा एकैकार्धे प्रोवाया मुख्याः-पुरोव्रीविका, अनुमन्या, अधिमन्या, पश्चिमग्रीविका, मस्तिष्कमातृका चेति (११६ चित्रम्)।</p>
+<p>तासु अनुमन्या स्थूलतमा, मुख्यतमा च। तल-</p>
+<p>पुरोग्रीविका ' नाम सिरा जिह्वामूलस्थस्य सिराजालस्य सम्मेलनसम्भवा प्रीवामध्यरेखायाः एकैकपाश्वंतोऽधस्तात् प्रसृता गलमूले अधिमन्याम्, अक्षाधरां सिरां वा प्रविष्टा।</p>
+<p>अनुमन्याः नाम स्थूला सिरा (१००।११६ चित्रयोः) प्रोवापार्श्व मन्याख्यपेश्या प्रावृता प्रायस्तदनुकमेणाधःप्रसृता च। सा आदौ अन्तर्मातृकायाः, ततश्च महामातृकाया धमन्याः पार्श्ववर्त्तिनो प्राधान्येन मस्तिष्काऽभ्यन्तरीयं सिरारकं संग्रहाति । मुखमण्डलाधींयस्य उत्तानसिराजालस्य तत्पार्श्वीयप्रीवा- सिराणां च भूम्ना तलैव प्रवेशः । सेयं शिरोऽन्तरीयायाः अनुपार्श्विकाख्यसिरा- सरितोऽनुवृत्तिरूपा करोटिमूले (१२२ चितम्)। सा हि पश्चिमकपालमूल- पार्श्वस्थेन मन्याखाताख्यसिरामार्गेण प्रीवां प्रविष्टा वक्तु-जिह्वा-गलविलादिभ्य आगताभिः सिराभिः, कपालमूलिकादिसिराभिश्चाऽपूर्यते । संयुज्यते चेयमधस्ताद् गलमूले अक्षाधराख्यया सिरया, गलमूलिकाख्य-काएडसिराया निर्माणाय।</p>
+<p>आधिमन्या नाम सिरा भूमा शिरोग्रीवबाह्यानां सिराणां, विशेषतश्च मुखमएडलीयगम्भीरसिराणां, रक्तसंत्राहिणी। सा त्रीवाया एकैकपार्श्वे मन्याख्यां</p>
+<p>१। पश्चिमवक्तिका सिरा-Posterior Facial Vein. २। कपालमूलिका सिरा- Occipital Vein. ३। पुरोग्रीविका सिरा-Anterior Jugular Vein. 8। श्रनुमन्या सिरा-Internal Jugular Vein. &amp; I अधिमन्या सिरा-External Jugular Vein.</p>
+<p>स-मुखमएडलीयाः शिरोबाह्याः सिराः । श्रनुशंखा † सैव गम्भीरा † म्रन्तर्हानव्या † पश्चिमकर्णिका † कपालमूलिका †</p>
+<p>श्वधिमन्या सिरा</p>
+<p>चनुमन्या सिरा</p>
+<p>पश्चिमग्रीविका सिरा अंसग्रीवीये तिरश्चीनसिरे</p>
+<p>[ † -एतचिह्वं सिरावाचकम्। च-चिबुकाधरीयो प्रन्थिः। ग-प्रीवाप्रच्छदा</p>
+<p>प्रावरगी। पृ--पृष्ठच्छदा वेशी। एतान्यद्वरागि चित्रान्तर्द्व श्यानि।]</p>
+<p>चित्रव्याख्या-१। ललाटिका सिरा। २। अधिश्रुबा सिरा। ३। नासामूलिका सिरा।</p>
+<p>४। तत्प्रभवाः सिराः । ४। त्रोष्टप्रभवाः सिराः । ६। त्रग्रिमवक्त्रिका सिरा । ७। रासनी</p>
+<p>सिरा। ८। गलबिलागताः सिराः। ६। पुरोप्रीविका सिरा। १०। उत्तरग्रे वेयकी सिरा।</p>
+<p>११। ग्रीवाप्रभवाः सिराः । ×-- एतचिह्रं पश्चिमवक्त्रिका सिरान्तर्द्ध श्यम् ।</p>
+<p>( १२० धितम् )</p>
+<p>कपालपत्रान्तरिकाः सिराः।</p>
+<p>[ अत्र कपालास्थनां निर्मापकं वाद्यपतकमपसारितम्,</p>
+<p>अभ्यन्तरसिराजालप्रद्शनाय ]</p>
+<p>चित्रव्याख्या-१। अग्रिमकपालिकाः सिराः । २। शङ्खपूर्वाः सिराः । ३। पार्श्वकपालिकाः सिराः । ४-४। पश्चिमकपालिकाः सिराः । पेशोमधिरुढ़ा कर्णमूलाद्द अक्षकास्थिमध्यविन्दुं यावत् तिर्यक् प्रसृता ।</p>
+<p>सेयं पुरःपश्चिम प्रीविकाभ्यां सिराभ्याम् , अंस-ग्रीवीय-तिरश्चीनसिराभ्यां चाऽपूरिता ग्रीवामूले अक्षाधरां सिरां प्रविशति (१९६ चित्रम् )।</p>
+<p>पश्चिमग्रीविका' नाम सिरा करोटिपश्चिमस्थाभिरुत्तानसिराभि- राष्ट्ररिता पश्चिमकपालमूलादारभ्य तिर्थग् प्रीवापार्श्वे अधिमन्यां सिरां प्रविष्टा।</p>
+<p>मस्तिष्कमात्कां नाम सिरा तत्संज्ञाया धमन्याः पार्श्ववर्त्तिनी, सा मस्तिष्कमूलिकसिराजालस्य त्रीवाकशेरुकोयसिराजालस्य च रक्तसंत्राहिणी। सेयं प्रीवाकशेरुकाणां बाहुप्रबर्धनेषु स्थितेन ऋजुरन्ध्रपथेन गत्वा अन्ते गलमूलिकां नाम सिरां प्रविशति ।</p>
+<p>अथ शिरोऽभ्यन्तरीयाः सिराः।</p>
+<p>करोटिसम्पुटाभ्यन्तरीयास्तावत् सिरास्त्रिविधाः - कपाल-पत्नान्तरिकाः, मस्तिष्कीयाः, सिरासरितश्चेति । तत्र--</p>
+<p>१। कपालपत्रान्तरिकाः नाम (१२० चित्रम्) स्थूलसिराः कपालास्थनां निर्मापकस्य पत्नकद्वयस्यान्तरालेषु प्रस्ताः । ता मस्तिष्कवृातगाभिः सिराभिः, सिरासरिदुभिः, करोटिबाह्याभिः सिराभिश्च सम्बन्धवत्यः सूक्ष्म- सिराभिः कपालास्थिच्छिद्रगाभिः । चतुर्विधाश्च ताः-अग्रिमकपालिकाः, शङ्खपूर्वाः, शङ्खपश्चिमाः, पश्चिमकपालिकाश्चेति । तासां परस्परं शाखाप्रतानैः संयोगः, पुरः-पार्श्व-पश्चिमकपालानां पत्नकद्वयान्तरालेषु।</p>
+<p>२। मस्तिष्कीयाः सिराः पुनस्तिविधाः--मस्तिष्कप्रभवाः, अनु- मस्तिष्कप्रभवाः, सुषुम्नाशीर्षकप्रभवाश्चेति ।</p>
+<p>तासामिमे विशेषाः । (क) तासु सिराप्राचीरिका अतीव तनवः, मांसतन्तु- होनाः, सिराकपाटिकारहिताश्च। (ख) न च ताः धमनोसहचर्यः। (ग) सवै च तासां रक्तं सिरासरित्सु सिराकुल्यासु वा प्रविशति ।</p>
+<p>तत मस्तिष्कप्रभवाः सिराः द्वेधा विभज्यन्ते- मस्तिष्कवाह्याः, मस्तिष्का- भ्यन्तरीयाश्चेति । तासां वाह्याः प्रायेण मस्तिष्कपिण्डिकानामन्तरालस्थास सीतास</p>
+<p>ताः स्थानभेदेन उत्तराऽधर-मध्यम-तलगाख्यासु चतुर्विधसिरासु प्रसृताः । विभक्ताः ।</p>
+<p>१। पश्चिमग्रोविका सिरा-Posterior External Jugular Vein. २। मस्तिष्व- मातृका सिरा-Vertebral Vein. ३। कपालपत्रान्तरिकाः सिराः-Diploic Veins.</p>
+<p>मस्तिष्काभ्यन्तरीयाः सिरास्तु मस्तिष्कस्याभ्यन्तरभागेभ्यः सम्भूय स्थूल- सिरयोः परिणमन्ति । ते च स्थूलसिरे मस्तिष्काभ्यन्तरीयसिरामञ्जरीद्वयस्य रक्तसंग्राहिण्यौ मस्तिष्कसेतोरधस्तात् पश्चिमतो निर्गते। तयोः संयोगसमुत्था महती मस्तिष्कमूलिकाः नाम सिरा मस्तिष्कमूले दीर्घिकायोजनीं नाम सिराकुल्यां प्रविष्टा। सन्ति चापरे अप्यत गम्भोरसिरे-अन्तर्मस्तिष्कीये नाम।</p>
+<p>अनुमस्तिष्कप्रभवाः १ सिराः पुनरनुमस्तिष्कीयरक्तसंप्राहिण्यः, ता उत्तरा- धरयोः सिरावल्धोर्विभज्यन्ते । तत उत्तराः सिरावल्यः संघीभूय दीर्घिकायोजनीं · नाम सिराकुल्यां, महतीं मस्तिष्कमूलिकां सिरां वा प्रविशन्ति। अधरास्तु अनु- पार्श्विकाख्ये सिरासरितौ पश्चिमाधरिकां सिराकुल्याञ्च।</p>
+<p>सुषुम्नाशोर्षकप्रभवाः सिरास्तु उष्णीषकप्रभवाभिः सिराभिः मस्तिष्कमूलिकाख्यं सिराचकं प्रविशन्ति, अधरे वा सिराकुल्ये अश्मतटिनीसंज्ञे। सम्बन्धश्च तासां प्रायेण सुषुग्नाकाएडीयसिराभिरप्यधस्तात् । अन्ते च तासां शोणितं मस्तिष्कमातृकयोः सिरयोरभिविशन्ति । ते च वर्णितपूर्वे ।</p>
+<p>३। सिरासरितः, सिराकुल्याः वा नाम ( १२१।१२२ चित्रयोः ) तत्र तत स्तरद्वये विभक्ताया मस्तिष्कबहिवृ तेरन्तरालस्थाः सिरामार्गाः शिरः- सम्पुटस्य अभ्यन्तरगाः । ताः कपालास्थनां जतूका-शङ्खास्थनोश्च सिरापरिखासु वर्णितचरासु प्रवहन्ति, आपूर्यन्ते च मस्तिष्कीयाभिः सिराभिः प्राधान्येन। स्वयञ्चापूरयन्ति ताः अनुपार्श्विकाभ्यां सिरासरिद्भ्याम् अनुमन्याख्ये प्रीवासिरे। तेषाञ्च सिरामार्गाणां स्थूलदीर्घाः सिरासरित्रुं झाः, तनुह्रस्वास्तु सिराकुल्याः</p>
+<p>साधारणी वा संज्ञा सर्वासां सिरासरिद्ति। नाम।</p>
+<p>ताश्च द्वित्रिधाः । पश्चिमोत्तराः पश्चिमाधराश्चेति । तासां पश्चिमोत्तराः पञ्च। यथा—</p>
+<p>(१) दीर्घिका उत्तरा नाम सिरासरित् पश्चिमोत्तरासु सिरासरित्सु प्रधाना दीर्घतमा च। सा करोटिपटलान्तः मध्यरेखावस्थितां दीर्घिकां नाम सिरापरिखामाश्रित्य प्रवहति। धार्यते च सा दात्रिकाख्यकलाया ऊर्ध्वधारया</p>
+<p>१। महती मस्तिष्कमूलिका सिरा-Great Cerebral Vein. २। अनुमस्तिष्कपदेन धम्मिछकोष्णीषकयोग्र हणेऽपि अत्र प्रधानतो धम्मिछकवाचकमेतत् । उष्णीषकप्रमवानां सिरागामग्रे पृथगभिधानात्।</p>
+<p>३। सिरासरितः, सिराकुल्याः वा-Venous Sinuses. 8। दोर्घिका उत्तरा सिरासरित-Superior Sagittal Sinus.</p>
+<p>शिरोऽभ्यन्तरीयाः सिरासरितः सिराकुल्याश्च ।</p>
+<p>[ करोटेरनुलम्बच्छेदेन दर्शिताः ] दीर्घिका उत्तरा - दात्रिका कला</p>
+<p>दीर्घिका ग्रधरा</p>
+<p>उत्तर दोर्घिका</p>
+<p>दीर्घिकायाः योजनी</p>
+<p>ग्रग्रभागः महासिरावर्त्तः त्रानुपार्धिवका सिरासरित् म-मस्तिष्कृत्वतिस्थाः सिराः।</p>
+<p>पश्चिमकपालिका</p>
+<p>स-सिरासरिदापूरग्यः।</p>
+<p>[ १२२ चित्रम् ]</p>
+<p>(ता एव करोटेरनुप्रस्थच्छेदेन करोटिभूमौ दर्शिताः)</p>
+<p>चाचुवं सिराजालम् त्रिकोणिकायोजनं</p>
+<p>स्थूलसिराद्वय-</p>
+<p>सिराचक्रम्</p>
+<p>सहितम्</p>
+<p>त्रिकोणिका</p>
+<p>सिरासरित्</p>
+<p>त्रिकोणिका</p>
+<p>सिरासरित् न्न्रश्मतटिन्याः</p>
+<p>ग्रश्मतटिनी मिरा- योजनो सिरा</p>
+<p>कुल्या (उत्तरा)</p>
+<p>सैव ग्रधरा</p>
+<p>ग्रनुपार्धिवका</p>
+<p>पश्चिमa solor glicathic arthur</p>
+<p>कपालमूलिनो</p>
+<p>महासिरावर्त्तः Energy Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Control of Contro<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">3</a></sup> स्तरद्वयविभक्तया। स्तरद्वयं च तत् सिरापरिखातटयोः संसक्तम् । सेथं सिरासरित् पुरस्तादु भर्भरास्थनः शिखरकण्टकादारभ्य पश्चिमकपालस्य पुरस्तलस्थं महावर्त्तं यावदु गत्वा तत्नैव अनुपार्श्विकाभ्यां सिरासरिदुभ्यां, कचिदु दक्षिणपार्श्विकया वा सिरासरिता मिलिता। तदुभयतश्च करोटिपटले कचित् कचिद् दूश्यानि तिचतुराणि सिराविस्फारस्थानानि सिरापल्वलानिः नाम येषु प्रविशन्ति काश्चिन्मस्तिष्कीया सिराः।</p>
+<p>दीर्घिकामुत्तरां नाम सिरासरितं च प्रविशन्ति उत्तरा मस्तिष्काभ्यन्तरीयाः, कपालान्तरिकाः, मस्तिष्कवृतिगाश्च सिराः।</p>
+<p>(२) दीर्घिका अधर। ' नाम सिराकुल्या दातिकाख्यस्य मस्तिष्क- गोलार्धद्वयविभाजकस्य कलाभागस्य अधोधारायां पश्चिमार्धानुक्रमेण प्रसृता नातिस्थूला सिरा तत्स्तरद्वयान्तराले आलम्बते। सा दीर्घिकायोजन्याख्यया पश्चिमस्थया सिराकुल्यया मिलिता।</p>
+<p>(३) दोर्घिकायोजनीः नाम सिराकुल्या मस्तिष्कवहिष्टं तिभूतायाः कलायाः मध्यरेखास्थिता पूर्वोक्तया सिराकुल्यया पुरः संयुज्यते, पश्चिमतश्च महावर्त्तन ।</p>
+<p>(8) अनुपार्श्विके नाम द्वे स्थूलतमे सिरासरितौ पश्चिमकपालस्य आभ्यन्तरसिराकेन्द्रं महावर्त्तमुभयतो बाहुवदवस्थितयोः पार्श्विकाख्यसिरापरिखयोः</p>
+<p>धार्यते च ते अनुप्रस्थमवस्थितस्य पक्षपुरसंज्ञस्य मस्तिष्क- प्रवहतः । ब्तिभागस्य पश्चिमधारया स्तरद्वयविभक्तया। स्तरद्वयं च तत् पार्श्विकसिरा- परिखातटयोः संसक्तम् । तयोर्मध्यस्थो महावत्तैः पुरस्तादूर्ध्वं दीर्घिकया, अधश्च अनुदोर्घिकया सिरासरिता संयुक्तः। ततायं विशेषः-दक्षिणानुपार्श्विकाख्या सिरासरित् कदाचिद् उत्तरदोर्घिकाया अनुवृत्तिरूपा, वामपार्श्विका च अनु- दीर्घिकायाः, तदा न दूश्यते तयोः परस्परसंयोगो महावर्त्ते । ते च अनुपार्श्विकाख्ये सिरासरितौ बहिःसीम्नोर्चक्रोभूय अर्धचन्द्रिकाख्ययोः सिरापरिखयोः ( पूर्वोक्तयोः ) प्रवहतः । सङ्गते च ते बहिःप्रान्तयोः अनुमन्याख्यस्थ्लसिराभ्याम् ।</p>
+<p>(५) पश्चिमकपालिकाः नाम हस्वा सिराकुल्या पश्चिमकपाल- मूलादूर्ध्वं मध्यरेखानुकमेण गत्वा महासिरावर्त्तं प्रविष्टा।</p>
+<p>सिरापल्वलानि-Venous Lacunce. २। दीर्घिका ग्राधरा-Inferior Sagittal</p>
+<p>३। दोर्घिकायोजनी - Straight Sinus. 8। अनुपार्श्विके -- Transverse Sinuses. Sinus. x । पश्चिमकपालिका-Occipital Sinus,</p>
+<p>महासिरावर्त्तः', महावत्तीं वा नाम पूर्वोक्तानां पञ्चानामपि सिरा- सरितां सन्धिसन्निपातः पश्चिमकपालस्य आभ्यन्तरतलकेन्द्रस्थः। तमेव अधिपतिसंज्ञं सद्योमारकं सिराममेंति वर्णयन्ति प्राञ्चः ।</p>
+<p>पश्चिमाधरास्तावत् सिरासरितश्चतस्रो युग्मरूपाः । अस्ति चात्नैकं सिरा- कुल्याचकम्, अपराश्च तनवः सिराकुल्यास्तदुभयतो मस्तिष्कमूले । तद्यथा--</p>
+<p>(१) त्रिको गिके नाम सिरासरितौ (१२२ चित्रम्) युग्मासु सिरा- सरित्सु प्रधानभूते । ते जतूकास्थनः शरीरमुभयतो मातृकापरिखयोरवतिष्ठेते । तत्परिसरस्य तिकोणप्रायत्वाच तयोस्त्रिकोणिकेति संज्ञा। एकैका च तिकोणिका अत्रे जतूकापक्षान्तरालादारभ्य शङ्खास्थनः अश्मभागात्रं यावत् प्रसता। ताञ्च निर्भिद्य प्रवर्त्तते अन्तर्मातृका नाम धमनीति तद्वैचिच्यम् । तत्परिसरे च दूश्यन्ते कलावृतास्तृतीयादिषष्ठ्यन्ता नाड्यः, कलांशाश्च तन्तुजालाकाराः।</p>
+<p>आपूरणश्च तिकोणिकयोः सिरासरितोः सम्पद्यते सिराभिश्चाक्षुषोभिः, मस्तिष्कीयाभिश्च। आपतति च तद्रक्तं पश्चिमतः अनुपार्श्विकयोः सिरासरितोः अश्मतटिन्याख्यसिराकुल्याद्वारेण।</p>
+<p>(२) त्रिको शिकायो जन्यों नाम द्वे हस्वे सिराकुल्ये-अग्रिमा पश्चिमा चेति । ते जतूकास्थनः पोषणकखातस्य पुरः पश्चाच अनुप्रस्थमवस्थिते विकोणिकाख्ये सिरासरितौ परस्परं यौजयतः। पोषणकप्रन्थिं परिवेष्ट्य स्थितत्वाच तयोमिलितयोः कदाचित् परिपोषणकं सिराचकम्-इति संज्ञा।</p>
+<p>(३) अशमतटिन्यों नाम पकैकतो • द्वे द्वे तनुदीर्घे सिराकुल्ये उत्तराधरे शङ्खास्थनः अश्मतटभागमधितिष्ठतः । तासां चतसणामुत्तरे सिराकुल्ये दीर्घतरे अनुपार्श्विकाभ्यां सिरासरिद्भ्यां तिकोणिकयोः संयोजन्यौ। अधरे तु सिराकुल्ये तिकोणिकागतं रक्तांशं, सुषुम्नाशीर्षक-धम्मिलकोष्णोषकस्थसिराणां रक्तं च संगृह्य अनुमन्याख्ये प्रीवासिरे प्रापयतः ।</p>
+<p>(४) मस्तिष्कमूलिकं नाम सिराकुल्याचकं मस्तिष्कमूलभागे पश्चिमकपालमूलमधिशेते । तद् अधरयोरश्मतटिन्योरनुप्रस्थं</p>
+<p>संयोजनम्।</p>
+<p>१। महासिरावर्त्तः-Confluence of Sinuses. २। त्रिको शिके-Cavernous Sinuses. ३। त्रिकोग्तिकायोजन्यो-Inter-cavernous Sinuses. ४। ग्राग्मतटिन्यो-Petrosal (Sup. &amp; Inf.) Sinuses. ४। मस्तिष्कमूलिकं सिराचकम्-Basilar Plexus. तद्त्तं च पृष्ठवंशान्तः कशेरुकान्तरीयमग्रिमसिराजालं प्रविशति महाविवरस्य परिसरमाश्रित्य। मस्तिष्कमूलिके नाम ग्रीवासिरे च पूर्वोक्ते तद्रक्तं संगृहीतः।</p>
+<p>सन्ति चापराः सूक्ष्माः सिराकुल्याः पार्श्वकपालयोः शङ्खास्थ्नश्च धमनो- प्रतानाङ्केषु संन्यस्ताः । ता मध्यममस्तिष्कवृतिगयोर्धमन्योः शाखासहचर्यः । तासां रक्तं भूम्ना दीर्घिकायां सिरासरितिं, तत्संयुक्तपव्वलेषु वा प्रविशति ।</p>
+<p>स्मर्त्तव्यञ्चेद्मत प्रसङ्गे । सिरासरितां रक्ताधिषये सति तत्परीवाह- भूताभिः सिराभिः सप्ताष्टसंख्याभिः मस्तिष्कान्तरीयरक्तस्य</p>
+<p>बहिर्निर्गमः । ताः हि करोटिच्छिर्रपर्थैः पाश्वैकपालादिस्थितैर्विनिर्गत्य प्रोवासिरासु</p>
+<p>रक्त- मभिवहन्ति। ताः सिरापरीवाहिका '-संज्ञाः।</p>
+<p>अथ नेत्रगुहान्तरीयाः सिराः ।</p>
+<p>दिविधाः खलु सिराः नेतसम्बन्धिन्यः । ताश्चाक्षुषीसंज्ञाया धमन्याः शाखाप्रतानसहचर्यः । द्विविधाश्च ताः - नेत्रगोलकोयास्तत्परिसरोत्थाश्च। तताद्याः--सिरागुल्मिकाः नाम नेत्रगोलकस्य शुक्लकर्बुरवृत्योरन्तराले तृणगुल्मवद् दृश्याः, चतस्रः पञ्च वा प्रतिनेत्रम् । ताः सम्मिलिता उत्तराधर चाक्षुष्योः सिरयोः परिणमन्ति । ते च सिरे एकैकतस्त्रिकोणिकां नाम सिरासरितं प्रविशतः । विस्तरस्तु तासामिन्द्रियखण्डे द्रष्टव्यः।</p>
+<p>तृतीयोऽध्यायः ।</p>
+<p>अचातो मध्यकायसिरावर्णनीयमध्यायं व्याख्यास्यामः ।</p>
+<p>प्रायेण सार्वकायिकसिराणां रक्तसंप्राहिण्यौ द्वे महासिरे उत्तराधरे नाम, ते हृदयस्य दक्षिणालिन्दं प्रविशतः । सन्ति च पृथगेव ताभ्यामुरसि फुस्फुसागताः सिराः, हार्दिक्यः सिराश्च । उदरे च प्रतीहारिणो नाम स्थूलसिरा यक्तदभि- गामिनो। नास्ति तासां साक्षात् सम्बन्धो महासिराभ्याम्।</p>
+<p>तत भूम्ना ऊर्ध्वशाखासिराणां, कासांचिइ प्रीवासिराणां च, संप्रहः अक्षाधराभ्यां सिराभ्याम्। शिरोप्रीवीयाणां च अनुमन्याभ्याम्। अक्षाधरानु- मन्ययोश्च मेलकसंभूता एकैकतो गलमूलिका नाम काएडसिरा,-सा कासांचित् शिरोग्रीवीयसिराणामपि साक्षादु रक्तसंग्राहिणी। उभाभ्यां च गलमूलिकाभ्यां</p>
+<p>१। सिरापरीवाहिकाः-Emissary Veins. सम्भवति उत्तरा महासिरा । सा अपराभिः औरसोभिः सिराभिर्बाह्याभ्यन्तरीयाभि- रापूरिता प्रविशति हृदयदक्षिणालिन्दमूर्ध्वदेशात् । फुस्फुसागताः सिराः पुनः विशुद्धरक्तवहाः हृदयस्य वामालिन्दप्रवेशिन्यः । हार्दिक्यस्तु हृदयदक्षिणालिन्द- प्रवेशिन्यः । ता एता औरसीसंज्ञाः सिराः समासेन व्याख्याताः ।</p>
+<p>अधःशाखीयसिराणां पुनः संप्रहो भूम्ना औवींभ्यां सिराभ्याम् । ते च वंक्षणद्रोप्रविष्टे अधिश्रोणिके बाह्ये नाम स्थूलसिरे भवतः । गुद्रोपस्थ-वस्ति- गुहादिसिराणां •संप्रहस्तु भूम्ना अधिश्रोणिकाभ्यामाभ्यन्तरोभ्याम् । अधि- श्रोणिकयोश्च बाह्याभ्यन्तयोंः संयोगेन एकैकतः सम्भूता अधिश्रोणिका साधारणी नाम स्थूलसिरा, सा संप्राहिणो कटि-तिकोयसिराणां च कासाश्चित्। उभयोश्च साधारण्योरधिश्रोणिकयोमेंछनेन सम्भवति अधरा महासिरा । सा अपराभि- रुद्यैसिराभिर्बाह्याभ्यन्तरीयाभिरापूरिता प्रविशति हृदयदक्षिणालिन्दमधोदेशात्।</p>
+<p>प्रतोहारिणो सिरा तु आमाशय-पकाशय-फ्रीहादिरक्तसंप्राहिणी यकृदेव प्रविशति । संग्रह्यते च तद्रक्तमधरायां महासिरायां याकृतीभिः सिराभिः।</p>
+<p>पृष्ठवंशीयसिराणां पुनप्रींवा-पृष्ठ-कटिगतानां क्रमेण प्रीवा-पृष्ठ-कटिदेशीय- सिरासु पूर्वोक्तासु प्रवेशः । ताः पृथगेव वक्ष्यामः शिष्यबुद्धिवैशद्याय ।</p>
+<p>अथ औरस्यः सिराः।</p>
+<p>औरसीसंज्ञासु सिरासु द्वादश मुख्याः - द्वे गलमूलिके, एका उत्तरा महासिरा, फुस्फुसोयसिराश्चतस्नः, हार्दिक्यश्च सिराः पञ्च षड़्वा।</p>
+<p>गलमूलिके' नाम स्थूले काएडसिरे (•१२३ चितम् ) गलमूलाभ्यां तिर्यगधो गत्वा महाधमन्यास्तोरणभागादूर्ध्वं पररूपरं मिलिते। ताभ्यां त्रीवांस- बाहुसिराणामखिलानां संग्रहः। तयोः---</p>
+<p>द्चिगा गलमूलिका' सार्धाङ्गुलमावदीर्घा दक्षिणाक्षकोरःफलक- सन्धानपृष्ठे दक्षिणयोरक्षाधरानुमन्ययोः संयोगसमुत्था ।</p>
+<p>सा ऋजुप्रायगत्या अधःप्रसृता तिरश्चोनागतया वामगलमूलिकया मिलिता प्रथमदक्षिणोपपर्शुका- पृष्ठतः । सा काण्डमूलाया धमन्याः पुरस्ताद् दक्षिणतश्च दृश्या । तदापूरण्यश्च सिराश्चतस्रः। यथा-दक्षिणा मस्तिष्कमातृका, अन्तःस्तनिका</p>
+<p>गलमूलिके-Innominate Veins. २। दत्तिणा गलमूलिका-Right Innominate Vein. अधरप्रैवेयकी, प्रथमा पर्शुकानुगा चेति * । उत्तरा पर्श्कानुगामेलनी दक्षिणा च तामेव प्रविशति प्रायः।</p>
+<p>वामा गलमूलिका' सार्धाङ्गलदीर्घा वामाऽक्षकोरःसन्धानपृष्ठे दूश्या वामयोरक्षाधराऽनुमन्ययोः सिरयोः संयोगसमुत्था। सा अत्यन्ततिरश्चीनगत्या पूर्वोक्तप्रदेशे दक्षिणगलमूलिकया सिरया मिलिता उत्तरां महासिरां सम्पादयति। उल्लङ्घयति च सा तिरश्चीनगत्या पश्चाद्वर्त्तिनों वामामक्षाधरां धमनीम्, अन्तः- . स्तनिकाञ्च, वामामनुकोष्ठिकां प्राणदाञ्च नाड़ीं, क्लोमनलिकां, .काएडमूलाख्यां धमनीश्च। आपूरयन्ति च तां पूर्ववदेव सिराः वामाः, वामा प्रथमपर्श्कानुगा- मेलनी उत्तरा च सिरा कदाचित् ( १८ चित्रमपि द्रष्टव्यम् )।</p>
+<p>अन्तःस्तनिकेः नाम सिरे (१२३ चितम्) स्वसंज्ञयोर्धमन्योः सहचयौँ। ते उरःपरिसरान्तः उरःफलकपार्श्वसन्धानरेखानुकमेणोभयत ऊर्ध्वं प्रसृते। तयोर्दक्षिणा दक्षिणां, वामा च वामां गलमूलिकां प्रविष्टा। ते उरःपरिसरीयाणां बहूनां बाह्याभ्यन्तरसिराणां रक्तसंग्राहिण्यौ ।</p>
+<p>अधरग्र वेयक्यों नाम सिरे (१२३ चित्रम्) प्रैवेयकप्रन्थिमूलस्थात् सिराचकात् सम्भूय अधोमुखं गत्वा गलमूलिकयोः सिरयोः प्रविष्टे पूर्ववत्। तच सिराचक्रमापूर्यंते श्वासाऽन्ननलिकादिसमुत्थाभिरनेकाभिः सिराभिः।</p>
+<p>पश्कानुगाः नाम सिराः स्वसंज्ञानां धमनीनां सहचर्यः एकैकत एकादशसंख्याः (१२३ चित्रम्)। तासां प्रथमपर्शुकानुगे पृष्ठवंश-पर्शुकासन्धान- देशाभ्यामूर्ध्वं गत्वा गलमूलिकयोः सिरयोः प्रविष्टे- बामा वामां, दक्षिणा च दक्षिणामिति कमेण । द्वितीय-तृतीय-चतुर्थींनान्तु पर्शुकानुगसिराणां संयोगेन एकैकतः सम्भूता उत्तरा पर्शुकानुगामेलनी " नाम सिरा । तयोर्वामा वामां गलमूलिकां प्रविष्टा, दक्षिणा तु दक्षिणां गलमूलिकां, दक्षिणपुरोवंशिकां वा। अपरासां तु पर्श्रकानुगानां सिराणां प्रवेशः पुरोवंशिकाख्यासु सिरासु वक्ष्यमाणासु। सर्वाश्च पर्श्कानुगा उरःपरिसरस्य पृष्ठस्थानां सिराणां पार्श्वीय- सिराणां च संप्राहिण्यः।</p>
+<p>🛞 दत्ति गोति विशेषणां सर्वत्र योजनीयम् । एवमग्रे वामेति विशेषणामपि । १ । वामा गलमूलिका .सिरा-Left Innominate Vein. २। ग्रन्तःस्तनिके सिरे-Internal Mammary Veins. ३। अधरग्रैवेयक्यों सिरे-Inferior Thyreoid Veins. 8। पर्शुकानुगाः सिराः-Intercostal Veins. ४। उत्तरा पर्शुकानुगामेलनी सिरा-Superior Intercostal Vein.</p>
+<p>अथ उत्तरा महासिरा।</p>
+<p>उत्तरा महासिरा उत्तरशरीरार्धस्य सिरारक्तसंग्राहिणो (१२३ चित्रम्) स्थूलतमसिराणामन्यतमा पञ्चाङ्गलदीर्झा च। सा गलमूलिकयोः सिरयोः संयोगेन निर्मिता दक्षिणप्रथमोपपर्शुकापृष्ठादारभ्य उरःफलकस्य दक्षिणसीमानुक्रमेणाधः प्रस्ता, दक्षिणतस्तृतीयोपपर्शुकां यावद् गत्वा हृद्यस्य दक्षिणालिन्दं प्रविष्टा। सेयमधरार्धे हृदयधरस्य कलाकोषस्य दक्षिणांशेनाच्छाधते।</p>
+<p>व्यतिकरश्च तावद्स्या इत्थंभूतः । तस्याः पुरस्तांद्-दक्षिणफुस्फुसस्य पुरोधारा तदाच्छादिकलासहिता। पश्चिमतो दक्षिणफुस्फुसस्य वृन्तदेशः, प्राणदा च नाड़ी दक्षिणा। दक्षिणतो-दक्षिणा अनुकोष्ठिका नाड़ी, दक्षिण- फुस्फुसश्च तच्छादिकलासहितः । वामतश्च आरोहिणी महाधमनी ।</p>
+<p>अथास्या आपूरण्यः सिराः यथा-पुरोवंशिका दक्षिणा, हृत्कोषीयाः सिराः, अपराश्च फुस्फुसान्तरालीय-रसग्रन्थ्यादिप्रभवाः। सेयम्-</p>
+<p>पुरोवंशिका दक्षिणा र नाम सिरा (१२३ चितम् ) पृष्ठवंशस्य पुरस्ताद् दक्षिणपार्श्वानुकमेण दूश्या, सा पुरोवंशिकाख्यसिरासु दीर्धतमा । साऽसौ उद्रगुहायां दक्षिणानुकटिकायाः सिरायाः ( अधरमहासिरायाः वा ) आपूरणीरूपेण प्रथमकटिकशेरुकायाः पुरोभागादारभ्य ऊर्ध्वं गता महाप्राचीरास्थमहाधमनीच्छिद्र- पथेन उरोगुहां प्रविष्टा। उरोगुहायाञ्च चतुर्थपृष्ठकशेरुकान्तं गत्वा अप्रतो धनुर्वकाऽसौ सिरा दक्षिणं फुस्फुसबृन्तमुल्लंध्य उत्तरां महासिरां प्रविष्टा। तदापूरण्यश्च सिराः बहवः। तद्यथा-द्श दक्षिणपर्शकानुगाः, वामे पुरोवंशिके, दक्षिणाः क्लोमसिराः, हत्कोषीयसिराः, फुस्फुसान्तरालीय- सिराश्चेति ।</p>
+<p>पुरोवंशिका वामोत्तरा वामाधरा वामाधरा दे सिरे पृष्ठदंशवामतः (१२३ चित्रम्)। तयोराद्या चतुर्थ्यादिषष्ठ्यन्ताभिः पर्शकानुगाख्यसिराभिः, प्रायेण वामाभिः क्लोमसिराभिश्च आपूरिता सप्तमपृष्ठवंशमुहुंध्य दक्षिणां</p>
+<p>१। उत्तरा महासिरा-Superior Vena Cava. २। पुरोवंशिका दृत्ति गा सिरा-Azygos Vein. ३। पुरोवंशिका वामोत्तरा सिरा-Hemi-azygos Vein. ४। पुरोवंशिका वामाधरा सिरा-Accessory Hemi-azygos Vein.</p>
+<p>‘उत्तरग्रैवेयकी’ सिराद्वयम्</p>
+<p>महामातृका धमनी</p>
+<p>त्रानुमन्या सिरा ग्रधरग्रैवेयकी सिरा</p>
+<p>ञ्रधिमन्या सिरा त्रज्ञाधरे सिराधमन्यौ</p>
+<p>गलमूलिका सिरा</p>
+<p>गलमूलिका सिरा</p>
+<p>महाधमनी तोरगी</p>
+<p>न्यन्तःस्तनिका सिरा ( उत्तरमहासिरां प्रविष्टा ) पर्शुकानुगे सिराधमन्यौ</p>
+<p>पुरोवंशिका वामाधरा</p>
+<p>दक्तिगतः सैव दक्तिगा</p>
+<p>याकृतो सिरा</p>
+<p>त्रधरा महासिरा</p>
+<p>ग्रधिबृक्षीया सिरा</p>
+<p>ग्रधिबृक्तः</p>
+<p>ञ्चधरा महाप्राचीरिका</p>
+<p>सिरा</p>
+<p>वृकसिरा</p>
+<p>त्रनुबृका सिरा ग्रधरा महासिरा</p>
+<p>श्रनुकटिका सिरा</p>
+<p>-दुत्तिगाधिश्रोगिका त्रिकमध्या सिरा</p>
+<p>बाह्या धमनी सिरा च वामा अधिश्रोणिका ग्राभ्यन्तरी धमनो</p>
+<p>ते एव ग्राभ्यन्तरी- वामा ऋधिश्रोणिका</p>
+<p>संज्ञे</p>
+<p>वाह्या धमनी</p>
+<p>दत्तिगा श्रोर्वी सैव त्रौर्वी धमनी-</p>
+<p>धमनी सिरा च रूपेगा परिगाता</p>
+<p>वृ॰ वृ॰ - बुको । and the second पुरोवंशिकां प्रविष्टा । अपरा कटिवंशपुरोभागादारभ्य दक्षिणपुरोवंशिकाव- न्महाप्राचीरां निर्मिद्य ऊर्ध्वं गता अष्टमपृष्ठकशेरुकामुछ ध्य तामेव सिरां प्रविशति । सा चतुर्भिः पञ्चभिर्वा निम्नतमाभिः पर्शुकानुगाख्यसिराभिरापूर्यते । कदाचित्तु वामोत्तरायाः पुरोवंशिकायाः सर्वथाऽभावः। तदा वामोत्तरा पर्शुकानुगामेलनी नाम सिरा तत्कार्यकरो।</p>
+<p>अथ फुस्फुसीयाः सिराः।</p>
+<p>फरफसीयाः' फ़ुस्फुसोत्था वा नाम सिराः खलु इंज्ञामात्रेण सिराः, हृदयाभिगत्वात् । वस्तुतस्तु ताः फुस्फुसविशोधितं धमनीरक्तमभिवहन्त्यः फौस्फुसरक्तसंवहनस्य साधनभूताः धमनीवत् कार्यतः । फुस्फुसाभिगा धमनो तु सिरारक्तं वहन्त्यपि, हृदयादु बहिःप्रसरादु धमनीसंज्ञा-इत्यवोचाम ( १८। १९ चित्रयोः )।</p>
+<p>ताश्च एकैकफुस्फुसादागते द्वे द्वे इति चतस्रः । तासामारम्भः फुस्फुसीय- वायुकोषानभितः स्थितेभ्यो जालकेभ्यः सूक्ष्मैः सिराप्रतानैः। तैर्हि मिलितै- रारच्यन्ते सूक्ष्माः सिराः, तासाञ्च क्रमेण परस्परसंयोगेन एकैकफुस्फुसपिगडाटुद्- भवति परिणामे एकैका सिरा। तत दक्षिणफुस्फुसस्य पिएडतयविभक्तत्वात्, ततः सम्भवन्ति तिस्रः सिराः । ताश्च फुरूफुसवृन्तोपकण्ठे द्वयोः सिरयोः परिणमन्ति। वामफुस्फुसात्त पिएडद्वयविभक्तादादित एव द्वे सिरे सम्भवतः।</p>
+<p>तासां च फुस्फुसीयसिराणां हृद्यवामालिन्दं पृष्ठभागे निर्भिद्य प्रवेशः, तस्य वामदक्षिणपार्श्वस्थितैश्चतुर्भिश्छिद्रैः। कदाचित्तु वामं सिराद्वयं मिलित- मेकेनैव च्छिद्रपथेन प्रविशतिः तदा लीण्येव दृश्यानि छिद्राणि। क्लोमसिरास्तु सिरारकाभिवाहिन्यो दक्षिणां वामां वा पुरोवंशिकां सिरां प्रविशन्तीत्युक्तपूर्वम् ।</p>
+<p>हादिंक्यः’ सिरास्तु प्रायेण हार्दिकधमनीनां सहचर्यः। ता हृदयस्य बहिःप्राचीरस्थासु सीतासु दूश्याः पुरः, पश्चात्, पार्श्वतश्च । तासां मूलायतनभूता हृद्यपृष्ठस्था बालमूलिकाकारा सिरा, हार्दिकी मूलसिरा नाम । तस्यां पञ्चषाणां हार्दिकसिराणां प्रवेशः । प्रविशति च सा हृदयदक्षिणालिन्दम् ( १२४ चितम् )।</p>
+<p>सन्ति चापरा अपि क्षुद्राः सिरा इतस्ततो हृद्यपरिसरे दूश्याः, ताः साक्षादेव सूक्ष्मैश्छिद्रपथैह दयस्य दक्षिणालिन्दे दक्षिणनिलये वा प्रविष्ठाः।</p>
+<p>१। फुस्कुसीयाः सिराः-Pulmonary Veins. २। हार्दिक्यः सिराः-Cardiac Veins. ३। हार्दिकी मूलसिरा-Coronary Sinus.</p>
+<p>अथ उद्यैसिराः।</p>
+<p>उद्रयंसिरासु अष्टौ मुख्याः । द्वे अधिश्रोणिके बाह्ये, द्वे अधिश्रोणिके आभ्यन्तयौं चेति । तासां द्वयोई योः संयोगेन सम्भूते द्वे अधिश्रोणिके साधारण्यौ । तयोमें लकेन एका अधरा महासिरा । तद्तिरिक्ता च आमाशय-पकाशयादि- रक्तसंग्राहिणी एका महासिरा प्रतीहारिणी नाम।</p>
+<p>अधिश्रोगिके वाह्ये नाम सिरे (१२३ चितम्) औव्यीः सिरयोरनु- वृत्तिरूपे वंक्षणदरीमुखात् त्रिकपृष्ठवंशसन्धिं यावत् स्वसंज्ञयोर्धमन्योरन्तःपार्श्वगे । तयोरेकैका अधिश्रोणिकया आभ्यन्तर्या मिलिता अधिश्रोणिकां साधारणीं निर्मिमीते। तदापूरण्यश्च सिरास्तिस्नः एकैकतो धमनीशाखासहचर्थः। यथा- अधरा औद्रिकी?, जघनवेष्टनिका गम्भीरा?, भगानुगा चेति। तासां स्थान- संस्थानादि तत्संज्ञकधमनोवद् विज्ञेयम्।</p>
+<p>अधिश्रोणिके आभ्यन्तयौँ नाम सिरे (१२३ चित्रम्) वस्ति- गुहान्तरीय सिरासु प्रधानभूते स्वसंज्ञयोर्धमन्योः पार्श्ववर्त्तिन्यौ। एकैका च आभ्यन्तर्यधिश्रोणिका तिकपृष्ठवंशसन्धानस्य पुरस्तादेकेकतो बाह्यया अधि- श्रोणिकाख्यसिरया मिलिता अधिश्रोणिकां साधारणीं नाम सिरां रचयति।</p>
+<p>एकैकस्या अधिश्रोणिकाया आभ्यन्तर्याः आपूरण्यः सिरास्तु प्रायेण धमनीसहचर्यः, ताः इत्थं वेदितव्याः । श्रोणिबहिर्देशतस्तत्प्रविष्टाः--उत्तराधर- नितम्बिन्यः सिराः६, श्रोणिवंक्षणिका सिरा॰, गुदोपस्थिकाः सिराश्च5। तिकपार्श्वतः,--तिकपार्श्विषयः सिराः2 तिकास्थनः पुरोभागे मिलिताः । गुदोपस्थान्तःसीम्नि, मध्यमा गुदान्तिका १°, वस्ति योनि गर्भाशयादिसमुत्धाः सिराश्च वक्ष्यमाणसिराचक्रेभ्यः सम्भूताः ।</p>
+<p>१। अधिश्रोणिके बाह्ये सिरे-External Iliac Veins. २। अधरा औदरिकी सिरा- Inferior Epigastric Vein. ३। जघनवेष्टनिका गम्भीरा सिरा—Deep Iliac Circumflex Vein. ४। भगानुगा सिरा-Pubic Vein. ४। अधिओणिके ग्राभ्यन्तयौं सिरे-Internal Iliac or HypogastricVeins. &amp; I उत्तराधरनितम्बन्यः सिराः-Superior and Inferior Gluteal Veins. ७। श्रोगिवंज्ञगिका सिरा-Obturator Vein. ८। गुद्रोपस्थिकाः - सिरा:-Inferior Pudendal Veins, ६। त्रिकपार्श्विक्यः सिरा:-Lateral Sacral Veins. १०। मध्यमा गुदान्तिका सिरा-Middle Hæmorrhoidal Vein.</p>
+<p>[ १२४ चितम् ]</p>
+<p>हार्दिक्यः सिराः ( हृद्यपृष्ठस्थाः )।</p>
+<p>तोरगाी महाधमनी फुस्फुसाभिगा धमनी</p>
+<p>वामालिन्दः</p>
+<p>दुत्तिगालिन्दः</p>
+<p>फुस्फुसप्रमवे सिरे</p>
+<p>(वामे)</p>
+<p>फुस्फुसप्रभवे</p>
+<p>सिरे (दत्तिगो) हार्दिकी मुलसिरा</p>
+<p>दत्तिग्गनिलयः</p>
+<p>वामनिलयः</p>
+<p>ग्रधर-</p>
+<p>महासिरा-</p>
+<p>च्छिद्रम्</p>
+<p>हार्दिकी मूलसिरा</p>
+<p>ग्रपरा हार्दिक्यः सिराः</p>
+<p>श्रोगि-वस्ति-गुद्दोपस्थिकाः सिराः ।</p>
+<p>ग्रधरा महासिरा</p>
+<p>महाधमनी</p>
+<p>वहिः</p>
+<p>भ्रौपस्थिकं सिराचक्रम्। ग्रनुवस्तिकं सिराचक्रम्। गुदोपस्थिका सिरा।</p>
+<p>[१। अनुकटिकाः सिराः। २। अधिश्रोणिका साधारणी सिरा। ३। अधिश्रोणिका त्राभ्यन्तरी सिरा (दत्तिग्रा वामा च)। ४। उत्तरगुदान्तिका सिरा। ४। गुद्वेष्टनं सिरा- चक्रम्। ६। शिश्वपृष्टिका सिरा। ७। पौरुषग्रन्थिवेष्टनं सिराचक्रम्। ८। वीर्यवाहिनी। ह। श्रोणिवंत्तणिका सिरा। १०। अधिश्रोणिका बाह्या सिरा। ११। गवीन्या उत्तर- कत्तितांशः । १२ । अनुवृषणिका सिरा धमनी च । ग-गुदनलिका । ]</p>
+<p>चत्वारि च सिराचकाणि वस्तिगुहान्तर्द्र ष्टत्यानि । तद्यथा-</p>
+<p>(क) गुद्वेष्टनं सिराचक्रम्' (१२५ चितम्)। तत् पुञ्जीभूतैः सिराव्रतानैस्तिसृषु सिरासु परिणतैः साक्षात् परम्परया वा पूरयति अधिश्रोणिका- माभ्यन्तरीं नाम सिराम्। ताश्च सिरा उत्तर-मध्यमाऽधरगुदान्तिकासंज्ञाः । तासामान्तिकीभिः सिराभिरपि सम्बन्धः, परम्परया च प्रतीहारिण्या सिरया। सम्बध्यते च तत् सिराचकमनुवस्तिकसिराचकेण, स्त्रियास्तु अनुयोनि- गर्भाशयिकेणापि। तच्चेदं गुद्वेष्टनं सिराचकं बाह्यमाभ्यन्तरञ्चेति द्विधिम्। तयोराभ्यन्तरं सिराचक्रमायतप्रायाभिः सिराभिः पररूपरसंयुक्तौभिर्निर्मितम् अपानद्वारमावेष्ट्य प्रसृतम् । तत् प्रतीहारिण्या सिरया विशेषेण सम्बध्यते सिराप्रतानैरान्त्रिकीषु सिरासु प्रविष्टैः । तेनात सिराचक्रे ऊर्ध्वमुखं रक्तप्रसरणं चेद्वरुध्यते ( याकृतरक्तसंवहनस्य बाधितत्वाद् ), तदा पुरीषोत्सर्गकाले निर्भिन्नैः सिरामुखैरपानस्थैः प्रवर्त्तते शोणितनिःस्त्रवो बहुशः । तानि हि सिरामुखानि त्वक्कलावृतानि रक्तार्शसामायतनानि।</p>
+<p>(ख) ऋौपस्थिकं सिराचक्रम् (१२५ चितम् ) भगास्थि- सन्धानाधस्तादुपस्थमूलस्थम्। निमींयते च तत् शिश्वपृष्टिकाभ्यां सिराभ्यां (स्त्रियास्तु भगपृष्ठिकाभिः सिराभिः ), वस्तिद्वारस्थं पौरुषप्रन्थिं परितः स्थिताभिः सिराभिश्च। सम्बन्धश्चास्य सिराचकस्य सिराप्रतानैरनुवस्तिकेन सिराचकेण।</p>
+<p>(ग) अनुवस्तिकं सिराचकं वस्तिसंबेष्टनम (१२५ चितम्), तस्य सम्बन्धः स्त्रिया अनुयोनिकसिराचकेण, पुंसस्तु पूर्वोक्ताभ्यां सिराचकाभ्याम् ।</p>
+<p>(घ) अनुयोनि-गर्भाशयिकं नाम सिराचक्रम योनि-गर्भाशययोः संवेष्टनभूतम् । तद् अनुयोनिकमनुगर्भाशयिकं चेति द्वेधा विभज्यते । तयोः पूर्वोक्तैः सर्वैरपि सिराचक्रैः सम्बन्धः । परिणामे च अनुयोनिकसिराचकीयं रक्तं द्वाभ्यामनुयोनिकाभ्यां सिराभ्यामधिश्रोणिकामाभ्यन्तरों सिरां प्रविशति। अनुगर्भाशयिकसिराचकस्य रक्तमपि द्वाभ्यामनुगर्भाशयिकोभ्यां सिराभ्याम् तामेव सिराम् ।</p>
+<p>गुद्वेष्टनं सिराचक्रम्—Hæmorrhoidal Plexus of Veins. २। उत्तर-मध्यमाऽधर- गुदान्तिकाः सिराः-Superior, Middle &amp; Inferior Hæmorrhoidal Veins. ३ । श्रोपस्थिकं सिराचक्रम्-Pudendal Plexus of Veins. ४। ग्रानुवस्तिकं सिराचक्रम्-Vesical Plexus of Veins. &amp; 1 अनुयोनि-गर्भाशयिकं सिराचक्रम्-Utero-vaginal Plexus of Veins,</p>
+<p>अधिश्रोगिके साधारगयों ' नाम महत्यों काण्डसिरे ( १२५ चितम् ) तिकपृष्ठवंशसन्धानस्य पुरोभागात्तिर्थंगन्तर्मुखं गत्वा चतुर्थं-पञ्चमकटिकशेरुकासन्धेः पुरस्ताद् दक्षिणतो मिलिते अधरां महासिरां रचयतः । तयोरेकैका स्वसंज्ञयो- र्बाह्याभ्यन्तरसिरयोः संयोगेन सम्भूता । तयोः दक्षिणा हरूवा सरलप्राया च, सा स्वसंज्ञाया धमन्याः पृष्ठे पाश्वतश्च दृश्या। वामा दीर्घा तिरश्चीना च, सा आदौ स्वसंज्ञायाः धमन्याः अन्तः सोम्नि, ततश्च तत्पृष्ठतो वत्ते । एकैका च सा कटिश्रोणिकां नाम सिरां संग्रहाति, तिकपार्श्विकां च कदाचित्। वामा तु तिकमध्याम् अपोति विशेषः ।</p>
+<p>अथ अधरा महासिरा।</p>
+<p>अधरा महासिरा अधरशरीरार्धस्य रक्तसंप्राहिणी ( १२३।१२५</p>
+<p>सा साधारण्योरधिश्रोणिकासिरयोः संयोगेन निर्मिता, चतुर्थ- चित्रयोः)। पञ्चमकटिकशेरुकासन्धेरूध्वं पुरश्च महाधमन्या दक्षिणपार्श्वानुक्रमेणोध्वं प्रसृता यकत्पृष्ठस्थायां गम्भीरपरिखायां धार्यते। ततश्चोध्वभ् महाप्राचीरां निर्भिद्य पूर्वोक्तेन महासिराच्छिद्रपथेन उरोगुहां प्रविष्टाऽसौ हृद्यस्य दक्षिणालिन्द्मधो- देशात् प्रविशति हृद्यधरेण कलाकोषेण संवृतमुखी । अस्ति च तन्मुखे सिराकपाटिका रक्तस्य अधःप्रतिनिवर्त्तनवारणी, सा गर्भस्थशिशोरेव विशेषतः कार्यकरी स्फुटतरा च।</p>
+<p>एष चास्या व्यतिकरः उद्रगुहायामधरोध्वक्रमेण। अस्याः पुरस्ताद्- अन्त्रबन्धनीनां मूलदेशः, दक्षिणानुवृषणिका धमनी, प्रहण्याः अधरभागः, अग्न्याशयस्य शीर्षदेशः, पित्तवहा नलिका, प्रतोहारिणी सिरा, अभियाकृती धमनी, यकत्पृष्ठं च। पश्चिमतः-पृष्ठवंशः, दक्षिणा कटिलम्बिनी दोर्घा नाम पेशो, महाप्राचीरायाः दक्षिणमूलं, धमन्यश्च दक्षिणाः सप्त (अधरमहाप्राचीरिका, अनुबुका, अधिबृकिणी, अनुकटिकाश्चतस्रश्चेति ), पिङ्गलाख्या स्वतन्वनाड़ी, दक्षिणाधिबृकश्च। अस्या दक्षिणतः-दक्षिणबृकः, गवीनी च दक्षिणा। वामतस्तु महाधमनो, महाप्राचीराया दक्षिणमूलम्, यक्तदेकदेशश्चेति।</p>
+<p>१। अधिश्रोगिके साधारगयौ कागडसिरे-Common Iliac Veins. २। कटिश्रोगिका सिरा-Ilio-lumber Vein. ३। त्रिकपार्श्विका सिरा--Lateral Sacral Vein. 8। त्रिक- मध्या सिरा-Middle Sacral Vein. ४। ग्राधरा महासिरा-Inferior Vena Cava, ६। गवीनी—Ureter. भिरापूर्यते । ताश्च सिराः यथा--अनुकटिकाः ( अष्टौ ), दक्षिणा अनुवृषणिका (स्त्रियास्तु अनुबीजकोषिका), अनुबुक्ता, दक्षिणा अधिबृक्तिणी, दक्षिणा अधर- प्राचोरिका, याकृतसिराश्चेति षडुविधाः । , तत -</p>
+<p>अनुकटिकाः ' नाम सिराः पृष्ठवंशस्य एकैकतश्चतस्रः स्वसंज्ञकधमनो- सहचर्यः (१२३ चितम्)। ताः कटिपृष्ठोदरोयाणां विशेषतश्च पृष्ठवंशीयानां सिराणां रक्तसंप्राहिण्यः । अस्ति च तासां पुरोवंशिकाद्याभिः सिराभियोंजनी सिरा आरोहिणो अनुकटिकाः नाम पृष्ठवंशपुरस्तादूर्ध्वगा।</p>
+<p>अनुवृषणिके नाम सिरे तदाख्यधमनोसहचयों वृषणपृष्ठस्थयोः सिरा- जालयोर्ब षणवन्धनीद्रये पुञ्जीभूतयोः रक्तसंग्राहिण्यौ । एकैकतश्च सिराजालात् सम्भूतास्त्रिचतुराः सिराः वंक्षणसुरङ्गापथेनोध्वं प्रसृताः क्रमेण द्वयोः सिरयोः स्वसंज्ञकश्रमनोसह्चयोंः परिणमन्ति । तत दक्षिणा अनुवृषणिका अधरमहासिरां प्रविशति, वामा तु वामामनुब्कामिति विशेषः । स्त्रियास्तु ते एव अनुवोजकोषिके 8 नाम वीजकोषाभ्यामागते सिरे भवतः ।</p>
+<p>अनुब्रकभे नाम स्थूलसिरे वृक्ताभ्यां विनिगैते स्वसंज्ञयोर्धमन्योः पुरःस्थे (१२३ चित्रम्)। तयोर्वामा दक्षिणायास्त्रिगुणदीर्घा महाधमन्याः पुरोभागमुल्लंघ्य प्रस्ता, सा वामामनुब्काम् अधरमहाप्राचोरिकामधिबृक्तिणोश्च सिरां संग्रहाति। दक्षिणा च प्रायस्ता एव सिराः उभयोश्च तयोरधरमहासिरायां प्रवेशः ।</p>
+<p>अधिवृक्तिण्यो ( १२३ चित्रम् ) अधिवृक्ताभ्यां विनिर्गते ( १२३ चित्रम् ) तदाख्यधमनोसख्यौ। तयोईक्षिणा अधरां महासिरां, वामा च वामामनुब्कां प्रविशति ।</p>
+<p>अधरमहाप्राचीरिका° नाम द्वित्राः सिराः महाप्राचीरायास्तलदेशसम्भूताः धमनोसख्यः। तासां दक्षिणा एकैव प्रायः, सा अधरमहासिरां प्रविष्टा।</p>
+<p>वामा तु सिराद्रयो अनुबुक्ताम् अधिवृक्तिणीमधरमहासिरां वा।</p>
+<p>१। अनुकटिकाः सिराः-Lumbar Veins. २। आरोहिग्री अनुकटिका सिरा- Ascending Lumbar Vein. 31 अनुवृषगिके सिरे-Testicular Veins. 81 अनु- बोजकोषिके सिरे-Ovarian Veins. ४। ग्रानुबृक्ते सिरे-Renal Veins. ६। ग्राध- बुक्तिगयौ सिरे-Supra-renal Veins. ७। अधरमहाप्राचीरिकाः सिराः-Inferior Phrenic Veins.</p>
+<p>याकृतसिराः पुनर्याकृतरक्तस्य संग्राहिण्यः । ताः प्रतीहारिण्याः सिरायाः शाखाप्रतानैर्थकृति विकोर्णं रसमिश्रं रक्तं तत्न निर्विषीकृतं सूक्ष्माभिः सिराभिः समूह्य क्रमशः परिणामेण स्थूलीभूताः तिखषु स्थूलसिरासु, कासुचित् तनुसिरासु च यकृत्पृष्ठनिगूढासु परिणर्मन्ति । प्रविशन्ति च ताः अधरां महासिरां तस्या यकृत्पृष्ठसंसक्तं भागमाश्रित्य।</p>
+<p>अथ प्रतीहारिणी सिरा।</p>
+<p>प्रतीहारिगा महासिग (१२६ चितम्) आमाशय-पक्ताशययोः अन्नरसमिश्रं सिरारक्तं, म्लोहाऽग्न्याशय-पित्तकोषीयं सिरारकञ्च समूह्य यक्तद्न्तः</p>
+<p>सा अन्नरसस्य अविशोधितस्य साक्षान्महासिरागमनं वारयतोति ? प्रापयति । तथासंज्ञा। सेयं सिरा यकृति अभियाकृतधमन्या सह स्वयमपि धमनीवच्छाखा- प्रशाखादिभिः प्रसृता याकृतपिएडाणुकानि® परितः कन्दिकान्तरालाः सिरा- स्तजालकानि च रचयति । पिएडाणुकेषु प्राप्तपाकस्य च तद्रक्तस्य संग्रहो याकृतीभिः सूक्ष्मसिराभिः पिएडाणुकानां केन्द्रभ्यो निर्गताभिः । याकृतसिरास्तु वर्णितपूर्वाः ।</p>
+<p>साऽसौ प्रतीहारिणी सिरा प्रायश्चतुरंगुलदीर्घा द्वितीयकटिकशेरुका- पुरोदेशादारभ्य तिरश्चीनगत्या यकृद्भिगता । तथाविधायाश्च तस्याः पुरस्ताद् दूश्या अग्न्याशयस्य ग्रीवा, पश्चिमतश्च अधरा महासिरा। यकृत्प्रवेशात् पूर्वंश्च सा द्वयोः शांखयोर्विभज्यते। तयोर्दक्षिणा शाखा पित्तकोषप्रभवया सिरया मिलिता, यक्तद्दक्षिणपिण्डं प्रविशति। वामा तु दीर्घतरा अग्रिम पश्चिम- मध्यमयकृत्पिण्डेषु प्रशाखाद्वयं प्रेरयन्ती यकृद्वामपिण्डं प्रविष्टा। तस्यां च यक्तत्प्रवेशात् पूर्वमेव प्रविष्टाः परिनाभिका योजन्ये। नाम सिरा वक्ष्यमाणाः। पूर्यते च तया गर्भस्थशिशोः संवाहिन्यौ नाम महासिरे पूर्वपश्चिमदेशयोः ।</p>
+<p>एनां च प्रतीहारिणीसंज्ञां महासिरामापूरयन्ति पञ्च मुख्याः सिराः यथा - ष्ठें हिको, उत्तरान्तिकी, आमाशयकोड़िका, अनुग्रहणिका, पित्तकोषिणी चेति, परिनाभिका योजन्यो नाम तनुसिराश्च परिसरीयाः। तत्न -</p>
+<p>प्ने हिकी " नाम स्थूलसिरा (१२६ चित्रम्) म्लोहवृन्तात् पञ्चषााभिर्मूल- सिराभिः सम्भूय एकोभूता अग्न्याशयस्य ऊर्ध्वधारानुकमेण दक्षिणतः अनुप्रस्थं</p>
+<p>याकृतसिराः-Hepatic Veins. २। प्रतिहारिणो महासिरा-Portal Vein.<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">4</a></sup></p>
+<p>प्रतीहारिग्गी महासिरा</p>
+<p>( आशयव्यतिकरेण दर्शिता )</p>
+<p>म्रीहा</p>
+<p>बृहदन्त्रम्</p>
+<p>(ग्रवरोहि-</p>
+<p>भागः )&amp;</p>
+<p>उत्तरगुदम्</p>
+<p>त्रधरगुदम्</p>
+<p>ख-प्रतीहारिग्री महासिरा।</p>
+<p>ग-पित्तस्रोतः।</p>
+<p>पित्ताशयः । चत्रव्याख्या- ( आरोहिभागः )। ङ---उगडुकम्। ग्रा--ग्रामाशयः। य-य---यकृत्। १। ग्रान्याशयः । २। ग्रहणयाः कर्त्तितांशः । ३। ग्राधरान्त्रिकी सिरा । ४। उत्तरान्त्रिकी सिरा। ४। चुद्रान्त्रप्रभवाः सिराः। 🛞 बृहदन्त्रस्य मध्यभागस्तु चित्रे कर्त्तितः ग्रपसारितरच ग्रग्न्याशयादिप्रदर्शनाय। nd a</p>
+<p>19991997</p>
+<p>1.14 21 21 प्रस्ता। सेयं मध्येपथमग्न्याशयप्रभवाभिः सिराभिरापूरिता शेषभागे आमाशयो- तथाभिईस्वसिराभिः, दक्षिणया आमशयतलिका ख्यया सिरया वा मिलिता विशेषेण स्थूलत्वमापद्यते । संयुज्यते चेयमधरान्तिक्या सिरया अग्न्याशयशिरसि प्रतीहारिण्या महासिरया संयोगाय।</p>
+<p>उत्तरान्त्रिकी नाम स्थूलसिरा (१२६ चित्रम्) स्वनामधमनी सहचरी क्षुद्रान्त्रेभ्यो बृहदन्त्रस्य आरोहिभागात्, मध्यमभागाच सम्भूतैः सिराप्रतानैः परस्परमिलितैरापूर्यते । सा अन्तमूलबन्धन्यामूर्ध्वमुखं प्रसता क्रमशः स्थूला अग्न्याशयकोड़देशमाश्रित्य तत्पृष्ठतः ष्ठे हिक्या सिरया संमिलिता प्रतिहारिणीं निर्मिमीते । वपाऽमाशयिकाद्याः सिराश्च उत्तरान्तिकीमेव सिरां प्रविष्टाः ।</p>
+<p>अधरान्त्रिकी गम सिरा तु तद्वद् बृहदन्तस्य अवरोहिभागाद् रक्त- संग्राहिणी (१२६ चितम्), अग्न्याशयपृष्ठे ष्ठे हिषया सिरया मिलिता।</p>
+<p>आमाशयकोडिका® नाम सिरा (१२६ चितम्) आमाशयस्य कोरोद्रपरिधौ दूश्यते तत्पूर्वपश्चिमदेशस्थानां सिराणां संप्राहिणी। यकृद्वृन्तदेशे प्रहणीपृष्ठतः प्रतीहारिणीं महासिरां प्रविष्ठा।</p>
+<p>अनुग्रहगिका नाम हस्वसिरा (१२६ चितम्) प्रहणोपाश्विकाभि- स्तनुसिराभिरापूरिता तदुपकएठ एव प्रतीहारिणीं महासिरां प्रविशति वामतः।</p>
+<p>पत्तकोषिगाी सिरा च तादूगेव पत्तकोषपरिसरादागता प्रतीहारिण्याः सिराया दक्षिणशाखां विशति पित्तस्रोतसः पाश्वतः।</p>
+<p>परिनाभिका योजन्यः नाम सिराः पुनरुदरपुरःपरिसरे शुष्क- संबाहिनीमनुवर्त्तमाना नाभित ऊंध्वेम् प्रस्ताः प्रतीहारिण्या वामशाखां प्रविष्टाः। ताश्च उद्रपरिसरीयाभिः सिराभिरधिश्रोणिकाख्यसिराभिश्च सम्बन्धवत्यः।</p>
+<p>इदमतावधेयम् । जलोद्रादौ याकृतवस्तुनः क्रमशः शुष्कीभावाद् याकृतरक- संवहनस्य अवरोधे शनैः प्रवर्त्तमाने ताभिरेव सिराभिः आमाशय-पक्वाशयादिभ्य आगतस्य सिरारक्तस्य कथमपि सार्वकायिकसिरासु एकांशेन प्रवेशः, अपरांशेन उद्रगुहान्तजैलसञ्चयः । तेन उद्र्याणामुत्तानसिराणां तदा रूफुटतरत्वमिति विशेषः ।</p>
+<p>श्रामाशयतलिका सिरा-Right Gastro-epoploic Vein. २। उत्तरान्त्रिकी 'सिरा-Superior Mesenteric Vein. ३। ग्राधरान्त्रिको सिरा-Inferior Mesenteric Vein. 81 ग्रामाशयकोड्का सिरा-Coronary Gastric Vein. १। ग्रनुग्रहग्रिका सिरा-Pyloric Vein. ६ । पित्तकोषिणी सिरा-Cystic Vein. ७ ! Par-umbilical Veins.</p>
+<p>पृष्ठवंशीयाः सिराः पुनरसंख्याः विश्वित्रसन्निवेशाश्च (१२७ चितम्)। ताः कशेरुकाः संवेष्ट्य बहिरन्तः अस्थ्यन्तश्च सवंतस्तिष्ठन्ति परस्परयोजनोभिः सिराभिः सहिताः । तासां चतुर्धा विभागो वर्णनासोकर्याय । तद्यथा-</p>
+<p>(१) काशेरुकसिराचकं बाह्य'' कशेरुकाणां बहिःपरिधिसंवेष्टनम्। तच अग्रिम-पश्चिमयोः सिराचकयोः रूफुटतरं विभक्तम्। तत अग्रिमं कशेरु- पिएडानां पुरःस्थम्, पिएडान्तरीयसिराभिरापूर्यते विशेषेण। पश्चिमं काशेरुक- सिराचकं पृष्ठस्थम्, तस्याः पूरणं प्रायेण गम्भोरपृष्ठपेशीप्रभवाभिः सिराभिः।</p>
+<p>(२) काशेरुकसिराचक्रमाभ्यन्तरं सुषुम्नाविवरस्य संवेष्टनम् (चित्रे २ सु २)। तत् सुषुम्नाकाएडवृतिषु अस्थिमयस्य विवरपरिधेश्चान्तराले वर्त्तते, स्थूलतराभिः सिराभिः कशेरुपिएडपृष्ठस्थाभिरुपचितं विशेषात्।</p>
+<p>(३) कशेरुपिएडान्तरीयाः सिराः कशेरुकापिएडानि निर्भिध शरगत्या बहिर्गताः बाह्याभ्यन्तरयोः सिराचकयोः प्रविष्टाः। सिराचकयोजन्यः सिराश्च तेषु सर्वतः प्रसृताः</p>
+<p>[ १२७ चिकम् ] परस्परसम्बन्धिन्यः।</p>
+<p>(४) कशेष्टचक्रान्तरीयाः सिराः * करोरुचकान्तरालस्थितै- शिछद्रैर्नाडोभिः सह निर्गताः। ताः बाह्याभ्यन्तरसिराचक्रयोः शोणितं संगृह्य प्रीवा-मध्य-</p>
+<p>२ सु कायाभ्यन्तरीयासु सिरासु इत्थ- मर्पयन्ति । श्रीवागताः मस्तिष्क- मातृकयोः सिरयोः, पृष्ठभागीयाः पर्शुकानुगासु, कटिगताः अनु- कटिकासु तिकपाश्चिकासु चेति।</p>
+<p>११४ कशरुकावष्टन सिराजालम्।</p>
+<p>समाप्यते चैतावता सिराखएडम्।</p>
+<p>काशेरकसिराचकं बाह्यम्-External Vertebral Venous Plexuses. २। काशेरक- सिराचक्रमाभ्यन्तरम्—Internal Vertebral Venous Plexuses.</p>
+<p>३। कशेरुपिगडान्तरीयाः सिरा:-Inter-vertebral Veins. ४। करोरुचकान्तरीयाः सिराः-Basi-vertebral Veins.</p>
+<p>प्रत्यज्ञशारीरम्</p>
+<p>रसायनीखण्डम् ।</p>
+<p>प्रथमोऽध्यायः ।</p>
+<p>अथातो रसायनीसामान्यवर्णनीयमध्यायं व्याख्यास्यामः ।</p>
+<p>रसायन्यः ' नाम सूक्ष्माः रसवाहिन्यः प्रणालिकाः सर्वत शरीरे प्रसृताः, अन्यत्र नख-रोम-बहिस्त्वक्-तघणास्थिभ्यः। तासां सूक्ष्मतरास्तनुस्वच्छेन प्राचोरिकाद्वयेन निर्मिताः, अन्यास्तु प्राचोरिकालयेण। आकृतितश्च सर्वा अपि ताः सूक्ष्ममुक्तामालिकाकाराः शिथिलकार्पाससूत्वाकारा वा ।</p>
+<p>रसश्च द्विविधः-शुद्धो मिश्रश्चेति। तत यः शोणितस्य तन्वच्छभागो लसीकाख्यो जालकेभ्यः स्यन्दमानो धातून् पुष्णाति, धातुपोषणावशिष्टश्च रसायनीभिः प्रतिनिवर्त्तते, स शुद्धः १। यः पुनरन्त्रेभ्यो दुग्धघृतादीनां रूनेहबहुलः सारो लसीकामिश्रः पयस्विनीसंज्ञेः स्रोतोभिराइष्यमाणो रसप्रपां प्रविशति, स मिश्रः। तस्य पायसः इति संज्ञा, तत्सादृश्यात्। सोऽसौ द्विचिधोऽपि रसो रसकुल्याभ्यां गलमूलिकयोः सिरयोः प्रविशति, ततश्चोत्तरमहासिराम्।</p>
+<p>असंख्याश्च ता रसायन्यः कक्षावंक्षणोद्राद्प्रिदेशेष्ववस्थितान् रसग्रन्थीन् प्रविशन्ति, समर्पयन्ति च स्वरसं तद्भ्यन्तरतः । स च रसस्तेषु संचरन् सम्यग्वि- शोधितो बहिरभिप्रवर्त्तते नवीनाभिः रसायनीभिः । ताश्चाप्रे प्रसरन्त्यो मध्येपथ- मपराभिरपि रसायनोभिर्मिलिताः पुनरपि तादृशान् प्रन्थीन् प्रविशन्ति । पवञ्चोत्तरोत्तरं परस्पर-संमेलनेन स्थूलस्थूलाः स्वल्पतरसंख्याश्च ताः रसप्रपां रसकुल्ये वा प्रविशन्ति । सन्ति च तासु कपाटिकाः सिराकपाटिकावत्, स्रसोकायाः प्रतिनिवत्तनवारणाय । ताश्च कपाटिकाः रसकुल्ययोः स्फुटतमाः ।</p>
+<p>कार्यं तावदु रसायनीनां न केवलं रससंवहनं किन्तु शोषणमपि अभ्यङ्गा- दोनाम्। सविषकण्टकादिवेधे श्लीपदादौ च रसायनीनां व्रणशोधः स्थूलीभावश्च।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0196.jpg" alt="Page 196 of the scan: a picture, a plate or a page with little text." loading="lazy" width="834" height="1400">
+<figcaption><strong>Scan page 196.</strong> Page 196 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0199.jpg" alt="Page 199 of the scan: a picture, a plate or a page with little text." loading="lazy" width="834" height="1400">
+<figcaption><strong>Scan page 199.</strong> Page 199 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0206.jpg" alt="Page 206 of the scan: a picture, a plate or a page with little text." loading="lazy" width="834" height="1400">
+<figcaption><strong>Scan page 206.</strong> Page 206 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 174–208 of the <a href="https://archive.org/details/wg169">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p174-1">
+<p>व्याख्यातपूर्वाणि धमनोखएडादो । न च सन्ति सिराकपाटिकाः सर्वासु सिरासु। उत्तराऽधरमहासिरयोः, प्रतीहारिण्यां सिरायां, मस्तिष्क-यष्टद्-वृक्क- गर्भाशयादिप्रभवासु सिरासु, गर्भस्थशिशोः संवाहिन्यां महासिरायां च कपाटिका- नामदर्शनात् । सिराकञ्चुकानि च धमनीकञ्चुकेभ्योऽभिन्नानि बहुशः ।</p>
+<p>🛞 सिरापदं प्रत्यज्ञशारीरे पारिभाषिकार्थविशेषे रूढ़म् । वैद्यके तु कचिद् धमन्यर्थेऽपि ततु-</p>
+<p>विवेचितञ्चैतदस्मदीये “संज्ञापञ्चकविमर्शे”।</p>
+<p>१। विष्णुपदामृतं-Oxygen. प्रयोगः । २। उत्तरोत्तरसंयोगपुष्टा हि सिराः स्थूल-स्थूलतराकृतयः,</p>
+<p>उत्तरोत्तरविभागमूलास्तु धमन्यः क्रमशस्तनूभूताः । ३ । Cranial Sinuses. ४ । सिराप्राचीरिकाः-Media or Wails of Veins. x । सिराकपाटिकाः-Valves of Veins, ६। सिराकञ्चुकान-Sheaths of Veins,&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>ग्रौर्वी धमनी, तदन्तःसीम्नि ग्रौर्वी सिरा</p>
+<p>ऊरुजानुपृष्टिका सिरा</p>
+<p>त्वाची नाड़ी</p>
+<p>ह्रस्वोत्ताना सिरा</p>
+<p>पादपृष्टिका</p>
+<p>सिरा (क)-समग्रं दत्तिगासक्थि ( सम्मुखतो दृष्टम् ) । (ख)-दत्तिगाजङ्घा ( पश्चिमतो दृष्टा ) ।</p>
+<p>( द-द-दीर्घोत्ताना सिरा )&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>(120004)&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>३। तादृशस्य ऋविगुद्धरक्तस्य विधवन्मारकत्त्रात् । ४। याकृतपिगडाग्रुकसमष्टयस्तु कन्द्रिकासंज्ञाः । तद्वर्णनं यक्तद्वर्णने द्रष्टव्यम्। ४। स्नेहिको सिरा-Splenic or Lienal Vein.&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. धमनीखण्डम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. धमनीखण्डम्
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. रसायनीखण्डम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. रसायनीखण्डम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

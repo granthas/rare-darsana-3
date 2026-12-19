@@ -1,0 +1,653 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31567-text/the-wave-properties-of-electrons.html">
+<link rel="prev" href="the-toxicity-of-molecules-and-ions.html">
+<link rel="next" href="symposium-on-the-outlook-for-higher-education-in-the-united.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. THE WAVE PROPERTIES OF ELECTRONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-the-wave-properties-of-electrons" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. THE WAVE PROPERTIES OF ELECTRONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-the-200-inch-telescope.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WHY THE 200-INCH TELESCOPE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ten-unsolved-mysteries-of-the-stellar-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. TEN UNSOLVED MYSTERIES OF THE STELLAR UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="antarctica.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ANTARCTICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-on-weathering-and-soil-formation-in-tropical-high.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. STUDIES ON WEATHERING AND SOIL FORMATION IN TROPICAL HIGH ALTITUDES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-changed-conception-of-the-constitution.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CHANGED CONCEPTION OF THE CONSTITUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-vertebrate-fossils-from-the-lower-eocene-of-the-bighorn.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NEW VERTEBRATE FOSSILS FROM THE LOWER EOCENE OF THE BIGHORN BASIN, WYOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upper-cretaceous-dinosaur-faunas-of-north-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. UPPER CRETACEOUS DINOSAUR FAUNAS OF NORTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parallel-connections-of-identical-nets.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PARALLEL CONNECTIONS OF IDENTICAL NETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recent-progress-in-the-field-of-old-world-prehistory.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. RECENT PROGRESS IN THE FIELD OF OLD WORLD PREHISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glozel-a-mystery.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GLOZEL: A MYSTERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-current-status-of-international-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE CURRENT STATUS OF INTERNATIONAL LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-natural-chemical-regulation-of-growth-by-increase-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE NATURAL CHEMICAL REGULATION OF GROWTH BY INCREASE IN CELL NUMBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recent-archaeological-discoveries-in-the-philippines-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. RECENT ARCHAEOLOGICAL DISCOVERIES IN THE PHILIPPINES AND THEIR BEARING ON THE PRE-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-toxicity-of-molecules-and-ions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE TOXICITY OF MOLECULES AND IONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. THE WAVE PROPERTIES OF ELECTRONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-wave-properties-of-electrons.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. THE WAVE PROPERTIES OF ELECTRONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-the-wave-properties-of-electrons" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 THE WAVE PROPERTIES OF ELECTRONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="symposium-on-the-outlook-for-higher-education-in-the-united.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SYMPOSIUM ON THE OUTLOOK FOR HIGHER EDUCATION IN THE UNITED STATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-outlook-for-higher-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE OUTLOOK FOR HIGHER EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comment-on-college-administration.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. A COMMENT ON COLLEGE ADMINISTRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-surface-precipitation-reaction-of-living-cells.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE SURFACE PRECIPITATION REACTION OF LIVING CELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kinetics-of-bioluminescent-reactions-of-short-duration.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE KINETICS OF BIOLUMINESCENT REACTIONS OF SHORT DURATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-geography-of-american-peppers.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE GEOGRAPHY OF AMERICAN PEPPERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lengthened-growth-periods-and-continuous-growth.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. LENGTHENED GROWTH PERIODS AND CONTINUOUS GROWTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vergil-after-two-thousand-years.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. VERGIL AFTER TWO THOUSAND YEARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-electro-chemical-interpretation-of-memory.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AN ELECTRO-CHEMICAL INTERPRETATION OF MEMORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-phases-of-railroad-consolidation.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SOME PHASES OF RAILROAD CONSOLIDATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="identical-twins-as-biological-controls-in-educational-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. IDENTICAL TWINS AS BIOLOGICAL CONTROLS IN EDUCATIONAL AND OTHER HUMAN PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recent-trends-in-anthropology.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. RECENT TRENDS IN ANTHROPOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-certain-silurian-fish-like-forms-from-norway.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ON CERTAIN SILURIAN FISH-LIKE FORMS FROM NORWAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-introductory-statement-to-the-symposium.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. AN INTRODUCTORY STATEMENT TO THE SYMPOSIUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-structure-and-rotation-of-the-galaxy.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE STRUCTURE AND ROTATION OF THE GALAXY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-physics-of-a-star.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE PHYSICS OF A STAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heights-in-the-chromosphere-from-eclipse-spectra.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. HEIGHTS IN THE CHROMOSPHERE FROM ECLIPSE SPECTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-millennium-of-biblical-history-in-the-light-of-recent.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. A MILLENNIUM OF BIBLICAL HISTORY IN THE LIGHT OF RECENT EXCAVATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stratigraphy-and-paleontology-of-the-paleocene-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. STRATIGRAPHY AND PALEONTOLOGY OF THE PALEOCENE OF NORTHEASTERN WYOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addresses-made-at-the-dinner-commemorating-the-one-hundred.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDRESSES MADE AT THE DINNER COMMEMORATING THE ONE HUNDRED AND FIFTIETH ANNIVERSARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addresses-made-at-the-annual-dinner-of-the-american.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDRESSES MADE AT THE ANNUAL DINNER OF THE AMERICAN PHILOSOPHICAL SOCIETY HELD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-the-wave-properties-of-electrons" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 THE WAVE PROPERTIES OF ELECTRONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-the-wave-properties-of-electrons">Chapter 15: THE WAVE PROPERTIES OF ELECTRONS<a class="headerlink" href="#chapter-15-the-wave-properties-of-electrons" title="Permanent link">&para;</a></h1>
+<h2 id="151-the-wave-properties-of-electrons">15.1 THE WAVE PROPERTIES OF ELECTRONS<a class="headerlink" href="#151-the-wave-properties-of-electrons" title="Permanent link">&para;</a></h2>
+<p>interesting matters is the difficulty experienced in physics at the present time in forming tangible conceptions of certain processes and certain relationships which have been discovered since the beginning of this century—in particular, the difficulty in forming any mental picture of the so-called quantum processes or of visualizing electrons which behave in some circumstances as particles and in others as waves.</p>
+<p>If I follow Dr. Dercum, these difficulties in comprehension arise from limitations imposed upon our thinking processes by the nature of our neural protoplasm. If we were equipped with a better kind of protoplasm, one more completely re-sponsive to stimulations by our environment, and capable of a more varied reaction to these stimulations, our comprehension of our environment would be, or at any rate could be, more complete. Things which are incomprehensible to us with our present equipment would in these imagined conditions present fewer difficulties. An individual who has been blind and deaf since birth is capable necessarily of a less complete appreciation and comprehension of his environment than one with normal sight and hearing. And yet the individual with normal sight and hearing is, as we know, blind and deaf to great ranges of light and sound frequencies. It is conceivable even that other forms of stimulation exist in his environment for which he has evolved no receptors whatever.<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">1</a></sup> His conception of his environment and of the processes going on within it is, therefore, imperfect and incomplete and must forever remain so. This, as I understand it, is Dr. Dercum’s thesis, and it is, I think, a comforting one as it offers us a legitimate excuse for giving our neural protoplasm a much needed rest. If elements in our environment are, in the nature of the case, incomprehensible to us, it is certainly foolish of us to waste time trying to comprehend them. The difficulty in pursuing this policy is no doubt that we have no test for distinguishing, a priori, the comprehensible from the incomprehensible.</p>
+<p>It is not my purpose to discuss this fascinating subject, but to explain to you, as well as I can, one of the circumstances to which it owes its present interest: namely, the duality of apparently irreconcilable wave and corpuscular properties which characterizes electrons. This matter has not, I think, been presented previously to the Society. Before speaking of the newly discovered wave properties of electrons, I shall remind you briefly of some of the compelling reasons we have for regarding electrons as particles. It is important to do this in order that you may appreciate more fully the difficulty involved in regarding them at the same time as waves.</p>
+<p>It was discovered more than thirty years ago that the many varied and often beautiful phenomena which are observed in highly exhausted electrical discharge tubes—Geissler tubes, Crookes tubes, Roentgen ray tubes, and the like—are due primarily to a radiation proceeding from the cathodes of these devices. It was revealed in experiments made by J. J. Thomson in England and by Wiechert in Germany in the closing years of the last century that beams of this radiation are deflected in electric and magnetic fields, in just the manner in which we should expect them to be deflected if the radiation were a stream of swiftly moving negatively charged particles. It was found possible in fact to calculate from measurements of these deflections and other data the velocities of these hypothetical particles, and also the ratio of their electrical charge to their mass. The value found for this ratio was much</p>
+<p>THE WAVE PROPERTIES OF ELECTRONS 249 greater than the largest displayed by any kind of electrolytic ion, and from this it was inferred that the particles are much lighter than the lightest atoms. This evidence of the existence of a subatomic particle of definite charge and mass was readily accepted not only because the evidence was in itself convincing but also because the idea was nota newone. The existence of an ultimate unit of electric charge had already been inferred from Faraday’s Laws of Electrolysis, and the word “electron” had already been coined to designate this atom of electricity. Also, Lorentz, in attempting to explain the then recently discovered Zeeman effect, had formulated a partially successful theory in which it was assumed that particles of definite charge and mass exist within the atom. The value which had to be assigned to the charge-to-mass ratio of these, in order to obtain agreement of his theory with Zeeman’s observations, was the same as that found by Thomson and Wiechert in their more direct experiments.</p>
+<p>During twenty-five years of intensive experimentation which followed upon the work of Thomson and Wiechert, this conception of the electron as a subatomic negatively charged particle was repeatedly justified and confirmed by experiments of the most diversified kinds. Electrons were found to be a universal constituent of matter. They could be abstracted from any kind of matter in a variety of ways. They could be vaporized from matter by heating; they streamed forth under the solicitation of light and x-rays; they were - ejected spontaneously by radioactive materials. Measurements were made of their charge, most precisely in the famous oil drop experiments of Millikan. By combining this result with the most reliable determinations of the charge to mass ratio, one could write down a value for the mass of the electron correct probably to within a few parts in a thousand. Estimates could be made of its linear dimensions on the assumption that its mass was entirely electromagnetic. If any doubt had existed regarding the corpuscular nature of electrons, it must have been dispelled by the beautiful experiments of C. T. R. Wilson in which the tracks pursued by individual electrons in traversing a gas are rendered visible. The discreteness of electrons is further attested by the fluctuations which are observed in the current flowing from a heated filament; these are of just the character and magnitude to be expected for the random emission of charges of the known magnitude of electrons.</p>
+<p>The corpuscular nature of electronic radiations had been verified in what seemed every conceivable way. The conception seemed adequate and sufficient for all demands which might be made upon it. An elaborate theory based upon this conception of the electron had been built up to explain the optical and electrical properties of matter—and this conception was fundamental also to the famous theory of the atom devised by Bohr. It cannot be said, however, that this electron theory of matter was uniformly successful in all of its ramifications. It was, in fact, the deficiencies of this theory together with certain new conceptions from the field of optics which led Louis de Broglie to suggest about five years ago that the conception of the electron as a particle might in certain circumstances be found inadequate. The circumstances contemplated were those in which the system under consideration is one of atomic dimensions. It was de Broglie’s idea that in cases of this kind certain waves which he conceived of as associated with electrons might be expected to manifest themselves. The conception grew out of the reverse situation in optics in which light had come to be recognized as having corpuscular as well as wave properties, out of the mysterious correlation of frequency and energy which we meet with in quantum phenomena, and out of the correlation of mass and energy which appears in the theory of relativity. These were the antecedents of de Broglie’s idea, and yet in the last analysis the idea was arrived at by a brilliant leap of the imagination.</p>
+<p>It has been immensely fruitful. It has led to a new and remarkably successful conception of the atom from which the corpuscular electron as an essential feature has altogether disappeared. The planetary system of electrons conceived by</p>
+<p>THE WAVE PROPERTIES OF ELECTRONS 251 Bohr is replaced by a medium continuous though inhomogeneous, capable of natural vibrations. The fact that these vibrations take place in general in a space of more dimensions than three, and that we have as yet no idea what it is that vibrates, makes visualization of atomic processes a discouraging enterprise, and yet this is less disturbing to the theoretical physicist than might be supposed. He has outgrown the ambition of Lord Kelvin; he no longer tries to devise a mechanical model of every phenomenon. It has been discovered in fact, that a certain esthetic pleasure is derived from dealing in calculations with symbols which evoke no mental pictures whatever.</p>
+<p>De Broglie’s idea has been invaluable not only as the basis of a new theory of the atom, but also as the basis of an entirely new theory of mechanics. And in these developments de Broglie has been himself a leader. In its turn the new mechanical theory has suggested experiments by which the wavelike aspects of electrons might be demonstrated. Many of these experiments have now been made; it is of a few of them that I wish particularly to speak. The simplest of all is the experiment by which it is demonstrated that electrons are regularly or “specularly” reflected from the surface of a crystal. We find when a stream of electrons is directed against the face of a crystal that some of the incident particles return from it without loss of energy, and that most of these recede from the crystal face in the direction of regular reflection. The observation is illustrated in Fig. 1. The incident electrons approach the crystal in this particular case along a direction which makes an angle of 38 degrees with the normal to its surface. The curve on the right indicates the way in which the electrons scattered without loss of energy are distributed in direction; most of them depart in a direction lying in the plane of incidence and making with the normal to the crystal face the same angle as the incident beam. There is a strong and well defined beam of regularly reflected electrons. This phenomenon cannot be explained in terms of atoms and electrons as previously conceived.</p>
+<p>Picture the crystal built up of atoms, each of them enormous in size compared to an electron and each of them comprising a nucleus surrounded by a large number of electrons rotating in closed orbits. Imagine now an electron plunging into this galaxy of planetary systems. It is obviously a comet. The simplest event which may ensue will be a cometwise deflection of the electron in the field of some atom into which it happens to strike, and then a speeding away of the electron from the crystal without loss of energy. The direction taken by the departing electron will be determined by a number of circumstances, one of which will be the distance</p>
+<p>REGULAR REFLECTION OF ELECTRONS</p>
+<p>FROM SURFACE OF NICKEL CRYSTAL che ELECTRON ss</p>
+<p>GUN</p>
+<p>‘i MOVABLE</p>
+<p>* COLLECTOR pe i</p>
+<p>NICKEL . } what aoe oT ! CURRENT TO COLLECTOR rd V5, COLLECTOR ANGLE sy, BOMBARDING POTENTIAL 21 VOLTS</p>
+<p>ANGLE OF INCIDENCE 34 DEGREES</p>
+<p>Fic. 1 from its line of approach to the nucleus of the atom responsible for its deflection. This distance will be different for different electrons—and as a consequence electrons will be scattered more or less uniformly in all directions. This is the picture of electrons scattering in terms of Bohr atoms and purely corpuscular electrons, and it is quite inadequate to explain the strong beam of electrons which is observed leaving the crystal in the direction of regular reflection. This is a direction related to the plane of the crystal surface. Three atoms at least are required to fix this plane which means that the</p>
+<p>THE WAVE PROPERTIES OF ELECTRONS 253 incident electron has its direction of departure determined not by one atom alone but by three atoms at least. On the older view we should have to suppose that the incident electron in some way takes account of the positions of not fewer than three atoms, and from characteristics of the reflection which I shall mention later we should have to suppose the actual number to be much greater—fifty or a hundred at least.</p>
+<p>If on the other hand we regard the incident beam as a beam of waves instead of as a stream of particles, the regular reflection is readily explained; each wavefront of the beam comes in contact with all the atoms, and the regular reflection results, as in the case of x-rays, from constructive interference among the coherent secondary wave trains proceeding from the regularly arranged atoms of the crystal. Moreover, this view of the phenomenon enables us to understand the characteristics of the reflection to which I have already alludednamely, the way in which the intensity of the reflected beam varies with the speed of the electrons and their angle of incidence..</p>
+<p>The regular reflection of electrons from crystal surfaces is sufficient to establish the convenience of the conception that electrons are waves. The usefulness of the conception is not, however, limited to this particular phenomenon. There are many ways of demonstrating that x-rays are waves—or perhaps we should say, of demonstrating the convenience of the conception that x-rays are waves, Nearly all of these demonstrations have now been made also with electrons. These include the analogues of the Laue diffraction of heterogeneous waves by a single crystal, of the Hull, Debye-Scherrer diffraction of monochromatic waves by crystal aggregates, and of the diffraction of monochromatic waves by ruled gratings and narrow slits. The data of these experiments are available for the calculation of electron wavelengths, and these have the values predicted by de Broglie—a stream of electrons, each of momentum ?, behaves in these diffraction experiments as a beam of waves of wavelength inversely proportional to ~, the factor of proportionality being the Planckian constant A.</p>
+<p>To further illustrate these newly discovered properties of electrons I shall show you lantern slides of two very beautiful diffraction patterns produced recently by Drs. Eisenhut and Kaupp in the laboratory of the I. G. Farbenindustrie at Ludwigshafen in Germany. The first of these was obtained by directing a beam of high speed electrons through a thin film of silver, and intercepting the transmitted electrons by a photographic plate. The film is an aggregate of tiny crystals of random orientation and the pattern of rings which appears on the plate (Fig. 2) is just the pattern which is calculated</p>
+<p>Fic. 2 from the crystal structure of silver and the assumption that the incident beam is a beam of monochromatic waves. The wavelength of the waves may be calculated from the data of the experiment and compared with the theoretical wavelength calculated from the momentum of the electrons by means of de Broglie’s formula. The agreement, as has been found in all such cases, is within the limits of accuracy of the measurement. Diffraction patterns of this kind were first produced with electrons by G. P. Thomson of the University of Aberdeen.</p>
+<p>THE WAVE PROPERTIES OF ELECTRONS 255</p>
+<p>The second pattern I shall show you is by the same investigators, and is for electrons of the same speed. The difference is that the diffracting material is, in this case, a thin lamina of mica. (Fig. 3.) Patterns of this type were pro-</p>
+<p>Fic. -3 duced first by Kikuchi in Japan, and for some time there was no satisfactory explanation of them. The diffracting system is a single crystal; the electrons are homogeneous in speed, the Waves are monochromatic. Now it is well known to those familiar with the theory of x-ray diffraction that in general no pattern is produced when a beam of monochromatic waves traverses a single stationary crystal. One or two diffraction beams may possibly appear, but if so the event will be fortuitous; in general no beams will be observed other than the directly transmitted primary beam. Kikuchi should have known better than to make this experiment, but he did make it, and this pattern by Drs. Eisenhut and Kaupp is a beautiful example of the result he obtained. What appears to be the correct explanation of the production of this pattern has been given us recently by W. L. Bragg in England and independently by 5. B. Hendricks in Washington. Bragg and Hendricks assume that the mica crystal is to a certain extent a crystal aggregate—not an aggregate of crystals oriented at random as in the case of the film of silver, but an aggregate of tiny flakes which fail to form a perfect crystal only by being tilted slightly this way and that. This assumption together with the excessively short wavelength of the high speed electrons employed in these experiments is sufficient to explain the production of this pattern. It turns out to be, to a close approximation, the pattern which would be produced if the diffracting systems were a single layer of molecules instead of some hundreds of layers as it actually is. These patterns also are available for calculating electron wavelengths and again the agreement with the de Broglie formula is as nearly perfect as can be expected.</p>
+<p>These three phenomena which I have described, the regular reflection of electrons from a crystal surface, the diffraction of electrons by an aggregate of small crystals of silver, and the diffraction by mica, illustrate the circumstances in which it is convenient to regard electrons as waves rather than as particles. Whether or not it is possible to achieve a unified conception of electrons in which these newly discovered wave properties appear consistent with their longer known corpuscular properties, or whether such an achievement is beyond the limits of thought is a question which does not worry the experimental physicist a great deal. It used to be said that a physicist regards light as a wave phenomenon on Mondays, Wednesdays, and Fridays, and as a corpuscular phenomenon on the other days of the week. This statement must now be extended to include electrons, and modified, I think, to state that he regards light and electrons as both waves and particles on all days of the week. And it might be added that familiarity with this idea is dulling his sense to its paradoxical nature. Beit Teternone Lasonxatonies, Inc.,</p>
+<p>New York, N. Y. April 12, 1930</p>
+<p><em>Scan pages 280–289 of the <a href="https://archive.org/details/in.gov.ignca.31567">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p280-1">
+<p>Francis X. Dercum, “On the Nature of Thought and Its Limitations,” Proc, tm. Phil, Soc, LA-VIULI, 4, 275 (1929).</p>
+<p>247&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-toxicity-of-molecules-and-ions.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. THE TOXICITY OF MOLECULES AND IONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. THE TOXICITY OF MOLECULES AND IONS
+</div>
+</div>
+</a>
+<a href="symposium-on-the-outlook-for-higher-education-in-the-united.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. SYMPOSIUM ON THE OUTLOOK FOR HIGHER EDUCATION IN THE UNITED STATES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. SYMPOSIUM ON THE OUTLOOK FOR HIGHER EDUCATION IN THE UNITED STATES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

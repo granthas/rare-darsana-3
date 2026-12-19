@@ -1,0 +1,637 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-22.html">
+<link rel="prev" href="chapter-21.html">
+<link rel="next" href="chapter-23.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. ञ्रठारहवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-22.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18">Chapter 18: ञ्रठारहवां अध्याय<a class="headerlink" href="#chapter-18" title="Permanent link">&para;</a></h1>
+<h2 id="181">18.1 ञ्रठारहवां अध्याय<a class="headerlink" href="#181" title="Permanent link">&para;</a></h2>
+<p>ञ्रठारहवां अध्याय</p>
+<p>वैदिक स्राख्यान</p>
+<p>(ख) अश्विन</p>
+<p>वैदिक साहित्य में अश्विन शब्द नित्य द्विचचन में आता है, क्योंकि श्रश्विन दो हैं और सदैव साथ रहते हैं। पुराणों में इनको प्रायः अत्रिवनीकुमार कहा है। मेपराशि के अन्तर्गत जो अश्विनी नचत्र है उसमे दो तारे पास पास हैं। सम्भवतः वही अश्विनो के दृश्य रूप हैं। कुछ लोगों के मत से मिधुन राशि के दोनों तारे अश्विन है। अश्विनी के दर्शन उस समय होते हैं जब रात का अँधेरा और दिन का उँजाला मिलते हैं। एक मंत्र ( ऋकु १०-६१, ४) कहता है</p>
+<p>कृपणा यद्गोप्नरुणीगु सीदहिवो नपाताश्विना हुवे वाम् ।</p>
+<p>हे स्वर्ग के रक्षक अश्विनो, में तुम्हारा आहान उस समय करता हूँ जय कि कृष्ण गउए लाल गउन्नों से मिलती है।</p>
+<p>इसका यही अर्थ हो सकना है कि अरिवनो की उपासना का समय वह था जव रात का ऋँधेरा दिन की धुँधली लालिमा से मिलता है। स्यात् इसीलिये खश्विन दो माने जाते हैं। अश्विनी के वादु उपा और उपा के वाद सूर्य्य का उट्य होता है।</p>
+<p>अश्विनों की वेदों में बहुत महिमा गायी गयी है। इन्द्र की भांति उनको भी वृत्रहन् और शतकतु की उपाधि दी गयी है । वृत्रवध मे वह इन्द्र के सहायक रहे हैं। उनमें इन्द्र और सरतो के गुरणो का इतना प्राचुर्य्य है कि उनको इन्द्रतमा और मरुत्तमा कहा गया है। उनका एक नाम सिन्धुमातरा (सिन्धु-समुद्र-है माता जिनको) है । उन्होने युद्ध मे दिवोदास, अतिथिग्व, कुत्स आदि की सहायता की और नमुचि से लड़ते समय इन्द्र तक की रत्ता की। उनका निवास दिवो चर्गावे- धलोक या अन्तरिक्ष के समुद्र में--है। पुराणों में जिस प्रकार मित्र, नरुए त्रादि अन्य वैदिक देवों का पद गिर गया और वह इन्द्र के पार्षद मात्र रह गये वैसे ही अश्विनों का सी पद गिरा, यहाँ तक कि च्यवन के उपाख्यान में यह कहा गया है कि यज्ञ के समय अधिवनों को अन्य देवों के वरावर वैठने और यहासाग पाने का अधिकार नहीं था। यह अधिकार उनको च्यवन ऋधि ने दिलाया। परन्तु वेदों में उनका स्थान वहुत ऊँचा है। ऋग्वेद के प्रथम मएडल के कई सूक्त उनका ही स्तव गान करते हैं और दूसरे स्थानों में भी उनकी प्रशंसा की गयी है। उनका एक विशेष नाम नासत्य है। नासत्य का उपर्थ हुआ ‘न असत्य अर्थात् सत्य '। यह देवयूगल सत्य के विशेष रूप से रत्तक और परि- पोषक हैं।</p>
+<p>पुराणों में अश्विनीक्रमारों के और किसी पराक्रम का तो विशेष उल्लेख नहीं आता पर वह हमारे सामने देवलोक के वैद्य के रूप में आते हैं। उनका यह रूप वैदिककाल से चला आता है परन्तु वेदों में वह केवल रोगियों को ही अच्छा नहीं करते थे परन्तु सभी प्रकार के दीन दुखियों के सहायक थे। उनके कुछ मुख्य वेदोक्त काम यह हैं</p>
+<p>उन्होंने वूढ़े च्यवन को फिर से युवा बता दिया और उनको कई स्तियों का पति वनाया ; उन्होने युद्ध कलि को पुनः युवा वनाया ; उन्होंने विमद के पास रथ पर बैठाक कमय नामकी पत्नी पहुँचायी ; शमु की गऊ, जिसका दूध देना बन्द हो गया था, उनकी छपा से फिर दूध देने लगी ; पिता के घर में दुढ़ापे से आकान्त घोषा के लिये उन्होंने वर ढंढ़ दिया ; एक हिजड़े की पत्नी को उन्होंने हिरस्यहस्त नाम का पुत्र प्रदान किया; विष्पाल की लड़ाई में कटी हुए टाँग की जगह उन्होंने लोहे की टॉग लगा दी; परावृज का जन्धापन और लॅंगड़ापन दूर कर दिया; एक बटेर की प्रार्थना करने पर उसे सेड़िये के मुंह से बचा लिया। ऋजारव ने अपने पिता की एक सौ एक अेड़ों को मारकर एक मेड़िनी को खिला दिया था। इस पर कुद्ध होकर पिता ने उन्हें अन्धा कर दिया ; अश्विनों ने दया करके उनकी आँखे अच्छी कर दी। अत्रि सप्तवधी ( सप्तवधी= सात हिंजडा ) को एक दैत्य ने जलते कुएड में डाल दिया था, उनको उसमें से निकाला। वन्दन को चमकता हुआ सोना दिया। रेभ को दुष्टों ने आहत करके हाथ पाँव वॉधकर छिपा दिशा था, वह नौ दिन और दस रात पानी में पड़े रहे, अश्विनो ने उनका दुःख दूर किया, तुप के पुत्र मुच्यु समुद्र में गिरे, वहाँ से अश्विन उन्हें सौ डांडे के जहाज मे निकाल ले गये। उन्होंने उनको अन्तरित्त मे चलने वाले जहाओं में, उडने वाली नाव मे. छः घोडोवाले उडने वाले तीन रथी मे रखकर वचाया । उन्होंने अन्धे दीर्घतमा की ऑखे ठीक कर दीं ।</p>
+<p>यह अश्विनो के वेद-वर्णित कामों की सचित सूचो है। इसमें दुहरा संचेप है। एक तो कुछ वातें छूट गयी है, दूसरे जिन वातो का उल्लेख है उनका व्योरा नहीं दिया गया है, पर इससे उनके स्वभाव और चरित्र का अनुमान हो सकता हूं। अब प्रश्न यह है कि नैरुक्त पद्धति के अनुसार अश्विनो की और उनके कामों की क्या व्याख्या की जाय।</p>
+<p>अभी तक इनके संधंध मे जो व्याख्याक्रम चलता रहा है उसको वसन्त मत कह सकते है। इस मत के अनुसार अश्विनो की सव कथाओं का मूल कथानक एक है. जाड़ो में सूर्य्य की शक्ति का चीए होना और वसन्त मे उसका फिर स्वस्थ हो जाना । क्रस्ट कथाएँ इस प्रकार सममायी जा सकती हैं। सूर्य्य बटेर है जिसको शीतकाल रूपी भेडिया खा जाने वाला था पर वह बचा लिया गया। च्यवन (च्यु धातु का अर्थ है चय होना, घटना ) सूर्य्ं है जो सर्दियों में बुड्ढा और शक्तिहीन हो गया था, वसन्त ने उसे फिर वलवान बना दिया। ऐसे ही कुछ और आख्यानो का अर्थ निकल सकता है। परन्तु मुज्य की कथा का इस प्रकार कोई अर्थ नही निकलता। अत्रि सप्तर्वाध, रेम, ऋजाश्व आदि के उपाख्यान ज्यों के त्यों रह जाते हैं। पुराने और नये टीकाकार इनकी प्रंथि को सुनमाने में असमर्थ रहे। वर्तिका ( बटेरी ) के आख्यान का यह भी अर्थ किया जाना है कि सूर्य्य रूप, मंडिया उपा रूपी बटेरी को प्रस लेना चाहता है, उसको रत्ता की गयी। यदि यह अर्थ मान भी</p>
+<p>স্মা০ ২১ लिया जाय तब भी सूर्य्य, उपा आदि की सहायता से दूसरे आख्यानों की कोई व्याख्या नही हो पाती।</p>
+<p>तिलक ने दिखलाया है कि अश्विन-सम्वन्धी आख्यानों में तीन वातें ध्यान देने की हैं और इन्ही तीन वातो को अब तक के टीकाकार नहीं सममा सके हैं।</p>
+<p>पहिली वात तो यह है कि इयश्विन उपपने क्रपापात्रों को प्रायः अन्धकार या अन्धेपन से वचाते हैं। दीर्घतमा अन्धे थे; च्यवन अन्धे थे; ऋजारव अन्धे थे । अत्रि तमस से निकाले गये; मुख्य जिस जल में पड़े थे वहाँ ग्रनारम्मणे तमसि---निराधार ( वेपेंदे के ) ग्रन्धकार--- का जिक है। अब वसन्त मत से यह वात समम में नहीं आती। जाड़े मे सूर्य्य की शक्ति चीए हो जाती है, प्रकाश भी कम हो जाता है, इस लिये उसे लंगड़ा, काना, रोगी यह सब तो कह सकते है पर अन्धा नहीं कह सकते । अन्धापन तो पूर्ण अन्यकार के ही साथ आता है । यदि इन कथाओं में नित्य के दिन रात के फगड़े को ढूँढते है, तो भी नहीं वनता । सायंकाल तक बुड्ढा होता होमा सूर्य्य रात में छन्धा हो जाता है दूसरे दिन फिर स्वस्थ हो जाता है पर यह वातें चौवीस घंटों में समाप्त हो जाती है। यहां वह बात नहीं है।</p>
+<p>यही वह दूसरी वात है जिसकी ओर तिलक ने ध्यान आकृष्ट किया है। मुज्यु तीन दिन और तीन रात तक पानी में पड़े रहे; रेभ को दस रातें ग्रौर नौ दिन विताने पड़े। वसन्त मत के छनुसार रेभ या सुन्यु सर्य्य का ही नाम है। जाड़ों में सूर्य्य दक्षिणायन मार्ग से चलता हुआ मकर रेखा तक जाता है। फिर वहां से उत्तर को लौटता है। पर दचिश यात्रा के अन्त और उत्तर यात्रा के आरम्भ में गति ऐसी धीमी हो जाती है कि ऐसा प्रतीत होता है कि सूच्यें वहां छुछ दिनों तक रुक जाता है। पञ्चागों में देखिये तो उघर दो तीन दिनों तक दिन मान प्रायः एक ही दिया रहता है। सोचमूलर आदि कुछ पाश्चात्य विद्वान कहते हैं कि उन दिनों छाय्यों का ज्योतिष ज्ञान इतना उन्नत नहीं था कि सूर्य्य की सूक्ष्म गति को देख सकें। कोई सममता था कि सूर्य्य तीन दिन तक टिक जाता है, कोई दस दिन मानता होगा। इसी लिये रेभ दस दिन, मुख्य तीन ही दिन तक छापन्न रहे। इस व्याख्या के सदोष होने का यही प्रमाण पर्य्याप्त है कि इसके छानुसार यह मानना पड़ेगा कि कुछ लोग दो महीने तक सूर्य्य की गति को नही देख पाते थे, नहीं तो दीर्घतमा के श्राख्यान का कोई अर्थ न होगा। वह तो दसवें युग अर्थात् दसवें मास में वृद्ध हुए थे। परन्तु दो मास तक तो श्रशिच्ति गंवार भी सूर्य्य का खड़ा होना नहीं मानता । तीन महीने में तो सूर्य्य मकर रेखा से विषवत रेखा पर आ जाता है। आतः यह मत यहां ठीक लगता नहो ।</p>
+<p>तीसरी ध्यान देने की वात यह है कि अश्विनों के साथ जल का संवंध है। वह सिन्धुमातरः है अर्थात् समुद्र उनके लिये माता समान है, वह समुद्र के गर्श से उत्पन्न हुए है। मुज्यु को उन्होने जल मे से निकाला है। प्रथम गंउल के ११६ वें सुक्त का ९ वां रुंत्र कहता है:</p>
+<p>परावतं नासत्यानुदेथामचानुधं चकथुर्विछवारम् ।</p>
+<p>चरत्रापो न पायनाय राये सहस्राय तृष्यते गोतमस्य ॥</p>
+<p>( मरुभूमि मे ) सहनशील यज्ञ करने वाले गोतम की प्यास सुकाने के लिये हे नासत्य, ( घ्रश्विनो ) तुमने दूर से कुत्रा उनके पास भेजा श्रीर उसको इस प्रकार खड़ा किया कि पेदा जगर हो यौर मुंह नीचे की घोर हो ता कि उससे पानी गिरता रहे ( श्रीर गोतम भी सके )।</p>
+<p>यही जिह्यवार ( नीचे की छोर द्वार वाला ) विशेषण उस सप्तबुध्न (सात पेदेवाले) समुद्र के लिये आया जिसको ऋकु ८-४०, ५ के अनुसार इन्द्र और अग्नि ने सोला और जिसके इन्द्र स्वामी हुए। गोतम के प्यासे होने की कथा स्थानान्तर में भी आती है।</p>
+<p>प्रथम मंडल के ८५ वे सूक्त का १० वां मंत्र कहता है कि गोतम की प्यास बुमाने के लिये मरुतो ने जर्भ बुनुद्रेवतं-छएं को अपर की ओर प्रेरित किया और १' वां मंत्र कहता है कि जिहां तुनुदेवतं-कुए को नीचा या टेढ़ा प्रेरित किया। कुँच्या वही प्रतीत होता है, चाहे उसे अशिवनों ने कहीं से खोद कर भेजा हो, चाहे मरुतों ने । वह ऊपर छड़ कर आया और फिर जिज़वार-मुँड नीचे करके - खड़ा हो गया ताकि गोतम अपनी प्णस वुमा लें। इसी से मिलता जुलता वरुएलोक का यह वर्णन है अनुष्ने राजा वरुगो वनस्योर्ध्व स्तूपं ददते पूतदत्तः । नीचीनाः स्थरुपरिव्रध्न एपामस्मे अन्तर्निहिताः केतवः स्युः॥</p>
+<p>शुद्ध बल वाले राजा वरुग ने अबुध ( विना पेदे वाले ) प्रदेश में रहते हुए तेज के स्तूप को ऊपर की श्रोर धारण किया। इस ऊपर पेदेवाले (स्तूप) की किरणे जो छिपी हुई हैं नीचे की त्रोर फैली हुई हैं।</p>
+<p>यह स्मरण रखना चाहिये कि वरुण जल के अधिष्ठाता हैं। जल के स्वामी वरुए का अधोमुख तेजन्तूप मरुतों या अश्विनों के अधोमुख कुएं से कुछ मिलता जुलता सा प्रतीत होता है और अश्विनों के जल के साथ संबंध की छोर भी पुष्टि के साथ संकेत करता है। कुछ भी हो, रेभ छौर भुज्यु जल से वचाये गये। जल का अर्थ अन्धकार ले लिया जाय और यह माना जाय कि यहाँ सूर्य्य के अँधेरे में छिप जाने का वर्एन है तो भी यह समझ में नही आता कि सूर्थ को लगातार तीन छहोरात्र या दस रात और नौ दिन तक अधेरे ने कैसे घेरा । वसन्त ऋत के पहिले शिशिर में तो पानी बरसने का भी दिन नहीं है। उस समय सुर्थ्य को निरन्तर इतने दिनों तक छिपाने वाला कोई अँधेग नहीं होता । अतः इन मतों के अनुसार इन आख्यानों का कोई अर्थ नहीं तिकलता ।</p>
+<p>ऋज्ञाश्व और अत्रि सप्तवधी के आख्यानों का भी कोई अर्थ इन मतों के अनुसार नहीं निकलता । ऋजारव ने अपने पिता की सौ भेड़ें एक वृकी ( मादा मेड़िये ) को खिला दीं। इसपर उनके पिता ने उन्हे अन्धा कर दिया। फिर अश्विनों की कृपा से उनकी ऑखे अच्छी हो गयीं। यदि सेड का अर्थ दिन और वृकी का अर्थ रात माना जाय- वेदों में छंधेरे के लिये ऐसी उपमा छन्यत्र भी आयी है-तो आख्यान का भावार्थ यह हुआ कि एक सौ एक दिन रातों में परिवर्तित होगये ( वृकी के ऋँधेरे पेट में जाकर तद्रुप हो गये )। फलतः ऋजाश्व अर्थात् सुर्य्य श्रंधा होगया अर्थात् छिप गया। फिर अश्विनो ने उसे दृष्टि प्रदान की अर्थात १०१ दिन के बाद सूर्य्य फिर निकला। इस अर्थ मे भी आपत्ति यही है कि एक सौ एक दिनो तक लगातार अँधेरे का कोई कारण प्रतीत नही होता।</p>
+<p>अत्रि की कथा और भी टेढ़ी है। ऋकु १-११६, ८ के अनुसार छश्विनो ने उन्हें सौ द्वारवाले पोड़ायंत्र गृह से बचाया जिसमे वह फूस की आग से जलाये जा रहे थे ; ऋकू ६-५०, १० मे वह तमसू- अन्धकार से बचाये गये; और पॉचवें मंडल के ७८ वे सूक्त में वह स्वयं कहते हैं कि उनका उद्धार एक वनस्पति-पेड़ या लकड़ी के बकस-से किया गया। अव यदि इन सब आख्यानों का अर्थ यह कर छें कि सुर्य्य अंधेरे मे या रात मे फंस गया और फिर कुछ काल के वाद उसका छुटकारा हुआ, जैसा कि अब तक लोग अर्थ करते रहे हैं, तो दो छापत्तियाँ खड़ी होती है। पहिली यह है कि अत्रि को सप्तर्वाध्र ( सात हिजड़ा ) क्यो कहा गया है। रात में वह अपनी पत्नी से अलग रहते है ञतः उसके लिये हिजड़े के समान हैं अतः यदि उनको वधि (हिजड़ा) कह दिया जाता तो कुछ उपयुक्तता होती, पर यह सप्त विशेषण क्यों जुड़ा, यह ठीक समम मे नही आता। दूसरी आपत्ति यह है कि ऋक् ५-७८ मे अत्रि जहाँ ऋष्विनों से अपने छुटकारे की प्रार्थना कर रहे हैं वहाँ छः मंत्रो के बाद वह यकायक एक ऐसी बात कह चलते है जिसका वहाँ कोई प्रसंग नही है। उनके शब्द यह है</p>
+<p>यथा वातः पुष्करिणीं समिगयति सर्वतः ।</p>
+<p>एवा ते गर्भ एजतु निरैतु दशमास्यः ॥</p>
+<p>यथा वातो यथा वनं यथा समुद्र एजति ।</p>
+<p>एवा त्वं दशनास्य सहावेहि जरायुग्ता ॥</p>
+<p>दश मासाञ्छशयानः कुमारो श्रधिमातरि ।</p>
+<p>निरैत जीवो अत्ततो जीवो जीवन्त्या अधि ॥</p>
+<p>जिए प्रकार वायु कमलों से मुक्त तालाव को चारों श्रोर से हिलाता है, उसी प्रकार तम्हारा गर्भ हिले और दस महीने के बाद निकले।</p>
+<p>जैसे हवा हिलती है, जैसे वन हिलता है, जैसे उमुद्र हिलता है, वैसे ही तू, हे दस महीने वाले ( हिल ) और जरायु ( फिल्ली ) के साथ वाहर आ।</p>
+<p>जो कुमार माता ( के गर्म ) में दस महीने रहा है वह अपनी जीवित माता के लिये जीवित और अक्षत बाहर निकले।</p>
+<p>इन मंत्रों को गर्भस्राविश्वी उपनिषत कहते हैं पर यह चीज अत्रि के उद्धार की कथा के साथ कैसे मिल गयी यह कोई पुराना टीकाकार नहीं वतला सका । सायए कहते हैं कि वह अपनी पत्नी के शोघ प्रसव के लिये प्रार्थना करते हैं। प्रार्थना तो है ही परन्तु हिंजड़े को सन्तति कैसो होगी ? और यदि उसकी पत्नो गर्भवती हो भी जाय तो भी वह उस वचे की भलाई क्यों चाहने लगा। वध्री का अर्थ चमडे का तस्मा भी होता है। इससे सप्तवधि का अर्थ सात तस्मों से वॅघा हुआ भी किया जाता है। पहिले तो इस अर्थ के ठीक होने में सन्देह है क्योंकि अत्रि के इस प्रकार बाँधे जाने का कहीं उल्लेख नही है न उनके इस बन्धन से मुक्त किये जाने का कहीं जिक मिलता है । फिर यदि यह वात भी मान ली जाय तब भी तो यह गर्भस्राव की बात इस स्थल पर अप्रा- सङ्गिक ही रहती है।</p>
+<p>तिलक कहते हैं कि आध्यों के ध्रुवनिवास की बात ध्यान में रखने से यह सव कठिनाइयाँ दूर हो जाती हैं। वहाँ सुर्य्य कहीं कहीं एक दिन रात अद्दरय रहता है, कहीं तोन दिनरात, कहीं नौ-दस दिनरात, कहीं सौ दिन-रात । अतः सभी कथाएं घट जाती हैं । अन्तरित्त के दिन्य जल के समुद्र में सूर्य्य अपने अदर्शन काल में निमम रहता है, उसो में से उसका उद्धार होता है । अदर्शन काल में उसको अन्धा कहना अनु- चित नहीं है। अत्रि की कथा भी सवोध हो जाती है। सूर्य्य का ही नाम अत्रि है । सात किरए। वाल। ( सप्तरश्मि ), सात घोड़ों वाला (सप्ताश्व) आदि सुर्य्य के नाम हैं ही, उसी प्रकार उनको वधि ( हिंजड़े ) का रूपक देकर सप्तवधि कहा है। वह दस महीने तक तो गर्भ में रहता है, उन दिनों देख पड़ता है, फिर गर्भ से निकलते ही निर्ऋति की गोद से चला जाता है, अटश्य हो जाता है। यह ध्रत्रप्रदेश के उस प्रान्त की बात है जहाँ दस महीने रजाला और दो राहीने ऊँघेरा रहता है। इन बातो की छोर वेद में कई जगह संकेत मिलता है, यथा</p>
+<p>य ई चकार न सो घास्य वेद य ई ददर्श हिरगिन्नु तस्मात् ।</p>
+<p>स मात्रयांना परिवीतो अन्तर्वद्रप्रजानिर्म्मृतिगाविवेश ॥</p>
+<p>( 冠羽 १-- १६४, ३२ )</p>
+<p>द्यौर्भ पिता जनिता नाभिरत्र वन्धुर्येणता पृथिवी यहीयम् ।</p>
+<p>उतानयोञ्चम्नोर्योनिरन्तरङा पिता दुहितुर्गर्भमापात् ॥</p>
+<p>जिसने उसको बनाया [ या उत्पन्न किया ] उसको नही जानता, जिसने उसको देखा था, उत्रसे वह छिपा हुया है। माता की कुक्षि से घिरा हुआ, बहुत सन्तान उत्पन्न करके, यह निर्ऋति को चला गया।</p>
+<p>द्यु मेरा पिता है, मेरा उत्पपत्ति स्थान यही है। भूर्नाभि मेरा वन्धु है, प्रथिवों मेरी माता है । पिता ने लड़की के गर्भ को दोनों उत्तान चमुत्रों--- चौड़े कटोरो के-वीच (पृथिवी आर आकाश के वीच मे) कुक्षि में धारण किया ।</p>
+<p>इसका ताल्पर्य्य यह निकला कि पृथिवी और आकाश के वीच मे जो अन्तरिच है वह माँ की वह कोख है जिसमे सूर्य्य रूपी गर्भ रहता है। गर्भ से निकल कर वह घटरय हो जाता है, घतः जो उसे जानते थे वह ( ग्रय ) नहीं जानते, जो देखते थे वह ( ग्रव ) नहीं देखते । दूसरी जगह आया है :—</p>
+<p>कुमारं माता युवतिः समुच्धं गुहा विमति न ददाति पिन्ने ।</p>
+<p>श्रनीकमस्य न मिनजनासः पुरः पश्यन्ति निहितमरतौ ॥</p>
+<p>( ऋक् ५---२,१)</p>
+<p>युवती माता श्राहत कुमार को छिपाकर रखती है, पिता को नहीं देती। लोग उसका क्षीयमाण मुँह नहीं देखते किन्तु श्रारमणीक स्थान में सामने रक्ला देखते हैं।</p>
+<p>सायण ने इस मंत्र के साथ रथ की पहिया से घायल एक राज- क्रमार का उपाख्यान दिया है।</p>
+<p>अस्तु, इन सव वातों में तिलक वही ध्रुवप्रदेश के सूर्य्य के छिप जाने का संकेत पाते हैं। गर्भस्राविग्गी उपनिषत् के वारे में वह कहते हैं कि श्रत्रि रूपी सूर्य्य स्वयं श्रपने प्रसव की वात कर रहे हैं। वह लकड़ी की पेटी में वन्द हैं या अन्तरित्त रूपी माठकुत्ति में दस महीने तक रहने के बाद अर्थात् दस महीने के निरन्तर दिन के वाद अव उससे छुटकारा चाहते हैं और अदृश्य होना चाहते हैं।</p>
+<p>अज यदि दूसरे किन्ही प्रमाणों से आण्यों का ध्रुवप्रदेश में रहना सिद्ध होता तो तिलक की इन कल्पनाओं मे भी कुछ तत्व होता परन्तु हम पिछले अध्यायों में देख आये हैं कि वैदिक आय्यों के सप्तसिन्धव के कहीं वाहर रहने का प्रमाख नहीं मिलता। अश्विनों की कथाओं के लिये भी इतनी दूर जाना अनावश्यक है। पहिले तो रेभ और मुज्यु की कथाएँ ऐतिहासिक भी हो सकतो हैं। किसी का समुद्र में तीन दिन रात या नौ दिन रात तक पड़े रहना और फिर छटकारा पा जाना कोई असम्भव बात नहीं है। प्रत्येक आख्यान का दूसरा अर्थ ढंढना जव- देसी है। परन्तु यदि निरुक्ति करनी ही हो तो सप्तसिन्धव से आगे बढ़ने की छावश्य कता नहीं है। यहाँ के तत्कालीन चारों ओर के समुद्र और यहाँ की तत्कालीन वर्षो सारा अर्थ सममा सकती है। कई दिनों तक वादल का घिरा रहना और फिर सूर्य्य का निकल आना यहां होता ही रहा होगा। हम पहिले देख चुके हैं कि वर्षा का पूरा मान एक सौ दिन का था। इन्हीं दिनों में रात्रिसत्र होते थे, शंबर के गढ़ तोड़े जाते थे । यही बात ऋजारव की एक सौ एक मेड़ों वाली कथा में कही गयी है। अत्रि सप्तवधि की कथा भी इसी वातावरण में समम में आती है। सच तो यह है कि वह यहाँ धवप्रदेश से अच्छा घटती है। धुवप्रदेश मे लगातार दस सहीने का दिन कहीं नहीं होता। इस दस महीने में सबेरा और संध्या भी अन्तर्गत है। चार महीने तक यदि लगातार दिन रहा तो प्रातःकाल और साथंकाल मे तो सूर्य्य का प्रकाश पूरा नही रहता । सूर्य्य इस काल में लगड़ा और रोगी भी कहला सकता है। वीच में कुछ चौवीस घंटे के भी छहोरात्र होते हैं, जव सूर्य्य कुछ काल के लिये अंधा भी हो जाता है। नीचे उतर कर, जैसे सप्तसिन्धव में, प्रति दिन सर्य्य का रात्रि में अदर्शन होता है। दुस महीने का सुर्य्य दो महीने तक घोर वर्षी में प्रायः अलक्ष्य हो जाता है।</p>
+<p>अत्रि की कथा का अर्थ वर्षों में ही ठीक वैठता है। तिलक की व्याख्या में एक दोष है । यदि यह माना जाय कि आत्रि रूपी सूर्य्य दस महीने चमक कर अब गर्भ से छटकारा पाना चाहते हैं तो इसका तात्पर्ज्य यह होगा कि निऋंति में चला जाना, छादरय हो जाना, छंधेरे से घिर जाना, सूर्य्य को अभीष्ट था। परन्तु अंधेरे मे पड़ना तो सूर्य्य के लिये वेदो से वन्धन वताया गया है जिससे इन्द्र उनका उद्धार किया करते थे। फिर यहाँ वह अपने वन्धन को ही अपनी मुक्ति कैसे कहते हैं ? वर्षापरक टीका मे यह दोप नहीं झाता । दुस मद्दीने तक वर्षो की प्रतीचा की गयी है। गडन्त्रो ने, या उनके पदचिन्हानुसारी मनुष्यो ने, गवामयनम् किया है; दशग्वा का दस महीने यज्ञ हुआ है। वादल आये हें परन्तु उन्होने सूर्य्य को घेर कर कैद कर रक्खा है। सौ द्वार का पीड़ागृह है, इन द्वारों में से सूर्य्य की किर्एों कुछ कुछ कभी कभी निकल आती हैं। उमस है, गर्मी है, तुप ( सूसे की आग ) की तपन है, जिसमे ताप होती है पर जाजा नहीं फ़टती । ऐसे समय आत्र रूपी सुर्य्य यह प्रार्थना करता है कि हे अश्विनो, जिस वर्षा के लिये दस महीने से प्रतीचा हो रही है, जो वर्षा दस महीने से गर्भ में है, उसे गर्भ से निकालो, ष्टुष्टि करात्र्यो । बुष्टि होने से वह घर या लकडी का बकस जिसमें सुरुई वन्द हो गये हैं आप से आप दट जायगा, वादल का चय हो जायगा, सर्व्यं अर्थात अत्रि का छटकारा हो जायगा। यही गर्भ- स्राविशी उपनिपत की प्रासङ्गिकता है।</p>
+<p>अश्विनों ने जो वध्रिमती ( हिजड़े की पत्नी ) को हिरएयहस्त नाम का लड़का दिया वह भी सरल है। वेदों में उषा कहीं सर्य्य की पत्नी कही गयी है, कहीं साता । पत्नी रूप से वह रात्रि से या वर्षा के ऋँधेरे</p>
+<p>आ० २६ में अपने पति से दूर पड़ जाती है अतः उसका पति उसके लिये वधि- तुल्य है। परन्तु अश्विनों की छुपा से उसको पुत्र मिलता है। यह पुत्र भी सूर्य्य ही है। उषा की गोद में सूर्य्य उदय होता है। लड़के को जो हिरएयहस्त ( सोने के हाथ वाला ) नाम दिया गया है यह नाम सूर्य्य का ही है। ऋक् ६-५०,८ में सविता ( सूच्यें ) को हिरएयपाणि (सोने के हाथ वाला) कहा है। पाणि और हस्त शब्द सुर्य्य की सुनहरी किरणों के लिये ही आये हैं।</p>
+<p>गोतम का आख्यान भो यहीं घट सकता था। गोतम रूपी सूर्य्य प्यासे थे। गोतम का अर्थ हुआ प्रकाशमय। अश्विन एक कंआ कहीं से उठा लाये। उसका पेंदा अपर था और मुँह नीचे। उससे पानी गिरा। गोतम की प्यास बुक्त गयी। तात्पर्य्य यह है कि अशिवनों की क्रपा से वादल छा गये । उनसे जल गिरा । लोगों की प्यास बुक्त गयी, ठराडक फैल गयी।</p>
+<p>सारांश यह है कि अधिवनों से सम्बन्ध रखने वाले आख्यानों से यह बात सिद्ध नहीं होती कि आय्य लोग कभी ध्रवप्रदेश में रहते थे।</p>
+<p><em>Scan pages 210–221 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-21.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. सन्नहवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. सन्नहवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-23.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. उन्नीसवां ऋध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

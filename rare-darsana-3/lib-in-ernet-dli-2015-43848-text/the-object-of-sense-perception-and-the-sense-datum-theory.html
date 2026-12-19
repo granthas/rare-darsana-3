@@ -1,0 +1,706 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-43848-text/the-object-of-sense-perception-and-the-sense-datum-theory.html">
+<link rel="prev" href="objects-of-knowledge-as-constructions.html">
+<link rel="next" href="on-creative-synthesis-as-a-philosophical-concept.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. The Object of Sense-perception and the Sense-datum Theory - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-the-object-of-sense-perception-and-the-sense-datum-theory" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. The Object of Sense-perception and the Sense-datum Theory
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Of 16th Indian Philosophical Congress (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ontological-status-of-the-categories.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Ontological Status of the Categories
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-difference-in-relation-to-the-problem-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Concept of Difference in relation to the Problem of External
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-return-to-socrates.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Return to Socrates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Philosophical Analysis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-we-philosophically-progressing.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Are we philosophically progressing ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-method-of-doubt.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Method of Doubt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scepticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Scepticism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="objects-of-knowledge-as-constructions.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Objects of Knowledge as Constructions
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. The Object of Sense-perception and the Sense-datum Theory
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-object-of-sense-perception-and-the-sense-datum-theory.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. The Object of Sense-perception and the Sense-datum Theory
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-object-of-sense-perception-and-the-sense-datum-theory" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 The Object of Sense-perception and the Sense-datum Theory
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-creative-synthesis-as-a-philosophical-concept.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. On ‘Creative Synthesis’ as a Philosophical Concept
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hedonistic-element-in-learning.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Hedonistic Element in Learning
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-gita-a-gospel-of-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Is the Gita a Gospel of War ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-category-of-difference-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Category of Difference in Vedanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aesthetic-experience.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Aesthetic Experience
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-momentariness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The Doctrine of Momentariness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankara-and-his-modern-interpreters.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Sankara and His Modern Interpreters
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theory-of-relativity-and-the-sankhya-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Theory of Relativity and The Sankhya System
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnanad-eva-tu-kaivalyam.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Jnanad Eva Tu Kaivalyam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prof-collingwoods-views-on-metaphysics.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Prof, Collingwood’s views on Metaphysics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-one-and-the-many.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. The One and the Many
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="value-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Value-Consciousness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-final-subjective-form-of-whitehead.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The Final Subjective Form of Whitehead
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-effect-of-feeling-on-memory.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Effect of Feeling on Memory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-axiology-of-the-normalbewusstsein.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. The Axiology of the Normalbewusstsein
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-ultimate-reality-and-its-application-to.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The Doctrine of Ultimate Reality and its Application to Society
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gandhiji-s-political-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Gandhiji's Political Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-study-in-the-visistadvaita-doctrine-of-negation.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. A study in The Visistadvaita Doctrine of Negation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-light-on-the-carvaka-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. New Light on the Carvaka System
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-temples-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Sacred Temples of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-idea-of-personal-contact-in-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Idea of “Personal Contact’ in Education
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-metaphysics-and-logie-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Presidential Address (Metaphysics and Logie Section)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosopher-s-enquiry.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Philosopher's Enquiry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-significance-of-religious-experience.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Nature and Significance of Religious Experience
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="personal-and-impersonal-persistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Personal and Impersonal Persistence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classicism-and-romanticism-in-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Classicism and Romanticism in Art
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-the-methods-of-political-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. The Nature of the Methods of Political Science
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="democracy-as-plural-government.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Democracy as Plural Government
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-alleged-instinct-for-music.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. On The Alleged Instinct for Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-place-of-emotion-in-mental-life-and-its-relation-with.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. The Place of Emotion in Mental Life and Its Relation with Feelings
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-a-thing-is-in-itself.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. What a Thing is In Itself.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-intelligence-inherited.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Is Intelligence Inherited ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-gestalttheorie-apriori.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Is Gestalttheorie Apriori ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-unconscious-in-yoga-and-psycho-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. The Unconscious in Yoga and Psycho.Analysis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heredity-and-environment.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Heredity and Environment.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="perception-and-evolution-of-sense-organs.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Perception and Evolution of Sense Organs,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-self-and-aesthetic-experience.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. The Self and Aesthetic Experience,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-visistadvaitic-conception-of-upasana.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. The Visistadvaitic Conception of Upasana,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exercutrive-committee-1940-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXErcuTrivE COMMITTEE 1940-43
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-object-of-sense-perception-and-the-sense-datum-theory" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 The Object of Sense-perception and the Sense-datum Theory
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-the-object-of-sense-perception-and-the-sense-datum-theory">Chapter 9: The Object of Sense-perception and the Sense-datum Theory<a class="headerlink" href="#chapter-9-the-object-of-sense-perception-and-the-sense-datum-theory" title="Permanent link">&para;</a></h1>
+<h2 id="91-the-object-of-sense-perception-and-the-sense-datum-theory">9.1 The Object of Sense-perception and the Sense-datum Theory<a class="headerlink" href="#91-the-object-of-sense-perception-and-the-sense-datum-theory" title="Permanent link">&para;</a></h2>
+<p>Sense-datum Theory</p>
+<p>CHANDRODAYA BHATTACHARYYA</p>
+<p>The word sense-datum, as far as we know, first occurs in Mr. Bertrand Russell's “Proélems of Philosophy”, There, starting with the Cartesian doctrine that philosophy should be based on the indubitable element of our experience, Mr. Russell discovers this element in what is immediately known to us, without the help of intellectual processes like inference; and he thinks that a thing like a table, if there is one, is not immediately known to us at all, but must be an inference from what is immediately known; for the table appears to have different sizes, shapes and colours, under different conditions of perception. These different sets of size, shape and colour, which are the immediate objects of our apprehension, must be different from the table which cannot be supposed to vary with the varying appearances. We. of course, customarily identify one particular set of these immediate contents with the actual properties of the table...namely the set which is perceived under normal conditions of perception. But if we are not to be guilty of favouritism, we should admit that any one of these sets has as good a right to be considered real as any other. “Let us” says Mr. Russell, “give the name of sense-data to the things that are immediately known in sensation: such things as colours, smells, hardnesses, roughnesses and so on." (Problems of Philosophy, Pages 9 to 18).</p>
+<p>It would appear from the above account that the word sense-datum, as used by Mr. Russell, is associated with three distinct and slightly different ideas, namely those of “indubitability”, “immediacy or given-ness” and “sensikle appearance.” And we are of the opinion that most definitions of scense-data, while taking for granted their indubitability, are based on either of the last two notions, namely, given-ness and sensible appearance.</p>
+<p>Thus Professor Price defines a sense-datum in terms of the given element in our experience. WhenI see a tomato, I may doubt if it be a tomato and not a painted piece of wax, orifI be not under a hallucination or some other mistake. But that something is red and round, then and there, I cannot doubt. There is some presence to consciousness which is direct and not obtained by inference, comparison or analysis. “This peculiar and ultimate manner of being present to consciouness is called ‘being given,’ and that which is thus present is called a datum.” (Perception ; Page 3).</p>
+<p>Dr. Broad'’s definition is based on what he calls the notion of “sensible appearance”. We constantly make judgments of the kind: “The penny seems to me elliptical,” without the least doubt about their truth, though we are at the same time quite sure that it is really round. In other words, “appearance is not merely mistaken judgment about physical objects”. Sensible appearances may give rise to mistaken judgments about physical objects, but they need not and commonly they do not. When we say that something looks elliptical to us, we have a peculiar experience. According to Dr. Broad, there may be two theories to account for it: (L) the multiple relation theory and (2) the object theory. The second, which is supported by Dr. Broad as the more plausible of the two, suggests that here we are really aware of an elliptical object, standing in a cognitive relation to me and in a relation, which is yet to be determined, to what we call the penny. Such an elliptical object is called a sensum. As for the relation between the sensible appearance and the physical object, he says that in the beginning of our investigation it is permissible to suppose that, when one looks straight down on a penny, both the physical object and the visual appearance may be round, though in general there could not be anything but a mere correlation between the properties of the object and the appearance (Scientific Thought ; Pages 239 to 244).</p>
+<p>This implies, as it seems to us, that even to start with, we must not suppose that the distinction between the physical object and the sensible appearance could ever cease to exist, though possibly they might occasionally possess the same property. In other words, though the conception of sense-data involves no epistemological theory with regard to their mental or non-mental nature, still it does involve the theory that sensible appearances are objects which are always different from things (like pennies) which we believe to be knowing in sense-perception.</p>
+<p>Dr. Broad and Professor Stout have recommended the use of the term sensum instead of sense-datum, because the latter, according to them, implies in a question-begging manner that our knowledge can never transcend immediate experience. But what's inaname? We do not think that the association of the sensum with that aspect for which the term datum stands has been, or can be, removed in that way. Professor Price has definitely defined a sensum in terms of the given element of experience. Dr. Broad too has done the same thing, though a bit indirectly. The fundamental fact on which he bases his definition is our sense of indubitability about the existence of an elliptical thing as the object of our consciousness, when, ec. g. we rightly say that the penny looks elliptical. What is this indubitability about the existence of an elliptical thing if it be not its immediacy or givenness ? For, if it were due to any process of mediacy like inference, it might be wrong and the basis of the object theory of appearance would vanish.</p>
+<p>What precisely then is this ‘datum’ which seems thus to be an indispensable element of sense-data? Professor Price, after pointing out that, whenever we know something, there obviously is ‘some sort of presence to consciousness which is direct’ and not obtained by inference, comparison or analysis, says that this ultimate manner of being present to consciousness is called ‘being given’. (I’erception; page 3). It may be noticed that he uses in this connection two different sets of epithets (1) primary, ultimate, etc., and (2) immediate, direct etc. When I think that I am seeing a tomato just before my eyes, Mr. Price would declare that the sense-datum, here, is a patch of red of some particular size, shape, depth etc. Now by the first set of adjectives he probably intends that the sense-datum must not include within itself any element which is the result of some prior process of mediacy, e.g its softness; and the second set is designed perhaps to exclude everything that may, now and subsequently, be inferred from the red patch, e.g., its connection with some types of vitamin. It would appear, therefore, that the sense-datum is not merely that immediate object of my present perceptual consciousness, from which the further process of intellectual interpretation is to proceed, but it is also that genetically primary and raw element on which the interpretative process exercised itself for the first time in our life.</p>
+<p>Probably the distinction between the ostensible and the real sensum will help us to understand the position of the sensum philosopher. By the ostensible data we mean all those elements which a philosophically unsophisticated grown-up individual (when properly interrogated) will declare to be the object of normal perception (when ec. g., he says that he is seeing a tomato). The ostensible data in such an instance will, we think, be the tomato with a certain size, shape, colour, etc. But all these would not be regarded as sense-data by the sensum philosopher. It is only a selection out of these which is the true datum. The tomato, e. g., is either an intellectual construction or an object of some sort of belief (Russell and Price). Intellectual interpretation being essentially liable to error, the principle of discovering the genuinely ‘given’ is to discard, from the ostensible data, everything that can be regarded as contributed by the mind.</p>
+<p>It seems that Kant too applied the same principle in arriving at his notion of the ‘given’, though he did not look upon the intellect with the suspicious eye of the sensum philosopher. He, however, in his search for the truly ‘given’ did not stop at the ‘sensible appearance’ of Dr. Broad, but rightly or wrongly went further to something which he described as an amorphous and wholly unrelated manifold of bare sentience. It would appear, therefore, that both for Kant and the sensum philosopher, ‘the truly given’ is the non-intellectual element in the ostensible data of sense experience. Both would admit that there is such an element, though according to Kant in our mature experience, it can never be found in its pristine purity.</p>
+<p>Now we are of the opinion that the sensum philosopher is not as thorough-going as Kant in applying the principle of discarding all interpretative element from the sphere of ‘the genuinely given’. Let us substantiate our statement.</p>
+<p>Professor Price has indirectly suggested a method for separating the given from the interpretative element, by saying that in the sphere of the given, what seems, is: there is no distinction, here, between ‘seeming’ and ‘being’. Of course, he maintains that a patch or red with its size, depth, shape etc., stands this test, and that if any characteristic of it, say its solidity, appears toa philosopher incapable of being given, he must be holding a wrong theory of the givable. (/'ercepticn; Page 10).</p>
+<p>But we contend that in an entity like a patch of red, the distinction between ‘being’ and ‘seeming’ cannot possibly be avoided. The sensa which we apprehend at any one time are, as Broad points out, well-nigh always outstanding differentiations of a sense-field; and it is certain, as Proad admits, that two sensa in the same sense-field might really differ in quality, when we think that they are alike. (Svientifie Pheught; Page 244). Here, then, a sensum would appear to be what it isnot. Broad tries to get over the difficulty by drawing a distinction between ‘failing to notice what is present in an object’ and ‘noticing what is not present.” But as Professor Dawes Hicks remarks in this connection, our failure in such an instance to recognize the difference which is there must be due to one of the sensa or both of them appearing different from what they are. (Criticul Realism; Page 59). The sensum with the discerned characteristics a, b and c is sure to appear different from the sensum with the discerned characteristics a, b, c and d. Dr. Broad himself has referred to the fact that most often the elliptical sense-datum connected with a penny appears round to most people, and it is difficult to convince them that it is not so. But the solution suggested by him is not at all convincing. He thinks that an ellipse is, as it were, a circle with the addition of some differentiations, and so to regard an ellipse as a circle is only to fail to see these differentiations. But what about the plain fact that the elliptical sensum is different from the circular one? And if one could still appear as the other, whatever the reason, where is the alleged indubitability of the sense-datum ?</p>
+<p>As a matter of fact, the red sensum (as much as the red tomato) with its visual extensity, depth, shape etc., is a result of comparison, analysis, synthesis and some sort of pseudoinferential process. Not that the clear-cut patch of red is made to undergo all or any of these complicated processes at the very moment of, or just prior to, its being apprehended. Yet, without a lot of previous analysis, comparison, etc., which might be unconscious, nascent, or more or less conscious, the present red sensum could not have been apprehended in the form in which it is being apprehended just now. And as the results of such processes are not free from the possitility of error, there can be, to the reflective consciousness of the philosopher, no intuitive certainty about them. If, hc wever, we search for that pure sensum which is absolutely uncontaminated by any intellectual dubitability, we shall probably have to go to the object (if there be such) presented for the first time to the consciousness of a new-born baby. But it must be extremely difficult to guess what might be present to such a consciousness. Is it what James has described as a ‘blooming buzzing confusion’ ? Or is it that hypothetical ‘blind sentience’ which Kant sometimes describes as a ‘rhapsody of perceptions’ ? Whatever it be, it is not, at any rate, such a well-defined and unitary object as a patch of red.</p>
+<p>If once we free our mind of the false notion that a sensum is a pure datum, untouched by any intellectual process and hence marked by indubitability, it will be easy to admit the plain fact that in its mode of presentation to consciousness, a patch of red stands on a par with a thing like a tomato. At the purely perceptual level, we intuitively take such a patch to be a part of an external object. That the existence of the tomato, at this stage, is not apprehended by inference is admitted both by Professor Price and Professor Broad, though they do not think it to be sense-given. It is no doubt true that the whole of a tomato cannot be said to be presented to my consciousness in the same sensuous way in which the part of it which is within my visual range is presented. Still, the visible part, namely the red patch, with its size, shape and density in the midst of its sense-field does not appear merely as an isolated patch, but appears to be sensuously given as a part of a thing, which I recognise as a tomato. Without referring to the sensum theory, it can, we believe, be truly stated that the qualities of a thing are always apprehended as constituting, or inhering in, a thing and not as hanging in the air without any support. Substantiality, ostensibly at least, is as sensuously given as any thing else—if it be true that we intuitively apprehend sensible qualities like red, round, etc., it is equally, and in the same sense, true also that we intuitively apprehend them as the qualities of a thing. Even when we are not able to refer a visible patch of red (say at a distance) to a particular thing like a tomato, this patch is still as much a thing as, though different from, a tomato. To speak in the language of Kant, even the sensum philosopher's knowledge by acquaintance is not possible without the category of substantiality. This is not te express any opinion as to whether substantiality is contributed by the mind, or discerned by it as presented in the given itself. We only insist that at the level of consciousness at which a patch of red is, or appears to be, a sensuous datum, the substance too is, or appears to be, so; in respect of immediacy and indubitability both the red patch and the substance of which we take it to bea part or quality sail in the same boat.</p>
+<p>From the scientific point of view, it may appear rather hard to conceive how thinghood could be given to visual ( or, for the matter of that, any) sense at all. Some philosophers would exclude even extendedness and depth from visual data that, however, is not the view usually held now-a-days. In our opinion, this is not an epistemological difficulty at all; it is only incidental to the physiologist's attempt to explain sensation in terms of physico-chemical laws. At any rate, the same difficulty should be felt with regard to a patch of red too, nay, even the bare quality of red. How could the tiny, inverted and two-dimensional image on the retina give rise to the vision of a quality called red, in an extended and three-dimensional patch, out there, ata distance from the body? If still a red patch with its size, depth etc., could be sensuously given to sight, we do not see what objection ( from the physiological point of view) could possibly be urged against the thinghood of the patch also being similarly presented.</p>
+<p>It may be rejoined that while the various sensible qualities as colour, taste, roughness etc., may be traced to the instrumentality of one or more sense-organs, there is no sense-organ which could be connected with thinghood. To this, we would suggest the following answer, though with some degree of doubt in our mind. It appearsto us that while every sense-organ may be said to supply us with its own peculiar datum or data, all the sense-organs, separately or in combination, may be said to give us (over and above their respective sensa) also another datum, namely that of thinghood. The reason why we generally do not recognize this may be that this thinghood is net ascribable to any one, or any particular group, of our senses.</p>
+<p>We do not, however, positively assert that the various senses do, as a matter of fact, give rise to a sense-datum called ‘thinghood’. We merely make the moderate suggestion that at least they seem to do so; thinghood too appears to be as sensuously given as what is called a red sensum. We have already tried to make out that the distinction between ‘seeming’ and ‘being’ cannot be eliminated from the objective constituent of the awareness of even a bare quality like red. So the patch of red, the soft pressure, the inviting smell and the thing tomato —all of them stand or fall together. In Kantian phraseology, every one of these, as any other, belongs to the same phenomenal world.</p>
+<p>The above is not so strange a view as it may, at first, appear to people who are imbued through and through with the physiological sensationalism of the west. With the exception of the Buddhists, probably almost all schools of Indian philosophy admit that the physical object itself with its colour, shape etc., is immediately perceivable, at the stage of what they call determinate knowlege, though there are differences of ‘opinion among them as to how the sense-organs function in conditioning perceptual knowledge and as to the ontological status of the objects of such knowledge. As for the Buddhists, they do not think that determinate knowledge is immediate perception at all; for they restrict immediate perception to the unique particular, The names, universals etc., which seem to be given in determinate knowledge are, according to them, really due to imagination. The sensible object of the Buddhists would, therefore, appear to be similar to the uncategorised ‘given’ of Kant, with this important difference, however, that Kant’s datum is a manifold, while their's is a unique particular. But we were talking about the sensitle object of a subsequent stage, the stage of determinate knowledge. And there, we contend, the object is as much, or as little, given to sense, as its qualities—the red patch is always given as either a thing or a part of a thing, if the patch is capable of being regarded as given at all. On ‘Creative Synthesis’ as a Philosophical</p>
+<p>Concept</p>
+<p><em>Scan pages 73–81 of the <a href="https://archive.org/details/in.ernet.dli.2015.43848">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="objects-of-knowledge-as-constructions.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. Objects of Knowledge as Constructions">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. Objects of Knowledge as Constructions
+</div>
+</div>
+</a>
+<a href="on-creative-synthesis-as-a-philosophical-concept.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. On ‘Creative Synthesis’ as a Philosophical Concept">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. On ‘Creative Synthesis’ as a Philosophical Concept
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

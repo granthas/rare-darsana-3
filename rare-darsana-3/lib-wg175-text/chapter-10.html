@@ -1,0 +1,644 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. ञ्ठवां अव्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: ञ्ठवां अव्याय<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 ञ्ठवां अव्याय<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>ञ्ठवां अव्याय</p>
+<p>देवासुर संग्राम</p>
+<p>देव शब्द दिव् धातु से निकला है, जिसका अर्थ है चमकना । अतः जो चमकता है, प्रकाशमान है, वह देव है। इन्द्र, वरुण अगिन, सूर्य्य आदि के लिये इस शब्द का प्रयोग हुआ है। असुर वह है जो असु वाला है, जिसमें प्रारा शक्ति है, जो वलवान् है। यह शब्द भी देवों के लिये प्रयुक्त हुआ है। ' परन्तु पीछे से व्यवहार में अन्तर पड़ा। यों तो जैसा इम दिखला चुके है घुत्र को भी देव की उपाधि दी गयी परन्तु ऋग्वैदिक काल में ही धीरे धीरे देव शब्द तो इन्द्रादि के लिये घ्यौर छमुर शब्द उनके वलवान रात्रुयो, दैत्यों, के लिये व्यवहृत होने लगा। इसके वाद न तो कोई देख देव कहलाया न कोई देव असुर कह कर पुकारा गया। साधारण हिन्दू की तो यही धारणा है कि जो सुर (देव) नहीं हैं वह असर है।</p>
+<p>परन्तु आग्यों की सभी शाखाओं मे यह परिवर्तन नहीं हुआ। एक शाखा ने अधुर शब्द का प्रयोग पुराने अर्थ में जारी रक्खा। उसने देवाधिदेव को उसी पुरानी उनाधि असुर महन् ( अहुर मज्द ) से पुकारने को परम्परा बना रक्खी। परिएाम यह हुआ कि एक शाखा असुरोनालक, दूसरी देवोपासक हो गयी। पहिली शाखा के लिये असुर शब्द बुरा, देव शब्द अच्छा, दूसरी के लिये असुर शब्द अच्छा देव शब्द बुरा हो गया। एक ने दूसरे को असुर पूजक या देवपूजक कह कर निंच ठहराया। यह बात आज तक चली आती है। उनके बंशजों<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">1</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">2</a></sup> श्रीर असुरों को कोसता है, पारसी असुरों को पूजता और देवों को गाली देता है।</p>
+<p>यह विचित्र बात है पर सत्य है। दोनों शब्द प्राचीन हैं, एक ही भाषा के भएडार के हैं, किसी समय से इनके प्रयोग के विषय में कोई मतभेद नहीं था। परन्त पीछे से इस मतसेद ने गहिरे द्वेष ना रूप पकडा । अवस्य ही असर और देव शब्द मागड़े के कारणो के प्रतीक वन गये होगे । श्रीर वातो मे भी दो रायें रही होगी । वह वातें क्या थी इसका इस समय ठीक ठीक पता नहीं चलता। कुछ का अनुमान हो सकता है। क्रमशः एक सत के अनुयायी देवों के मंडे के तीचे आ खडे हुए, दूसरे पत्त के सानने वाले असुर सेना में भरती हो गये। दो दल वन जाने के वाद तो छोटी छोटी वातो का महत्त्व झौर भी वढ़ जाता है श्रीर आपस में विरोध कराने वाली हजार वाते मिल जाती है । एक ही ख्वाहरण लीजिये। वैदिक आर्थ्य और उनके वंशज आज तक मुर्दो की जलाते हैं परन्तु पिछले अध्याय में हम देख चुके है कि अवेस्ता में इसको ऐसा पाप माना है जिसके लिये कोई प्रायश्चित्त का विधान ही नहीं है। पारसी लोग कहते हैं कि मुद्दी जलाना अग्नि को, जिसकी पूजा की जाती है, अपवित्र करना है। सम्भवतः ऐसे ही विचार आज से कई हजार वर्ष पहिले उनके पूर्वजो के मन में उठे होगे और इस वात पर श्रापस में विवाद हुआ होगा परन्तु यह कागड़ा वढ़ते वढ़ते ऐसा हो गया कि उसका निपटारा असम्भव हो गया।</p>
+<p>तसारो की वात तो यह है कि यह निर्विवाद है कि दोनो सम्प्रदायो का मूल एक है। वैदिक उपासना मे फित्र ओर वरुए का बड़ा महत्त्व है। बहुत स्थलों में तो इनका भित्रावरण के नाम से एक साथ आह्वान होता है। भिन्न सुर्च्य का नाम है। सुय्ये प्रकाशमान दिन के स्वामी हैं। वरुण रात्रि के स्वामी है। इंद्र-तारादि से सुशाभित आकाश का नास वरुए है। आकाश नीलवर्ण है, महान् विस्तार वाला है। इन गुएों के कारण जसको समुद्र सं समता है। उत्तः वरुण का राज्य समुद्र मे पहुँचा। उनको जल के अधिपति का पद प्राप्त हुआ। आज कल सित्र नाम से तो कोई पूजा करता नहीं, सुर्य्य के नामों का स्तवपाठ करते हए सविता, भग, आदित्य के साथ मित्र शब्द भी आ जाता है । वरुए का भी पद गिर गया है। हिन्दू देवसूची में उनका अतिप्राचीन वैदिककाल जैसा महत्त्व नहीं है परन्तु जल के अधिष्ठाता देवता माने जाते हैं।</p>
+<p>श्रवेस्ता में मित्र का अव भी वही स्थान है। उनका नाम मिथ है। वह ईश्वर की सर्वोत्कृष्ट अभिव्यक्ति हैं। उनके द्वारा ही आज भी पारसी लोग भगवद्धपासना करते हैं। वरुए भी वरन नाम से वर्तमान हैं।</p>
+<p>तीसरे देव जिनका वैदिक उपासना में महत्व है अग्नि हैं। ऋग्वेद का पहिला मंत्र छाग्नि की अर्ची करता है।</p>
+<p>श्रसिमीळ पुरोहितम् । यत्तस्यदेवमृत्विजम् । होतारं रत्नधातमम् ।</p>
+<p>श्रमि देवों के पुरोहित हैं। पुरोहित का अर्थ है आगे रक्ला हुआ। श्रमि में आहुति देकर ही देवों को तुष्ट किया जा सकता है। अतः अन्य सभी देवो की जपासना श्रमि के ही द्वारा हो सकती है। श्राज हिन्दुओं में वैदिक पूजा उठ गयी है। यज्ञ यागादि का चलन कम है, इसलिये श्रमि का भी वह पुराना स्थान नहीं रहा।</p>
+<p>पारसियों में आग्नि का वहीं पुराना पद है। सूर्य्य सब जगह और सव समय लभ्य नहीं हो सकते आतः सम्प के वाद ईश्वर की दूसरी दिव्य श्रभिव्यक्ति अप्रि के ही द्वारा पारसी लोग उपासना करते हैं। उनके मन्दिरों में जिस आग में नित्य अग्निहोत्र होता है वह हजारों वर्षों से चली आ रही है।</p>
+<p>वैदिक आय्यों में सोमपान की प्रथा व्यापक थी। आज यह प्रथा ऐसी उठ गयी कि किसी को यह पता नहीं है कि सोम किस पौधे का नाम था। पारसी भी आज इस प्रथा को छोड़ चुके है परन्तु वेदों की भाँति अवेस्ता में भी सोम की सहिमा गायी गयी है। उसका नाम हौम दिया हुआ है। [ स का ह हो जाना ईरानी उचारण की विशेषता है, यया सप्त का इस, सिन्धु का हिन्दु ] । वायु तथा और भी कई वैदिक देव श्वीर महापुरुष इसी प्रकार मिलते हैं। वेदों मे विवस्वान् ( सूर्य्य ) के पुत्र यम का जिक्र है। अवेस्ता में यह विवनघत के पुत्र यिम हो जाते है ।</p>
+<p>परन्त जहाँ इतनी वातें मिलती है वहाँ एक वात मे आकाश पाताल का अन्तर है। वैदिक आर्य्य मित्र, वरुए, अप्रि, रुद्र, भग, पूषा, दोनों श्रश्विनों का नाम लेता है, उनका स्तव गान करता है, उनकी कीर्ति को इस प्रकार ख्यापित करता है कि वह इनसे वड़ा किसी को नहीं मानता । कहीं अग्नि सवसे वड़े प्रतीत होते है, कही मित्र, कहीं वरुए और कहीं कहीं यह प्रत्यच्न प्रकट कर दिया जाता है कि इतने प्रथक् ईश्वर नहीं हो सकते । ऋग्वेद स्वयं पूछता है ‘ कस्मै देवाय हविपा विधेम ’ इम किस देव को आहति अपित करे और ऋग्वेद ही स्पष्ट उत्तर देता है ‘ एकं सत् विप्रा वहुधा वदन्ति '- सद्वस्त एक है, विद्वान् लोग उसे अनेक नामों से पुकारते हैं।</p>
+<p>पर जहाँ यह सब विचार हैं, वहाँ इन्द्र की जपासना भी है। जितनी स्तुति इन्द्र की है जतनी किसी और देव की नहीं है, सब देवों की मिलकर भी नहीं है । इन्द्र में सव देवों के गुए वर्तमान हैं, वह सव देवों से बड़े हैं, वह सबसे बलवान, मेधावी, कीर्तिमान, तेजस्वी देव हैं, उनके वरावर कोई उपास्य नहीं है, उनके समान मनुष्यों का कल्याग करने वाला कोई दूसरा नहीं है। इन्द्र, वृत्रन्न, युत्रहा, मघवा, शतकत आदि अनेक नासों से ऋषिगए। उन्हे पुकारते है। इन्द्र के लिये जैसे स्तव आये हैं उनके उदाहरण स्वरूप हम दो एक देते हैं :---</p>
+<p>इन्द्रो दिव इन्द्र ईरो पृथिव्या इन्द्रो ग्रपामिन्द्र इत्पर्वतानाम ।</p>
+<p>इन्द्रो वृधामिन्द्र इन्मेधिराणामिन्द्रः चेमे योगे हव्य इन्द्रः ॥</p>
+<p>( 現雨 १०--- ८९, १० )</p>
+<p>इन्द्र आकाश और पृथिवी में स्वामी हैं, इन्द्र जलों के ईश हैं, इन्द्र पर्वतों के ईश हैं, इन्द्र वृद्धों के ( पूर्वजो के या अन्य देवो के ) ईश हैं; इन्द्र प्रजावानों के ईश हैं, योग और चेम ( जो अप्राप्त है उसकी प्राप्ति और जो प्राप्त है उसकी रक्षा ) के लिये इन्द्र ही दृब्य ( ह्वातव्य, श्राह्वानयोग्य, पूच्य ) हैं।</p>
+<p>স্মা০ দ</p>
+<p>धाता धातृणां धुवनस्य यस्पतिदेवं त्रातारमभिमातपाहम् ।</p>
+<p>इमं यज्ञमश्विनोमा वृहस्पतिदेवाः पान्तु यजमानं न्यर्थात् ॥</p>
+<p>( ऋकु १०-१२८, ७)</p>
+<p>सृष्टि करने वालो के भी सष्टा, सुवनों के पति, देय, शनुआं के हराने वाले, इन्द्र की मै स्तुति करता हूँ। वह जिनके प्रमुख हे ऐसे सब देव, वृहस्पति और दोनो अश्विन यजमान की इस वज्ञ में पाप से ( अथवा विम्नो से ) रक्षा करे।</p>
+<p>त्रिविष्टधातु प्रतिमानमोजसस्तिस्रोनूनी र्नृपते त्रीणि रोचना ।</p>
+<p>चतीद विश्वं मुवन ववज्निथाशत्रुरिन्द्र जनुण सनादसि ॥</p>
+<p>( 現雨 १-१०२, ८ )</p>
+<p>जिस प्रकार जिविष्ट ( अर्थात् तेहरा वटा हुआ ) रस्सा दढ़ होता है उसी प्रकार, हे नृपति इन्द्र, तुम खब प्राणियों के वल के प्रतिमान हो ( अर्थात् सवसे बलवान् हो ), तीनो लोकों और तीनो तेलो ( अर्थात् आकाश में सूर्य्य, अन्त- रिक्ष मे विद्युत् और प्रथ्वी पर अगि) को धारण करते हो । इस विश्व को श्रीर इसके समस्त प्राणियों को वहन करते हो, तुम जन्म से ही असपल हो।</p>
+<p>छाठवें मराडल के ८७ वें सूक्त में इन्द्र का वृहत्साम आरम्भ होता है। उसके दूसरे मंत्र में कहते है: लं सूर्य्यमरोचदः ( उमने स्र्यं को प्रकाशित किया )। ११ वां मंत्र कहता है : त्वं हि नः पिता वसो लं माता शतकतो (हे वसु इन्द्र तुम हमारे पिता हो, हे शतकतु इन्द्र तुम हमारी माता हो ) । ऐसी अवस्था में ऋक् १-१०२, ९ ) में इन्द्र से यों कहना : त्वां देवेषु प्रथमं हवामहे ( यज्ञ में मै तुमको, जो देवों में प्रथम हो, आह्वान करता हूँ ) सर्वथा उचित है।</p>
+<p>परन्तु आश्चर्य्य की वात है कि जिन इन्द्र की वेदों में इतनी महिमा है, जो देवो में प्रथम हैं, जो सबसे पहिले त्र्याहुति पाने के त्र्यधिकारी हैं, जो सूर्य्य के भी प्रकाशक हैं, जो विधाताओं के भी विधाता हैं, जो मेधा देनेवाले हैं, उनका पारसियों को पता तक नहीं है, अवेस्ता में जनका नाम देवों ( अर्थात् दैत्यों में ) आया है। यह वात आकस्मिक नहीं हो सकती। मित्र, वरूण, यम, वायु, र्श्वमि तो हों और भारत तथा ईरान दोनों जगह पूजे जाय पर जिसको भारतीय आर्य्य इन सब में श्रेष्ठ मानते हों वह वहां दानवो से गिना जाय यह उपेच्रणीय वात नहीं हो सकती । इसका कोई गहिरा कारण होगा ।</p>
+<p>अव तक जो कारण दिये जाते हैं उनमें एक अधिक जॅचता है। ऐसा प्रतीत होता है कि इन्द्र की पूजा वहुत प्राचीन होने पर भी अन्य देवों की पूजा के पीछे चली। सूर्य्य, चन्द्र, अग्नि, आकाश, जल, प्रत्यत्त हैं। अनुद्वुद्ध वुद्धिवाले सनुष्य इनको स्वतंत्र उपास्य मानकर पूजते हैं ; जिनकी बुद्धि संस्कृत है वह इनको एक ईश्वर तत्व के प्रतीक सममते हैं चौर इन नामों चौर गुर्खों में एक ईश्वर की विभूतियों को पहिचानते हैं। वेद और अवेस्ता दोनों ने ही इन शब्दों का इसी प्रकार प्रयोग किया है। परन्तु ऐसा प्रतीत होता है कि कुछ लोगों को इन नामों के श्रतिरिक्त एक और नाम की भी श्रावश्यकता प्रतीत हुई । उन्होंने देखा कि अन्य सव घुतिमान वस्तुओं की अपेत्ता तेजस्वी होता हुआ भी सुय्ये को अन्धकार दवा लेता है। ऐसा रात में ही नहीं होता, दिन में भी वादल उसे छिपा लेते हैं और कई दिनों तक छिपाये रखते हैं। साल में कई महीनों तक सूर्य्य वादलों से अभिभूत रहता है। चन्द्रतारा जटित आकाश अर्थात् वरुण की भी यही दशा होती है, उनको भी मेघों से द्वना पड़ता है। जव वाद्त घिर झाते है तो फिर जल में जो नावें इधर उधर टकराती फिरती है उनकी रत्ता जलस्थ वरुए भी नहीं कर पाते ! आग भी वुक्त जाती है और विजली भी मेघ मे क़ैद हो जाती है। यदि समय से यृष्टि न हो तो नदियाँ सुख जाती है, ऋत- विपर्य्यय हो जाता है, सतुष्य त्राहि त्राहि पुकार उठता है । यही अवस्था उस समय भी होती है जव अनियंत्रित वृष्टि होती है। यह सप्ट ही है कि यदि यह अन्धेर वरावर वना रहे तो प्रलय हो जाय, कम से कम कोई जीवित प्राग्री तो पृथ्वी पर न रह जाय । परन्तु ऐसा होता नहीं । जहाँ यह सब नाटक प्रछति के रंगमंच पर होते रहते है वहाँ यह भी देख पड़ता है कि एक ऐसी शक्ति है जो वादलो को सनय पर लाती है, यथासमय दृष्टि कराती है, नदियों को जल और मतुष्यों को अन्न देती है, सुर्य्य चन्द्र तारादि को वन्धन से सुक्त करती है, सब विपत्तियों में मनुष्यों का त्राण करती है। यह शक्ति ईश्वर से, उस ईश्वर से जो मित्र, वरुण आदि रूपों में अभिव्यक्त हो रहा है, भिन्न नहीं ही सही, फिर भी इसके कामों को देखकर इसका पृथक नामोदेश करना उचित प्रतीत हुआ। ऋषियों ने इसे इन्द्र कहकर पुकारा। गुणानुरूप इन्द्र के और भी पर्य्याय बने परन्तु मुख्य नाम इन्द्र ही हुआ । विरोधी शक्ति का, उस शक्ति को जो जगत को तमश्राच्छादित करके तथा प्राएधारक जल- धारा को रोककर सताती है वृन्न (आवरण करने वाला-हँकनेवाला) नाम दिया गया। इन्द्र देवों के-दिव्य, पवित्र, मनुष्यों के लिये हितकर शक्तियों के-नायक हुए, वृत्र असुरों और दैत्यों का-अपवित्र, अन्ध- कारमय, मनुष्यों के लिये हानिकर शक्तियों का- नेता हुआ। इन्द्र के पीछे धर्म्ससमर्थक, वेद पर श्रद्धा रखने वाले थे : वृत्र के साथ धर्म्स- विरोधी, वेदनिन्दक थे। एक वात और ध्यान देने की है। अवस्ता इन्द्र की पूज्य सत्ता को नहीं मानता परन्त आहरमज्द को वेरेथन ( वृत्रघ्र ) अर्थात् दानव को मारने वाला कहकर पुकारता है। इससे यह तो प्रमा- णित होता है कि वन-वेरेथ-के मारे जाने की कथा किसी न किसी रूप से आय्यों में वहत दिनों से चली आती है। यह विकास स्वाभाविक है पर एक दिन में न हुआ होगा । सैकड़ों वरस लग गये होंगे । वेदो में तो इन्द्रपूजा पूर्णतया प्रतिष्ठित है। ऋग्वेद के इन्द्र न केवल मेघो के स्वामी हैं, न केवल देवराज हैं, न केवल वज्रधर घुनन हैं परन्तु वह प्रज्ञा के देने वाले हैं, सप्टाओं के भी सप्टा हैं, उनकी विभूति अवर्ण- नीय है, यह जगत उनकी अभिन्यक्ति मात्र है-पादोऽस्यविश्वाभूतानि, त्रिपादस्यामृतन्दिवि,—वह परम ज्योतिर्मेय तत्व—त्रादित्यवर्ग्य, तमसः परस्तात-हैं।</p>
+<p>परन्तु जहाँ तक प्रतीत होता है समी आय्यों को यह विकास अभि- मत न था। उनको ऐसा समझ पड़ा होगा कि पुराने देव और पुराने नाम पर्य्याप्त हैं। देवों की अधिष्ठात शक्ति को पृथक से पुकारने की श्रावश्यकता नहीं है। ज्यों ज्यों इन्द्र की उपासना बढी, त्यों त्यों श्रापस का विरोध बढ़ा । एक छोर इन्द्र को मानने वाले, दूसरी छोर उनको न मानने वाले और बुरा भला कहने वाले । एक पत्त ने देव शब्द को अप- नाया, दूसरे ने त्रसुर को । दोनो पत्तों को यह मान्य था कि इस विश्व में प्रकाश और तम, धर्म्स और अधर्म, में निरन्तर युद्ध होता रहता है। जिन पुरानी कथाओ को दोनों मानते थे उनमें इस बात का जिक था पर बैर विरोध वढते वढते एक ने यह कहना आरम्भ किया कि धर्म्स और प्रकाश पत्त का नाम देवपत्त है, अन्धकार और अधर्म्स पत्त का नाम असुर पक्ष है ; दूसरी ओर से यह कहा गया कि देव अन्धकार और पाप के समर्थक हैं और असुर सैन्य इनको हराकर धर्म्म और प्रकाश को फैलाती है।</p>
+<p>हमारी पुस्तकों में जिस देवासुर संग्राम का इतना रोचक वर्णन है, जिससे पुराणों के अध्याय के अध्याय भरे पड़े हैं, उसका यही वीज है।</p>
+<p>लड़ाई घर वालों की थी, यह भी साफ साफ कहा गया है। प्रजा- पति की अदिति नामक पत्नी से आदित्यों अर्थात् देवों की और दिति से देत्यों की जरपत्ति वतायी गयी है। इससे यह तालग्र्य निकला कि देव और दैत्य, सुर और असुर, सौतेले भाई थे। उनकी आपस की लड़ाई थी परन्तु मनुष्य लोग यज्ञहोमादि द्वारा देवों की उपासना करते थे, इसलिये असुर लोग मनुष्यों को तंग करते थे। यह कथाएं भी इस बात की पुष्टि करती हैं कि देवासर संग्राम जहाँ प्रकृति के मंच पर हुआ और नित्य होता रहता है वहाँ उसकी आधुत्ति पृथ्वी पर आय्यों की तो शाखाओं मे, प्रजापति की ही दो सन्ततियों में, हई, जिनमें से एक तो यज्ञों में देवों को तुष्ट करना चाहती थी और दूसरा इसका विरोध करती थी। देवासुर संप्राम आय्यों का याद्वीय युद्ध था।</p>
+<p>वेदों में ऐसे लोगो का बरावर जिक आता है जो वैदिक देवों को. विशेषकर इन्द्र को, नहीं मानते थे। उनके साथ घोर संग्राम का भी वर्णन आदि से अन्त तक भरा पड़ा है। उदाहरण के लिये दो तीन श्रवतरण पर्य्याप्त होंगे :---</p>
+<p>प्र येमित्रं प्रार्थमणं दुरेवाः प्रसङ्गिरः प्रवरुणं मिनन्ति ।</p>
+<p>न्य मित्रेपु वर्धमन्द्रतुम्रं नृषन्नुषारणमरुषं शिशीहि॥</p>
+<p>( ऋक् १०-८९, ९)</p>
+<p>जो दुष्ट लोग मित्र, अर्थमा, मरुत, वरुए देवों को अवमानित करते हैं उनको हे इन्द्र तुम तीखे वज्र से मारो।</p>
+<p>उमे पुनामि रोदसी ऋतेन ट्रहो दहामि संयहीरनिन्द्राः ।</p>
+<p>ग्रसिन्लग्य यत्र हता अमित्रा वैलस्थानं परितृहा अशेरन् ॥</p>
+<p>मैं यग्रदारा पृथ्वी और आकाश को पविज करता हूँ। उन विस्तृत भूमागो को जला देता हूँ जो अनिन्द्र ( इन्द्ररहित-जहाँ इन्द्र नहीं माने जाते ) हैं । जहाँ जहाँ राषु एकत्र हुए वहाँ वह हत हुए । यह नष्ट होकर रमशान में पड़े हैं।</p>
+<p>कई ऐसे नरेशों के नाम आये हैं जिन्होंने इन्द्र की विशेष ऊपा प्राप्त की थी। दिवोदास, त्रसदस्यु, श्रुतवी, कुत्स आदि ने इन्द्र के प्रसाद से ही अपने शत्रुओं को परास्त किया और पराक्रमी होते हुए भी तुम, ग्रहद्रथ, शम्बर श्रोर कृष्ण इसलिये पराजित हुए कि वह इन्द्र से विमुख थे।</p>
+<p>ऋग्वेद के भीतर ऐसी पर्याप्त सामग्री है जिससे यह विदित होता है कि किसी समय, या यों कहिये कि दीर्घ काल तक, आज्यों में आपस में घोर युद्ध हुआ है। यह युद्ध किन कारणों से हुआ यह ठीक ठीक</p>
+<p>वेदों में त्वष्टा का नाम बहुत जगह आया है। ऋक् के १० वें मंडल के ११० वें सूक्त के ९ वें संज में कहा है 'य इसे धावा पृथिवी जनित्री रूपरेपिंशझूवनानि विस्वा ', त्वष्टा नह हैं जिन्होंने पृथ्वी और आकाश तथा सब प्राणियों को उत्पन किया है। अतः त्वष्टा ईश्वर का ही एक नाम हुआ। ऐतरेय ब्राह्मए में यह कथा श्रायी है कि इन्द्र ने लष्टा के पुत्र विश्वरूप को सारा, वृत्र को सारा और असुरमघों को भारा। इस पर ए० सी० दास की यह कल्पना है कि ऋहुरमझ् के उपासकों के लिये ही अगुरमघ कहा गया है और ज़रथुरत्र शब्द जरत लष्ट ( जरत लघा-3ह त्वष्टा ) का अपभ्र शमात्र है। अतः इन नामों से और इनके साथ की कथाओं से भी देवासर संशास के वास्तविक रूप पर प्रकाश पड़ता है। नहीं कहा जा सकता परन्तु उन कारणों में उपासना विधि को प्रधान स्थान मिल गया यह निर्विवाद है। और कारण दब गये पर यह बात न दब सकी। इसमें कोई सममौता सम्भव न था। एक को अपने असुरो- पासक होने पर गर्व था, दूसरे को देवपूजक होने का अभिमान था। एक इन्द्र को देवराज मानता था और उनके नाम पर लड़ता था, दूसरा मित्र, वहण, अग्नि, वायु, यम के साथ किसी दूसरे का नाम लेना नहीं चाहता था। एक प्ररानी पद्धति से टलना नहीं चाहता था, दूसरा इस धार्मिमक विकास का समर्थक था। दोनों पत्तों में खुव युद्ध हुआ। श्रापस की लड़ाई सदैव भयावह होती है। कभी असुरपत्त जीता, कभी देवपच, परन्तु ऐसा प्रतीत होता है कि अन्त में देवयाजकों की जीत हुई। इसका सबसे बढ़ा प्रमाख तो यह है कि भारत में असुरयाजक नहीं रह गये। ऐसी दशा में ऋषि का यह कहना अनुचित नही है।</p>
+<p>एकं त्वा सत्पति पाझ्वजन्यं जातं शृग्गोमि यशसं जनेपु ।</p>
+<p>हे इन्द्र, मै सब मनुष्यों में एक तुम्हारा ही यश सुनता हूँ । लोगों के पति (स्वामी-रक्षक) तुम्हीं सुने जाते हो।</p>
+<p>देव शत्रुओं के लिये कई जगह ‘मुधवाचः’ ऐसा विशेषण आया है। इसका कई प्रकार से अर्थ किया जाता है पर सब अर्थों का भाव यही है कि वह लोग किसी कारए से ठीक ठीक नहीं बोल सकते थे। उनके बोलने में क्या दोष था इसका कहीं पता नहीं चलता परन्त शत- पथ बाहारा में एक जगह कहा है ते असुरा आत्तवचसो हे अलवो हे अलव इति वद्न्तः पराबभूवुः ।<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">3</a></sup></p>
+<p>असुरों को कहना चाहिये था ‘हे अरयः ’ (हे शत्रुओ)। उनके मंह से निकला हे अलवः । यह मध्रवाक का एक उदाहरए है। इस उदाहरण में एक बात ध्यान देने की है। अरयः और अलवः में य, व का भेद तो है ही। एक बड़ा अन्तर यह है कि र का ल होगया है। संस्कृत मूर्डन्य अत्तरों की जगह ईरानी में बहुधा दन्त्य अत्तरों का प्रयोग होता है। बहुत सम्भव है कि इस उदाहरण में इसी बात की ओर संकेत हो। यदि ऐसा है तो यह और भी स्पष्ट कर देता है कि असुर आग्यों के निकट संबंधी थे जिनकी और वातो के साथ साथ बोलचाल में भी अन्तर पड चला था।</p>
+<p><em>Scan pages 73–83 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p73-1">
+<p>में इन शब्रों का इन्हीं उलटे अयों में चलन है। हिन्दू देवा को पूजता&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>जैसे, त्वं राजेन्द्र ये च देवा रत्ता नून्पाह्यसुर त्वमस्मान् ।</p>
+<p>त्वं सप्ततिर्मघवा नस्तरुत्रस्त्वं सत्यो वसवानः सहोदा । ( ऋक् १-१७४,१ ) इसमें इंद्र को असुर कह कर संवोधित किया है।&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>तस्पान नाहाणो म्लेच्छेत् । असुर्या हि एषा वाक् ।</p>
+<p>वह श्रसुर लोग ' हे अलव:, हे अलव: ' ऐसा कहते हुए हार गये । इस- लिये वाहारण म्लेच्छता न करे ( शब्दों को ग़लत तरह से न उच्चारित करे ) ऐसी वाखी आसुरी ( अतः शक्तिहीन ) होती है।&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. पाँचवाँ ऋध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. सातवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. सातवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

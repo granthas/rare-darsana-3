@@ -1,0 +1,2378 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>भारतवर्षीय संक्षिप्त विवरण - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">भारतवर्षीय संक्षिप्त विवरण<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">भारतवर्षीय संक्षिप्त विवरण<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>अर्थात् ।</p>
+<p>भारतंत्रमण ग्रंथका सारांश।</p>
+<p>भारतवर्ष ।</p>
+<p>महाभारत और पुराणों में राजा भरत के नाम से इसका नाम भारत-वर्ष-लिखा है। सुसलानों ने भारत-वर्षका नाम हिंदुस्तान रक्खा । अंगरेज लोग इसको इंडिया कहते हैं।</p>
+<p>भारत-वर्ष एक बडा देश ( ८ अंश से ३५ अंश उत्तर अक्षांश तक और ६७ अंश से ९२ अंश पूर्व देशांतर तक ) त्रिभुज के समान आकार का एशिया महा द्वीप के मध्य से दक्षिण की ओर समुद्र में कुछ दूर तक फैछा हुआ है । इसकी उत्तरी सीमा हिमालय पर्वतकी श्रेणी है, पश्चिमकी ओर अरब का समुद्र और पूर्वकी ओर बंगाले की खाडी है। इसके पश्चिमोत्तरमें सुलेमान और हाला पर्वत हैं, जिनके उस पार वऌचिस्तान और अफगानिस्तान देश है और पूर्वोत्तर मे आसाम की पहाड़ी है, जो बह्या देश से इसको अलग करती है। भारत-वर्ष की छंबाई उत्तर से दक्षिण तक प्रायः १९०० मीछ और चौडाई भी पूर्वसे पश्चिम तक अधिक से अधिक इतनीही है, परंतु इसकी शकल कन्याकुमारी की ओर जो भारत-वर्प का दक्षिणी शिरा है, गावदुम होती चली गई है।</p>
+<p>यह देश स्वाभाविक ३ खंडों में वटा है, पाईले भाग मे हिमालय पर्वत शामिल है जो उत्तर की ओर दीवार की तरह पडा है; दूसरा भाग हिमालय की जडसे दक्षिण की ओर फैला हुआ है उसमे वह संपूर्ण भूमि शामिल है जो हिपालय की बडी वडी नदियों से सींची जाती है तीसरा भाग नदियों के मैदान की दक्षिण सीमासे ऊपर, की ओर ढालआं होता गया है और ऊंची सलह त्रिकोण को शकल का वन गया है, जिस पर भारत-वर्ष का आधा दक्षिण भाग शामिल है। इस जमीन के टुकडे में मध्य देश, वरार, मदरास मईसूर, निजाम हैदरावाद का राज्य और सेन्धिया और होलकर के राज्य इत्यादि देश शामिल हैं। इस भाग के पूर्ववाले समुद्रके किनारे को ‘कारोमंडल’ और पश्चिम के तट को ‘मलेवार’ कहते है । जिस भाग में हिमालय है, उसको उत्तराखंड, विन्ध्याचल और हिमालय के बीच<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup><sup id="fnref:p9-2"><a class="footnote-ref" href="#fn:p9-2">2</a></sup> खींची हुई हे और मध्य में नीची जमीन या घाटी है। इनमे से दक्षिणी दीवार के छंबकी उंचाई जो भारत वर्ष के मेदानों की उत्तर सीमा पर है, २०००० फीट से अधिक अर्थात् ४ मील है। उसनी सबसे ऊंची चोटी एवरेष्ट पहाड २९००० फीट ऊंची है। इस सिल- सिले का उतार उत्तरकी ओर सीढियों की भांति है, जो लगभग १३ हजार फीट समुद्र के जलसे ऊंचा है। इन नीची जगहों के पीछे हिमालय पहाड का भीतरी सिलसिला एक वडी पहाडी दीवार के समान वर्फ से ढॅंका हुआ देख पडता है दोनों दीवार के उस पार वह घाटियां है. जिनसे सिन्ध सतलज और ब्रह्मपुत्र नदियां निकली है। इन घाटियों के उत्तर समुद्र के जल से १६०० फीट ऊंचा तिध्वत का मैदान आरंभ होता है। हिमालयकी चोटियां तिच्चत और हिन्द के बीच में सर्वदा वर्फ से ढपी रहती है और पहाडियों के ढालुए भागपर वडे वर्छ वर्फके मैदान है, जिनमें से एककी लंत्राई लगभग६० मील की है। हिमालयके कमसे कम ४० चोटी वा गूंग २०००० फीटसे अधिक ऊंचे है जिनमे प्रसिद्ध ये है, सुटानमें चमलारी (२४००० फीट ऊंचों), शिकम में किनविनाचिंगा (२८१५६ फीट), नेपाल में गौरीशंकर वा मउंट एवरिप्ट ( २६००० फीट ); और धौलागिरि वा देववर्गा ( २६८६० फीट ), कमाऊं मे नंदा देवी ( २६००० फीट ), गढ़वाल मे यमनोत्री ( २६५०० फीट ) और कश्मीर में नंदा पर्वत ( २६६०० फीट )।</p>
+<p>विन्ध्याचल भारत-वर्ष के वीच सं नर्मदा नदी के उत्तर है। उसकी जामघाट नामक चोटी समुद्र के जल से २३२८ फीट ऊंची है। अर्वली पर्वत, जिसका नाम पुराणों मे अर्बुद गिरि है, राजपूताने में है। उसकी सबसे ऊंची चोटी आवू पहाड़ राजपूताने के मैदान से ५६५० फीट ऊंची है । सतपुड़ा बिन्ध्याचल की समानांतर रेखा में नर्मदा और तापती नदि- यों के वीच में स्थित है। परिचमी घाट तापती के मुहानेसे कुमारी अन्तरीप तक समुद्र के किनारे किनारे चला गया है, जिसको सह्याद्रि पर्वत भी कहते है। ( देवीभागवत-सप्तमस्कंध- ३८ वें अध्याय में लिखा है कि कोलापुर सह्याद्रि पर्वत पर है । वाल्मीकिरामायण-युद्धकांड के चौथे सर्ग मे लिखा है कि श्रीरामचन्द्र किपूकिन्धा से चल कर सद्याचल और मल्याचल , पर्वतो के पार हो महेंद्राचल पर गए जहांसे समुद्र देख पड़ता था ( इसीके अन्तर्गत दक्षिण भाग में मलयागिरि है। यह पहाड़ वानेसनहिल के निकट ७००० फीट के लगभग ऊंचा ह। पूर्वी घाट 'कारो मंडल' तट का किनारा कावेरी से उडीसा तक चलागया है, जो पंत्रिच- मी घाट के बराबर ऊंचा नहीं है। ( महाभारत के वनपर्व में राजा युधिष्टिर की यात्रा के वृत्तांत से जान पड़ता है कि उड़ीसा दक्षिण महेद्राचल है । नरसिंहपुराण के ५० वे अध्याय में है, कि संपाति पक्षी महेद्राचल के वनमें रहता है और वाल्मीकिरामायण-सुन्ट्रकांड ५७ वें सर्ग तथा पद्मपुराण-पाताल खंड के ३६ वें अध्याय मे लिखा है कि हनुमानजों लंकादहन कर के महेद्राचल पर लौट आए ) परिचमी और पूर्वी घाट के बीच में नीलगिरि है, जिसकी दादाबेटिया नामक सबसे ऊंची चोटी समुद्र के जल से ८६२२ फीट ऊंची है । नील गिरि के एक भाग मे समुद्र के जल से ७००० ऊँची उत्तकमंद पहाड़ी है, जिस पर मद्रास गवर्नमेंट का सदर मुकाम गर्मी के दिनों में होता है, इनके अतिरिक्त भारतवर्ष में छोटी छोटी बहुत पहाडियां हैं।</p>
+<p>नदियों का सुहाना</p>
+<p>सिंध देश में अरच</p>
+<p>पचा मे और पूर्व</p>
+<p>वंगाले की खाहीमें</p>
+<p>पश्चिम की घार</p>
+<p>की धार समुद्र मे</p>
+<p>के समुद्र में<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">3</a></sup></p>
+<p>पुर से ४० मील</p>
+<p>पास</p>
+<p>इलाहावाद के</p>
+<p>नीचेगंगा में</p>
+<p>मीचे rIS-</p>
+<p>दिल्ली, मधुरा, इन्दायन,</p>
+<p>आगरा, इटावा, काल्पी,</p>
+<p>रामपूर, फाझिलका और</p>
+<p>हमीरपूर, और राजापूर</p>
+<p>नांदेड, और राजमहेरी दानापुर, पटता, सुगेर,</p>
+<p>ज्यंवक नासिक, पठन, मागलपुर, राजमहर</p>
+<p>इत्यादि</p>
+<p>वहावलपूर</p>
+<p>दक्षिण और</p>
+<p>दक्षिण-पुर्वे</p>
+<p>दक्षिण</p>
+<p>पश्चिम, कुछ</p>
+<p>दाक्षिण-पूर्व</p>
+<p>वान गंक</p>
+<p>वरदा और</p>
+<p>चंबल और</p>
+<p>वतवा</p>
+<p>ह्यासा</p>
+<p>पंजाब औरपश्चिमोत्तरकी सीमाऔर पश्चि-मोत्तर देश</p>
+<p>तिजाम राज्य</p>
+<p>और मद्रासहाते</p>
+<p>वंबई हाते</p>
+<p>पंजाव</p>
+<p>पास ज्यंनक</p>
+<p>हिमाल्यमेंयमुनोत्री</p>
+<p>विंबई हातेमें</p>
+<p>मानसरोवर</p>
+<p>नासिकके</p>
+<p>हिमालयमें</p>
+<p>झीलेक पास</p>
+<p>800</p>
+<p>032</p>
+<p>622</p>
+<p>गोदावरी</p>
+<p>सतलज</p>
+<p>यमुना समुद्रमें मच्उली</p>
+<p>वद्रके तीच</p>
+<p>की खाढ़ो नदियोका</p>
+<p>अय्रोध्या, मनियर, रिविल-गज, छपरा.</p>
+<p>, ओंभढाच</p>
+<p>सियालकोट, गुजरात,इंग और मुल्तान महाबलेक्षर. वाई. पेज-</p>
+<p>वाडा और मच्छली- नदियोंके किनारोके प्रसिद्ध स्थान</p>
+<p>हुरुांगाचाद, हदिया,कारनाथ और २ शहर वा</p>
+<p>वन्दर</p>
+<p>दक्षिण, णईच-मोत्तर परिचमऔर दक्षिण-पश्चिम। अरे वहती है दक्षिण-पूर्वऔर पूर्व</p>
+<p>दाक्षिण-पूर्व</p>
+<p>पहिंचम दिशा जिस साळपर्वे, गतपर्व,भीमा औरउंगभद्रा</p>
+<p>झेलम रावी ओर<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup></p>
+<p>कटकसे पूर्व वंगालेकीखाढ़ीमेंबनारसके नीचेगंगामें यमुना में ईटावेके पास</p>
+<p>मदरास हातेमेंनोवोंके निकव</p>
+<p>श्वीतगर ( करमीर ) झेलम झांगले २० मीविंडदादनखां, मेरा और नीचे चनाझे</p>
+<p>कृण्णा नदीमें</p>
+<p>घाटमें</p>
+<p>श्रीरंगपट्टन, तंजोर, दि-चनापहो और श्रीरंग</p>
+<p>संमलपुर और कटक</p>
+<p>नैमियारण्य लखनऊ कोटा और धौलपुर</p>
+<p>और जवनपुर</p>
+<p>मंहरपुर</p>
+<p>शाहपुर</p>
+<p>पहिंगम औरपश्चिम-इक्षिण</p>
+<p>दाक्षिण-पूर्व</p>
+<p>दक्षिण-पूर्व उत्तर औरपूर्वात्तर</p>
+<p>दाक्षिण-पूर्व</p>
+<p>2010</p>
+<p>मुहाना</p>
+<p>र्र्सूरत से पश्चिम</p>
+<p>मील पूर्व गंगा में</p>
+<p>खंभात की खाढ़ी</p>
+<p>मुळतान से ४०</p>
+<p>कृष्णानदी में</p>
+<p>नदियों का</p>
+<p>मील ऊपर</p>
+<p>छपरा नदियों के कितारों के</p>
+<p>शहर वा प्रासिद्ध स्थान</p>
+<p>बुरहानपुर और सूरत</p>
+<p>हार्रहर और करनल</p>
+<p>चंचा और हाहौर</p>
+<p>ओर बहती है</p>
+<p>पारेचम दक्षिण दिशा, जिस</p>
+<p>उत्तर ओर</p>
+<p>पाईचम</p>
+<p>सहायक नादियां</p>
+<p>हिमालय के किइमार और !...</p>
+<p>मध्य देश में। मध्यदेश, चुंदे-असरफंटक लखड और</p>
+<p>मदरास हात।और निजाम</p>
+<p>मध्यदेश और का देश जिन मेहोकर बहतो</p>
+<p>राज्यमईसूर राज्य,</p>
+<p>वंबई हाता</p>
+<p>राज्य कीसीमा</p>
+<p>पंजाव</p>
+<p>विहार sho'</p>
+<p>दक्षिण अलंगसे</p>
+<p>सतपुढापहाड़ो</p>
+<p>स्थान निकास</p>
+<p>मइस्र लंचाई</p>
+<p>238</p>
+<p>540</p>
+<p>0220</p>
+<p>मोल</p>
+<p>नदी /</p>
+<p>तुगभज्ञा</p>
+<p>तापती</p>
+<p>राची</p>
+<p>सान</p>
+<p>नंतर</p>
+<p>पटना के पास</p>
+<p>गंगामे भागऌपुर पटना से डत्तर</p>
+<p>नीचे गंगा में</p>
+<p>के पास</p>
+<p>फर्रखावाद</p>
+<p>गंगा में</p>
+<p>क नीते</p>
+<p>मुरादावाद और बरैली</p>
+<p>मोपाल भिल्सा, झांसी सुक्तिनाथ, हाजोपुर,</p>
+<p>और सोनपुर</p>
+<p>और जरहा</p>
+<p>कपुरथला</p>
+<p>दाक्षिण कुछ पर्ने</p>
+<p>पाइचस-दाक्षेण</p>
+<p>परिचम और</p>
+<p>दक्षिण पूर्व दक्षिण-पूर्व</p>
+<p>युवोंत्तर दाक्षिण-पूर्व<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">5</a></sup></p>
+<p>देशीराज्य.</p>
+<p>अंगरेजी देश क्षेत्रफल आदि</p>
+<p>भारतवर्ष क्षेत्रफल वर्गमील</p>
+<p>१५६०१६०</p>
+<p>९६४९९३</p>
+<p>494950 कसबा और गांव</p>
+<p>26880</p>
+<p>430909</p>
+<p>080483</p>
+<p>६१९</p>
+<p>(क) कसबे</p>
+<p>२०३५</p>
+<p>१४१६</p>
+<p>863023</p>
+<p>(ख) गांव</p>
+<p>684488</p>
+<p>५३६४८५</p>
+<p>१२४६८१३९ मकाने, जिनमे</p>
+<p>4२९३२१०२</p>
+<p>४०४६३९६३</p>
+<p>आद्मी है</p>
+<p>५१२८३९५</p>
+<p>१३८२९८७</p>
+<p>3084806 (क) कसवोंमें</p>
+<p>११०८५१५२</p>
+<p>३६७१८५५५</p>
+<p>(ख) गांवों में</p>
+<p>80003000</p>
+<p>२२११७२९५२</p>
+<p>६६०५०४७९</p>
+<p>२८७२२३४३१ संपूर्णमनुष्य-संख्या</p>
+<p>६८६००४७</p>
+<p>२०३९११२९</p>
+<p>(क) कसवों मे</p>
+<p>२७२५११७६</p>
+<p>५९१९०४३२</p>
+<p>२५९९७२२५५</p>
+<p>२००७८१८२३</p>
+<p>(ख) गांवोमे</p>
+<p>दरजे और संख्या</p>
+<p>कसबों और गावोकी</p>
+<p>मनुष्य-संख्या</p>
+<p>संख्या</p>
+<p>१०१ से १९९ तक</p>
+<p>३४३०५२</p>
+<p>३२६२५८५८</p>
+<p>२०० से ऊपर</p>
+<p>२२२९९६</p>
+<p>68360086</p>
+<p>५०० से ऊपर</p>
+<p>९७८४६</p>
+<p>50804809</p>
+<p>१००० से जपर</p>
+<p>३८१२८</p>
+<p>५१३४९३३८</p>
+<p>२००० से ऊपर</p>
+<p>6908</p>
+<p>१९११३६१६</p>
+<p>३००० से ऊपर</p>
+<p>3000</p>
+<p>88049069</p>
+<p>५००० से ऊपर</p>
+<p>2402</p>
+<p>१००४८८३८</p>
+<p>१०००० से ऊपर</p>
+<p>३६६</p>
+<p>४४०२०६२</p>
+<p>१५००० से ऊपर</p>
+<p>240</p>
+<p>२५४११३५</p>
+<p>२०००० से ऊपर</p>
+<p>950</p>
+<p>४९२५१५८</p>
+<p>५०००० से ऊपर</p>
+<p>९३०९४३४</p>
+<p>(क) मुसाफिर</p>
+<p>५६३३४</p>
+<p>6.6.4 विना द्रजका</p>
+<p>इत्यादि</p>
+<p>ख) नहीं रजित्टर</p>
+<p>8469</p>
+<p>१३७४४२</p>
+<p>किया हुआ</p>
+<p>संपूर्ण</p>
+<p>७१७५४९</p>
+<p>२८७२३४३१</p>
+<p>संपूर्ण संख्या,प्रति वर्ग</p>
+<p>संपूर्ण नंबर विभाग मनुष्य-संख्या क्षेत्रफल</p>
+<p>मनुष्य</p>
+<p>क्षेत्रफल वर्गमील सन्१८९१</p>
+<p>संख्यामें मील में</p>
+<p>मे सैकडे</p>
+<p>सैकड़े<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">6</a></sup></p>
+<p>विभाग।</p>
+<p>मनुष्य-संख्या</p>
+<p>विभाग नस्वर</p>
+<p>30846 ेशिकम (रजिप्टर किया हुआ) मनीपूर ( तसखीसी )</p>
+<p>240000 वृटिस वलोचिस्तान (रजिप्टर किया हुआ)</p>
+<p>284820 सिससालिबिनशानराज्य ( रजिप्टर किया हुआ )</p>
+<p>३७२९६९ ब्रह्मा के सरहदी देश</p>
+<p>११६४९३ राजपुताने के पहाड़ीदेश ( रजिप्टर किया हुआ )</p>
+<p>२०४२४१</p>
+<p>वेपहेनही</p>
+<p>326008</p>
+<p>323285</p>
+<p>पुलेखुर्ख स्</p>
+<p>38830</p>
+<p>95926</p>
+<p>8082</p>
+<p>20032003</p>
+<p>5285</p>
+<p>20855</p>
+<p>8229</p>
+<p>2029</p>
+<p>2829</p>
+<p>2028229 1855059 2055</p>
+<p>042222 823808 8802882</p>
+<p>088255</p>
+<p>29539</p>
+<p>のとのとこと</p>
+<p>302805 30828</p>
+<p>पढते</p>
+<p>842229</p>
+<p>୦୬୭୫୨୨</p>
+<p>20084</p>
+<p>पुरुष</p>
+<p>32855</p>
+<p>30520</p>
+<p>30628</p>
+<p>3220</p>
+<p>48899</p>
+<p>6368</p>
+<p>ঞ্জ</p>
+<p>2240240</p>
+<p>6882203</p>
+<p>2085228</p>
+<p>020855</p>
+<p>283044</p>
+<p>028925</p>
+<p>802860</p>
+<p>رام،</p>
+<p>पुरुष अइरेजी देशों का विवरण</p>
+<p>' प्रतिचर्ग-|</p>
+<p>मनुष्य-</p>
+<p>245 2020 2905 2905 202 202 202 202</p>
+<p>206</p>
+<p>संख्या</p>
+<p>202</p>
+<p>228 Rozzzzo Stars Stars</p>
+<p>६१६००८० ५१२</p>
+<p>228</p>
+<p>मील</p>
+<p>2329232 32222222 22222</p>
+<p>22352045 34653545</p>
+<p>12200200</p>
+<p>8285058</p>
+<p>ર્ષ્ટ્ર હ્યુ હયુ સ્પ્રક્ર કરે સ્ટ્ર સ્ટ્ર સ્ટ્ર સ્ટ્ર સ્ટ્ર</p>
+<p>2820052</p>
+<p>ন্থ</p>
+<p>०४७७३७१ । ४००१०७२</p>
+<p>হ४९०७५१</p>
+<p>&#36;285808</p>
+<p>99888822</p>
+<p>पुरुव</p>
+<p>82409923</p>
+<p>02838550</p>
+<p>09522222</p>
+<p>32540239</p>
+<p>१८९१ में</p>
+<p>मनुष्य-सन्</p>
+<p>बंबई प्रेसी- १२५१४४डेसी</p>
+<p>1828888</p>
+<p>033022</p>
+<p>वर्ग मील</p>
+<p>20402</p>
+<p>( क ) वनही ७७२७५</p>
+<p>।( स ) सिंच। ४७७८९</p>
+<p>848483</p>
+<p>23258</p>
+<p>98285</p>
+<p>क्षेत्रफल</p>
+<p>(क) पार्छ-मोत्तर देश</p>
+<p>स्व ) अवध</p>
+<p>पश्चिमोत्तर</p>
+<p>मद्रास</p>
+<p>वगाल</p>
+<p>पंजाव</p>
+<p>JPF sim হিত্বত্রি হের্প্রিষ্ঠেত্রহার্ধের হের্থাত্র হের্ন্য প্রাব্ধ হের্ন্য বিদ্যুব্ধ বিধ্যু 89490 30E 199 2222 88643 3302 3636 2024 0920 3902 0000 66306 85588 89228 30402 835258 8963 588 388 9.23 356 528955 6283 1 2393 6698 0828 30522 1009100 323 204 5253 36.5 20053 そらのそれね 50029 8200 5 2 2 6 530493 63.85 958340 952443 26292 82955 のなののよ 200 225 503 0000<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">7</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">8</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">9</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">10</a></sup><sup id="fnref:p22-5"><a class="footnote-ref" href="#fn:p22-5">11</a></sup><sup id="fnref:p22-6"><a class="footnote-ref" href="#fn:p22-6">12</a></sup></p>
+<p>35536</p>
+<p>32088508 208</p>
+<p>32588888858</p>
+<p>10.10.</p>
+<p>कुछ नहीं</p>
+<p>लिखे</p>
+<p>ちちつち</p>
+<p>3232</p>
+<p>5884</p>
+<p>306</p>
+<p>35350</p>
+<p>ख्रो</p>
+<p>पढ़ते हुए</p>
+<p>8855</p>
+<p>324/380086 82320 23336</p>
+<p>256</p>
+<p>23808 204484</p>
+<p>38888 52005</p>
+<p>80858</p>
+<p>65422</p>
+<p>पुरुष</p>
+<p>2885</p>
+<p>0002</p>
+<p>22055</p>
+<p>823</p>
+<p>Fes</p>
+<p>428005008</p>
+<p>१२६|३६२६४४|</p>
+<p>૧૯૪૪ ૧૧૫ ૧૯૨૬ ૧૯૨૬ ૧૯૨૬ ૧૯૨૬ ૧૯૨૬ ૧૯૨૬ ૧૯૨૬ ૧૯૨૬ 59258295</p>
+<p>348989289998995555 288955 503</p>
+<p>3245</p>
+<p>202</p>
+<p>59990</p>
+<p>3959</p>
+<p>2888</p>
+<p>803503 22025</p>
+<p>963</p>
+<p>2443</p>
+<p>326</p>
+<p>24408 3000</p>
+<p>900</p>
+<p>3228</p>
+<p>235358</p>
+<p>02025 28320</p>
+<p>3258</p>
+<p>388/8540203</p>
+<p>294</p>
+<p>825 58838 288 widetilde{m} 2290023 १६२३१९३</p>
+<p>रयूण १५६०१६० २८७२२३४३१ १४९७२७२९६ १४०४९६१३५</p>
+<p>2002400</p>
+<p>330</p>
+<p>262244032850248285</p>
+<p>323029 3255035</p>
+<p>8008088</p>
+<p>8282858</p>
+<p>008808 ?ર્પર્સ્ટ્ર</p>
+<p>2222 12053255</p>
+<p>2894298 રષષ્ટરપર</p>
+<p>2950428</p>
+<p>50804033</p>
+<p>2885</p>
+<p>858550</p>
+<p>2226</p>
+<p>29834 346381</p>
+<p>4209 60800</p>
+<p>9332554</p>
+<p>संपूर्ण देशी</p>
+<p>के राज्य</p>
+<p>माध्य देश-</p>
+<p>पश्चिमोत्तर</p>
+<p>शान राज्य बंगालक राज्य</p>
+<p>राज्य करमीर</p>
+<p>देशके</p>
+<p>संपूर्ण</p>
+<p>बढोदा</p>
+<p>राज्य</p>
+<p>ອ້າວຳ</p>
+<p>छोटी sterhc</p>
+<p>5880</p>
+<p>यहदा</p>
+<p>8588</p>
+<p>2201</p>
+<p>2365280836908558085685</p>
+<p>508</p>
+<p>300</p>
+<p>309</p>
+<p>2000</p>
+<p>500</p>
+<p>340</p>
+<p>828548362858</p>
+<p>૬૨૨ ૧૫૨૪</p>
+<p>पारसी</p>
+<p>2809</p>
+<p>9382</p>
+<p>28502</p>
+<p>858522</p>
+<p>ちんなのと</p>
+<p>29800</p>
+<p>58383</p>
+<p>6808</p>
+<p>5 ° 39</p>
+<p>628</p>
+<p>255</p>
+<p>620</p>
+<p>8582553 02454 अंग्रेजी राज्य निवासियोंके मत को विभाग</p>
+<p>सिक्ल</p>
+<p>8300</p>
+<p>5382</p>
+<p>১৫২০৫/৫৫২২০৫২৪/২३४३৩৫৫৫/১২৫৮৫৫/৫৫৫৫৫/৫৫৫৫</p>
+<p>2320 4288</p>
+<p>89928</p>
+<p>2035 264426</p>
+<p>50032328003</p>
+<p>000838/083</p>
+<p>छत्तान</p>
+<p>していのい</p>
+<p>8888</p>
+<p>395</p>
+<p>वीहर</p>
+<p>334823</p>
+<p>202208 3262308 50200 5020</p>
+<p>ารรอด</p>
+<p>283585</p>
+<p>जातियाँइत्यादि</p>
+<p>नगलो</p>
+<p>.... 3207208</p>
+<p>हर्य्यहह्द १</p>
+<p>2255053</p>
+<p>બદલ્પર્ડ શ્રેર્યરપ્ર</p>
+<p>282823290082800 0823202</p>
+<p>हि०१७९२</p>
+<p>2520530</p>
+<p>मुसलमान</p>
+<p>(क)चनई १९५९८५२७० १४०८९६७४</p>
+<p>(布)日経1- ほどっとどことのころのとう</p>
+<p>विवई प्रेसी-१८९०११२३ १४९५९९६</p>
+<p>(स) अवध [१२६५०८३१]११०१६२०९]</p>
+<p>विश्विमोत्तर,४६९०५०८५(४०४०२२३५)</p>
+<p>120</p>
+<p>8002022</p>
+<p>मनुष्य-संख्या</p>
+<p>सन् १८९१ i (સ) ોંસથ</p>
+<p>मोत्तर देश</p>
+<p>पंजाव</p>
+<p>मद्रास</p>
+<p>न्तु</p>
+<p>वगाल sim</p>
+<p>2123日 2જ્રાર્ગ્ર કરે શિક સ્ટ્રાય્ટ્ર કરે કાર્ય જાય સ્ટ્રેટ સ્ટ્રેટ શાહ્ય સ્ટ્રાય્ટ્ર કરે સ્ટ્રાય્ટ્ર કરે સ્ટ્રાય્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર્ય સ્ટ્ર કાર 2000 esS 3525 300 34.0 385 300 528 232 619 sim 2365 0.04.0 888 2,503,5 82,528 528258 503 202 5880 18599 394 3258 €2012 3202 3004 38238 ୧୧୯୬| 5365 2005 008558 2249 823 230055 228862 302028 808 3408 9839 0858 200 9999 100000388888 8325/2588458<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">13</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">14</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">15</a></sup><sup id="fnref:p26-4"><a class="footnote-ref" href="#fn:p26-4">16</a></sup><sup id="fnref:p26-5"><a class="footnote-ref" href="#fn:p26-5">17</a></sup></p>
+<p>छोटो जहव न-मजह ही लिखा</p>
+<p>छोटी कोई म-</p>
+<p>जिनका</p>
+<p>गया</p>
+<p>8062</p>
+<p>3286</p>
+<p>यहदी</p>
+<p>しょう</p>
+<p>28/28/002/24/28</p>
+<p>पारसी</p>
+<p>530</p>
+<p>2202 20084 2040</p>
+<p>82852 12228</p>
+<p>29755</p>
+<p>5306</p>
+<p>283088388</p>
+<p>धेनभ</p>
+<p>684028222 देशीराज्य निवासियों के मत का विभाग</p>
+<p>सिक्ख</p>
+<p>2044</p>
+<p>4999</p>
+<p>2239</p>
+<p>20829</p>
+<p>36234</p>
+<p>6238648</p>
+<p>द्युस्तान</p>
+<p>238 देशी राज्य या एजेंसी</p>
+<p>मध्य भारत|१०३१८८१२| ७७३५२४६| ५६८६४०|१९१६२०९|</p>
+<p>28308</p>
+<p>राजपूताना (१२०१६१०२)१०१५२८२९)</p>
+<p>29930</p>
+<p>इत्यादि</p>
+<p>जंगलीजातियाँ</p>
+<p>हिंदरावाद |११५३७०४०|१०३१५२४९|११३८६६६|</p>
+<p>287247 4308703 7828407</p>
+<p>שחצאבב לגלבלאחב לבבשססמב</p>
+<p>દેજરુરમંદ્ર જિંદરેશ્કે જિંદરેશ્વે</p>
+<p>28983258 826848</p>
+<p>मुसलमान tes</p>
+<p>8253720</p>
+<p>सन् १८९१</p>
+<p>मनुष्य-संख्या</p>
+<p>राउय</p>
+<p>मदरास के</p>
+<p>मईसूरपजाव के</p>
+<p>राज्य</p>
+<p>राज्य</p>
+<p>मंचई के</p>
+<p>.स्र</p>
+<p>注土上</p>
+<p>わとわと</p>
+<p>5CCCCC</p>
+<p>2208</p>
+<p>222559/053955</p>
+<p>フシン</p>
+<p>493</p>
+<p>10 Cr0 Cr</p>
+<p>40332</p>
+<p>232</p>
+<p>500</p>
+<p>22399</p>
+<p>299554</p>
+<p>220220</p>
+<p>2524</p>
+<p>280</p>
+<p>828</p>
+<p>5000</p>
+<p>332</p>
+<p>३५९६३</p>
+<p>पप९य</p>
+<p>908</p>
+<p>298</p>
+<p>200385</p>
+<p>र्२०७५६ ४५८५५५<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">18</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">19</a></sup></p>
+<p>मनुष्य संख्या</p>
+<p>देश, या एजेसी संबर</p>
+<p>जिला या राज्य</p>
+<p>कसबा</p>
+<p>सन १८९१ बंबई और छावनी</p>
+<p>वंद्रई</p>
+<p>ववर्ध</p>
+<p>629058 कलकत्ता किला और २</p>
+<p>चौवीस परगना</p>
+<p>वंगाल</p>
+<p>688888</p>
+<p>शहर तलियॉ सद्रास और किला</p>
+<p>मदरास</p>
+<p>842486</p>
+<p>मदरास हैदराबाद छावनी और</p>
+<p>हैद्रावाद</p>
+<p>हैदराबाद</p>
+<p>884039</p>
+<p>शहर तलियाँ लखनऊ और छावनी</p>
+<p>२७३०२८</p>
+<p>अवध</p>
+<p>लखनऊ</p>
+<p>पश्चिमोत्तर वनारस और छावनी</p>
+<p>वनारस</p>
+<p>२१९४६७</p>
+<p>दिद्वी दिल्ली और छावनी</p>
+<p>पंजाब</p>
+<p>892469 मंढला और छावनी</p>
+<p>ਸੰਫ਼ਗ</p>
+<p>122694</p>
+<p>त्रह्या कानपुर और छावनी</p>
+<p>पहिचमोत्तर</p>
+<p>१८८७१२</p>
+<p>कानपुर</p>
+<p>वंगलोर</p>
+<p>मईसूर</p>
+<p>१८०३६६ वंगलोर और छावनी</p>
+<p>१८०३२४ रंगून और छावनी</p>
+<p>रंगून</p>
+<p>नसा</p>
+<p>लाहौर</p>
+<p>909248 ेलाहौर और छावनी</p>
+<p>पंजाब इलाहावाद और छावनी</p>
+<p>पत्रिचमोत्तर</p>
+<p>१७५२४६</p>
+<p>इलाहाबाद्</p>
+<p>पडिवमोत्तर</p>
+<p>१६८६६२ आगरा और छावनी</p>
+<p>आगरा</p>
+<p>184192 /</p>
+<p>वंगाल</p>
+<p>पटना</p>
+<p>पटना पृना और छावनी</p>
+<p>ववई</p>
+<p>881340</p>
+<p>पूना</p>
+<p>146904</p>
+<p>राजपृताना</p>
+<p>जयपुर</p>
+<p>जयपुर</p>
+<p>देशी एजेंसी नंबर</p>
+<p>जिला या राज्य</p>
+<p>मनुष्यसंख्या</p>
+<p>कसवा</p>
+<p>सन् १८९१ अहमदाबाद और छावनी</p>
+<p>वंबई</p>
+<p>186892</p>
+<p>अहमदाबाद अमृतसर और छावनी</p>
+<p>पंजाब</p>
+<p>१३६७६६</p>
+<p>अमृतसर वरैली और छावनी</p>
+<p>पश्चिमोत्तर</p>
+<p>बरैली</p>
+<p>१२१०३९ मेरठ और छावनी</p>
+<p>पश्चिमोत्तर</p>
+<p>मेरठ</p>
+<p>888380 श्रीनगर और छावनी</p>
+<p>222960</p>
+<p>कइमीर</p>
+<p>कश्मीर হ্হ্</p>
+<p>मध्यदेश</p>
+<p>290028 રર્</p>
+<p>नागपुर</p>
+<p>नागपुर</p>
+<p>११६६०६</p>
+<p>होडा</p>
+<p>होड़ा</p>
+<p>वंगाल वडोदा और छावनी</p>
+<p>बड़ोदा</p>
+<p>बडोदा</p>
+<p>११६४२० ર્ધ सूरस और छावनी</p>
+<p>वंबई</p>
+<p>१०९२२९ ଚ୍ଷ୍</p>
+<p>सूरत कराँची और छावनी</p>
+<p>कराँची</p>
+<p>204899</p>
+<p>सिध ग्वालियर (लस्क्र)</p>
+<p>ग्वालियर</p>
+<p>१०४०८३</p>
+<p>मध्यभारत इन्दौर और रेजीडेसी</p>
+<p>इंदौर</p>
+<p>९२३२८</p>
+<p>मध्यभारत त्रिचनापली और छावनी</p>
+<p>त्रिचनापली</p>
+<p>90509</p>
+<p>मद्रास</p>
+<p>मंदुरा</p>
+<p>मद्रास</p>
+<p>60826</p>
+<p>मदुरा जक्लपुर और छावनी</p>
+<p>मध्यदेश</p>
+<p>जबलपुर</p>
+<p>68863 पेशावर और छावनी</p>
+<p>पंजाब</p>
+<p>पेशावर</p>
+<p>68883</p>
+<p>पश्चिमोत्तर</p>
+<p>मिरजापुर</p>
+<p>मिरजापुर</p>
+<p>68930 રૂષ</p>
+<p>वंगाल</p>
+<p>८२३२१</p>
+<p>ढाका</p>
+<p>ढाका રૂદ્</p>
+<p>गया</p>
+<p>बंगाल</p>
+<p>८०३८३</p>
+<p>गया अंबाला और छावनी રૂહ</p>
+<p>पंजाब</p>
+<p>अंत्राला</p>
+<p>७९२९४ फैजाबाद आरे छावनी</p>
+<p>फैजाबाद</p>
+<p>66658</p>
+<p>अवध शाहजहांपुर और छावनी</p>
+<p>पश्चिमोत्तर</p>
+<p>शाहजहांपुर</p>
+<p>७८५२२ फर्रुखाबाद और छावनी</p>
+<p>फर्रुखाबाद</p>
+<p>पश्चिमोत्तर</p>
+<p>66030 रामपुर और छावनी</p>
+<p>पश्चिमोत्तर</p>
+<p>रामपुर</p>
+<p>66033 मुलतान और छावनी</p>
+<p>पंजाब</p>
+<p>७४५६२</p>
+<p>मुलतान</p>
+<p>मईसूर मईसूर और छावनी</p>
+<p>मईसूर</p>
+<p>७४०४८ रावलपिंडी और छावनी</p>
+<p>पिंडी</p>
+<p>63094</p>
+<p>पंजाब</p>
+<p>दरभंगा</p>
+<p>७३५६१</p>
+<p>दरभंगा</p>
+<p>बंगाल</p>
+<p>65650 मुरादाबाद और छावनी</p>
+<p>पश्चिमोत्तर</p>
+<p>सुरादाबाद</p>
+<p>भोपाल</p>
+<p>55500</p>
+<p>भोपाल</p>
+<p>मध्यभारत</p>
+<p>चौत्रीसपरगना</p>
+<p>ह९९४२ कलकत्तेकी दक्षिणी</p>
+<p>वंगाल</p>
+<p>ज्ञहर तली</p>
+<p>भागलपुर</p>
+<p>ह९१०६</p>
+<p>वंगाल</p>
+<p>भागलपुर</p>
+<p>अजमेर</p>
+<p>६८८४३</p>
+<p>अजमेर</p>
+<p>अजमेर</p>
+<p>६८०३३</p>
+<p>भरतपुर</p>
+<p>राजपूताना</p>
+<p>भरतपुर</p>
+<p>सेलम</p>
+<p>50020</p>
+<p>सेलम</p>
+<p>मद्रास</p>
+<p>जलंघर</p>
+<p>६६२०२ जलंधर और छावनी</p>
+<p>पंजाव</p>
+<p>कालीकट</p>
+<p>६६०७८</p>
+<p>मद्रास</p>
+<p>कालीकट गोरखपुर और छावनी</p>
+<p>गोरखपुर</p>
+<p>६३६२०</p>
+<p>परिचमेात्तरदेश</p>
+<p>सहारनपुर</p>
+<p>पाईचमोत्तरदुंग</p>
+<p>सहारनपुर</p>
+<p>जिला या राज्य नंबर</p>
+<p>देश या एजेंसी</p>
+<p>मनुष्य-संख्या</p>
+<p>कसवा</p>
+<p>सन् १८९१</p>
+<p>वंबई</p>
+<p>शोलापुर</p>
+<p>शोलापूर</p>
+<p>६१९१५</p>
+<p>जोधपुर</p>
+<p>६१८४९</p>
+<p>राजपूताना</p>
+<p>मारवाड़</p>
+<p>पश्चिमोत्तर देश</p>
+<p>६१४८४ अलीगढु (कोइल)</p>
+<p>अलीगढ़ मधुरा और छावनी</p>
+<p>पश्चिमे।त्तरदेञ</p>
+<p>६११९५</p>
+<p>मधुरा वलारी और छावनी</p>
+<p>49880</p>
+<p>वलारी</p>
+<p>मद्रास</p>
+<p>५९२२१</p>
+<p>तंजोर</p>
+<p>नागपटम्</p>
+<p>मद्रास हैदरावाद और छावनी</p>
+<p>सिंध</p>
+<p>हैदरावाद</p>
+<p>42082</p>
+<p>वंबई</p>
+<p>काठियावार</p>
+<p>40843</p>
+<p>भावनगर</p>
+<p>40342</p>
+<p>वंगाल</p>
+<p>सारन</p>
+<p>छपरा</p>
+<p>मुंगेर</p>
+<p>मुंगेर</p>
+<p>वंगाल</p>
+<p>40000</p>
+<p>वीकानेर</p>
+<p>वीकानेर</p>
+<p>49242</p>
+<p>राजपूताना</p>
+<p>पटियाला</p>
+<p>पटियाला</p>
+<p>44245</p>
+<p>पजात्र</p>
+<p>एवर्ष्ट</p>
+<p>मोलमेन्</p>
+<p>44024</p>
+<p>न्नह्या स्यालकोट और छावनी</p>
+<p>स्यालकोट</p>
+<p>पंजाव</p>
+<p>44022</p>
+<p>तंजोर</p>
+<p>तंजोर</p>
+<p>48390</p>
+<p>मद्रास</p>
+<p>कुभकोणम्</p>
+<p>तंजोर</p>
+<p>48300</p>
+<p>मद्रास झांसी और छावनी</p>
+<p>पश्चिमोत्तरदेश</p>
+<p>43669</p>
+<p>झासी</p>
+<p>बम्बई</p>
+<p>हुवर्ली</p>
+<p>५२५९५</p>
+<p>धारवाड</p>
+<p>५२३९८</p>
+<p>अलवर</p>
+<p>अलवर</p>
+<p>राजपूताना फिरोजपुर और छावनी</p>
+<p>फिरोजपुर</p>
+<p>40830</p>
+<p>पजाव</p>
+<p>९४२८२९८</p>
+<p>জাৰ ৩८ खांदान और झुण्ड। नंबर</p>
+<p>भाषा ( बोली )।</p>
+<p>मनुप्य-संख्या</p>
+<p>सन्</p>
+<p>12391</p>
+<p>८५६७५३७३ हिदी</p>
+<p>१७७२४६१० पंजाबी</p>
+<p>२९२७६ काइमीरी शाइना इत्यादि उत्तरी चित्राली</p>
+<p>१५२३२४९ पहाड़ी ( पदिचमी )</p>
+<p>११५३२३३ पहाड़ी ( मध्य ) पहाड़ी ( पूर्वी )</p>
+<p>२४२६२</p>
+<p>२५९२३४१ एरीये। इण्डिक । सिंधी</p>
+<p>839550 कच्छी पाधिमी ।</p>
+<p>20599669 गुजराती</p>
+<p>2880860 मारवाड़ी</p>
+<p>१८८९२८७५ महाराष्ट्री</p>
+<p>३७७३८ गोवानीज और पोर्चुगीज</p>
+<p>१४३७२० हलावी पूर्वा ।,</p>
+<p>9090940 डाड़िया</p>
+<p>४१३४३६७२ वंगला</p>
+<p>2834620 छितराण हुए। आसामी</p>
+<p>३६६९३९० चर्दू</p>
+<p>३०८ संस्कृत</p>
+<p>294853600 संपूर्ण आर्यमापा</p>
+<p>१५२२९७५९</p>
+<p>तामिल</p>
+<p>१९८८५१३७</p>
+<p>तेलगृ<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">20</a></sup> खांदान और झुंड । नम्बर</p>
+<p>भाषा ( षोली )।</p>
+<p>मनुष्य-संख्या सन् १८९१</p>
+<p>सवर</p>
+<p>१०२०३९ कोलारियन</p>
+<p>गदावा</p>
+<p>29668</p>
+<p>दाक्षिणी ।</p>
+<p>ज्वांग और मलेर</p>
+<p>११९६५</p>
+<p>कुल कोलारियन</p>
+<p>२९५९००६</p>
+<p>४०११२५ एरियन और द्राविडियन</p>
+<p>जिप्सा भाषा</p>
+<p>१७८६३७ खासी</p>
+<p>खासी</p>
+<p>२०५४४</p>
+<p>तिब्वतन ( भोटी )</p>
+<p>९२६५</p>
+<p>कनावरी</p>
+<p>हिमाल्यन</p>
+<p>१९५८६६</p>
+<p>नैपाली</p>
+<p>१०१२५</p>
+<p>लेपच्रा</p>
+<p>९४७०</p>
+<p>भुटानी</p>
+<p>292004</p>
+<p>कचारी</p>
+<p>वोडो ( आसाम )</p>
+<p>तिच्वतो वरमन ।</p>
+<p>284824</p>
+<p>गारो</p>
+<p>4રૂ</p>
+<p>४०२०४</p>
+<p>रालुंग</p>
+<p>6900</p>
+<p>कोच</p>
+<p>९०७९९</p>
+<p>લદ્</p>
+<p>मेव</p>
+<p>१२१८६४</p>
+<p>टिपरा</p>
+<p>8398</p>
+<p>पुत्रोंत्तर शरहर</p>
+<p>छोटी बोडो भाषाएँ</p>
+<p>३५७०३</p>
+<p>अवोर भीरी</p>
+<p>१२८२</p>
+<p>आकामिस्मी इत्यादि नंबर खांदान और झुण्ड ।</p>
+<p>भाषा ( बोली)।</p>
+<p>मनुष्य-संख्या सन् १८९१</p>
+<p>802906 नागा मागा।</p>
+<p>९०२३६ मिकिर सिगफो</p>
+<p>५६६९ દ્ર્ तिच्चतो बरमन ।</p>
+<p>66888 मनीपुरी खोनलुशाई</p>
+<p>26626 कुर्का</p>
+<p>४१९२६ लुसाइयाझे। દ્દ્ खीन</p>
+<p>१२६९१५</p>
+<p>३६६४०३ अरकानिज बरामेज । वरमिज</p>
+<p>५५६०४६१ निकोवारी कुल तिब्वती वरमन</p>
+<p>७२९३९२८ मोनया तलाइंग</p>
+<p>२२६४९५ मोनअना । पलांड</p>
+<p>२८४७ कुलमोन अनाम</p>
+<p>२२९३४२</p>
+<p>908209 शान त्रह्या । शानयाताड्क लावो या च्यामी अइटोन आसाम । खामतो ডহ্</p>
+<p>ર્ઙ૪૬ फकियाल-</p>
+<p>કર્ય</p>
+<p>ন্তুন্ত शानयाताइक खांदान और झुण्ड भाषा (बोली)। मनुष्य-संख्या सन्१८९१ नंबर मेले</p>
+<p>२४३७ मिल्टेयन सालोन</p>
+<p>१६२८ जावानी कुल मलेअन</p>
+<p>8068</p>
+<p>६७४८४६ कारेन सतिटिक चीमी</p>
+<p>32408 कुल सिनिटिक</p>
+<p>693360 जापानिज जापानी</p>
+<p>26868 परासियन उत्तरी । एरियो इरैनिक।</p>
+<p>८३३ आरमेनियन</p>
+<p>2020938 पस्ते। दाक्षिणो ।</p>
+<p>२१९४७५ वलोच</p>
+<p>१३२९४२८ कुलइरैनिक</p>
+<p>2868 सेमिटिक । हिन्रु</p>
+<p>५३३५१ अरविक सिरियक तातार।</p>
+<p>44438 कुल्सेमिटिक</p>
+<p>8019 डयियन । तुर्की तुर्रेनिक मगयार फीन ९३्</p>
+<p>९५९ कुल तुरैनिक</p>
+<p>अङ्गरेज</p>
+<p>२८८४९९</p>
+<p>२२१५</p>
+<p>जरमन</p>
+<p>टिउटनिक</p>
+<p>228</p>
+<p>ल्केमिस</p>
+<p>डैनिस</p>
+<p>रकंडीनेवियन।</p>
+<p>स्वेडिस</p>
+<p>820</p>
+<p>नरवोजियन</p>
+<p>842</p>
+<p>200</p>
+<p>वेल्स</p>
+<p>२४५</p>
+<p>202</p>
+<p>सेलाटेक ।</p>
+<p>आइरिस</p>
+<p>२९९</p>
+<p>803</p>
+<p>२६४</p>
+<p>गायलिक</p>
+<p>१०३</p>
+<p>एरियो युरोपियन।</p>
+<p>सेलटिफ</p>
+<p>808</p>
+<p>ग्रीक</p>
+<p>320</p>
+<p>204</p>
+<p>लैटिन</p>
+<p>808</p>
+<p>इटालियन</p>
+<p>ह९०</p>
+<p>200</p>
+<p>मेडीटरेनियम</p>
+<p>मालटिज</p>
+<p>200</p>
+<p>रोमानियन</p>
+<p>808</p>
+<p>इसपैनिस</p>
+<p>249</p>
+<p>११०</p>
+<p>फ़ेंच</p>
+<p>2908</p>
+<p>222</p>
+<p>रूसी</p>
+<p>११२</p>
+<p>पोलिस</p>
+<p>रलेबोनिक ।</p>
+<p>११३</p>
+<p>वोहेलियन</p>
+<p>388</p>
+<p>वुलगारियन</p>
+<p>११५</p>
+<p>स्लेवोनिक</p>
+<p>कुछ यूरोपियन ११७ बास्क नेत्रोभाषा 226</p>
+<p>९६१२ बेला पहचान के लायक</p>
+<p>३६३ नहीं दाखिल किया हुआ</p>
+<p>१९६५९ कुल गिनती किया हुआ</p>
+<p>२६२०४७४४० भाषा द्वारा नहीं मिनती किया हुआ</p>
+<p>२५१७५९९१ भाषा द्वारा</p>
+<p>२८७२२३४३१ हिन्दुस्तान लक्करी, कास्तकार और खेत मे काम फरने वाले।</p>
+<p>८५७२९२२७ मवेशी चराने वाले और भेडिहर इत्यादि।</p>
+<p>88685028 जंगर्शा जातियाँ</p>
+<p>१५८०६९१४</p>
+<p>62882000 सहुहा। कारीगर अर्थात् सोनार, लेहार, बढ़ई, कसेरा, दरजी,</p>
+<p>२८८८२५५१ द्ध</p>
+<p>वुनने और रंगने वाले, तेल पेरने वाले, कुम्हाग,</p>
+<p>नियारिया इत्यादि । दैहिक और घरेऊ काम करने वाले अर्थात् हज्जाम,</p>
+<p>१४०१९६२६</p>
+<p>धोवी, भरभूंजा, हलवाई इत्यादि चमड़ेके काम करने वाले और गांवके नीच काम करने-</p>
+<p>30094003</p>
+<p>वाले इत्यादि च्यापारी और बिसाती</p>
+<p>१२२७०९७३ गृत्तिवाले-साधु, पुरोहित, पुजारी इत्यादि और लिखने-</p>
+<p>२१६५२४२२</p>
+<p>वाले कायस्थ इत्यादि हुनर और छोटे पेशे वाले, वाजे वाले, नाचने गाने वाले</p>
+<p>४१५३२७५</p>
+<p>इत्यादि गाड़ीवान, मुटिहा, जानवर लादुने वाले इत्यादि</p>
+<p>९७३६२६ जांता चकी बनाने वाले मिट्टी और पत्थर के काम करने-</p>
+<p>२४५७६६६</p>
+<p>वाले, शान धरने वाले, चटाई और वेतका काम-</p>
+<p>करने वाले, शिकार करने वाले, जादूगर इत्यादि नामुकर्रर हिंदुस्तानी पदवियाँ</p>
+<p>3009208 हिन्दुस्तानी कृस्तान</p>
+<p>8634686 नुसलमान</p>
+<p>38386064 हिमालियन मंगोलाइट</p>
+<p>२४४७२२ आसाम और ब्रह्मा वाले अर्थात् बरमीज, कारने शान</p>
+<p>5930850</p>
+<p>और चीनी इत्यादि पश्चिमी एशियाटिक-यहूदी, आरमेनियम और पारसी</p>
+<p>833008 युरासियन</p>
+<p>68088 युरोपियन</p>
+<p>१६६४२८ अफ्रिकन</p>
+<p>२८९९०४९४३ नंबर अधिकाई</p>
+<p>जाति ।</p>
+<p>मनुष्य-संख्या सन् १८९१। के सिलसिलेसे। अकसाली--ड</p>
+<p>३०७६७० १३६</p>
+<p>348200 अग्रवाला—ज 228 अगासे---च</p>
+<p>१२६७१० १९६ अम्रो—ड</p>
+<p>२४१३३६ 242 अनादी---ग</p>
+<p>68966 २२० अफ्रिकन—प</p>
+<p>22004 २७६ अंबातन-च</p>
+<p>268960 288 अंबान-क</p>
+<p>६१६३२८</p>
+<p>३९३३८ अरब—ण २५२</p>
+<p>८९५२२ अराख—छ 288 अरोरा---ज</p>
+<p>६७३६९५ आरमोनियन-द</p>
+<p>1234 ३०३ आराकानी---थ</p>
+<p>842948 ११२ असारी—ड</p>
+<p>800808 २०६ असुराे—ङ</p>
+<p>3442 300 अहीर (ग्वाला अलग हैं)—ख</p>
+<p>6844289 अहेरिया---ठ</p>
+<p>३६३२० २५६ अहोमा-थ</p>
+<p>243496 ,868 औरावन---ग</p>
+<p>५२३२५८ 202 इंडेगा-ख</p>
+<p>हह्य२३२ इर्गा--च</p>
+<p>१९६९०१ १६२ इरुला-ग</p>
+<p>५८५०३ ২২৩ इलुआ—च</p>
+<p>७०३२१५ उपार---- इ</p>
+<p>২হ৩৩१৭ उलग-- म ર૪५ नंवर अधिकाई जाति । मनुष्य-संख्या सन् १८९१। के सिलसिलेसे कचारी—ग 240 २४३३७८ कार्छा---क १३८४२२२ कंजर---- ट २६५ 28828 कथोडी-ग 40000 २२६ कंधेरा आदि-ड 204883 २०२ कनाकन----झ 248 82023 २६७ 20895 ६६६८८७ करन----झ 366 १४६०५३ 288 48800 कलाल-च 2234090 कसाई--च 236 ३०२६१२ कसेरा इत्यादि--ड 200 १६१५९६ कहार-ध રે૦ १९४३१५५ काठी--क 286 ४१९९६ काथे ( सनीपुरी )--ग २२१ 68480 फांटू—च 428244 २२३९८१० कायस्थ---झ कारेन-थ नंबर अधिकाई</p>
+<p>जाति ।</p>
+<p>मनुष्य-संख्या सन् १८९१। के सिलसिले से 220 काला---क</p>
+<p>880963 १६३</p>
+<p>282394 काल्ट---ड १६९</p>
+<p>204402 किरार-ग 285 कुकी-ग</p>
+<p>24980</p>
+<p>20422300 कुनवी इत्यादि-क कंभार—ङ</p>
+<p>3388822</p>
+<p>244632 205 कुर-ग</p>
+<p>2049224 कुरनेवर—ख લરૂ</p>
+<p>236090 कुसबन—ड 292 क्रस्तान हिटुस्तानी----ढ</p>
+<p>2200052 क्रस्तान गोआनिज-ढ</p>
+<p>२८७५६ २६६ केवट---ध</p>
+<p>९८९३५२ कैकोला---ड</p>
+<p>३१६६२० १३३</p>
+<p>२२९८८२४ केवरत-क</p>
+<p>१७३५४३१ कोइरो-क</p>
+<p>રરૂદ્ધ કુદ્ધ कोच-ग कोटा-क</p>
+<p>2202 308 कोडागन-क</p>
+<p>३२६४१ 260 केामठी---ज धिकाई के जाति । मनुष्य-संख्या सन् १८९१। सिलसिले से। कोरवा-ग 842000 206 कोरवी--ठ २०७०४५ १६१ कोरी--ड ११८७६१३ कोल---ज ४७४९६९ 200 कोली---क 3042866 कोस्ती--ड २२५०१९ १५६ ह७१२७२ खंडाइट---क खटिक--च 293008 282 खत्री--ङ 228660 288 ६८६५११ खत्रा---ज ११२२९८ 200 खरवार—ग २१५२०० 349 खस--च ३०१४७६ 239 खाती---ड खांद--ग ६२७३८८ खांचू--त ३३४९० २५९ खासा---ग 802 962940 खोन---ग २२२ 62090 खीन खेरमा-ग 268 १४२०० खोनम्रो--ग 268 १५६६६ खुमरा--- ठ नंत्रर अ- धिकाई के</p>
+<p>जाति ।</p>
+<p>मनुष्य-संख्या सन् १८९१। सिलसिले से। गडबा---ग 240</p>
+<p>३४१२७ गमला—च 290</p>
+<p>१२२३२२ गवंडला-----च</p>
+<p>२३५९०२ 942 गषंडिथा आदि---डं ঽৼ৾৾৩</p>
+<p>68994 गांडा----ड</p>
+<p>२९१७६८ १४२ गाडेरिया---ख</p>
+<p>१२९४८३०</p>
+<p>४१४१२ गारुड़ी—झ 240</p>
+<p>840220 गारो---ग 368</p>
+<p>२२३७३२३ गावली, ग्वाला इत्यादि-ख દ્ધ ( अहीर अलग है ) રેહ</p>
+<p>२१७१६२७ गूजर---क</p>
+<p>११०५२९ गूरा इत्यादि---झ २०१</p>
+<p>80298 २८६ गूरूं-त</p>
+<p>३०६१६८० गोंड--ग</p>
+<p>82038 गोंघाली——ञ ২६७</p>
+<p>१४१६२८ गोरिया इत्यादि--च 290</p>
+<p>३३८०४ गोला---च २५८</p>
+<p>२३१६१२ गोसाई----झ १५३</p>
+<p>396999 गौही----ध मनुष्य-संख्या सन् १८९१। नंबर अधिकाई जाति । क सिलसिलेसे। धानेगा— 228 १४२३७४ 888 घाट ठाकुर-ग १३०४८१ 204 घाटवाल---छ 250029 २४६ वासिया---ठ 85000 244 •चंगार---ठ ३६५६९ ११२५८१०५ चमार---छ 289 चाकर---च 24008 ROG चारन---झ 99090 चिंगपाऊ आदि—ग 308 3863 288 चोनीज----थ ४१८३२ चुीरहा--- 280 44896 8283300 चेटी---ज 002888 200 चेरूमा----क ५२३७४४ 288 ज म--झ 398492 २२३ 62242 जटापू—ग जाट----क ६६८८७३३ १६० जोगी—ठ २१४५४६ ११६ जोगी----ड ४२४२१९ जोतसी---म्रॅ नंबर अधिकाई जाति । मनुष्य-संख्या सन् १८९१। के सिलसिलेसे। जोलहा---- २६६०१५९<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">21</a></sup></p>
+<p>मनुष्य-संख्या सन् १८९१। नंबर अधिकाई</p>
+<p>जाति । के सिछसिलेसे। द्रजी और सींपी-क</p>
+<p>७१००९२</p>
+<p>SVP</p>
+<p>१७२०५२ 902 दुबला--क</p>
+<p>१२८४१२६ दुसाध-छ ३०२ देवली-ङ</p>
+<p>२२८९ २७३</p>
+<p>28622 द्रोगला-थ 288</p>
+<p>३६७२ धंगारी-रू २३०</p>
+<p>80848 धांका-ग</p>
+<p>2304463 धांगर-ख</p>
+<p>663206 धानुक-छ 188</p>
+<p>२८७४३६ धीमर-ध १०२</p>
+<p>402390 धेर-छ</p>
+<p>२०३९७४३ धोबी-च 292</p>
+<p>१३९०६८ नट-ठ</p>
+<p>२५३२०६७ नाई इत्यादि (हजाम अलगहै) २०५</p>
+<p>909486 नाग-ग</p>
+<p>3886846 नामासद्रा-क नायर--क</p>
+<p>920280 नियरिया-रू 294</p>
+<p>4600 नेवार–त नेकाडां-ग</p>
+<p>मनुष्य-संख्या सन् १८९१। नंबर अधिकाई</p>
+<p>जाति। के सिङसिछे से।</p>
+<p>४८२७६३ पंचमशाली-क १०५</p>
+<p>९६४४३ पटनूर्छी-क 288</p>
+<p>३२२५५२१ पठान-ण</p>
+<p>ह७५१ २९३ पंघारी-ट</p>
+<p>28448 २६४ त्रभू--झ</p>
+<p>२२१०९८८ રદ્ पराइया ( परिया )-छ</p>
+<p>६०१२९ રરફ परी -च</p>
+<p>३४१७४० १२६ पान-ग</p>
+<p>28896 284 पारसी-द</p>
+<p>698868 ह्य पाला-क</p>
+<p>२२४२४९९ হ্য पाली-क</p>
+<p>१३७८३४४ पासी-छ</p>
+<p>७५३६७५ पिंजारी-ङ</p>
+<p>८३०४३१ फकीर-झ</p>
+<p>४५२३३९ 222 बढागो-रू</p>
+<p>९३२७१८ बढ़ई--स</p>
+<p>488888 मनिजारा-ट वनिया और महाजन-ज</p>
+<p>३१८६६६६ वरमिज-य</p>
+<p>4806968 वरवाला-ठ मनुष्य-संख्या सन् १८९१। नंबर अधिफाई- जाति । के सिलसिलेसे । बलाई—क ३०५६३५ १३७ 005805 बलिजा---ज 908234 बलोच-ण वंसफोर--ठ 68844 288 ७३३४५ वसोर---ठ 225 ३९२०३ बहेलिया---ठ २५३ वागडी-क 608880 ຣຸຣຸ १६८ बागही-ठ 808000 हह११५ २३१ वाषा-झ बांभी-छ 846 २२०५९६ वावरो-क ६१२४३० १४८२१७३२ त्राह्मण--झ २६० बिधुर-झ ३३४३७ ६५९८६३ बिराध-छ રષ્ઠર 43883 बुरुध-ठ बेदिया-ठ 232 £488 १८२ षेलवार-ठ १५२५१५ बेलमा-क 200 809023 वेगा-ग वय-ञ नंबरं अधिकाई</p>
+<p>जाति ।</p>
+<p>मनुष्य-संख्या सन् १८९१। के सिलसिलेसे वैरागी-- 184</p>
+<p>२७५६०४ 208 वैष्णव-झ</p>
+<p>४६९०५२ बोगर-ङ ર્યષ્ઠ</p>
+<p>३७००२ भंडारी (हजामत वनाने- २०३</p>
+<p>१०३०२६</p>
+<p>वाला )-च भंडारी ( ताडी सराब- १७३</p>
+<p>200028</p>
+<p>वाला )-च ,भरभूंजा-च 224</p>
+<p>३४३३०८</p>
+<p>226202 284 भरबड-ख</p>
+<p>868888 भाट–झ १०६ भांड-ञ</p>
+<p>3063 २८७ भांडिया-ञ</p>
+<p>28439 २७१ भिलाला-ग</p>
+<p>204325 200</p>
+<p>6९८८२४ भिस्ती-च २०९ मिल-ग</p>
+<p>୧୧६५४७४ भुँइमाली-छ 348</p>
+<p>२३१४२९ सुँइया इत्यादि-ग</p>
+<p>९०९८२२ भूमिहार-क</p>
+<p>१२२२६७४ भुइहारी-छ</p>
+<p>398020 १३२ भोई-घ</p>
+<p>६०६१९० मोटिया-त</p>
+<p>২ওহত০ नंबर अधिकाई-</p>
+<p>जाति। के सिळसिलेसे मंगार-त</p>
+<p>१९३८३ २७५ मंगाला-च</p>
+<p>848830 962</p>
+<p>90939 २१३ मनिहार-ज</p>
+<p>९१६४३६ मपिला-ज</p>
+<p>393669 १३५ मरवा-क मलाह ( केवट अलग है )</p>
+<p>११४७५४४ २३८</p>
+<p>48968 महतम-ठ</p>
+<p>२९६०५६८ महारा-छ</p>
+<p>३३२४०९५ महाराष्ट्र-क मांग-छ</p>
+<p>590842 माछी-ध 886</p>
+<p>२६०४९६ मांडिगा-छ</p>
+<p>९२७३३९ माला-क</p>
+<p>१३६५५२० माळी--क</p>
+<p>2208238 मिकिर-ग २१२</p>
+<p>९४८२९ मिरसो-न 238</p>
+<p>३१६४२२ मीना-ग</p>
+<p>हह९७८५ 280 सुत्रासा-छ</p>
+<p>२९६७४३ २७२ मुरमो-त</p>
+<p>२१८८९ मुसहर-क</p>
+<p>६२२०३४ मूंडा-ग 286</p>
+<p>४१०६२४ मेओ-क</p>
+<p>રદ્દયખરદ્ नंबर अधिकाई- जाति । मनुष्य-संख्या सन् १८९१। के सिलसिले से 864 मेघ-छ 886380 ११० ९६८७३ सेच-ग 626364 मेहतर-छ १५५ २२६२१६ मेहरा-छ ३३३११४ 220 मोगल--ण 288880 मोथिया-ठ 268 मोची-छ ९६११३३ मीन--थ 220 820264 यहुदी-दु 205 28948 २८५ याऊ-थ 22838 यूरेसियन-ध २२४ 68088 यूरोपियन-न १७६ १६६४२८ रँगरेज-ङ 288 220896 रवारी-ख 224 838066 राज इत्यादि-क 29000 208 १०४२४३४६ राजपूत-क राभोसी-छ ६३९९१ રરૂર रेडी-क રદ્દદ્ધરૂડ્ડ 00248 रेहगर-ङ २२५ ३०६७२ लदाखी-व २६३ रुवाना-ट ३२७७४८ नंवर अधिकाई- मनुष्य-संख्या, सन् १८९१। जाति । के सिलसिले से लहेरा-ड</p>
+<p>३२१३९ २६१</p>
+<p>३६४२९३ १२३ लावे-ज लिगायत-क</p>
+<p>६५५४९१</p>
+<p>84009 लिंचू--त २८३ लुसाई-ग</p>
+<p>83680 २४७ लेपचा-त</p>
+<p>९७४५ 266 लोध-क १६७४०९८</p>
+<p>036020 लोनिया-ङ</p>
+<p>५३०४६८ लोहाना-ज</p>
+<p>१८६९२९३ રૂર્ लोहार-ङ</p>
+<p>2380446 वकिालेगा-क</p>
+<p>246406 285 वनान-च</p>
+<p>१८६२९७ १६५ बनिया--ड</p>
+<p>268888 १४३ वलइया-ठ</p>
+<p>१६८६३१ १७४ वारली-ग</p>
+<p>२२५४०७३ वेलाला--फ</p>
+<p>७९३५१६ वीड्यावाडर--ठ</p>
+<p>३२७७२० १३० सकला-च सतानी-झ नंबर, अधिकाई</p>
+<p>जाति ।</p>
+<p>मनुध्य-संख्या सन् १८९१ । के सिंछसिछे से 298 सबर-ग</p>
+<p>832390 संसिया-ठ २६२</p>
+<p>30908</p>
+<p>३७६१३० १२१ साधू--झ</p>
+<p>१८२७४५ १६७ सान-थ</p>
+<p>६९०४३४ साना-च 820</p>
+<p>३९४६४० सार्ला-ड</p>
+<p>98668 209 सिकिलगर-ठ ११३</p>
+<p>४४५३६६ सिकि।लिया-छ</p>
+<p>869090 सुतार-ड</p>
+<p>4280 २९६ सुनवार-त</p>
+<p>424896 संडी-च सेख-ण</p>
+<p>२७६४४९९३ सेवक इत्यादि-झ</p>
+<p>121280 280</p>
+<p>2202094 सोनार--ड</p>
+<p>६०५७२१ हजाम ( नाई अलग है)-च हलुआई--च 280</p>
+<p>2502035 हलावां-ज</p>
+<p>202583 २०४ हो-ग</p>
+<p>240282 363 होटर-उ</p>
+<p>660283</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0017.jpg" alt="Page 17 of the scan: a picture, a plate or a page with little text." loading="lazy" width="706" height="1143">
+<figcaption><strong>Scan page 17.</strong> Page 17 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0018.jpg" alt="Page 18 of the scan: a picture, a plate or a page with little text." loading="lazy" width="711" height="1129">
+<figcaption><strong>Scan page 18.</strong> Page 18 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0019.jpg" alt="Page 19 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="1143">
+<figcaption><strong>Scan page 19.</strong> Page 19 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0029.jpg" alt="Page 29 of the scan: a picture, a plate or a page with little text." loading="lazy" width="686" height="1142">
+<figcaption><strong>Scan page 29.</strong> Page 29 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="710" height="1128">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="691" height="1145">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="714" height="1131">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0033.jpg" alt="Page 33 of the scan: a picture, a plate or a page with little text." loading="lazy" width="687" height="1142">
+<figcaption><strong>Scan page 33.</strong> Page 33 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0034.jpg" alt="Page 34 of the scan: a picture, a plate or a page with little text." loading="lazy" width="711" height="1129">
+<figcaption><strong>Scan page 34.</strong> Page 34 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0036.jpg" alt="Page 36 of the scan: a picture, a plate or a page with little text." loading="lazy" width="709" height="1128">
+<figcaption><strong>Scan page 36.</strong> Page 36 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0037.jpg" alt="Page 37 of the scan: a picture, a plate or a page with little text." loading="lazy" width="686" height="1142">
+<figcaption><strong>Scan page 37.</strong> Page 37 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="713" height="1129">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="1144">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0044.jpg" alt="Page 44 of the scan: a picture, a plate or a page with little text." loading="lazy" width="719" height="1134">
+<figcaption><strong>Scan page 44.</strong> Page 44 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0046.jpg" alt="Page 46 of the scan: a picture, a plate or a page with little text." loading="lazy" width="712" height="1129">
+<figcaption><strong>Scan page 46.</strong> Page 46 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="709" height="1128">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="687" height="1143">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="711" height="1129">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0051.jpg" alt="Page 51 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="1144">
+<figcaption><strong>Scan page 51.</strong> Page 51 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0052.jpg" alt="Page 52 of the scan: a picture, a plate or a page with little text." loading="lazy" width="710" height="1128">
+<figcaption><strong>Scan page 52.</strong> Page 52 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="691" height="1145">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="709" height="1128">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0055.jpg" alt="Page 55 of the scan: a picture, a plate or a page with little text." loading="lazy" width="692" height="1146">
+<figcaption><strong>Scan page 55.</strong> Page 55 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 9–55 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>के भाग को आर्यावर्त वा मुख्य हिन्दुस्तान और समुद्र के वीच के भाग को दक्षिण, कहते है।&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-2">
+<p>अंगरेजो ने वंगाले की खाढी के पूर्व के ब्रह्मा मुल्क को हिन्दुस्तान मे मिलादिया है।</p>
+<p>पर्वत ।</p>
+<p>हिमालय, पृथ्वी के जाने हुए संपूर्ण पर्वतो से ऊंचा है। उसकी लगई पूर्वले पश्चिमको अनुमान से १५०० मील और सबसे अधिक चौडाई उत्तरसे दक्षिणको लगभग ४०० मील है। उस पर उंचाई के कारण सदा हिम अर्थान् वर्फ रहती है, इसी कारण उस पर्वत को हिमाल्य हिमाचल और हिमाद्रि कहते हैं । उसीके अंतर्गत उत्तरीय भाग में कैलास पर्वत है ।&#160;<a class="footnote-backref" href="#fnref:p9-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>बाग, देराइस्माइल्खां,देरागाजीखां, मिट्ठनकोट,ठेट्टा, हैदराबाद और इसकाडा अटक, काला-</p>
+<p>कनौज, कानपुर, इलाहा-</p>
+<p>नवगांव, दरंग, गौहाटी,</p>
+<p>बाद, मिरजापुर, चुनार, नदियों के किनारे वा</p>
+<p>बनारस, गार्जापुर बक्सर निकट के शहर और</p>
+<p>हरिद्वार. फर्रखाचाद,</p>
+<p>डिंचूगड़ शिवसागर, प्रसिद्ध स्थान</p>
+<p>करांची</p>
+<p>ग्वाल्याड्रा</p>
+<p>पूर्व, दक्षिण-पाईचम, दक्षिणऔर पूर्व</p>
+<p>और पूर्व-दाक्षिण ओर वहती है</p>
+<p>और पाईचमदक्षिण</p>
+<p>दंधिंग-परिचम दिशा, जिस परिचमोत्तर</p>
+<p>दाक्षिण-पूर्व बड़ी नदियां अटक और पंजाब की पांचों न-दियां आपस मेमिल कर पंचनद्के नाम से</p>
+<p>विहार और [Skt.] गोमती, सर</p>
+<p>यू. सोन, गंडकी सहायक नदियां</p>
+<p>रामगंगा, यसु-</p>
+<p>कोशी इत्यादि होकर वहतीहे विच्चत पजा-</p>
+<p>तिच्चत, आ-साम औरबंगाल कैलास पर्वत तिच्वत पजा-के उत्तर ओर विध</p>
+<p>पाईचमोत्तर देश जिन में</p>
+<p>र्वंगाल</p>
+<p>मानसरोबरके पास कैछास पर्वत ।</p>
+<p>हिमालय में</p>
+<p>गंगोली निकास स्थान</p>
+<p>9420 0028 लंबाई</p>
+<p>2000 मील</p>
+<p>वहापुन</p>
+<p>गंगा नदी सिंग नम्बर&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>नदियां</p>
+<p>सतलज</p>
+<p>सहायक</p>
+<p>अवध पश्चि-'मोत्तर आँग्</p>
+<p>मब्य भारतओर वंबहू-</p>
+<p>हिमालय के किसमीर और</p>
+<p>देश जिन मेंहोकर बहतीहे</p>
+<p>वम्बईहाता</p>
+<p>और मद्रास</p>
+<p>तिजाम राज्य</p>
+<p>पंजाब</p>
+<p>विहार</p>
+<p>हाता</p>
+<p>हाता</p>
+<p>वंबई हाते मेमहावलेखर</p>
+<p>दक्षिण अल-गसे</p>
+<p>रीनां राज्यमे अमर-कंटक</p>
+<p>हिमालय</p>
+<p>का स्थान</p>
+<p>निकास</p>
+<p>लंबाई</p>
+<p>मील</p>
+<p>539</p>
+<p>800</p>
+<p>040</p>
+<p>सरयू वाघाघरा</p>
+<p>चनाव</p>
+<p>नर्मदा</p>
+<p>Funt</p>
+<p>नदो</p>
+<p>सम्प कइमीर और .पंजाव मध्यदेश में न-मध्यदेश और मईसूर और मध्यभारतऔर राज- अवध औरपरिचमोत्तर।बंबई हाता और तिजाम करताटक पुताना वदीसा राज्य हिमाल्यके द-क्षिण अलंगसे वगढ़ के पास।हिमाल्य वंबई हाते मे कूर्ग की प- मालवा मेविध्याचल हादियां 094 202 620 005 008 400 महानदी चंबल कावेरो गोमती भीमा झेलम مہحہ&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>अवध और -पाईचमोत्तर । मध्य देश कीतथा निजामराज्य औरमध्य देश कीसीमा</p>
+<p>नेपाल राज्य।</p>
+<p>और मध्यदेश</p>
+<p>और बिहार।</p>
+<p>की सीमा।</p>
+<p>नैपाल राज्य वरार और</p>
+<p>मध्यभारत</p>
+<p>और विहार</p>
+<p>पंजाब गोंड्वाने केइलाके मेमध्यदेश की</p>
+<p>हिमालय के</p>
+<p>दक्षिण अलंग</p>
+<p>हिमालय</p>
+<p>हिमालय</p>
+<p>विष्याचल</p>
+<p>अभयकुंड ।</p>
+<p>हिमालय</p>
+<p>पहाडी</p>
+<p>मालवा 830</p>
+<p>206</p>
+<p>800</p>
+<p>290</p>
+<p>300</p>
+<p>owm</p>
+<p>कोसी</p>
+<p>ट्यासा</p>
+<p>रामगंगा वरदा</p>
+<p>गढफ</p>
+<p>वेतचा&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>हिमालय और</p>
+<p>ह्५४२६५०</p>
+<p>240400</p>
+<p>९६८</p>
+<p>२२८</p>
+<p>पूर्वी पहाड़ियां</p>
+<p>उत्तरी मैदानें</p>
+<p>१५१६८९६७६</p>
+<p>430209</p>
+<p>૨૪૪૨</p>
+<p>५२८३</p>
+<p>२८२</p>
+<p>२४६८०६६१</p>
+<p>मध्य पहाड़ियां</p>
+<p>११२</p>
+<p>2882</p>
+<p>650</p>
+<p>२२०४३१</p>
+<p>१३७३८३६२</p>
+<p>मध्य मैदान</p>
+<p>१२३७</p>
+<p>९७३९०</p>
+<p>888</p>
+<p>2040</p>
+<p>३०१४८८०२</p>
+<p>248</p>
+<p>१२३७</p>
+<p>१०५०</p>
+<p>293208</p>
+<p>डेकानका प्लेटू</p>
+<p>१९८६२३७६</p>
+<p>दक्षिणी मैदान</p>
+<p>396</p>
+<p>६९२</p>
+<p>800</p>
+<p>६२४९४</p>
+<p>११२१७२०९</p>
+<p>३९१</p>
+<p>पूर्वोत्तर</p>
+<p>३६३</p>
+<p>२००</p>
+<p>30208</p>
+<p>लिटरल</p>
+<p>२१६४८१८५</p>
+<p>६२२</p>
+<p>७५४</p>
+<p>पश्चिमी</p>
+<p>58468</p>
+<p>२२४</p>
+<p>लिटरल</p>
+<p>१०९६</p>
+<p>२६५</p>
+<p>७६०५५६०</p>
+<p>209830</p>
+<p>न्नह्या</p>
+<p>संपूर्ण</p>
+<p>१५६००८० २८७१३३४८१</p>
+<p>200</p>
+<p>800</p>
+<p>228</p>
+<p>अद्न, कोटा</p>
+<p>69940</p>
+<p>अडमन टापूए,</p>
+<p>इत्यादि</p>
+<p>१५६०१६०२८७२२३४३१</p>
+<p>संपूर्ण छल-जेा मर्दुम शुमारी में शामिल नहीं है 2229400 फरांसीसियों के अधिकार में २८२९२३ पोर्चुगीयों के अधिकार में 459368. कुल्हिंदुस्तान में विदेशी राज्यों मे. 688300 9963224 दोनों जोड़ मर्दुमगुमारी में शामिलें किया हुआ २८७२२३४३१ संपूर्ण २८९१८७३१६&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>3029749 ....</p>
+<p>3806</p>
+<p>8555</p>
+<p>285338&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>[Skt.]</p>
+<p>252542</p>
+<p>432590</p>
+<p>2204554</p>
+<p>र्ष ४०३३</p>
+<p>しょちょしやらく</p>
+<p>ころくのの</p>
+<p>5852585</p>
+<p>30898</p>
+<p>439.6208</p>
+<p>2228004</p>
+<p>3528888</p>
+<p>23258</p>
+<p>23305</p>
+<p>3063025</p>
+<p>2028464</p>
+<p>266324</p>
+<p>84906</p>
+<p>のときこれきる</p>
+<p>しのたのと</p>
+<p>84508</p>
+<p>0322030</p>
+<p>5985933</p>
+<p>858588</p>
+<p>5508033</p>
+<p>8282000</p>
+<p>3880825</p>
+<p>225946</p>
+<p>१७३०५५</p>
+<p>50232</p>
+<p>その名をつ</p>
+<p>1058301</p>
+<p>22992</p>
+<p>2902</p>
+<p>のよろのン</p>
+<p>5463</p>
+<p>80088</p>
+<p>( क ) ऊपरी</p>
+<p>(평) 유국-</p>
+<p>(ग) अदन</p>
+<p>इत्यादि</p>
+<p>मेखारा</p>
+<p>ठा त्रह्मा</p>
+<p>સંપૂર્ળ&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>मिल्य देश</p>
+<p>त्रह्मा&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>[Skt.]</p>
+<p>अहमन&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-5">
+<p>अजमेर&#160;<a class="footnote-backref" href="#fnref:p22-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-6">
+<p>क्विंटा</p>
+<p>नरार</p>
+<p>त्रहा</p>
+<p>sim ? રડ ટ્રિક્સ્ટ્ર્સ્ટ્ર્ 889823536 रेहमभू 2942 भूम 533 मनुष्य-संख्याप्रतिवर्ग- ਸੀਲ देशी राज्योंका विवरण לאלשאקארא אראלארא אראלי בטקר בסגקבינן צידיסידין איזייאן 8288888 8635334 825234 82520024 0800248828 र४६०१५३ 305558 राज्य या एजेसी। ख्मे 32225252 222252 20200 8253260 2328099 5343866 8933508 2863848 पुरुष १८९१ में 830296682088002 मनुष्य-सन् 22299 5509 36296 क्षेत्रफल बर्गमील वंबह राज्य राजपुताना हेदराबाद मध्यभारत पंजाब क राज्य ।महंसुर मदरास देर राख 764F د.بالماني الماني&#160;<a class="footnote-backref" href="#fnref:p22-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>5590535</p>
+<p>290608 249249</p>
+<p>202055</p>
+<p>8085288 2000882</p>
+<p>235580</p>
+<p>33328</p>
+<p>32366</p>
+<p>24303.9</p>
+<p>162858</p>
+<p>280689</p>
+<p>323005 3208555</p>
+<p>3900</p>
+<p>ર્વરછર્સ</p>
+<p>र्९०५५</p>
+<p>382423</p>
+<p>5023</p>
+<p>0385522</p>
+<p>จจรรอร</p>
+<p>22529</p>
+<p>9233</p>
+<p>2220528</p>
+<p>245234</p>
+<p>88829</p>
+<p>85582005</p>
+<p>5242538</p>
+<p>อริรุงรอ</p>
+<p>2985932</p>
+<p>48050331</p>
+<p>22968899</p>
+<p>84809</p>
+<p>225342</p>
+<p>203044</p>
+<p>09696</p>
+<p>( ग) अन्न</p>
+<p>इत्यगदि</p>
+<p>निच-&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>अजमेरमेरवाड़ा११ हिंगे</p>
+<p>(क) ऊपरो</p>
+<p>त्रसा</p>
+<p>संपूर्ण</p>
+<p>त्राता</p>
+<p>मिध्यदेश</p>
+<p>आसाम&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>अडमन&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-4">
+<p>बरार&#160;<a class="footnote-backref" href="#fnref:p26-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-5">
+<p>किंटा</p>
+<p>त्रह्मा</p>
+<p>mathbf{v}&#160;<a class="footnote-backref" href="#fnref:p26-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>080228220300</p>
+<p>२९८५४</p>
+<p>204928</p>
+<p>2023020</p>
+<p>22565</p>
+<p>020225</p>
+<p>800</p>
+<p>582432</p>
+<p>8298848454</p>
+<p>2244</p>
+<p>0825035</p>
+<p>699600</p>
+<p>23204555</p>
+<p>232882</p>
+<p>१६५८१५३।</p>
+<p>6225</p>
+<p>[Skt.]</p>
+<p>12053255</p>
+<p>5423943</p>
+<p>2894396</p>
+<p>69259</p>
+<p>२१६०५११&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>मध्यदेशके राज्य</p>
+<p>के राज्य.</p>
+<p>के राज्य</p>
+<p>के साथ</p>
+<p>तार देश</p>
+<p>[Skt.]</p>
+<p>[Skt.]</p>
+<p>[Skt.]</p>
+<p>राज्यसंपूर्णदेशी-</p>
+<p>राख्य.संपूर्णभारत</p>
+<p>शान-</p>
+<p>[Skt.]</p>
+<p>मह्या&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>कनारी</p>
+<p>९७५१८८५</p>
+<p>दक्षिणी ।</p>
+<p>कोडागू ( कुर्गी )</p>
+<p>30296</p>
+<p>मलेयालम</p>
+<p>4822240</p>
+<p>899020</p>
+<p>तुॡ</p>
+<p>द्राविडियन ।</p>
+<p>तोडा और कोटा</p>
+<p>2930</p>
+<p>सिहाली</p>
+<p>200</p>
+<p>३१६७</p>
+<p>माहल</p>
+<p>चत्तरी ।</p>
+<p>गोड़</p>
+<p>1309460</p>
+<p>खांद</p>
+<p>३२००७१</p>
+<p>ओरावन</p>
+<p>३६८२२२</p>
+<p>मल-पहाडिया</p>
+<p>३०८३८</p>
+<p>6548</p>
+<p>खरवार इत्यादि</p>
+<p>पुर्वा</p>
+<p>न्नाहवी</p>
+<p>२८९९०</p>
+<p>कोलारियन</p>
+<p>संपूर्ण द्राविडियन</p>
+<p>५२९६४६२०</p>
+<p>सथाल</p>
+<p>2009550</p>
+<p>मुण्डा वा कोल</p>
+<p>ह५४४०७</p>
+<p>परिचमी</p>
+<p>खरिया</p>
+<p>हण्णणम्</p>
+<p>वैगा</p>
+<p>86663</p>
+<p>कोरवा याकूर</p>
+<p>ਸੀਰ&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>304</p>
+<p>444</p>
+<p>झालगर----ड</p>
+<p>803</p>
+<p>285228</p>
+<p>झिनवार----घ</p>
+<p>৩ইই৩</p>
+<p>288</p>
+<p>झोरा---क</p>
+<p>9406</p>
+<p>टांककार---ठ</p>
+<p>268</p>
+<p>९९३९५</p>
+<p>टिपरा---ग</p>
+<p>200</p>
+<p>980</p>
+<p>308</p>
+<p>रोडा---ग</p>
+<p>६०८३७</p>
+<p>२३५</p>
+<p>ठठेरा----ङ</p>
+<p>१६०६२</p>
+<p>260</p>
+<p>डंकडत----य</p>
+<p>286348</p>
+<p>228</p>
+<p>१२५७८२६</p>
+<p>डोम--छ</p>
+<p>326005</p>
+<p>226</p>
+<p>ततवा---ङ</p>
+<p>४८३९४२</p>
+<p>तंता----उ</p>
+<p>208</p>
+<p>५६८४४</p>
+<p>239</p>
+<p>ततान---ह</p>
+<p>888063</p>
+<p>[Skt.]</p>
+<p>तरखाना---क</p>
+<p>२२२०४८</p>
+<p>240</p>
+<p>तंवोली----च</p>
+<p>432004</p>
+<p>तौया---च</p>
+<p>40403</p>
+<p>तुर्क-ण</p>
+<p>288</p>
+<p>४१४७८०३</p>
+<p>५३८७५</p>
+<p>थारू---त</p>
+<p>२४२</p>
+<p>थोबिया---ज&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: धन्यवाद">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+धन्यवाद
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: संक्षिप्त-प्राचीन कथा">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

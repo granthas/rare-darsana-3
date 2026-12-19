@@ -1,0 +1,652 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-483477-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. प्रथम अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sankhya Tatva Manorama (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सांख्य तत्त्व मनोरमा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथम अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ततोय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपसंहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+सन्दर्भ प्रन्थसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथम अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: प्रथम अध्याय<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 प्रथम अध्याय<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>First what the veda really is, and, secondly, what importance it possesses, not only to the people of India, but to ourselves in Europe, and here again, not only to the student of Oriental languages, but to every student of history, religion or philosophy.</p>
+<p>वेद चार हैं—ऋक्, यजुः, साम और अथर्व । ऋग्वेद गीतों का संग्रह है । यजूर्वेद कर्मकाण्ड परक है । सामवेद ज्ञेय प्रधान है तथा अथर्ववेद जादू- टोना से प्रभावित है। प्रत्येक वेद के चार भाग हैं, जिन्हें संहिता, ब्राह्मण, 9. The word Veda means literally "knowledge" that is sacredknowledge. The Religion of the Veda P. 17 २. वैदिक साहित्य एवं संस्कृति । पृ० ६ 3. The Vedas, P. 12 को संहिता कहते हैं। ब्राह्मणो में उपदेश एवं धार्मिक कर्त्तव्यों का विधान है। आरण्यकों में जीवन के रहस्य पर प्रकाश डाला गया है और उपनिषद आत्म- ज्ञान या ब्रह्मज्ञान से सम्बन्धित हैं। ये विभाग ब्रह्मचर्य, गृहस्थ, वानप्रस्थ एवं सन्यास आश्रमों की वैज्ञानिक व्याख्या प्रस्तुत करते हैं ।</p>
+<p>वेदों में ऋग्वेद सर्व प्राचीन है । देव चर्चा ही इसका मुख्य विषय है । सभी देवता प्रकृति की शक्तियों के रूप में प्रतिष्ठित हैं। उनका चित्रण एक उच्चतर व्यक्तित्व के रूप में हुआ है। राधाकृष्णन के शब्दों में मानव मस्तिष्क रूपी कारखाने में देवमाला के निर्माण की पद्धति ऋग्वेद में जैसी स्पष्ट देखी जाती है, वैसी अन्यत्र नहीं मिल सकती । वेद दार्शनिक ज्ञान के आदि श्रोत हैं। किसी भी विचारधारा की सही-सही व्याख्या के लिए ऋग्वेद के सूक्तों का अध्ययन आवश्यक है। ऋग्वेद के सूक्तर इस अंश में दार्शनिक हैं कि वे संसार के रहस्य की व्याख्या किसी अति मानवीय अन्तर्दु ष्टि अथवा असाधारण दैवी प्रेरणा द्वारा नहीं, अपितु स्वतंत्र तर्क द्वारा करने का प्रयत्न करते हैं । प्राचीनकाल से ही सांख्य एक लोकप्रिय दर्शन के रूप में ज्ञात है।</p>
+<p>वैदिक सुक्तों में हम प्रकृति के सौन्दर्य, महानता एवं उसकी भव्यता और कारुण्यमय स्वभाव के प्रति उत्कट अनुराग पाते हैं। इन सूक्तों में जगत् के मिथ्या होने के विचार का कहीं संकेत नहीं मिलता, जो सांख्य विचारधारा के अनुरूप है । वैदिक सूक्तों में बुद्धि का प्रकाश सर्वत्र एक-सा नहीं मिलता । उनमें विश्व के विविध विचारों का सामञ्जस्य दिखाई देता है । इनमें निहित सुष्टि विषयक अनेक उपाख्यानों को एक सामान्य विचार- धारा में पर्यवसित करने का श्रेय सांख्य को ही है।</p>
+<p>ऋग्वेद के परवर्ती3 भाग और उत्तरकालीन साहित्य में संसार की पहेली को खोलने के लिए अपेक्षाकृत अधिक गम्भीर प्रयास किए गए हैं। इस 9. The process of god-making in the factory of man's mind can not be seen so clearly any whereelse as in the Kg.-Veda.</p>
+<p>Indian Philosophy vo I P. 73 (R K)</p>
+<p>I P vo I P. 71 (R.K.)</p>
+<p>The late tenth book also gives us the beginnings of the</p>
+<p>Philosophy of India. The Cambridge History of India vol.</p>
+<p>IP 107 ह्विटनी, ड्यूसन, ब्नूमफिल्ड, मैकडोनल, विन्टरनित्ज आदि पाश्चात्त्य े एवं भारतीय विद्वानों २ ने इसके दार्शनिक महत्त्व को स्वीकार किया है ।</p>
+<p>प्रो० ए० वी० कीथ3 कहते हैं - निश्चय ही इस सुक्त के प्रथम विन्दू का बाद के अधिकांश दर्शन में पूनरावर्तन हुआ है, किन्तू इसकी संशयाल आत्मा आज भी भारत की श्रेष्ठ दार्शनिक पद्धतियों में हाथ उठाए अलग खडी है। ऋ० ( १०/१२१ ) हिरण्यगर्भ सूक्त में सुष्टि के विकास का वर्णन है। प्रारम्भ में हिरण्यगर्भ उत्पन्न हुआ, जो विश्व में व्याप्त हो गया। सुष्टि का यह उत्पादक एवं प्रथम उत्पत्ति भी थी। यही विश्व का आदि तत्त्व था। यहाँ सांख्य की प्रकृति को समझा जा सकता है। ऋ० १०/९० पूरुष सूक्त में वर्णित विराट पुरुष जगत का आदि कारण बनता है। इसे सांख्य की प्रकृति के रूप में पर्यवसित किया जा सकता है। इसी प्रकार ऋग्वेद में अन्यत्र भी सांख्य के अनेक पद एवं सिद्धान्त यत्र-तत्र बीज रूप में मिलते हैं । 9. (a) Proceedings of American Oriental Society. Vo XI P. 111</p>
+<p>W. D. Whitney</p>
+<p>(b) The Religion of the Veda P. 237 M. Bloomfield.</p>
+<p>(c) A History of Sanskrit Literature. P. 116-117 A. A.</p>
+<p>Macdonell</p>
+<p>(d) A History of Indian Literature. Vo I PP. 90-91</p>
+<p>M. Winternitz.</p>
+<p>(e) The Six System of Indian Philosophy PP. 49-50</p>
+<p>Mascmuller.</p>
+<p>(a) I. P. Vol PP. 101-102 R. K.</p>
+<p>(b) H. I. P. VoI PP. 24-25 Das Gaupta.</p>
+<p>(c) Out Lines of I. P. P. 42 M. Hiriyanna.</p>
+<p>(d) सांख्य सिद्धान्त पू० ३५१-३६७</p>
+<p>उदयवीर शास्त्री</p>
+<p>(e) Hymn of Creation. V. S. Agrawal exists. While much of its content is repeated in the later philosophy, its spirit of doubt is wholly alien to the classical philosophical systems of India. The Religion and Philosphy of Veda. and</p>
+<p>Upamisads. Vo II P. 435 है । प्रथमतः उनके अनुसार विश्व एक यांत्रिक उत्पत्ति है, दूसरे के अनुसार एक प्राक्रतिक परिणाम ।</p>
+<p>दार्शनिक सूक्तों में और न देवाख्यानों में ही देवताओं को अनादि एवं अनन्त माना गया है। वैदिक दर्शन उन्हें सर्ग के पश्चात् उत्पन्न हुआ मानता है। इस प्रकार वैदिक सुक्तों में जगत की सत्ता को वास्तविक माना गया है, जिसे देखकर आदि कारण प्रकृति का अनुमान किया जा सकता है । जगत की वास्तविकता का विचार सांख्य की सुष्टि-विषयक धारणा से बहुत कूछ साम्य रखता है, परन्तु सांख्य की मूल प्रबृत्ति जिसके अनुसार यह संसार दुःखमय है और मनूष्य को इस दुःखमय जगत से छुटकारा दिलाने वाले उपाय को जानने की जिज्ञासा रखनी चाहिए वैदिक काल में नहीं दिखाई देती२। विकल्प में भौतिक विकास पर यहां विशेष बल दिया गया है। ब्राह्मण :----</p>
+<p>ब्राह्मण ग्रन्थों का मुख्य विषय यज्ञ है। अश्वमेध यज्ञ ब्राह्मण संस्कृति के चरमोत्कर्ष का संलक्षक है। यज्ञों के अन्दर प्रेरणा का लक्ष्य संसार के उत्तम वस्तुओं के प्रति प्रेम है। मनुष्य के कर्त्तव्य का भाव सबसे पहले ब्राह्मण ग्रन्थों से उदित होता है। सांख्य-विचारों को यहाँ बड़ी कठिनाई से ढुढ़ा जा सकता है । व्यावहारिक जगत् की सत्यता पर बल देने के कारण ब्राह्मण ग्रन्थों में सांख्य विचारों की संभावना की जा सकती है। दालमन3 के अनूसार ब्राह्मण ग्रन्थों में सांख्य सिद्धान्तों को बीज रूप में देखा जा सकता है । शतपथ ब्राह्मण में पच्चीसवें तत्त्व आत्मा का निर्देश 9. The Cosmogonic mythology of R. V. fluctuates between two theories, the one regards the universe as the result of mechanical production, the other represents it as result of natural generation. Vedic Mythology. P. 11 R. In Vedic times, there had been no notion of the world being the seat of suffering and there was no eagerness for man to escape from the world-Some Fundamental Problems in Indian</p>
+<p>Phylosophy. P. 189 3. Samkhya System. P. 59 सकती है। इसी प्रकार ब्राह्मण तथा आरण्यकों में सांख्य के पच्चीसवें तत्त्व पुरुष२ का उल्लेख मिलता है। प्रो० ए० वी० कीथ3 इससे सहमत नहीं हैं। जान्स्टन४ ने शतपथ ब्राह्मण (१०।१।३।४) में दो विरोधी स्वभाव वाले तत्त्वों का उल्लेख माना है, जिसे सांख्य के दो तत्त्वों के रूप में समझा जा सकता है। अथर्ववेद 'परिशिष्ट ऋषि तर्पण मंत्र में सांख्याचार्यों के नाम का उल्लेख मिलता है। उपनिषदु :---</p>
+<p>उपनिषद वेद के अन्तिम भाग हैं। इसीलिए इन्हें वेदान्त की संज्ञा दी जाती है। उपनिषदों में ब्रह्म सिद्धान्त प्रधान है। ब्रह्म और आत्मा का समीकरण ही उपनिषद्-विचारों का मूल है। उपनिषदों का लक्ष्य सत्य की खोज करना है। उपनिषद नीव के रूप में हैं, जिन पर सम्पूर्ण भारतीय- दर्शन का भव्य प्रासाद खड़ा है। हिन्दू विचारधारा का एक भी ऐसा महत्त्वपूर्ण अंग नहीं है, जिसमें नास्तिक नामधारी बौद्धमत भी आता है, जिसका मूल उपनिषदों में न मिलता हो । सांख्य की प्राचीन परम्परा को स्थापित करने के लिए उपनिषदों में इसे ढुढ़ना अत्यन्त आवश्यक है। डाँ० रानाडे॰ ने उपनिषदों में सुष्टि विज्ञान को दो रूपों में समझा है। शतपथ ब्र'ह्मण ९/१/१/४४, ९/३/३/१९, १०/१/२/८, १०/१/२/९ २. ऐतरेय आरण्यक १/१/२,४</p>
+<p>१/२/२, शतपथाबा १२/२/३/३</p>
+<p>काठक संहिता ३३/८</p>
+<p>Samkhya System. P. 58-59 v. A good startiny point is provided by the passage in Satpatha</p>
+<p>Brahman, X. 1. 3. 4, which divides the individual into five immortal parts and five mortal parts. Early Samkhya. P. 18</p>
+<p>अथवंवेद ४३/३। १-२५</p>
+<p>There is no important form of Hindu Throught heterodox</p>
+<p>Buddism included which is not rooted in the Upanishads.</p>
+<p>The Religion of the Veda, P. 51</p>
+<p>We may thus proceed to divide the theories of Upanishdie cosmogony into two main groups : the impersonalistic and the personallistic. A Constructive Survey of Upanishdic Philosophy. P. 75 उपस्थापित करते हुए लोकमान्य तिलक ' ने सांख्य को वेदान्त (उपनिषद्) का ऋणी बताया है। कीथ आदि विद्वानों का भी यही अभिमत है। जबकि वास्तविकता यह है कि सांक्ष्य परम्परा उपनिषदों सं प्राचीन है। प्रो० याकोवी अदि कुछ विद्वान सांख्य का विकास प्राचीन उपनिषदों में नहीं मानते । उपनिषदों में ब्रहदारण्यक४ एवं छान्दोग्य सबसे प्राचीन हैं । इनमें सांख्य दर्शन के मूल सिद्धान्तों का संकेत बीज रूप में मिलता है। यह अन्य बात है कि सांख्य की परवर्ती विकसित अवस्था की विशिष्टताएँ इनमें नहीं मिलती । कठ, प्रश्न", श्वेताश्वतर आदि परवर्ती उपनिषदों में सांख्य के पारिभाषिक पदों एवं सिद्धान्तों का स्पष्ट उल्लेख मिलता है। इस सन्दर्भ में श्वेत० उप० का विशेष महत्व है। इसके विषय में चर्चा करते हुए राधाकृष्णन कहते हैं कि सांख्य यहाँ कुछ परिवर्तित रूप में स्वीकृत है। उनके अनुसार क्वेत० उप० का निर्माण ऐसे काल में हुआ जब बहुन से दार्शनिक सिद्धान्त प्रस्फूटित हो रहे थे। ऐसा प्रतीत होता है कि इस उपनिषद का आज्ञय वेदान्त, सांख्य एवं योग दर्जनों का आस्तिकवादपरक समन्वय करना है। कीथ° ने इस उपनिषद् में सांख्य का स्पष्ट उल्लेख मानां है। मैक्स्म्यूलर इस विषय में संदिग्ध हैं। 9. गीता रहस्य प्र० १५६-१४७ R. Samkhya System P. 47-48 . O. &amp; D. S. S. T. 11-41</p>
+<p>S. S. I. P. 320 (a) सांख्ण दर्शन की ऐतिहासिक परम्परा, पू० १४</p>
+<p>(b) Samkhya ideas are not found in the oldest Upanishads.</p>
+<p>Hindism and Buddhism Vo II P 305 Charles Eliot ×. E. 30 9/8/3 9/2/4, 2/8/90 8/4/92, 8/8/4</p>
+<p>छा० उ० ४/१/४, ६/८/४, ६/३/३,४ ६/४/७ ५. प्रइन 4/8, 9/४,५ कठ १/३/१०,५१, २)३/१इवे० उ० ५/२, ५/४, ६/१३, १/८, १/९, १/६, ६/१० §. I. P. Vol I P. 142 v. Samkhya System 11 2. No doubt there are expressions in this Upanishad which reminds us of tehenical terms used at a later time in the Samkhya</p>
+<p>System of philosophy. But of Samkhya doetrine which I had formerly suspected in this Upanishad. S. B. E. Vo XV</p>
+<p>Introduction. P. 34 विस्तृत व्याख्यान किया है तथा इन्हें सांख्यानुसार माना है ।</p>
+<p>उपनिषदों में आत्मज्ञान पर विशेष बल दिया गया है, जिससे इस संसार के दुःखों से छुटकारा मिल सके । आत्मनिरीक्षण सम्बन्धी उपनिषदों की सफलता अपूर्व है। उपनिषदों की शिक्षाओं में यह भाव कहीं नहीं मिलता कि जीवन एक भयानक दुःख स्वप्न हैं और यह जगत-विपत्तियों एवं दुः लों से परिपूर्ण है। इसलिए वार्थ कहता है कि दूं ख एवं क्लान्ति के भाव की अपेक्षा उपानषदों में कल्पनात्मक साहस की मात्रा कहीं अधिक पायी जाती है।</p>
+<p>प्राचीन वैदिक साहित्य तथा उपनिषदों के साथ सांख्य का सामञ्जस्य स्थापित हो जाने के बाद सांक्ष्य की प्राचीनता एवं प्रामाणिकता स्वतः सिद्ध हो जाती है। सांख्य समग्र रूप में वैदिक साहित्य का प्रतिनिधित्व करता है। उसे किसी प्रकार भी श्रुति विरुद्ध नहीं कहा जा सकता । हाँ इतना अवश्य है और जैसा आचार्य पं० आद्या प्रसाद मिश्र3 कहते हैं कि सांख्य दर्शन बहुत कुछ श्रुतियों से विकसित होने पर भी उनका भाष्य नहीं अपितु स्वतंत्र विकास है। सांख्य दशन की सार्वभौमिकता :----</p>
+<p>संस्कृत भाषा का दर्शन, साहित्य उसकी अन्य शाखाओं की तुलना में सर्वाधिक विशाल है। उसमें भी सांख्य दर्शन अत्यन्त प्राचीन होने से अत्यधिक महत्वपूर्ण है । प्राचीन वैदिक साहित्य तथा महाभारत आदि ग्रंथों में सांख्य के प्राचीन आचार्यो आसुरि, पञ्चशिखादि का संकेत मिलता है। इसी आधार पर वेवर४ ने सांख्य को भारतीय दर्शनों में 9. Some Sankhya &amp; Yoga Conceptions of the Svetasvatara</p>
+<p>Upnishad. J. R. A. S. 1930, PP. 855-878</p>
+<p>The doctrines therefore appear to us to be from the first much more instict with the spirit of speculative daring than the sense of suffering and weariness. The Religions of India. P. 84</p>
+<p>सांख्य दर्शन की ऐतिहासिक परम्परा, पू० ३५</p>
+<p>I am especially induced to regard the Sankhya as the oldest of existing systems. The History of Indian literature, P. 235 सर्वप्रथम मानव मानस को पूर्ण स्वतंत्रता मिली, एवं उसकी शक्तियों का प्रथम प्रकाशन हआ । अलवर्ट शेजर २ कहता है---</p>
+<p>The Samkhya doctrine is a wonderful achievement. Rarely human thought has a theoretical problem been so clearly recognised, rarely has a solution been undertaken and achieved with such clear judgement</p>
+<p>महाभारत के शांति पर्व में सांख्य की महत्ता एवं लोकप्रियता पर प्रकाश डाला गया है---</p>
+<p>ज्ञानं महद्यद्धि महत्सु राजन, वेदेषु सांख्येषु तथैव योगे ।</p>
+<p>यच्चापि दृष्टं विविधं पुराणे, सांख्यागतं तन्निखिलं नरेन्द्र ॥</p>
+<p>यच्केतिहासेष महत्सू दष्ट यच्चार्थंशास्त्रे नपशिष्टजूष्टे।</p>
+<p>ज्ञानं च लोके यदिहास्ति किञ्चित् सांख्यागतं तच्च महन्महात्मन् ।</p>
+<p>म. भा. १२।३०१।१०८,१०९</p>
+<p>नास्ति सांख्य समं ज्ञानं नास्ति योग समं वलम् ॥</p>
+<p>म. भा. १२।३१६।२</p>
+<p>अधिकांश3 विद्वान यहां तक मानते हैं कि सांख्य ही एक मात्र दर्शन था, कालान्तर में दृष्टि भेद और प्रस्थान भेद से अन्य दर्शनों का प्रादुर्भाव हुआ। डेविस* आदि विद्वानों की भी यही सम्मति है। यहाँ महाभारत, 9. In Kapil's doctrine, for the first time in the history of the world, the complete independence and freedom of the human mind, its full confidence in its own powers were exhibited.</p>
+<p>The Philosophy of Ancient India P. 30</p>
+<p>Indian Thought and its Development, P. 73</p>
+<p>Many scholars are of opinion that the Sankhya and the yoga represent the earliest systematic speculation of India. History of</p>
+<p>Indian Philosophy Vo. I, P. 78 Y. The System of Kapil contains nearly all that India has produced in the department of pure philosophy.</p>
+<p>Davies, Sankhyakarika P. 5</p>
+<p>Indeed, to understand the Sankhya is to understand the basis of all these systems-N.V. Thadani. The Secret of the Sacred</p>
+<p>Books of the Hindus. P. 49 ूस्वरूप को उपस्थिापित किया जा रहा है। महाभारत :----</p>
+<p>महाभारत को पाँचवें वेद की संज्ञा दी जाती है। इसे आचरण एवं समाज-शास्त्र के विषय पर प्रामाणिक ग्रन्थ समझा जाता है । महाभारत के दार्शनिक व्याख्यान में सांख्य का महत्वपूर्ण स्थान है। शान्तिपर्व में कपिल- आसुरिसंवाद, वशिष्ठ-करालजनक संवाद, याज्ञवल्क्य-दैवराति जनकसंवादके रूप में तथा अन्यत्र भी सांख्य विचारों को उपस्थित किया गया है। दासगुप्त ेने तत्वों के आधार पर महाभारत में त्रिविध-सांख्य की कल्पना की है तथा २४ तत्व वाले सांख्य को मौलिक सांख्य कहा है। राधाकृष्णन * का मत है कि सांख्य के ही सिद्धांत कुछ परिवर्तित रूप में ही भारत में स्वीक्रत हैं । इसमें संदेह नहीं कि सांख्य के विचार धीरे-धीरे इस काल में पक रहे थे । यद्यपि एक दर्शन-पद्धति के रूप में उनकी रचना अभी तक नहीं हुई थी । उनके अनुसार महाकाव्य के दर्शन का स्वरूप ईश्वरवादी है और उसमें जो कुछ सांख्य के अँश विद्यमान हैं, उन्हें ईश्वरवाद की ओर लगाया गया है। वेल्वल्कर3 ने महाभारत में २५ तत्ववाले तथा २६ तत्व वाले द्विविध सांख्य की कल्पना की है। दालमन भ का कहना है कि सांख्य के सिद्धान्त महाभारत में सर्वत्र व्याप्त हैं । लोकमान्य तिलक े के अनुसार महाभारत में व्यक्ताव्यक्त एवं क्षेत्र क्षेत्रज्ञ विचार सांख्य के अनुरूप हैं । हापकिंस ध महाभारत में वर्णित छः प्रमुख सिद्धान्तों में सांख्य का महत्वपूर्ण स्थान माना है।</p>
+<p>गीता हिन्दू चिन्तन की सर्वोत्तम कृति है। इसे उपनिषद् का नवनीत 9. History of Indian Philosophy Vo I P- 217 R. J. P. Vo I, P. 502</p>
+<p>I. P. Vo II, P. 252 3. B. C. V. PP. 176-148 v. Die Sankhya Philosophie (als) P. 1-19</p>
+<p>गीता रहस्य, पृ० १२९-9'र५, 9७४, 9६०-9६१</p>
+<p>The Great Epic of India P. 81 FF</p>
+<p>है, इसे उस ग्रंथ के महत्व की कसौटी समझा जाए तो कहना होगा कि गीता भारतीय विचारधारा में सबसे अधिक प्रभावशाली ग्रंथ है । सांख्य का मनो- विज्ञान तथा सृष्टिक्रम गीता में स्वीक्रत है, यद्यपि उसके अध्यात्मशास्त्र सम्बन्धी संकेतों को अमान्य ठहराया गया है । गार्वे रे के अनुसार सांख्ययोग की शिक्षाएँ ही लगभग पूर्ण रूप में भगवद्गीता के दार्शनिक विचारों का आधार है। दासगुप्त3 गीता में उल्लिखित सांख्य को कपिल का सांख्य नहीं मानते । उनके अनुसार गीता में पुरुष चिद्रूप नहीं है ।</p>
+<p>पुराण सृष्टि-विज्ञान सम्बन्धी विचारों का संलक्षक है,और सृष्टि विज्ञान तत्व ज्ञान को आधार शिला है । पुराणों में सर्ग प्रतिसर्ग वर्णन ही मुख्य है । सांख्य के प्रति पुराण इतिहास की अपार श्रद्धा है । पुराणों में सांख्य एवं कपिल का विवेचन कई स्थलों पर हुआ है। देवी भागवत् में सांख्य को परमज्ञान एवं सर्वाज्ञान नाशक कहा गया है। मनुस्मृति एवं अर्थशास्त्र :---</p>
+<p>स्मृतियों में मनुस्मृति का स्थान सर्वोपरि है। यह मूल रूप में एक धर्मशास्त्र है, जिसमें नैतिक नियमों का विधान है । इसने प्रथाओं एवं परम्पराओं को ऐसे समय में गौरव प्रदान किया जब उनका मूलोच्छेदन हो रहा था। काल ब्रुक जैसे विद्वान मनुस्मृति को पुराण एवं महाभारत के दार्शनिक विवेचन का नेता मानते हैं। मनुस्मृति में सांख्य के प्रकृति, महत्, इन्द्रिय 9. Yet if the hold which a work has on the mind of man is any clue to its importance, then the Gita is the most influential work in Indian Thought. I. P. Vo I, P. 519 2. I. P. Vo I, P. 527 3. H. I. P. Vo II, P.P. 471-473</p>
+<p>सगँश्च प्रतिसगंश्च वंशो मन्वन्तराणि च ।</p>
+<p>वंशानुचरितं चैव पुराणं पञ्चलक्षणम् ।। ५. कपिल्नं शास्त्रमाख्यातम् सर्वाऽज्ञाननाशनम्, दे० भा० ८/२/१४-२० I. P. Vo I, P. 516 ७. मनुस्मृति १/५-६३, २/८८-१००, १२/२४-३०, ४०, ६०, ८२, ९१, ९८,</p>
+<p>१०२, १०५, १११, ११८-१२०. है । कौटिल्य का अर्थ शास्त्र एक महत्वपूर्ण राजनीतिक ग्रंथ है, जिसके प्रारम्भ में ही सांख्य ' योग एवं लोकायत को आन्वीक्षिकी कहा गया है। चरक एवं सुश्रुत संहिता :----</p>
+<p>चरकसंहिता में र सांख्य का पांडित्य तथा दर्शन के अर्थ में प्रयोग है। सांख्य की अष्ट प्रकृति एवं षोडश विकारों का विभाजन भी स्वीकृत है। आत्मा को निर्गुण, निष्क्रिय एवं निर्विकार कहा गया है। अग्निवेश3 भगवान अत्रेय से पूछता है--- ‘‘धातु भेद से कितने प्रकार के पुरुष होते हैं ?’</p>
+<p>अत्रेय ने उत्तर में तीन प्रकार के पुरुष का वर्णन किया है—(१) षड्धातु पुरुष (२) एकधातु पुरुष (३) चौबीस धातु वाला पुरुष। इनमें द्वितीय प्रकार का पुरुष ही सांख्य का पुरुष है, क्योंकि यह वैद्य के लिए निष्प्रयोजन है। दासगुप्त ने चरक के सांख्य को मौलिक एवं प्राचीन सिद्ध करने का विस्तृत प्रयास किया है ४। यह इनकी अपूर्वता कही जा सकती है, जो इस आयुर्वेद ग्रन्थ में सांख्य विचारों को ढूँढ़ने का प्रयास किया। सुश्रुत संहिता भें, सांख्य की अप्ट प्रकृति षोड्रा विकार, क्षेत्रज्ञ (पुरुष) का वर्णन किया गया है। अहिर्बेभ्न्यसंहिता एवं वृहत्संहिता :---</p>
+<p>पाञ्चरात्र सम्प्रदाय की अहिर्बुध्न्य संहिता में त्रिगुण तथा सांख्यीय प्रमेयों का उल्लेख है। षष्टितन्त्र तथा कपिल का भी आख्यान है। षष्ठि- तन्त्र को वैष्णव सांख्य कहा गया है तथा उसे प्राकृत एवं वैकृत दो मण्डलों में विभक्त किया गया है । बाराहमिहिर प्रणीत बृहत्संहिता के व्याख्याकार भट्टोत्पल॰ ने अपनी व्याख्या में २२-३० तक की कारिकाओं को उद्धृत किया है। इसके पूर्व भी कपिल पद आया है। 9. सांख्य यागा लाकायतं चत्यान्वाक्षिका कौटिल्याथशास्त्र, पू० ११ R. O&amp;DSS-TPP. 2-3 ३. चरकसंहिता सूत्रस्थानम् पूर्वभाग १/५५</p>
+<p>,, शारीरस्थानम् १/२, १४, १६ v. H. I. P. Vo I, 213-217 ५. शारीरस्थानम् १/३, १/२२ अहिबुंध्न्यसंहिता १९/५-८, १२/१८-३० ७. बृहत्संहिता, भाग १० खण्ड १</p>
+<p>कपिल;सांख्याचार्यों जगतः कारणं प्रधानमाह; सां० का० २२--३०</p>
+<p>बौद्ध ग्रन्थों में सांख्य की विशद् चर्चा है। गार्वे ने ' ब्रह्म जाल सुत्त के एक अवतरण में बुद्ध को सांख्य से परिचित बताया है। जहाँ बेबर याकोबी, गार्वे सांख्य की प्राचीनता को स्वीकार करते हैं, वहाँ प्रो० ए० वी० कीथ् का मत इसके विपरीत है । इनके अनुसार त्रिगुण सिद्धान्त बौद्धग्रंथों में नहीं है, जो सांख्य की आधार शिला है। कारणता एवं निराशावाद के लिए भी सांख्य बौद्ध धर्म का ऋणी हैं । राधाकृष्णन3 बर्नफ, बेबर, याकोवी आदि विद्वानों के वक्तव्यों के आधार पर निष्कर्ष रूप में यह कहना चाहते हैं कि यह संसार दुःखमय है और प्रकृति से विच्छेद होना ही मोक्ष है। इसी सिद्धान्त से बुद्ध को भी सुझाव मिला होगा तथा सांख्य की मानसिक प्रक्रिया के अनुसार उन्होंने स्कंध विषयक सिद्धान्त निश्चित किया होगा। सांख्य४ के ग्रंथ जो हमें आज उपलब्ध हैं, वे बौद्ध धर्म क प्रादुर्भाव के पश्चात् के ही हैं और हो सकता है इन पर बौद्ध सिद्धान्तों का प्रभाव पड़ा हो, परन्तु सांख्य के विचार बुद्ध से प्राचीन हैं। दासगुप्त के अनुसार सांख्य को बौद्ध धर्म का उपजीव्य प्रतिपादित करने वाले विचारों में कुछ सत्यता की सम्भावना की जा सकती है, परन्तु उपलब्ध सांख्य ग्रन्थ बौद्ध धर्म के पश्चात् के ही मिलते हैं। डॉ० रामचन्द्र पाण्डेय६ ने बौद्ध- दर्शन को सांख्य का ऋणी सिद्ध किया है। उपर्युक्त आधारों पर कीथ का मत नितांत असंगत एवं निस्सार प्रतीत होता है । बुद्ध चरित के १२ वें अध्याय में अराड ने जो बुद्ध को उपदेश दिया है वह सांख्यानुसार है। उसमें थ प्रकृति, महत्, इन्द्रियाँ, मन, तन्मात्र, महाभूत, क्षेत्रज्ञ, तम, मोह. महामोह, तामिस्र तथा अंधतामिस्र का विवेचन हुआ है, जो सांख्यकारिका के वर्णन से मिलता जुलता है । प्रो० ए० वी०८ कीथ को यहाँ सांख्य का प्रभाव मान्य 9. Die Samkhya Philosophie P. 5</p>
+<p>Samkhya System pp. 25-33 ₹. I. P. Vo I, pp. 472-473</p>
+<p>I. P. Vo II, p. 251 4. H. I. P. Vo I, p. 78 5. Introduction to Yuptidipica p. 23</p>
+<p>R. C. Pandey ७. बुद्धचरित, १२ अध्याय पू० ९४-१०७ 2. Samkhya System PP. 27-28 भूत सिद्धान्त है। डॉ० अनिमा सेन गुप्ता ने सर्वप्रथम इस ग्रंथ में सांख्य के द्वैतवाद को विविक्त माना है । बौद्ध धर्म के दूसरे ग्रंथ दीघ निकाय में संखा संखिया पधान पकति का प्रयोग भी निश्चित करता है कि बौद्धधर्म तथा दर्शन सांख्य से प्रभावित है। जैन ग्रंथ अनुयोग द्वार द्र सूत्र में, काविलं सट्ठियंत, कणग सत्तरी, माठर आदि पदों का उल्लेख है। कल्पसूत्र में भी सठ्ठितंत्र का उल्लेख हुआ है । इससे कपिल एवं सांख्य ग्रंथों के अस्तित्व पर प्रकाश पड़ता है और सांख्य का पूर्ववर्तित्व सिद्ध होता है । षड्दर्शन सम्रुच्चयादि :----</p>
+<p>षड् दर्शन३ समुच्चय में राजशेखर सूरि ने १८ श्लोकों (४२-५९) में तथा आचार्य शंकर भे सर्व सिद्धान्तसंग्रह के ४० श्लोकों में सांख्य सिद्धान्तों को उपस्थापित किया है । माधवाचार्य ें ने सर्व दर्शन संग्रह में सांख्य सिद्धान्तों को संक्षेप में प्रस्तुत किया है। इन आचार्यों ने सांख्य-कारिका को सांख्य का आधार ग्रन्थ माना है। शंकर एवं राजशेखर सूरि ने आचार्य माठर की व्याख्या को तथा माधवाचार्य ने वाचस्पति मिश्र की मान्यता को अधिक संगत माना है। अलगीरूनि के लेख आदि :---</p>
+<p>अलबीरूनि६ ने सांख्यकारिका के आधार पर सांख्यीय प्रमेयों का उल्लेख किया है। उन्होंने भौतिक सर्ग पर विशेष रूप में प्रकाश डाला है। उन्होंने सांख्य के सम्बन्ध में इस प्रकार लिखा है—The book Samkhya composed by Kapil on devine subjects. ए० एल० वाशम ने७ सांख्य- कारिका के ही आधार सांख्य दर्शन की संक्षिप्त रूप रेखा प्रस्तुत की है । 9. Asvaghosa's Buddhacarit may, perhaps betaken as a further development of the dualistic Samkhya. E. S. T. P. 121</p>
+<p>अनुयोगदारसूत्र, ४१, कल्पसूत्र</p>
+<p>षड्दर्शन समुच्चय, सांख्य भाग ( ४२-५९ )</p>
+<p>सर्वसिद्धान्त संग्रह, पृ० २८-३१</p>
+<p>सर्वदर्शन संग्रह, पू० ५२७-५५३</p>
+<p>Alberunis India Vo I, P. 40-43, 67, 64, 75, 81, 89, 92, 132</p>
+<p>The Wonder that was India Vo I, pp. 324-325 साम्यवाद तथा अन्य :----</p>
+<p>साम्यवाद का केन्द्रविन्दु मानव है। मानव मूल्य की सूक्ष्म वैज्ञानिक व्याख्या जो सांख्य ने प्रस्तुत की. और जिसके अनुसार मनुष्य स्वभावतः ज्ञान की खोज में प्रवृत्त होता है साम्यवाद से अधिक निकट है। मार्क्स ने जो धर्मविहीन, वर्गविहीन एवं ईश्वरविहीन समाज की कल्पना की है वह सांख्य के इस कथन – ‘मानषश्चैकविधः’’ से अधिक मेल खाता है। अत्यन्त नास्तिक चार्वाक दर्शन भी जो भौतिक जगत को सब कुछ समझता है, सांख्य दर्शन से प्रभावित है क्योंकि सांख्य भोग एवं अपवर्ग द्विविध प्रयोजनों को सिद्ध करने वाला शास्त्र है, जिसमें तत्वाभ्यास में सर्वप्रथम जगत् के ज्ञान पर वल दिया गया है। संस्कृत साहित्य के महाकवि माव भी सांख्य से अपरिचित नहीं हैं। शिशुपालवध के प्रथम सर्ग में ही अनौपचारिक रूप से सांख्य की ओर संकेत किया गया है। इस प्रकार खंडन3 या मण्डन में सर्वत्र सांख्य का उल्लेख हुआ है।</p>
+<p>उपर्युक्त विवेचन से यह स्पष्ट हो जाता है कि वेद, उपनिषद, महाभारत, पुराण, बौद्ध, जैनग्रन्थ, आयुर्वेद, ज्योतिष एवं सभी संस्कृत साहित्य किसी न किती रूप में सांख्य के अस्तित्व को स्वीकार करते हैं। सभी पूराण एवं स्मृतियाँ सांख्य तथा इसके आचार्यो के प्रति असीम श्रद्धा रखते हैं। सुष्टि एवं तत्वज्ञान विषयक प्राचीनतम् विचारधारा होने के नाते सभी आस्तिक एवं नास्तिक दर्शनों पर इसका प्रभाव पड़ना सम्भव एवं स्वाभाविक है। इस प्रकार श्रुति एवं स्मृति सभी इसकी प्रशंसा से ओत-प्रोत हैं और धर्म- प्रधान भारतीय जन मानस पर इसकी अमिट छाप है। 9. नांख्यकारिका, १३</p>
+<p>जिश्यपालवधम् १/३३</p>
+<p>Since this is either supported or controverted by every philosophical system. Introduction P. I Tattvakaumidi by Ganganath Jha.</p>
+<p>It (Samkhya) could not but influence all other Indian circles, whether in the pale of brahmanism or outside it.</p>
+<p>Buddist Logic. Vo I, P. 18</p>
+<p>वैदिक साहित्य, रामायण, महाभारत एवं पुराणों में परर्माष कपिल का अनेक बार उल्लेख हुआ है । यथा---</p>
+<p>दशानामेक कपिलं समानं तं हिन्वन्ति क्रतवे पार्याय ।</p>
+<p>गर्भं माता सुधितं वक्षणास्व वेनन्तं तूषयन्ती विभत्ति ॥</p>
+<p>( ऋ० १०१२७।१६)</p>
+<p>सायण ने कपिल पद का अर्थ एक प्रसिद्ध ऋषि किया है -- एक मुख्य कपिलं एतन्नामानं तं प्रसिद्धमृषिम् । श्वे० उ० में परमर्षि कपिल की ज्ञानवत्ता पर प्रकाश डाला गया है---</p>
+<p>यो योनि योनिमधितिष्ठत्येको विश्वानि रूपाणि योनीश्च सर्वाः ।</p>
+<p>ऋषि प्रसूतं कपिलं यस्तमग्रे ज्ञानैविभर्ति जायमानं च पश्येत् ॥</p>
+<p>( श्वे० उ० ५१२ )</p>
+<p>विश्वविश्रुत अगवद्गीता में कपिल को सिद्ध मुनि कहा गया है—</p>
+<p>अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः ।</p>
+<p>गन्धर्वाणाः चित्ररथः सिद्धानां कपिलो मुनिः ॥</p>
+<p>(गीता १०।२६)</p>
+<p>महाभारत में कपिल को सांख्य का वक्ता कहा गया है —</p>
+<p>सांख्यस्य वक्ता कपिलः परमर्षिः स उच्यते ।</p>
+<p>हिरण्यगर्भो योगस्य वेता नान्यः पुरातनः ॥</p>
+<p>(म० भा० १२।३५०।६५)</p>
+<p>महाभारत में ही भीष्म ने कपिलादि सांख्याचार्यों को ईश्वर कहा है----</p>
+<p>श्वणु मे त्वमिदं सूक्ष्मं सांख्यानां विदितात्मनाम् ।</p>
+<p>विहितं यतिभिः सर्वैः</p>
+<p>कपिलादिभिरीश्वरैः ।।</p>
+<p>(म॰ भा॰ १२।३०१।३)</p>
+<p>महाभारत में कपिल को सगरपुत्र-प्रतप्ता के रूप में वर्णित किया गया है—महाराज सगर के साठ हजार पुत्रों ने अपने पिता के यज्ञीय अश्व को जब कपिल के आश्रम में बँधा हुआ देखा तो वे सब क्रुद्ध होकर कपिल का अनादर करते हुए घोड़े को अपने अधीन करने के लिए उनकी ओर दौड़े। इस पर मुनियों में श्रेष्ठ बासुदेव कपिलमुनि ने क्रुद्ध होकर अपने तेज से मन्द बुद्धि वाले उन सगर पुत्रों को एक ही साथ भस्म कर दिया ।</p>
+<p>बाल्मीकि रामायण में भी यह प्रसंग आया है--बड़े तीक्ष्ण बेग वाले, 9. महाबारत, वनपर्व १०७/२९-३३ देखा और उनके समीप ही घोड़े को चरते हुए देखकर वे सब बड़े आनन्दित हुए । कपिल को घोड़ा चोर समझकर क्रोध से लाल-लाल नेत्र वाले खनित्र तथा लांगूल को धारण करने वाले, तरह-तरह के वृक्ष तथा पत्थरों को धारण किये हुए वे सगर पुत्र दौड़े और ठहर-ठहर ऐसा कहने लगे – हे दुर्बुद्धे! तू ने हमारा यज्ञीय अश्व हरा है, आये हुए तू हमको सगर पुत्र जान। उनके दुर्वचनों को सुनकर महान रोष से युक्त कपिल मुनि ने हुँकार किया। हें काकुत्स्थ ! उस अप्रमेय महात्मा कपिल के हुँकार से समस्त सगर पुत्र जल कर भरम राशि बन गये ।</p>
+<p>भागवत पुराण तथा गरुण पुराण में कपिल को भगवान विष्णु का पाँचवां अवतारे कहा गया है —पञ्चमः कपिलो नाम सिद्धेशः कालविप्लुतम् ।</p>
+<p>प्रोवाचासूरये सांख्यं तत्वग्रामविनिर्णंयम् ॥</p>
+<p>।। ग० पु० १।१।१८, भा• पु० १।३।१० ।।</p>
+<p>जन्म के समय स्वयं देवाधिदेव ब्रह्मा जी माता देवहुति से कहते हैं----</p>
+<p>एष मानवि ते गर्भं प्रविष्टः कैटभार्दनः ।</p>
+<p>अविद्या संशयग्रंथिं छित्त्वा गां विचरिष्यति ॥</p>
+<p>अयं सिद्धगणाधीशः सांख्याचार्यैः सूसम्मतः ।</p>
+<p>लोके कपिल इत्याख्यां गन्ता ते कीर्तिवर्धन: ॥</p>
+<p>(भा. पू. ३।२४।१८-१९)</p>
+<p>पुराणों में अन्यत्र भी कपिल को विष्णु का रूप या अंश कहा गया है। सांख्यकारिका के सर्वप्राचीन व्याख्याकार आचार्य माठर ने ग्रंथ के प्रारम्भ में पुराण पुरुष कपिल को कर्दम ऋषि एवं माता देवहुति का पुत्र कहा है</p>
+<p>‘‘इह हि भगवान्महर्षिः सांसिद्धिकधर्मज्ञानवैराग्यैश्वर्यंसम्पन्नो भगवतः पुराण-पुरुषस्यावतारो जगदनुजिघृक्षया प्रजापतेः कर्दमस्य पुत्रः स्वायम्भ्वस्य मनोर्दूहितरि देवहूत्यां कपिलों नाम बभूव ।’’</p>
+<p>रामचरितमानसकार गोस्वामी तुलसीदास जी कपिल के सम्बन्ध में कहते हैं---</p>
+<p>देवहूति पुनि तासु कुमारी । जो मुनि कर्दम कै प्रिय नारी ।।</p>
+<p>आदि-देव प्रभु दीन दयाला । जठर धरेउ जेहि कपिल कृपाला ।।</p>
+<p>सांख्यशास्त्र जिन्ह प्रगट बखाना । तत्वविचार निपुन भगवाना ।।</p>
+<p>( रामचरितमानस, बालकाण्ड १।४२ ) ५. रामायण, बालकाण्ड ४०/२४-२० है—ऋषि सर्वज्ञमित्यर्थः । कपिलं कनककपिलवर्णं-प्रसूतं स्वेनैवोत्पादितं ‘‘हिरण्यगर्भं जनयामास पूर्वंम्’’ इत्यस्यैव जन्मश्रवणादन्यस्य चाश्रवणात् । पुनः सन्तोष का अनुभव न करते हुए कपिल का अर्थ विष्णु-अवतार कपिल किया है—</p>
+<p>‘‘कपिल्लर्षिः भगवतः सर्वभूतस्य वै किल्छ ।</p>
+<p>विष्णोरंशो जगन्मोहनाशाय समुपागतः ।</p>
+<p>सांख्यानां कपिलो देवों रुद्राणामसि शंकरः ॥''</p>
+<p>पं० उदयवीर शास्त्री के अनुसार शंकराचार्य के मत से इस इवे. उ० में सांख्यों का प्रसिद्ध कपिल ही उपादेये है। पं० आद्याप्रसाद मिश्रे ने शास्त्री जी के विचारों से असहमति व्यक्त की है। उन्होंने स्वीकार किया है कि शंकराचार्य के किसी भी लेख से कपिल काल्पनिक नहीं सिद्ध होते । प्रो॰ ए. वी. कीथ3, रानाडे४ आदि विद्वानों ने कपिल का अर्थ रांकराचार्य के अनुसार हिरण्यगर्भ ही किया है । जो कुछ भी हो परन्तु परम्परा, कपिल को विष्णु-अवतार के रूप में सांख्य का प्रवर्तक मानती है । परमर्षि कपिल ऐतिहासिक व्यक्ति नहीं हैं :---</p>
+<p>कालब्रुक, याकोवी ', मैक्स्म्यूलर, पुलिनबिहारी चक्रवर्ती ध् आदि विद्वान कपिल को ऐतिहासिक व्यक्ति मानने के पक्ष में नहीं हैं । प्रो॰ ए० वी० कीथ° कहते हैं कि कपिल पद हिरण्यगर्भ का पर्याय हैं और अग्नि, विष्णु तथा शिव के साथ कपिल की एकात्मकता का भी उल्लेख संस्कृतसाहित्य में मिलता है । इसलिए८ कपिल को ऐतिहासिक व्यक्ति नहीं माना जा सकता । महामहोपाध्याय पं० गोपीनाथ कविराज का भी यही मत है------------------------------------</p>
+<p>सांख्य दर्शन का इतिहास पू० १५--१६ २. सांख्य दर्शन की ऐतिहासिक परंपरा पू० ११</p>
+<p>Samkhya System P. 9, 47</p>
+<p>Kapil of the above passage is merely the equavalant of Hiranyagarbh, pp. 186-187 ५. Samkhya &amp; Yoga P. 2-3 0 &amp; D Ss T, P. 111</p>
+<p>Samkhya System P. 47</p>
+<p>More over, there is grave doubt to suspect his real existence at all. Samkhya System. P. 49</p>
+<p>That Kapil the first teacher of Samkhya infact the first Enlightened Human being during the current cycle was not a historical personage in the usually accepted sense of the term, is without any doubt."</p>
+<p>डाँ॰ हरदत्त शर्मा कहते हैं कि कपिल के ऐतिहासिक व्यक्ति होने में कोई सबल प्रमाण नहीं है। पं० उदयवीर शास्त्री³ ने कपिल की ऐतिहासिकता में सन्देह प्रकट करने वाले विद्वानों की भर्त्सना की है । राधाकृष्णन४ ने स्वीकार किया है कि कपिल नामक एक ऐतिहासिक व्यक्ति रहा है, जो सांख्य विचारधारा के प्रति उत्तरदायी है।</p>
+<p>वेद, उपनिषद्, रामायण, महाभारत, बौद्ध, जैनादि साहित्य के साक्ष्यों पर किसी भी प्रकार से कपिल को सत्ता एवं उनके सांख्यज्ञान को अस्वीकार नहीं किया जा सकता। ऋग्वेद १०।२७।१६ के आधार पर कपिल का आर्षेत्व तथा श्वे० उ० ५/२ के आधार पर आर्षत्व के साथ उनकी ज्ञानवत्ता प्रमाणित होती है । सांख्यकारिका की ६९वीं कारिका के इस कथन ‘पुरुषार्थ ज्ञानमिदं गुह्यं परमर्षिणा समाख्यातम्’ के आधार पर कपिल का द्रष्टृत्वं भी सिद्ध होता है। इस प्रकार परमर्षि कपिल सांख्य के द्रष्टा हैं। वे सांख्य- शास्त्र के प्रणेता या आचार्य नहीं हैं। जहाँ तक उनके ऐतिहासिक व्यक्तित्व की खोज का प्रश्न है, इस सम्बन्ध में कोई ठोस प्रमाण नहीं है। क्योंकि वैदिक साहित्य में आए ऋषियों के नाम किसी व्यक्तिविशेष को सम्बोधित नहीं करते। परमर्षि कपिल का काल :----</p>
+<p>आचार्यो ने रामायण, महाभारत तथा पुराणों में वर्णित सगरोपाख्यान तथा कपिलमुनि के पिता कर्दम एवं माता देवहूति के आधार पर उनके काल का निर्धारण करने का प्रयास किया है' । अ० स॰ में कपिल को त्रेता युग के</p>
+<p>Introduction to Jaimangala. pp. 2-3 2. Tattva Kaumudi by Ganganatha Jha of the Introduction by</p>
+<p>H. D. Sharma P. 14 ३. सांख्यवर्शन का इतिहास पृ० २१ ¥. I. P. Vo II, P. 254 ५. सांख्यवर्शन का इतिहास, पृ• ४२-६९</p>
+<p>सांख्य दर्शन की; ऐतिहासिक परम्परा पृ० ६८-७१ अन्य तथ्यों के आधार पर परमर्षि कपिल का समय अत्यन्त प्राचीन सिद्ध होता है। कालीपद भट्टाचार्य२ने कपिल से लेकर ईश्वरकृष्ण तक की कुछ छब्बीस आचार्यों की गणना करके तथा प्रत्येक के लिए मोटे तौर पर तीसवर्ष का समय देकर कपिल को ई० पू० सप्तम शतक के पूर्व का बताया है। भट्टाचार्य के अनुसार किसी भी प्रकार से कपिल का समय आठवीं शताब्दी पूर्व के बाद का नहीं हो सकता । पं० आद्याप्रसाद मिश्र ने भट्टाचार्यं के विचारों का खंडन किया है । वास्तव में सांख्याचार्यो की जो संख्या भट्टाचार्य ने निर्धारित की है, वह कपिल एवं ईश्वरकृष्ण के बीच बहुत कम है तथा जो प्रत्येक के बीच तीस वर्ष का व्यवधान माना है वह भी काल्पनिक है।</p>
+<p>हमारी दृष्टि यहाँ कुछ भिन्न है। हमारी यह मान्यता है कि आसुरि, पञ्चित्रिखसांख्याचार्यों से सम्बन्धित ७०वीं कारिका प्रक्षिप्त है। ७१वीं कारिकागत शिष्यपरम्परया का अर्थं आसुरिपञ्चशिखादि सांख्याचार्य नहीं, अपितु उसका संगत अर्थ गुरुशिष्यसंवाद या मौखिक रूप से है। इस प्रकार पौराणिकसाक्ष्यों के आधार पर कपिल की सर्वज्ञता भले ही प्रमाणित हो, परन्तु उनके काल का सही निर्धारण नहीं हो सकता क्योंकि वे एक वैदिकऋषि हैं। षष्टितंत्र कोई ग्रंथविशेष नहीं अपितु यह सांख्य का पर्याय है---</p>
+<p>सांख्यकारिका मूल में कपिल की किसी कृति का उल्लेख नहीं है । परन्तु प्रायः सभी टीकाकार3, बादरायण' व्यास, शंकराचार्य' वाचस्पतिमिश्व® १. अहिबुं घन्यसंहिता ११।११-५६ R. In this way to the age of Kapil can not be placed later than the 8th Century B. C. I. H. Q. VIII 1932, Some problems of</p>
+<p>Samkhya Philosophy and Samkhya Literature. P. 510-514 ३. सांख्य दर्शन की ऐतिहासिक परम्परा पृ०७१</p>
+<p>युक्ति दीपिका प्रारम्भ के तृतीय तथा चतुर्देश इलोक, माठरदृत्ति, गौड़पाद-</p>
+<p>भाष्य १७ का० की व्याख्या तथा जयमंगला का० ५</p>
+<p>उपलब्ध ७० वी० तथा ७२ वीं कारिका ४. ब्रह्मसूत्र २।१।१ ६. स्मृति तंत्रास्या परमर्षि प्रणीता शांकरभाष्य २।१।१ ७. सा स्मृति तंत्राख्या परमर्षिणा कपिल्लेनादि विदुषा प्रणीता भामती २।१।१ नामक एक कपिल की कृति थी। पाञ्चरात्र संप्रदाय की प्रसिद्ध कृति अहिर्नुघन्य संहिता के आधार पर भी षष्टितंत्र का अस्तित्व सिद्ध होता है, वहाँ इसे प्राकृत तथा वैकृत दो मण्डलों में विभक्त किया गया है । उपलब्ध सांख्यकारिका में भी दो कारिकाएँ (७० तथा ७२) भी तंत्र तथा षष्टितंत्र पर प्रकाश डालती हैं। यद्यपि ये दोनों कारिकाएँ प्रक्षिप्त हैं। आचार्यों ने तंत्र एवं षष्टितंत्र को एकार्थक मानकर षष्टितंत्र के अस्तित्व को स्वीकार किया है3 ।</p>
+<p>सांख्यविरोधी नास्तिकसंप्रदायों के प्राचीनग्रन्थों में भी षष्टितंत्र का उल्लेख हुआ है । कल्पसूत्र४ नामक जैनग्रंथ के प्रथम प्रकरण में महावीर- स्वामी को 'सद्गितंत्र विसारए संखाणे' कहा गया है। कस्तूरचन्द लालवानी ने इसका अर्थ इस प्रकार किया है---</p>
+<p>He will also learn the Sasthitantra ( of Kapil ) the science of Numbers.</p>
+<p>इसी प्रकार जैनसम्प्रदाय के दूसरे सुप्रसिद्ध ग्रंथ अनुयोगद्वार सूत्र' में कपिल और षष्टितंत्र का विवरण प्राप्त होता है। इस प्रकार परम्परा यह मानती ही है कि कपिलकृत एक षष्टितंत्र ग्रंथ था जो अब लुप्त हो गया है।</p>
+<p>सांख्यकारिका की ६९वीं कारिका में ‘समाख्यातम्’ पद आया है, जिसका अर्थ मौखिक उच्चारण करना हो सकता है । इस आधार पर कपिल किसी ग्रंथ के कर्ता नहीं हो सकते । पं० उदयवीर शास्त्री का कथन है कि कपिल का उपदेश ग्रंथ रूप में है। अपने मत के समर्थन में उन्होंने चार सबल तर्क उपस्थित किया है। पं० आद्याप्रसाद मिश्रं ने शास्त्री जी के १. तत: कपिल महर्षि प्रणीत षष्टितंत्राख्य</p>
+<p>स्मृतेरनवकाशो विविषयत्वम् भास्कराचार्यं ब्रह्मसूत्र २।१।१ २. अहिर्बू धन्यसंहिता १२ वां अध्याय ३. जयमंगला की भूमिका पु० २, ३ सांख्यदर्शन की ऐतिहासिक परम्परा पु० ७३</p>
+<p>तथा सां० दर्शन का इति० पू० ७९-८० ४. कल्पसूत्र पु०८ ५. अनुयोगद्वारसूत्र ४१ ६. सांख्य दर्द्दान का इतिहास पू॰ ८३ ७, सांख्य दर्शन की ऐतिहासिक परम्परा पू० ७८ है कि उपदेश का आधार ग्रंथ ही होता है। ग्रंथ लिखकर उसका उपदेश दिया जाता है और बिना ग्रंथ के भी उपदेश दिया जा सकता है। अनेक उपदेशक ऐसे हैं और वे ही सर्वोच्च उपदेशक हैं जो स्वानुभूत तथ्यों या बातों का ही उपदेश करते हैं। ग्रंथ का आश्रय लेते ही नहीं। इस प्रकार "ऋषयो मंत्रद्रष्टार." से कपिल सांख्य के द्रष्टा हो सकते हैं, परन्त्र वे किसी ग्रंथ के कर्ता नहीं हा सकते।</p>
+<p>अब यह प्रश्न विचारणीय है कि आखिर षष्टितंत्र क्या है। तंत्र का अर्थ सिद्धान्त या विज्ञान हो सकता कोई ग्रंथ नहीं। डॉ० रामचन्द्र पाण्डेय कहते हैं---</p>
+<p>The word tantra does not always mean a text. It stands therefore fora system of science and not for a book.9</p>
+<p>रिचार्डंगार्वे२ का मत है कि ६० पदार्थों से युक्त होने के कारण सांख्य को ही षष्टितंत्र कहा जाता है। प्रो॰ हिरियन्ना, गोपोनाथ कविराज, ए. बी. कीथ, एन. बी. थडानी, डॉ० रामशंकरभट्राचार्य का भी यही मत है। जयमंगला में इस ओर स्पष्ट संकेत किया गया है। इस प्रकार यह सिद्ध होता है कि षष्टितंत्र कोई ग्रंथविशेष नहीं है बल्कि यह सांख्य का पर्याय है । इस प्रकार कपिल सांख्य एवं षष्टितंत्र में अविनाभाव सम्बन्ध है । यद्यपि वे कौन-कौन से साठपदार्थ सांख्य को मान्य हैं, इसका स्पष्टीकरण अद्यावधिनहीं हो पाया है, जब कि वाचस्पति मिश्र, नारायणतीर्थ3, अहिर्बू ध्न्य संहिताकार 9. Introduction to Yuktidipica, P. 21 R. C. Pandey R. Die Samkhya Philosophie. pp. 58-59</p>
+<p>JOR Madras III 1929 pp. 107-112</p>
+<p>Sastitantra and Varsaganya Hiriyanna.</p>
+<p>Samkhya System pp. 72-78</p>
+<p>सांख्यतत्त्वकौमुदी ज्योतिष्मती ३६८-३६९</p>
+<p>The Secret of the Sacred books of the Hindus. pp. 24-28</p>
+<p>षष्टि तंत्रमाख्यं षष्टि खण्डं क्रतमिति जयमंगला ७० वीं कारिका ३. सांख्य चन्द्रिका तथा तत्त्वकौमुदी ७२ कारिका की व्याख्या</p>
+<p>अहिब्र इन्यसंहिता १२ वां अध्याय अधिक संगत है कि सांख्यकारिका के पूर्व सांख्य व्यवस्थित दर्शन के रूप में न आ सका था। आसुरि पञ्चशिखादि सांख्याचार्यं ऐतिहासिक व्यक्ति नहीं हैं :---</p>
+<p>शतपर्थबाह्मण में आसुरि का उल्लेख है २। महाभारत में कपिलआसुरि संवाद भी हैं3। आचार्यमाठर४ तथा जयमंगलाकार ने इसे उद्धत किया है । पं• उदयबीर शास्त्री शतपथब्राह्मण में आये आसुरि को सांख्याचार्य आसुरि मानते हैं । डॉ॰ राधाकृष्णन इस विषय में संदिग्ध हैं । रिचार्ड गार्वं भ पञ्चित्रिल को ऐतिहासिक व्यक्ति मानते हैं एवं प्रो० ए० बी० कीथ८ आसुरि को ऐतिहासिक व्यक्ति नहीं मानते । महाभारत में ही आसुरि के शिष्य पञ्चशिख का उल्लेख है। महाभारत, युक्तिदीपिका तथा अन्य श्रोतों के आधार पर पं•ं उदयबीर शास्त्री ने आसुरि, पञ्चशिख, ‘ * धर्मध्वज, वशिष्ठ आदि ४२ आचार्यों की सूची प्रस्तुत की है। पं॰ आद्याप्रसाद मिश्र १ ने इन आचार्यों के जीवनवृत्त पर प्रकाश डाला है । परमर्षि कपिल के सांख्य-द्रष्टा सिद्ध हो जाने पर सांख्यकी गुरु-शिष्य परम्परा को किसी भी प्रकार से ऐतिहासिक नहीं कहा जा सकता । इतना अवक्य है कि इससे सांख्य की अविच्छिन्न परम्परा पर प्रकाश पड़ता है । इस प्रकार अत्यन्त प्राचीनकाल से ही गुरु-शिष्य संवाद सांख्य विचारधारा में अनुस्यूत है । 9. Samkhya System, pp. 83-86 २. হাo ब्राo 9/५/२/२६, २/१/४/२७ ३. म• भा० १२/३२४-३२६ माठरद्वति प्रारम्भ में तथा जयमंगला ७० वीं कारिका पर व्याख्या ५. सांख्य दर्शन का इतिहास पु० ४७१ ε. Ι. Ρ. Vo II 254</p>
+<p>251 c. Samkhya System P. 49</p>
+<p>. 12/218/10 १०. सांख्यदर्शन का इतिहास पृ० ४७४-५३६ १९. सांख्यदर्शन की ऐतिहासिक परम्परा पू॰ ११४-१८९ सांख्यदर्शन पर उपलब्ध मूल ग्रंथ तीन हैं---</p>
+<p>(१) ईश्वरकृष्ण कृत सांख्यकारिका</p>
+<p>(२) तत्त्वसमास</p>
+<p>(३) सांख्यप्रवचन सूत्र या सांख्यसूत्र सांख्यकारिका :---</p>
+<p>ईश्वरकृष्ण कृत सांख्यकारिका सांख्य का सर्वं प्राचीन प्रामाणिक ग्रन्थ है । प्रो० ए०बी० कीथ, लोकमान्य तिलक, डा० राधाकृष्णन, प्रो० हिरियन्ना, दासगुप्त आदि विद्वानों का यही मत हैभ । इसमें मात्र सत्तर श्लोक हैं, जिनमें सांख्य के सैद्धान्तिक पक्ष का संक्षिप्त परन्तु अत्यन्त स्पष्ट सारर्गांभत निश्चयात्मक वर्णन है। विभिन्न संप्रदाय के मौलिकग्रंथों में सांख्य- सिद्धान्तों के उल्लेख में सबसे अधिक इसी ग्रंथ का आश्रय लिया गया है। प्रो० हिरियन्ना२ ने इसे भारत के सम्पूर्ण दार्शनिक साहित्य का रत्न कहा है । जैनग्रंथ के अनुयोगद्वारसूत्र में कनकसत्तरी का उल्लेख है, जिसे हिरण्य- सप्तति या सांख्यसप्तति कहा जा सकता है। पं० उदयबीर शास्त्री 3 गोपीनाथ कविराज ने इसे सांख्यकारिका से अभिन्न माना है। डाँ० वेल्वल्कर* मत इसके विपरीत है। 9. It is admittedly by far the most brilliant account of the system and its claim to be the oldest escposition of the doctrine in systematic form.</p>
+<p>Samkhya System P. 83 A. B. Kieth</p>
+<p>गीता रहस्य-पू० १६१ A Source book in Indian Philosophy. P. 425</p>
+<p>I. P. Vo II P. 254</p>
+<p>Out lines of Indian Philosophy. 269</p>
+<p>Indian Thought and its Development, P. 67</p>
+<p>It has been described as "the pearl of the whole scholastic literature of India." Outlines of Indian Philosophy. P- 269 ३. सांख्य दर्शन का इतिहास प्● ४५४</p>
+<p>B C. V. P. 176-177 ए० वी० कीथ, डा० राधाकृष्णन, हिरियन्ना, दासगुप्त, वेल्वल्कर, उदयबीर शास्त्री तथा आद्याप्रसाद ने इसका समय निर्धारित करने का प्रयत्न किया है । परन्तू कोई भी निश्चयात्मक तिथि अद्यावधि निर्धारित नहीं हो पायी है । इतना अवस्य है कि यह ग्रंथ जैनग्रन्थ के अनूयोगद्वारसूत्र तथा ब्रह्मसूत्र से प्राचीन है और इसे ई० पू० प्रथम शताब्दी की रचना कहा जा सकता है। प्रो० हिरियन्ना२ ने ईश्वरकृष्ण को जहाँ कालिदास के समकालीन माना है, वहीं टी० जी० माइणकर३ ने ईश्वरकृष्ण को कालिदास से अभिन्न कहा है। लोकमान्य तिलक४ पुलिनबिहारी चक्रवर्ती, उदयबीर शास्त्री आदि विद्वानों ने इसे नितान्त असंगत कहा है। सांख्यकारिका में कालिदास की उपमा प्रधान शैली का प्रयोग अवश्य हुआ है। इस आधार पर उन्हें कालिदास के समसामयिक कहा जा सकता है, परन्तु किसी प्रकार से दोनों व्यक्ति एक नहीं हो सकते । सांख्यकारिका में केवल सत्तर (७०) कारिकायें हैं :---</p>
+<p>सांख्यकारिका की टीकाओं में माठरवृत्ति में ७३ तथा गौड़पादभाष्य में ६९ कारिकाओं का संकेत है। यद्यपि गौड़पाद ने कारिकाओं की संख्या सत्तर स्वीकार की है। ईश्वरकृष्ण के स्वकीय साक्ष्य तथा परमार्थ के साक्ष्य, जिसने सांख्यकारिका की संस्कृत टीका का चीनी भाषा में रूपान्तर किया था, के आधार पर कारिकाओं की संख्या सत्तर ही सिद्ध होती है।</p>
+<p>वाचस्पति मिश्र, जयमंगलाकार एवं नारायणतीर्थं के आधार पर यह संख्या सत्तर (७०) के स्थान पर ७२ हो जाती है। वर्तमान समय में यही संख्या मानकर सांख्य का पठन-पाठन प्रचलित है।</p>
+<p>सांख्यकारिका को मात्र ७० कारिकाओं का ग्रंथ सिद्ध करने के लिए विद्वानों ने बहुत प्रयास किया है। लोकमान्य तिलक ने ६९ वीं कारिका 9. 4th C. A. D. Keith, 3rd C. A. D. R. K., 2nd C. A. D. Das-</p>
+<p>Gupta, C. A. D. Garbe, 5th Century Hiriyanna. प्रथम शताब्दी</p>
+<p>पूर्व आद्या प्रसाद मिश्र तथा पं० उदयबीर शास्त्री R. Outlines of I. P. 269 3. S. K. T. G. Mainker P. 16-17 ४. गीता रहस्य १९७ टिप्पणी</p>
+<p>सांख्य दर्शन का इतिहास पू॰ ४४५ O &amp; D, so T 145 ff ५. गीता रहस्य पू० ९७० भाष्य को दो कारिकाओं का भाष्य निश्चित किया है । उनकी दृष्टि में लुप्त कारिका का स्वरूप इस प्रकार है----</p>
+<p>कारणमीश्वरमेके बुवते कालं परे स्वभावं वा।</p>
+<p>प्रजाः कथं निर्गुणतो व्यक्तः कालः स्वभावश्च ॥</p>
+<p>डाँ० हरदत्त शर्मा भेने तिलक जी के इस अभिनव चिन्तन की बड़ी प्रशंसा की है । एस॰ सूर्यनारायण शास्त्री २ तथा पं० उदयबीर शास्त्री ३ ने तिलक जी की मान्यता का विरोध किया है । वैसे भी तिलक जी की इस अभिनव कल्पना को अणुमात्र भी विद्वानों का समर्थन नहीं मिला है । गौड़- पाद भाष्य ही नहीं; माठरवृत्ति में भी इस प्रकार का व्याख्यान है और यदि कारिका लुप्त हो गई तो फिर उनका भाष्य कैसे बचा रहा ?—यह बात संगत नहीं प्रतीत होती । परमार्थ-क्रुत चीनी अनुवाद के संस्कृत-रूपान्तर- कार अय्यास्वामी शास्त्री४ का मत है कि ६३वीं कारिका चीनी अनुवाद न होने से तथा ७२वीं कारिका के किसी मेधावी की उक्ति होने से (इह मेधावी करिचदार्यम् ) इसे प्रक्षिप्त मान लेने पर कारिकाओं की संख्या ठीक सत्तर हो जाती है । यहाँ शास्त्री जी ने जो ६३ वीं कारिका के सम्बन्ध में कहा है वह उचित नहीं प्रतीत होता, क्योंकि इसी कारिका में ‘‘ज्ञान’’ से कैवल्य प्राप्त होने की बात कही गई है जो यहीं सांक्ष्य का मूल सिद्धान्त हैं ।</p>
+<p>पं० उदयबीर शास्त्री’ के अनुसार इन चार (६९-७२) कारिकाओं का परस्पर आर्थिक सामञ्जस्य इतना संघटित एवं संतुलित है कि उनमें से एक पद भी हटाया जाना अनर्थ का हेतु हो सकता है। आचार्य पं० आद्याप्रसाद मिश्र का विचार है कि न तो अन्तिम तीन कारिकाएँ प्रक्षिप्त ही हैं और न कोई कारिका बीच से ही खंडित हुई है। उनकी दृष्टि में ६९वीं कारिका सिद्धांतपरक होने से, ७०वीं प्राचीन आचार्य परम्परा का निर्देश करने से तथा ७१ वीं ग्रंथकार ईश्वरकृष्ण का संकेत करने से आवश्यक है । ७२ कारिका ९. गंगानाथ झा पूना संस्करण संस्कृत भाग पू० ७३--७४ टिप्पणी</p>
+<p>Samkhyakarika P. 120</p>
+<p>सांख्य दर्शन का इनिहास पु० १२८</p>
+<p>सुवर्णं सप्ततिशास्त्र पृ० भू० ४३, ९९</p>
+<p>सांख्य दर्शन का इतिहास पृ० १३१</p>
+<p>सांख्य दर्शन की ऐतिहासिक परम्परा पृ० २०२ शास्त्र के आधार पर ग्रंथ की रचना का कथन करके इसकी पूर्व प्रतिपादित प्रामाणिकता को सुदुढ़ करती है। विद्वानों का मत है कि यह ‘‘सप्तति’’ पद का अर्थ ठीक ठीक सत्तर ही कहना उचित नहीं है। ७२ कारिकाओं से युक्त ग्रन्थ भी सप्तति कहा जा सकता है। इस सन्बन्ध में तिलक, शर्मा, विल्सन, अय्यास्वामीशास्त्री आदि ने भूल की है ।</p>
+<p>हमारी दृष्टि यहाँ कुछ भिन्न है । आचार्य गौड़पाद२ ने ६९वीं कारिका तक भाष्य लिख कर ग्रन्थ की समाप्ति कर दी है तथा अन्त में कारिकाओं की सत्तर संख्या का निर्देश किया है ---</p>
+<p>‘‘सांख्यं कपिल मुनिना प्रोक्तं संसारविमुक्तिकारणं हि ।</p>
+<p>यत्रैताः सप्ततिरायां भाष्यं चात्र गौडपादकृतम् ॥”</p>
+<p>माठरवृत्ति गौड़पादभाष्य से प्राचीन है, जिसका अपने भाष्य में उन्होंने बहुत अधिक उपयोग किया है। इसीलिए कुछ विद्वान गौड़पाद भाष्य को माठरवृत्ति की छाया मात्र समझते हैं। उपलब्ध ७० वीं कारिका पर भाष्य न होने से बहुत अधिक संभावना की जा सकती है कि उनकी दृष्टि में यह कारिका मूल ग्रंथ का भाग नहीं हैं । गौड़पाद यद्यपि यह स्वीकार करते हैं कि ग्रन्थ की पूर्णता में मात्र एक कारिका की आवश्यकता है, जिसे ७०वीं कारिका की संज्ञा दी जा सकती है । किन्तु वे कपिल, आसुरि, पञ्चशिखादि (उपलब्ध ७०वीं कारिका) से संबंधित कारिका से संतुष्ट नहीं हैं । वास्तव में यह कारिका महाभारत के कपिल, आसुरि, पञ्चशिखादि से संबंधित उपाख्यानों पर आधारित है। इसी प्रकार ७२ वीं कारिका, जो षष्टितंत्र से सम्बन्धित है, भी ग्रन्थ का भाग नहीं है क्योंकि यह पहले ही सिद्ध किया जा चुका है कि षष्टितन्त्र कोई ग्रन्थ विशेष नहीं है। आख्यायिका और परवाद का संकेत भी इसकी प्रामाणिकता में संदेह उत्पन्न करता है तथा इससे कपिल के आर्षत्व पर सीधा प्रहार होता है। वी∙ वी॰ सोवानी³, ए० वी० कीथ४, विल्सन, लोकमान्यतिलक. q. सां• द• की ऐति• परम्परा पू॰ २०३-२०५</p>
+<p>मांख्य दर्शन का इतिहास पु० १३९-१४१ २. गौड़पादभाष्य ( ६९वीं कारिका ) पु० ११२ . The Karika is perhaps a later interpolation.</p>
+<p>A Critical study of The Samkhya System. P. 8 V. Samkhya System P. 76 नहीं है । प्रचलित ७१वीं कारिका जिसमें ग्रन्थकार ईश्वरकृष्ण का नाम है, वही गौड़पाद की दृष्टि में ७०वीं कारिका है । इससे मैं भी सहमत हूँ । इस प्रकार तंत्र तथा षष्टितंत्र से संबंधित ७०वीं तथा ७२वीं दो कारिकाएँ प्रक्षिप्त हैं । ऐसा प्रतीत होता है कि कपिल को सांख्यशास्त्र का प्रणेता, आचार्य या षष्टितंत्र कर्ता सिद्ध करने के लिए इस प्रकार का जोड़-घटाव करना पड़ा, जो मूल ग्रंथ का भाग न होकर व्याख्याकारों की लेखनी का चमत्कार है ।</p>
+<p>सांख्यकारिका के टीकाकार आचार्य माठर :---</p>
+<p>सांख्यकारिका की उपलब्ध टीकाओं में माठरवृत्ति महत्त्वपूर्ण स्थान रखती है। इस व्याख्या के साथ रचयिता के स्थान पर आचार्य माठर का नाम सम्बद्ध है। यह आचार्य किस काल में हुआ, इसका आज तक असंदिग्ध निर्णय नहीं हो पाया है। आधुनिक इतिहासविदों ने चीन के इतिहास के आधार पर इस बात का निर्णय किया है कि ५४६ ई० में परमार्थ नामक एक भारतीय विद्वान ब्राह्मण आर्य साहित्य के अनेक ग्रन्थों को लेकर चीन गया और उन सब ग्रंथों का उसने चीनी भाषा में अनुवाद किया । परमार्थ द्वारा ले जाए उन ग्रंथों में ईश्वरकृष्ण की सांख्यकार्रिका और उसकी एक व्याख्या भी थी, जिसका चीनी अनुवाद आज भी उपलब्ध है । वेल्वल्कर ने उस व्याख्या का चीनी अनुवाद की मूलभूत संस्कृत माठरवृत्ति के साथ तुलना करके इस बात का निर्णय दिया है कि परमार्थ ने अपने साथ ुसांख्यकारिका की जिस व्याख्या को ले गया था, वह माठरवृत्ति है। पं० उदयवीर शास्त्री का भी यही मत है । अय्यास्वामी शास्त्री जिन्होंने इस ग्रंथ का चीनी भाषा से संस्कृत में रूपान्तर किया है। उनके अनुसार यह माठरवृत्ति जैनग्रंथ अनुयोगद्वारसूत्र ४१ में उल्लिखित सांख्यग्रंथ ‘‘माठर’’ एवं गुणरत्नसूरि दारा हरिभद्रसूरि के षड्दर्शनसमुच्चय को सांख्य दर्शन का इतिहास पृ० ४२३-४२४ भाष्य चीनी अनुवाद का मूल आधार हो ।</p>
+<p>पं० उदयवीर शास्त्री ने माठरभाष्य तथा माठरवृत्ति को एक ही माना है । उन्होंने माठरवृत्ति२ एवं चीनीअनुवाद भी पारस्परिक असमानताओं के कारणों पर भी प्रकाश डाला है । शास्त्री जी के अनुसार माठरवृत्ति ही चीनी अनुवाद का मूल आधार है। हम शास्त्रीजी के इस बात से सहमत हैं। शास्त्री जी का यह कथन भी सत्य है कि उपलब्ध माठरवृत्ति में कुछ अंश बाद में जोड़े गये हैं या प्रक्षिप्त3 हैं । ब्रह्मसूत्रकार वादरायण व्यास ने सांख्य के खंडन में माठरवृत्ति का ही आश्रय लिया है। यह हमारा मत है। यहाँ कुछ मुख्य अंश उद्धृत हैं---</p>
+<p>“सन्निधिसत्तामात्रेण चुम्बक इव लोहस्य प्रवृत्ति कारणम्” अतः प्रधानस्य जडस्य प्रवृत्ति हेतुरयमस्तीति सिद्धिः (का०२)। स्वतन्त्रं सर्वो- त्पत्तिकारणत्वात् (का० १०) । यथा क्षीरं दधिभावेन परिणमति । यथा सलिलमेक हिमवद् हिमभावेन परिणमति 🗝 ( का॰ १६ ) प्रधाने हि सत्व- रजस्तमसामवस्थानाद् बहुत्व संभवः ( का० १६ ) । अपि चोक्तं षष्टितन्त्रे— "पुरुषधिष्ठितं प्रधानं प्रवेतते" (का० १७) । एष प्रकृतिकृत इति (का० ५६) । यया तृणोदकं गवाभक्षितं पीतं च क्षीरभावेन परिणमति (का०५७)।</p>
+<p>माठरवृत्तिका समय कुछ बाद में जोड़े गए अंशो के आधार पर, अय्यास्वामी ४ शास्त्री ने १००० ई० के अनन्तर माना है। जान्स्टन तथा महामहोपाध्याय उमेश मिश्र ने उपलब्ध माठरवृत्ति की प्राचीनता में संदेह प्रकट किया है। जैनग्रंथ अनुयोगद्वार सूत्र के आधार पर आचार्य माठर का काल ईसा की प्रथम शताब्दों के पूर्व स्थिर होता है। हमारी दृष्टि में आचार्यमाठर या तो बौद्ध हैं या बौद्ध धर्म और दर्शन से अत्यधिक 9. सांख्य दर्शन की ऐतिहासिक परम्परा पृ० २३७ २. जां० दर्शन का इतिहास पू॰ ४५६</p>
+<p>" " " " Yo XX - X43 v. It is clear therefore that M. V. was written in a period later than C. A. D. 1000 Introduction suvarn saptalishastra P. 31 4. Eearly Samkhya P. 11 -</p>
+<p>सांख्ययोग दर्शन पु० १४ कहा है। परवर्ती सभी आचार्यों ने प्रायः सभी महत्त्वपूर्ण सिद्धान्तों के विवेचन में माठरवृत्ति का ही आश्रय लिया है । युक्तिदीषिकाकार :---</p>
+<p>युक्तिदीपिका माठरवृत्ति से अर्वाचीन तथा अन्य टीकाओं से प्राचीन है । टीकाकार का नाम अज्ञात है। डाँ० रामचन्द्र पाण्डेयः एवं उदयवीर शास्त्री3 के अनुसार इस ग्रंथ का रचयिता राजा है। युक्तिदीपिका४ में प्रकृति एवं महत् के बीच एक और सूक्ष्मतत्व का निर्देश मिलता है । युक्ति- दीपिकाकार ने ३९ वीं ‘ कारिकागत ‘‘प्रभूत’’ पद तथा ४८ वीं ‘ कार्रिका- गत ‘‘दशविधमहामोह’’ पद का सर्वथा नवीन अर्थ किया है । पं० उदयवीर शास्त्री ने इनका समय ४५० ई० के आस-पास रखा है। पं० आद्याप्रसाद मिश्र के अनुसार उनका समय पश्चम कारिका की टीकाओं में युक्तिदीपिका का वैशिष्ट्य उल्लेखनीय है ।</p>
+<p>इसमें सर्वत्र प्राचीन सांख्य एवं यत्र-तत्र अन्य दार्शनिक सम्प्रदायों के भी ऐसे आचार्यों के विचार एवं मत उद्धृत है, जिनके विषय में अत्यल्प जानकारी थी। इन आचार्यों के मतों एवं सिद्धान्तों से हम सांख्यदर्शन के विविध विकास की लम्बी धारा के साक्षात्कार में समर्थ होते हैं । आचायं गौडपाद :---</p>
+<p>सांख्यकारिका के तीसरे प्राचीन व्याख्याकार गौड़पाद हैं। एकमात्र इन्हीं की टीका ‘‘भाष्य’’ नाम से है। गौड़पादभाष्य में माठरवृत्ति का १. एवमिदं व्यक्ताव्यक्तं दृष्ट्वा साधयामोऽस्त्यसौ परमात्मा पुरुषो यस्येदं मोक्तु</p>
+<p>व्यंक्ता व्यक्तं भोग्यमिति माठरवृत्ति का० १७</p>
+<p>Therefore I am inclined to believe that he author of Yukti dipika was Raja Introduction. P. 14 ३. सांख्य दर्शन का इतिहास पृ० ४७३</p>
+<p>केचिदादुः प्रधानादनिर्देश्य स्वरूपं तत्त्वान्तरमुत्पद्यते । ततो महानिति ।</p>
+<p>रामचन्द्र पाण्डेय-युक्ति दीपिका पू० ९१</p>
+<p>प्रभूतास्तूद्भिञ्जा: स्वेदजाइच का० ३९</p>
+<p>दशविधो महामाह: मातृ पितृ पुत्र भ्रातृ स्वसू पत्नी दुहितृ गुरु मित्रोपकारि लक्षणे</p>
+<p>दशविधे कुटुम्बे यो यं ममेत्यभिनिवेशः । सां० का० ४८ बहत अधिक उपयोग हुआ है। इसी कारण उदयबीर शास्त्री ने भाष्य को माठरवृत्ति की छाया मात्र कहा े है । गौड़पाद शंकराचार्य के दादा गुरु हैं । यद्यपि पं० उदयवीर शास्त्री इससे सहमत नहीं हैं। शास्त्री जी ने जो तीन तर्क उपस्थित किये हैं उन्हें अकाट्य एवं निश्चयात्मक नहीं कहा जा सकता२ । .पं० आद्याप्रसाद मिश्र ने इनका समय ६५० के आस-पास निर्धारित किया है । इनकी ५२ वीं3 कारिका के लिंग और भाव के अन्योन्याश्रय सम्बन्ध की व्याख्या सर्वथा नवीन है, जिसे वाचस्पति मिश्र ने भी अपनाया है । गौडपाद- भाष्य पर टी० जी० माइणकर का एक अंग्रेजी अनुवाद भी उपलब्ध है। जनार्दनशास्त्री और अन्य विद्वानों ने इसकी हिन्दी टीका भी की है। गौड़पाद में पूरुषैकत्व तथा पूरुषबहुत्व दोनों का संकेत है । जयमंगलाकार :---</p>
+<p>जयमंगलाकार, गौड़पाद से अर्वाचीन तथा बाचस्पति मिश्र से प्राचीन हैं । वाचस्पति मिश्र ने तत्वकौमुदी में जयमंगला का कई स्थलों में उपयोग किया है। उदयबीर शास्त्री के अनुसार इसका रचयिता शंकर है जो प्रस्थानत्रयी के भाष्यकार शंकराचार्य से भिन्न है । ११ वीं कारिका की व्याख्या में सर्वप्रथम जयमंगलाकार ने ही पुरुष का अनेकत्व वर्णित किया है। उनका प्रमेय विषयक विभाजन भी मौलिक है। षष्टितंत्र के विषय में भी उन्होंने सर्वप्रथम प्रकाश डाला है । उदयवीर ेशास्त्री ने इनका समय ६५० के आस-पास रखा है । आद्याप्रसाद मिश्र ने इन्हें ७०० ई० के वाद का मान्य है। आचार्य वाचस्पतिमिश्र :----</p>
+<p>सांख्यकारिका के टीकाकारों में आचार्य वाचस्पति मिश्र का अत्यन्त गौरवपूर्ण स्थान है । उनकी पांडित्यपूर्ण व्याख्या ‘सांख्यतत्वकौमुदी’ नाम से विख्यात है। आप के पांडित्य के प्रति सारा विद्वत्समाज नतमस्तक है। 9. सां० दर्शन का इतिहास पू० ४०६ २. सां• दर्शन की ऐतिहासिक परम्परा पृ० २६६ ३. अनादित्वात्त्व सर्गस्य बीजाङ्कखदन्योन्याश्रयो न दोषाय ।</p>
+<p>का० ५२ पर गौड्पादभाष्य ¥. सां० दर्शन का इतिहास पृ० ३६४-३८५ भारतीय दर्शनों में जैसी अप्रतिहत गति वाचस्पति मिश्र की थी, वैसी किसी भी प्राचीन या अर्वाचीन आचार्य की नहीं । उन्होंने समस्तदर्शनों के मूर्धन्य ग्रंथों पर साधिकार प्रामाणिक टीकाएँ लिखी हैं । वाचस्पति मिश्र के प्रायः सभी ग्रन्थ न्यायशास्त्र से प्रभावित हैं । 'सांख्यतत्वकौमुदी' में भी उनका यह वैशिष्ट्य पर्याप्त अंश में विद्यमान है। इसीलिए डाँ० उमेशमिश्र ने इस टीका को विद्वत्तापूर्ण मानते हुए भी सांख्य दर्शन के रहस्य का उद्घाटन में असफल कहा है । यहाँ हम कुछ और कहने का साहस कर सकते हैं। सांख्यतत्वकौमुदी सांख्यकारिका की सबसे प्रामाणिक टीका मानी जाती है । प्रायः इसी आधार पर सांख्य का पठन-पाठन भी प्रचलित है । हमारी दृष्टि से इस ग्रन्थ में वाचस्पति मिश्र ने प्रायः सभी महत्वपूर्ण सिद्धान्तों के विवेचन में सांख्यकारिकाकार ईश्वरकृष्ण की मूल भावना को स्पर्श तक नहीं किया है । सांख्य दर्शन में परम्परागत चली आ रही अनेक असंगतियों के निराकरण में उनका कोई योगदान नहीं रहा है । इसलिए वाचस्पति मिश्र की सांख्यनिष्ठा के प्रति हमें संदेह है और उनका सारा प्रयास विद्वत्समाज के लिए खेदजनक है। वाचस्पति मिश्र का समय विद्वानों ने ८४१ ई० निर्धारित किया है, जबकि मैकडोनेलर्ेने उनका समय एकादश शताब्दी माना है ।</p>
+<p>वाचस्पतिमिश्र की तत्वकौमुदी पर संस्कृत में अनेक आचार्यो ने टीकाएँ लिखी है, जिनमें शिवनारायण शास्त्री (सारबोधिनी), कृष्णबल्लभा- चार्य (किरणावले), वंशीधरमिश्र (तत्त्व विभाकर), बलराम उदासीन (विद्वत्तोषिणी), कृष्णनाथ न्याय पञ्चानन (आवरण वारिणी), हरेराम शुक्ल (सुषमा) रमेशचन्द्र तीर्थ (गुणमयी) पञ्चानन भट्टाचार्य (पूर्णिमा) मुख्य हैं । डा० गंगानाथ झा ने इसका अंग्रेजी में अनुवाद किया है । आचार्य आद्याप्रसाद मिश्र ( प्रभा ) डाँ० रामशंकर भट्टाचार्य (ज्योतिष्मति) डाँ० गजानन शास्त्री मुसलगांवकर (तत्व प्रकाशिका) इसके मुख्य हिन्दी व्याल्या- कार हैं। नारायणतीर्थं :---</p>
+<p>सांख्यकारिका के छठें टीकाकार नारायण तीर्थं है, जो वाचस्पति मिश्र से पर्याप्त अर्वाचीन है। इनकी टीका 'सांख्य चंद्रिका' नाम से सां॰ योग दर्शन, पू॰ १५ R, A History of Sanskrit literature, P. 334 किया है। छठीं तथा आठवीं कारिका की व्याख्या उनकी मौलिकता का प्रमाण है, जिस ओर किसी भी प्राचीन व्याख्याकार का ध्यान नहीं रहा है। पं० आद्याप्रसाद मिश्र ने उनका समय १७वीं शताब्दी बताया है। अन्य आचार्यः-</p>
+<p>उपर्युक्त व्याख्याकारों के अतिरिक्त मुडुम्व नरसिंह स्वामी ने "सांख्य- तरुवसन्त'' नामक टीका लिखी है । सूर्यनारायण शास्त्री ने अपने ग्रन्थ में इसका अधिक उल्लेख किया है। वीसवीं के शताब्दी के व्याख्याकार हरि- हार।नन्द आरण्यक ने सांख्यकारिका की एक सरल सांख्ययोग वंगला टीका लिखी है उनका दूसरा ग्रन्थ सांख्य तत्वालोक है२। अन्य उपलब्ध ग्रन्थ----</p>
+<p>्सांख्यसंग्रह, सांख्ययोगकोश, सांख्यतत्वप्रदीप, सांख्यसार, सांख्यसूत्र वैदिक वत्ति आदि सांख्य पर अन्य उपलब्ध ग्रन्थ हैं। आस्टर ए० सोलोमन3 द्वारा तीन अन्य ग्रन्थों का निर्देश मिलता है, जिसमें सांख्यवृत्ति और सांख्यसप्ततिवृत्ति दो अज्ञात लेखकों की रचनाएँ हैं, जो गुजरात यूनिवर्सिटी अहमदाबाद से प्रकाशित है । मुद्रित संस्करण त्रुटिपूर्ण हैं । तत्वसमास :--</p>
+<p>सांख्य का दूसरा उल्लेखनीय ग्रन्थ तत्वसमास है, जो अपने नाम के अनुसार बहुत ही संक्षिप्त है । मैक्समूलर४ ने इसे सांख्य की प्राचीनतम क्रुति कहा है। लेकिन अब इस मत को सामान्यतः स्वीकार नहीं किया जाता। इसके वर्णन का प्रकार भी इसकी अर्वाचीनता का द्योतक है। महाभारत तथा पौराणिक साहित्य का भी इस पर प्रभाव है। उदयबीर शास्त्री ने इसे कपिलकृत' माना है। इनकी संख्या कम से कम २२ तथा अधिक से अधिक २५ है। कहीं-कहीं २७ सूत्रों का भी उल्लेख मिलता है। १. तथा चेन्द्रिय योग्यस्य सवंस्यापेक्षितस्यानपेक्षितस्य च दृब्टात् प्रत्यक्षादेव सिद्धिः ।</p>
+<p>तेन पृथिव्यादीनाम् प्रत्यक्षादेव सिद्धिरितिभावः । सां० चन्द्रिका पु० १० २. सां० दर्शन की ऐतिहासिक परम्परा पु० २९९ 3. A Classical Samkhya P. 281 r. If then I venture to call the tattva samas the oldest record that has reached us of the Samkhya Philosophy.</p>
+<p>The six system of India Philosophy. P. 242 ५. सां० दर्शन का इतिहास पू० ३१६</p>
+<p>तत्त्वसमास की छः व्याख्याएँ उपलब्ध हैं। इनमें कुछ लेखकों का नाम अज्ञात है। (१) सांख्यतत्त्व विवेचन ( षिमानन्द ) (२) तत्त्वयाथार्थ्य दीपन (भावागणेश ) (३) सर्वोपकारिणी ( अज्ञात कर्तृ क ) (४) सांख्यसूत्रविवरण (अज्ञात कर्तृ क ) ५) तत्त्वसमाससूत्र वृत्ति या क्रमदीपिका (अज्ञात कर्तृ क) (६) कापिल सूत्र विवरण ( अज्ञात कर्तु के ) । तत्त्व समास की टीकाओं में ‘क्रमदीपिका’ सबसे प्राचीन है । १ र्यांख्यसत्र :---</p>
+<p>सांख्यदर्शन के प्रमुख आधार ग्रंथों में सांख्यसूत्र सबसे बाद का ग्रंथ है। यह चौदहवीं शताब्दी के बाद की रचना मानी जाती है२। इसमें छः अध्याय हैं, प्रथम तीन में सांख्यसिद्धान्तों का विवेचन है। चतुर्थ अध्याय में आख्यायिका तथा अन्तिम दो अध्यायों में परबादों का वर्णन है । पं० उदयबीर शास्त्री ने इसे कपिलकृत मूल षष्टितंत्र माना है तथा इसकी प्राचीनता को सिद्ध करने के लिए विस्तृत कष्टसाध्य प्रयास किया है३। अपनी इस अभिनव कल्पना की स्थापना में उन्होंने इसे अर्वाचीन सिद्ध करने वाले विद्वानों-लोकमान्यतिलक, कीथ, मेक्स्म्यूलर, पं० गोपीनाथ कविराज आदि के लिए अशोभनीय शब्दों का प्रयोग किया है।भगीरथ प्रयास के बाद भी अपने को असहाय अनुभव करते हुए वे कहते हैं–‘‘आज तक के साहित्य में किसी विद्वान ने यह नहीं लिखा है कि ये सूत्र कपिल के बनाए हुए हैं। ४ सांख्यसूत्र की प्राचीनता के जिन तर्कों एवं आधारों को शास्त्री जी ने अपने समर्थन में लिया है, उन्हें अकाट्य एवं सबल नहीं कहा जा सकता । मैक्स्मूलर के अनुसार सर्वप्रथम Fitz Edward Hall ने इन सूत्रों को उद्धृत किया है । वाचस्पति मिश्र तथा माधवाचार्य भी इन सूत्रों से अपरिचित प्रतीत होते हैं, साथ ही साथ इन सूत्रों में वैशेषिक, न्याय तथा अन्य पद्धतियों का उल्लेख होने के सांख्यदर्शन की ऐतिहासिक परम्परा पु॰ ३४८-३४९ R. Now It is admitted on all sides that the Samkhya Sutra is a very late or rather a modern production and it does not rank with genuine Philosophical Sutras J A O S 31 1911 P. 9</p>
+<p>The Date of Philosophical Sutras of Brahmans, Yacobi. सांख्य दर्शन का इतिहास पु० १०४-१७३</p>
+<p>सांख्य दर्शन का इतिहास-दितीय एवं तृतीय अध्याय और परवाद का वर्णन भी इसकी प्राचीनता का बाधक है। बहुत कुछ यह सम्भावना की जा सकती है एवं जिसे मैक्स्मुलर, कीथर आदि विद्वान मानते हैं कि ये सूत्र सांख्यकारिका एवं उसकी टीकाओं पर आश्रित हैं ।</p>
+<p>सांख्यसूत्रों के व्याख्याकार अनिरुद्ध :---</p>
+<p>सांख्य प्रवचन सूत्र की प्राचीनतम उपलब्ध टीका अनिरुद्धकृत सांख्यसूत्र वृत्ति है। डॉ॰ रिचार्ड गार्वे ने विज्ञानभिक्षुकृत सांख्यप्रवचन भाष्य से आठ स्थलों की सूची दी है जिनके आधार पर विज्ञान भिक्षु की अपेक्षा अनिरुद्ध की प्राचीनता सिद्ध होती है। अनिरुद्ध का समय १६वीं शताब्दी के पूर्व माना गया है, जब कि पं० उदयबीर झास्त्री के अनुसार इनका समय ख़ीष्ट एकादश शतक का प्रारम्भ है। विज्ञानभिक्षु :--</p>
+<p>सांख्यप्रवचनसूत्रों के दूसरे व्याख्याकार विज्ञान भिक्षु हैं। इन्हें १६वीं शताब्दी का आचार्य माना जाता है। इनके ग्रंथ का नाम सांख्यप्रवचन- भाष्य है । सृष्टि सामान्य के विषय में विज्ञानभिक्षु का विचार मौलिक है तथा बाद के ग्रंथों में इसका अधिकांशत: प्रयोग मिलता है---</p>
+<p>प्रकृतेः क्षोभात् प्रकृतिपूरुषसंयोगस्तस्मात् सुष्टिरितिसिद्धान्तः ३। अन्य व्याख्याकार :---</p>
+<p>सांख्यसूत्रों के तीसरे व्याख्याकार महादेव वेदान्ती हैं, जिन्होंने सांख्य- सूत्र वृत्तिसार नामक टीका लिखी है। ये १७वीं शताब्दी के आचार्य हैं। चतुर्थ व्याख्याकार नागेश भट्ट हैं, जिनकी कृति का नाम लघु सांख्यवृत्ति है । अन्तिम व्याख्याकार विश्वेश्वरदत्त मिश्र हैं, जिन्होंने सांख्यतरंग नामक ग्रंथ लिखा है । 9. The Six Systems of Indian Philosophy P. 90, 219-222</p>
+<p>R. C. Pandey Yuktidipica Introduction 13-14 R. Samkhya system pp. 112-113</p>
+<p>Samkhya philosophie p. 68-70 ३. सांख्य प्रवचन भाष्य ५/१०१ की अवतरणिका ४. सांख्य कारिका व्रजमोहन चतुर्वेदी पृ० ३८</p>
+<p>पाश्चात्त्य विद्वानों ने सांख्यदर्शन पर बहुत प्रशंसनीय कार्यं किया है। पक्षपात बिहीन दृष्टि से उन्होंने जिस तरह सांख्य के सम्बन्ध में अपने विचार व्यक्त किये हैं, उससे सांख्य दर्शन की समस्याओं के समाधान में बहुत कुछ सहायता मिलती है । पाश्चात्य व्याख्याकारों का मन्तव्य बिल्कुल स्पष्ट एवं प्रभावशाली है। रिचार्ड गार्वे ने इस शाखा का विशेष अध्ययन किया है तथा इसकी प्राचीनता एवं प्रामाणिकता में उनका पूर्ण विक्वास है । रिचार्ड गार्वें के बाद दूसरा महत्त्वपूर्ण कार्य प्रो० ए० वी० कीथ का है। कीथ सांख्य की अर्वाचीनता के पक्षपाती हैं। इनके निष्कर्षों एवं विचारों से सांख्यदर्शन के कुछ महत्त्वपूर्ण सिद्धान्तों पर नूतन प्रकाश पड़ता है । इन विद्वानों के अतिरिक्त दालमन, ओल्ट्रामेयर, याकोवी, वैलेन्टाइन, मैक्स्म्यूलर फैंकलिनएडगर्टन, हुबर, कालव्रुक, विल्सन तथा एफ० ई० हाल आदि पाश्चात्य विद्वानों का प्रयास अति प्रशंसनीय है। सम कालीन भारतीय व्याख्याकार :----</p>
+<p>पारचात्त्य विद्वानों की तुलना में समकालीन भारतीय विद्वानों का कार्य संतोषजनक नहीं है। सांख्य दर्शन में अनेक असंगतियाँ चिरकाल से चली आ रही हैं, जिनकी ओर आचार्यों का ध्यान अवश्य गया होगा । परन्तु इनका निराकरण एवं समाधान उन लोगों ने क्यों नहीं ढूढ़ा ? यह बात समझ में नहीं आती। ऐसी सम्भावना की जाती है कि भारतीय विद्वान सांख्य को एक विशिष्ट सम्प्रदाय मानकर चले हैं तथा परमर्षि कपिल को तत्त्व द्रष्टा न मानकर सांख्य ज्ञास्त्र-प्रणेता या आचार्य के रूप में मान्यता दी है । हमारी दृष्टि में भारतीय विद्वानों में आचार्य पं० आद्या प्रसाद मिश्र एवं डॉ० राम र्शकर भट्टाचार्य का कार्य अति प्रशंसनीय है । इनके अतिरिक्त मैं पं० उदय- बीर शास्त्री के अथक प्रयास की प्रशंसा किये बिना नहीं रह सकता, जिन्होंने कठिन अध्यवसाय के साथ ‘सांख्यदर्शन का इतिहास’ लिखा है। सांख्य दर्शन के अन्य व्याख्याकारों में प्रो० हिरियन्ना, राधाकृष्णन्, दासगुप्त, गंगा- नाथ झा, हरदत्त शर्मा लोकमान्य तिलक, महामहोपाध्याय पं० गोपीनाथ कविराज, सूर्यनारायण शास्त्री, नन्दलाल सिन्हा, टी० जी० माइणकर, सी॰ के॰ रजा, गजाननशास्त्री मुसलगावकर, डॉ॰ अनिमासेन गुप्त, अय्या स्वामी शास्त्री, चन्द्रधर शर्मा तथा व्रजमोहन चतुर्वेदी आदि का सांख्य के विकास क्रम में अमूल्य योगदान रहा है ।</p>
+<p>सांख्य सिद्धान्त सांख्य-दर्शन :---</p>
+<p>सांख्य े शब्द की निष्पत्ति ‘‘संख्या’’ शब्द के आगे अण् प्रत्यय जोड़ने से होती है और संख्या शब्द की व्युत्पत्ति सम् + चक्षिञ् धातु→ख्याञ् दर्शने + टाप है, जिसके अनुसार इसका अर्थ ‘‘सम्यक्ख्याति’’ अर्थात् साधु दर्शन या सत्यज्ञान है। गणनार्थक संख्या शब्द से भी ‘‘सांख्य’’ शब्द की निष्पत्ति मानी जाती है। महाभारत में साड्स्य के विषय में आये हुए एक श्लोक में ये दोनों के ही प्रकार के भाव प्रकट किए गए हैं---</p>
+<p>"संख्या प्रकूर्वते चैव प्रकृति च प्रचक्षते।</p>
+<p>तत्त्वानि च चतुर्विंशत तेन साङ्ख्या प्रकीर्तिताः ॥'' म०भा० १२।३१।४२</p>
+<p>गीता भें आया हुआ ‘‘गुणसंख्यान’’ तथा ‘‘सांक्ष्ये कृतान्त’’ पद सांख्य में गुण विचार एवं तर्क की प्रधानता का सूचक है । आचार्यशंकर४ सांख्य को “गुण विचार” तथा “गुण विलक्षण पुरुष विचार” का वाचक मानते हैं। कौटिल्य'' ने सांख्य को ‘‘आन्वीक्षिकी’’ कहा है। महाभाष्य६ में संख्या = गणना से सांख्य की व्यूत्पन्न किया गया है । अमरकोष े में संख्या १. सांख्य दर्शन की ऐतिहासिक परम्परा, पू० ४</p>
+<p><em>Scan pages 20–54 of the <a href="https://archive.org/details/in.ernet.dli.2015.483477">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: भूमिका">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+भूमिका
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. द्वितीय अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. द्वितीय अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

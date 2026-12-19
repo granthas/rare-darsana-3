@@ -1,0 +1,934 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-22.html">
+<link rel="prev" href="chapter-21.html">
+<link rel="next" href="chapter-23.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-22.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-">Chapter 15: भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय<a class="headerlink" href="#chapter-15-" title="Permanent link">&para;</a></h1>
+<h2 id="151-">15.1 भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय<a class="headerlink" href="#151-" title="Permanent link">&para;</a></h2>
+<p>प्रतापगढ, वांसवाड़ा और डूंगरपुरके राजा सीसोदिया राजपूत, जोधपुर, वीकानेर और किसनगढके राजा राठौर राजपूत, करौली और जैसलमेरके राजा यदुवंशी राजपूत, जयपुरके राजा कुशावह राजपूत, अलवरके राजा नरूका राजपूत, सिरोहीके राजा चौहान राजपूत, कोटा और चूंदाके राजा हारा राजपूत, झालावाडके राजा झाला राजपूत, भरतपुर और थौंलपुरके राजा जाट और टोकके नवाव मुसलमान हैं।</p>
+<p>राजपूतानेके देशी राज्योंका क्षेत्रफल १३०२६८ वर्ग मील है मनुष्य संख्या इस सालगा मनुप्य-गणनाके समय १२०१६१०२ थी। सन १८८१ की मनुष्य-गणनाके समय देशी राच्योंमें ९ लाख ६ हजार त्राह्मण, ६ लाख ३४ हजार महाजन, ५ लाख ६७ हजार चमार, ४ लाख ८० हजार राजपूत, ४ लाख २८ हजार मीना; ४ लाख २६ हजार जाट, ४ लाखं ३ हजार गूजर, और १ लाख ३१ हजार अहीर थे। ( भारत-भ्रमणके आरंभमे देखों )</p>
+<p>अधिक लोग खेतिहर हैं। शहरोमे कोठीवाल और तिजारती महाजन हैं। पुरुपोमें पगडी और सियोंमे घांघरे पहननेकी वडी रिवाज है। गूजर और जाटोंमें विशेष लोग सेती करते हैं। भील जंगली और पहाड़ी देशोमे वसते हैं, अपनेही में से प्रधान बनाकर प्रायः स्वतंत्र रहते हैं, और गैर मामूली खिराज देते हैं । मनुष्य-गणनाके समय व अपनेकी गिनने नही देते, इसलिये केवल उनके घर गिन लिए गए थे। सन १८८१ में वे कुल करीय २७०००० थे। मीना लोगों मे जो खेतिहर हैं, वे साधारण तरहसे अच्छे हैं, और जो चीकीवार हे, वे छुटेरे करके प्रसिद्ध है। दक्षिण-पश्चिममें अर्वली पहाडके नोकदार हिस्सोमे रहनेवाले गीना जातिके छोग खेती कम और ऌटका काम अधिक करते हैं। पश्चिमोत्तर हिम्सेमे वर्ष भरमें केवल एकही फसिल, और अर्वलीके दक्षिण और पूर्वसालमें दो फसिल होती हैं। मिलेट, गेहूं, जौ, हिन्दुस्तानी ग़ल्ले, पोसा, तेल उत्पन्न फरन वाली चीजे, ऊख, कपास, राजपूतानेकी प्रधान फसिल हैं। पश्चिमके चीरान देशेंभ उंट, मवेसी और भेड वहुत होते हैं। निमक, गल्ले, अफियुन, रई, ऊन, मनेसी और भेड़ राजपुता- नसे दूसरे प्रदेशोंमें जाते हैं।</p>
+<p>राजपूतानेके शहर और कसवे, जिनकी जन-मंग्या इम वर्षकी मनुष्यगणना के रमय १०००० से अधिक थी।</p>
+<p>मनुग-</p>
+<p>नेवर, झहर चा राज्य</p>
+<p>नंबर. शहर वा</p>
+<p>मनुष्य-</p>
+<p>राज्य.</p>
+<p>संस्थाः</p>
+<p>कमना</p>
+<p>कसवा.<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">1</a></sup><sup id="fnref:p275-2"><a class="footnote-ref" href="#fn:p275-2">2</a></sup><sup id="fnref:p275-3"><a class="footnote-ref" href="#fn:p275-3">3</a></sup><sup id="fnref:p275-4"><a class="footnote-ref" href="#fn:p275-4">4</a></sup><sup id="fnref:p275-5"><a class="footnote-ref" href="#fn:p275-5">5</a></sup><sup id="fnref:p275-6"><a class="footnote-ref" href="#fn:p275-6">6</a></sup><sup id="fnref:p275-7"><a class="footnote-ref" href="#fn:p275-7">7</a></sup><sup id="fnref:p275-8"><a class="footnote-ref" href="#fn:p275-8">8</a></sup><sup id="fnref:p275-9"><a class="footnote-ref" href="#fn:p275-9">9</a></sup><sup id="fnref:p275-10"><a class="footnote-ref" href="#fn:p275-10">10</a></sup><sup id="fnref:p275-11"><a class="footnote-ref" href="#fn:p275-11">11</a></sup><sup id="fnref:p275-12"><a class="footnote-ref" href="#fn:p275-12">12</a></sup><sup id="fnref:p275-13"><a class="footnote-ref" href="#fn:p275-13">13</a></sup><sup id="fnref:p275-14"><a class="footnote-ref" href="#fn:p275-14">14</a></sup><sup id="fnref:p275-15"><a class="footnote-ref" href="#fn:p275-15">15</a></sup><sup id="fnref:p275-16"><a class="footnote-ref" href="#fn:p275-16">16</a></sup><sup id="fnref:p275-17"><a class="footnote-ref" href="#fn:p275-17">17</a></sup><sup id="fnref:p275-18"><a class="footnote-ref" href="#fn:p275-18">18</a></sup></p>
+<p>राज्य.</p>
+<p>संख्या.</p>
+<p>संख्या.</p>
+<p>कसवा.</p>
+<p>कसत्रा.</p>
+<p>१९ चुरू</p>
+<p>वीकानेर</p>
+<p>28088</p>
+<p>३१ विलारा</p>
+<p>88368</p>
+<p>मारवाड</p>
+<p>२० माधोपुर</p>
+<p>३२ दिववाना</p>
+<p>23962</p>
+<p>मारवाड</p>
+<p>22308</p>
+<p>जयपुर</p>
+<p>80023</p>
+<p>२१ हिन्दुरी</p>
+<p>३३ पाटन</p>
+<p>जयपुर</p>
+<p>१२९९६</p>
+<p>झालावार</p>
+<p>१२८१६</p>
+<p>वीकानेर</p>
+<p>१०५३६</p>
+<p>२२ कचवारा</p>
+<p>३४ रतनगढ</p>
+<p>मारवाड े</p>
+<p>३५ जैसलमेर</p>
+<p>जैसलमेर</p>
+<p>२३ सुजात</p>
+<p>१२६२४</p>
+<p>80408</p>
+<p>मारवाड</p>
+<p>३६ फनोदी</p>
+<p>२४ नवलगढ</p>
+<p>80880</p>
+<p>जयपुर</p>
+<p>12460</p>
+<p>मारवाड्</p>
+<p>२५ सांभर</p>
+<p>१२३६२</p>
+<p>३७ उद्यपुर</p>
+<p>जयपुर</p>
+<p>80383</p>
+<p>जयपुर</p>
+<p>जयपुर</p>
+<p>३८ भिलवाडा</p>
+<p>१२२६७</p>
+<p>मेवाड़</p>
+<p>१०३४३</p>
+<p>२६ झंझुआ</p>
+<p>३९ राजगढ</p>
+<p>जयपुर</p>
+<p>22890</p>
+<p>१०३०२</p>
+<p>२७ रामगढ</p>
+<p>अलतर</p>
+<p>धौलपुर</p>
+<p>४० चित्तौरगढ़</p>
+<p>२८ वारी</p>
+<p>मेवाड</p>
+<p>१२०९२</p>
+<p>१०२८६</p>
+<p>४१ खंडेला</p>
+<p>39092</p>
+<p>जयपुर</p>
+<p>20050</p>
+<p>२९ शाहपुर</p>
+<p>शाहपुर</p>
+<p>89880</p>
+<p>३० कामा</p>
+<p>भरतपुर</p>
+<p>भरतपुर ।</p>
+<p>अछनेराके रेलवे स्टेशन से १७ मील और आगरे के किले से ३४]मील पश्चिम राजपूता- ने में एक प्रसिद्ध देशी राज्य की राजधानी भरतपुर है। यह २७ अंग १३ कला ५ विकला उत्तर अक्षांश और ७७ अंश ३२ कला २९ विकला पूर्व देशांतर में स्थित है। स्टेशन के पास एक छोटी सरायं है, उसी मे मे टिका था। महाराज का कर्मचारी मुसाफिरों का नाम और धाम रात्रि मे लिख लेता है।</p>
+<p>इस साल की जन संख्या के समय भरतपुर से ६८०३३ मनुष्य थे, अर्थात् ३७६९४ पुरुष और ३०३३९ स्नियां । इनमें ५०२१० हिन्दु, १६६६५ मुसलमान, ११५४ जैन और ४ छस्तान थे । मनुष्य संख्या के अनुसार यह भारतवर्ष में ५१ वां और राजपुताने मे दूसरा शहर है।</p>
+<p>किले के पास दीवार के भीतर नादुरुस्त जकल का लंवा जहर है, जिसमें पत्थर की सड़क, सुन्दर वाजार, एक वडा अस्पताल, एक सेंट्रल स्कूल, एक जेल और एक वंगला है। और नर्ष में एक वडा मेला होता है।</p>
+<p>किले से ३ मील दक्षिण सेवर में महाराज का महल और एक संट्रल जेल है ।</p>
+<p>किला-वाहर वाले किले के भीतर उत्तर पूर्व के आधे भाग में भीतर का किला है। चाहरी किले के चारे। ओर कची परन्तु टुर्भेद्य दीवार है, जिसके वाहर छोटी गाई है। वाहरी किले के आना फाटक और मीतर वाले किले के चांचुर्ज फाटक के यांच म सडक के समीप गंगा का मान्दिर, छद्मण का मान्दिर, वाजार और नई मलजिट हें।</p>
+<p>भीतरवाले किले की दीवार वडे वडे पत्थर के टोरो में वर्ना ह, जिसके चार्रा ओर पानो से भरी हुई चीडी और नहरी खाई है, जिस पर दोनों फाटको के पास २ पुल है। इस किले के मध्य में ३ महल हैं,-पूर्व वाला राजा का मत्ल. दूमरा वदनासिंह का वनवाया हुआ पुराना महल और तासरा इचले पश्चिम खुमार महल है । इनमें राजा का कर उस महल में जाना होता है । किले के पश्चिमोत्तर के कोन के पास जवाहिर बुर्ज है जिस पर चढने से सुन्दर दृश्य दृष्टिगोचर होता है । कुमार महल के पश्चिम इंसाक की कचहरी जवाहिर आफिस और जेलखाना है।</p>
+<p>दीग-भरतपुर से लगभग १५ मील दोगनामक कसवे मे एक किला और भरतपुर के राजा सूर्य्यमल का वनवाया हुआ उत्तम राजमहल है।</p>
+<p>इस साल की जन संख्या के समय दीग में १५१६६ मनुष्य थे, अर्थात् १२२८८हिन्दू, २६१४ मुसलेमान और २६४ जैन।</p>
+<p>कच्छ तालाव के पूर्व गोपालभवन खडा है, जिसकी छत से सुन्दर टब्य देख पडता है। इसके पूर्वोत्तर २० फीट ऊंचा नन्द्भवन एक सुन्दर कमरा, दक्षिण ८८ फीट लंबा सूर्यन भवन, पश्चिम हदींभवन और दक्षिण पूर्व कृष्ण भवन है। इसके वीच मे और चारे। तरफ उत्तम वाग है। वाद दूसेर वागो से लगी हुई रूपसागरनामक वडी झील है।</p>
+<p>गोपालभवन से 🕆 मील दूर दोगके किलेका पश्चिमी फाटक है। किलेकी ऊंची दीवार में कुल ७२ चुर्ज हैं। पश्चिमोत्तरका चुर्ज ८० फीट ऊंचा है, जिस पर एक वहुत लम्बी तांप रक्सी हुई है। प्रथम ५० फीट चौडी खाई मिलती है, इसके वाट करीव ७० फीट ऊंना एक स्वाभाविक टीला, इसके पश्चात् एक इमारत है, जो जेलखानेके काममे आती है।</p>
+<p>सन १८०४ की तारीख १३ नवम्बरको अंगरेजी जनरल फेजरने यझवतराव हुलकरगी सेनाको परास्त किया । हुलकरकी सेनाके वचे हुए खोगोंने दीगके किलेमें पनाह ही । तारीग ? दिसम्बरको अंगरेजी अफसर लार्ड लेक सेनाम आ मिले । अगरेजोने बहुत लड़ाई और वड़ी हानि उठानेके उपरांत तारीख २४ दिसम्बरको दौग और उसके किलेको टुझ्मनोसे ठ लिया । वे सब भरतपुर भाग गए ।</p>
+<p>भरतपुर राज्य-भरतपुर राजपृतानेके पूर्व भागमे एक देशी राज्य, पोलिटिकल एजेटके पोलिटिकल सुपरिंटटेटके अधीन है। राज्यके उत्तर गुरगाव जिला, पूर्व मुगा और आगग जिले, दक्षिण-पूर्व, दक्षिण और दक्षिण-पश्चिम धौलपुर, फराला और पायपुर राज्य और पश्चिम अलवर राज्य हैं । भरतपर राज्यकी लग्वाई उत्तरमें दक्षिण तक लगभग ७५ माल और भौगई ६३ मील है। इसका क्षेत्रकल १९७४ वर्गमील है। राज्यती ग्यानीमिम मकान अनाने योग्य पत्थर निकल्ता है। नाव चलाने योग्य पोई नहीं नहीं है। प्रतान नदी याणगणा है। एक टकसाल है, जहां चांदी और नावेहे मिर्दे दाले जाते है। राज्यमे त्यासग २ १००००० सपंद मालग्जारी जाती है। अंगरेजी सरदारदी हुए विराज नहीं दिया जाता। सीधिक तहर ११६० सवार, ८५०० परन और पाहिम, २५० आरहिल्मी और ३८ रमगरे लिए होन हैं। हह अज कहलाता है और यहादी नापा जलनापा है। राज्यहे 3 जुमरोंग दम वर्षही गलाइ गणनाके समयर २००० में जनिए मनत्वे थे। भरतपुर्धे ८८०३३, दीमने १५२०० और द्वामान ११९१३। भरतपासे त्या भग २४ मीए दक्षिण-पश्चिम वेर एह जमात है। गियो, की मे पा भारते मेला हेता है। दूसरे । हिंदू और जैनोमें ८८५८४ चमार, ७०९७३ ब्राह्मण, ५३९६७ जाट, ४३८६५ गूजर, ३९३•१बनियां,१२१३९मीना,६१०७ राजपृत,५७०८घाकर,५४०९अहीर और रेाष इनसे कम संख्याकी जातियां थीं । ( चमारकी संख्या सबसे अधिक होनेके कारण वह प्रथम लिखी गंयी)</p>
+<p>इतिहास-चूड़ामणिनामक जाटसे भरतपुरका राजवंश नियत हुआ, जिसने दक्षिण ( डेकान ) को जाती दुई बादशाह औरंगजेवकी सेनाको छेश दिया । उसके पीछे जयपुरके राजा सवाई जयसिंहने मुगल राज्यूकी घटतीके समय चूड़ामणिके भाई वदनसिंहको दीगमें जाटोंका सर्दार बनाया । सन १७३३ ई० में वदनसिंहने भरतपुरके किलेको वनवाया । वदन- सिहके मरनेपर उसका पुत्र सूर्य्यमल, राजा हुआ, जिसने भरतपुरको अपनी राजधानी वनाई । सन १७६० ईस्वीमें उसने आगरेसे गवर्नरको निकाल दिया और आगरेको अपने खास रहनेका स्थान बनाया । सन १७६३ मे-सूर्य्यमल मारा गया, उसके ५ पुत्रोमेसे ३ ने हुकुमतकी । मन १७६५ में जाट लोग आगरेसे निकाले गए ।</p>
+<p>सन १७८२ मे सिंधियाने १४ जिलोको छोड़कर भरतपुर और राज्यको लेलिया । जव छालकोटमें सिंधियापर कठिनता पहुंची, तब उसने राजा सूर्य्यमलके पुत्र राजा रणजीत सिंहसे मेल किया । सन १७८८ में जाट लोग फतहपुर सिकरोमे गुलामकादिर द्वारा शिकइत हुए और भरतपुर भाग आए।</p>
+<p>सन १८०३ ई० में अंगरेजोंके साथ राजा रणजीतसिंहकी संधि हुई, परन्तु जव रणजी- तसिंहने यशवंत राव हुलकरके साथ साजिशकी, तव सन १८०५ ई० में अंगरेज सेनापति लाई लेकने भरतपुर पर महासरा किया, जो ४ इमलोमे ३०० सैनिकोके मारे जानेपर वहुत नुकसानीके साथ शिकस्त हुआ । परन्तु रणजीतसिंहने सुलहका पैगाम भेजा, जो तारीख चौथी मईको मंजूर हुआ ।</p>
+<p>राजा रणजीतासिंहके निःसंतान मरने पर जव उसका भाई वलदेवसिंह सन १८२३ ई० में राजसिंहासन पर वैठा, तव उसके भतीजे दुर्जनसालने इस झूँठी वात पर कि गजा रणजी- तसिंहने मुझे गोद लियाथा, गद्दीका दावा किया। वलटेवासिंहके कहनेसे राजपूतानेके रेजीडेंट सर डेविड अछरलोनीने वलदेवसिंहके लड़के वलवंतसिंहको सरकारकी ओरसे गद्दी पर वठा दिया । सन १८२५ गे वलदेवसिंह मर गया । दुर्जनसालने वलवतसिंहके मामाको माग डाला और वलवंतसिंहको कैंदु कर राजगद्दी पर आप वैठा । रेजीडेटने लडाईका सामान किया- परन्तु सरकारने उसकी यह तजवीज पसन्द नहीकी । इसी समय टुर्जनसालका भाई माथा- सिह उससे बिगड़ कर दीगमें सिपाह भरती करने लगा। सरकारने फसाद देख कर टुर्जनमाल को बहुत समुझाया, पर जव उसने कुछ नहीं माना, तत्र उन्होंने २०००० सेनाके साध कमांडर इनचीफको दुर्जनसालको निकालनेके लिये भेजा । तारीख १० दिसम्बरको अंगरेजी सेना भरतपुर पहुंची । सन १८२६ ई० की नारीख १८ जनवरीको ६ सप्राहके घेरेके उपगत अंगरेजोने सुरगसे किलेको तोड़ कर भरतपुरको लेलिया । अंगरेजोंके १८३ मैनिक मारे नए और ४७७ घायल हुए । दुर्जनसाल पकड़ा गया । सरकारने फिर वलवंतानिहका भरतपर्का राजगदी पर बैठाया । सन १८५३ में बलवन्तसिंहके देहान्त होने पर उनके शिशु पुत्र वर्त्तमा- न महाराज सवाई सर यगवंतसिंह वहादुर उत्तराधिकारी हुए. जिनका जन्म सन १८०२ ई० मे हुआ था। राज्यका काम पोलिटिकल एजेट और ७ सरदारोंके कॅलिनल्से होने लगा। सन १८५२ में वर्तमान महाराजने राज्यका भार अपने हाथमें लिया । भरतपुरके महाराज जाट है । इनको अंगरेजी सरकारसे १७ तोपोंकी सलामी मिलती है ।</p>
+<p>करौली।</p>
+<p>भरतपुरसे लगभग ५० मील दक्षिण राजपूतानेके पूर्व भागमे देशी राज्यकी राजधानी करौली एक कसवा है। यह २६ अंश ३० कला उत्तर अक्षांश और ७० अंश ४ कला पूर्व देशांतरमें स्थित है। करोलीको रेल नहींगई है। वहांसे लगभग ७५ मील वरावर दूर पर नीचे लिखे हुए शहर और कसवे हैं। उत्तर कुछ पूर्व मथुरा, पूर्वोत्तर आगरा, उत्तर कुछ पश्चिम अलवर, पश्चिमोत्तर जयपुर, पश्चिम-दक्षिण टोक और पूर्व कुछ दक्षिण ग्वालियर।</p>
+<p>इस वर्षकी मनुष्य-गणनाके समय करीछीमें २३१२४ मनुष्यथे,अर्थात १७४२२ हिन्दू, ५३५२ मुसल्मान, ३३६ जैन और १४ क्रस्तान।</p>
+<p>लगभग १३४८ ई ० मे अर्जुनदेवने करोलीको वसाया, जिसने कल्यानजीका मन्दिर बनवाया। कसबेके चारो ओर २ है मील लंबी पत्थरकी दीवार है, जिसके वाहर, उत्तर और पूर्व नाला और दक्षिण और पश्चिम खाई है। दीवारमे ६ फाटक और ११ खिडकियां वनी है। प्रसिद्ध निवासी त्राह्मण और महाजन हैं। सड़क तंग और नादुरुस्त है। मृत महाराज जयसिंह पालने मुसाफिरोके लिये वड़ी सराय वनवाई । नीचे दरजेके मकानोकी ढालुवां छत्त पत्थरके दुकड़ोंसे वनी हैं। प्रधान वाजार पश्चिमके फाटकसे पूर्व महल्की ओर 😤</p>
+<p>मील लंवा फैला हुआ है। वहुतेरे सुन्दर मन्दिर हैं। शहरकी पूर्व दीवारसे २०० गज दूर ऊंची दीवारसे घेरा हुआ राजमहल है, जिसमें २ फाटक लगे हैं । महलके भीतर सुन्दर रंगमहल और दीवान आम है। मदनमोहनजी का मन्दिर प्रसिद्ध है, पर वहुत सुन्दर नहीं है। शिरो- मनिजीका मन्दिर लाल पत्थरसे बना हुआ बहुत सुन्दर है। वागोमें शिकारगंज, शिकारमहल और खवासमहलके वाग प्रधान है । यूरोपियन सुसाफिर खवासमहलकी इमारत में टिकते हैं ।</p>
+<p>चैत्रकी नवरात्रमें कैलासिनी देवीका बड़ा मेला होता है। उस समय काली शिला पर यात्रियोंका अच्छा समागम होता है।</p>
+<p>सन १८८१ ई० की मनुष्य—गणनाके समय करोछी राज्यके १ कृसने और ८६१ गांनोमें १४८६७० मनुष्य थे, अर्थात् १३९२३७ हिन्दू, ८८३६ मुसलमान, ५८० जैन और १७ कुस्तान । हिन्दुओमे २७८१९ मीना, २२१७४ वाद्यण, १८२७८ चमार, १५११२ गूजर, ९६२० बनियाँ और ८१८२ राजपूत थे। ब्राह्मण साधारण रीतिसे जानवरोको छादते है ।</p>
+<p>इतिहास-राजकुल यदुवंशी राजपूत है। सन १८५२ ई० मे महाराज नरसिह पाल मरगए । उनका सीधा वारिस न होनेके कारण महाराज मदनपाल उत्तराधिकारी हुए, जिनके। वंछवेकी खैरखाहीमें जी. सी. एस. आई की पदवी मिली और १५ तोपोकी सलामाके स्थान पर १७ तोपे नियत हुई । सन १८६९ में महाराज मदनपालके मर जाने पर ३ प्रधान उत्तरा- धिकारो बनाए गए। सन १८८३ में रिजेसी के कौसिलने राज्यको ३ भागोंमे वांट दिया।</p>
+<p>बांदीकुई जंक्शन।</p>
+<p>भरतपुरसे ६१ मील ( आगरेसे ९५ मील ) पश्चिम वांदीकुई रेलवेका जक्शन है, जहांसे ‘बंवे बड़ोदा और सेट्रल इंडिया रेलवे,’ जिसकी शाखा राजपूताना मालत्रा रेलवे’ है, ३ ओर गई है। जिसके तीसरे दर्जेका महसूल प्रति मीलका २ पाई लगता है।</p>
+<p>१७६ ऌ्नीजंक्शन । (१) वांदीकुईसे पश्चिम फलेरा जंक्-</p>
+<p>मत्ती रोड जंक्शन</p>
+<p>शन है, उससे आगे यह लाइन</p>
+<p>से १०३ मील उत्तर, कुछ</p>
+<p>दुक्षिण-पश्चिम गई है---</p>
+<p>पश्चिम, वीकानेर और</p>
+<p>मील-प्रसिद्ध स्टेशन-</p>
+<p>ऌ्नी जंक्शनसे ४४</p>
+<p>५६ जयपुर ।</p>
+<p>मील पूर्व-दक्षिण मार-</p>
+<p>९१ फलेरा जंकुशन।</p>
+<p>वाड़ जंक्ञनका स्टेशन,</p>
+<p>और ६० मोल पश्चिम</p>
+<p>९७ निराना ।</p>
+<p>पञ्चभद्राका स्टेगन है।</p>
+<p>१२२ किसुनगढ़ ।</p>
+<p>(२) वांदीकुई से उत्तरकी ओर</p>
+<p>१४० अजमेर जंक्शन।</p>
+<p>मील-प्रसिद्ध स्टेशन-</p>
+<p>फलेरा जंक्शनसे</p>
+<p>३७ अलवर ।</p>
+<p>अधिक पश्चिम, कम दक्षिण-</p>
+<p>८३ रिवाडी जकुशन।</p>
+<p>मील-प्रसिद्ध स्टेशन-</p>
+<p>११८ चर्खी दादरी।</p>
+<p>४ सांभर ।</p>
+<p>१३५ भिवानो।</p>
+<p>१९ कुचामन रोड, जिससे</p>
+<p>१५७ हांसी।</p>
+<p>आगे 'जोधपुर वीका-</p>
+<p>१७२ हिसार।</p>
+<p>२७० भतिंडा जरुरान।</p>
+<p>नेर रेलवे' है-</p>
+<p>३२४ फिरोजपुर ।</p>
+<p>९२ मर्त्ता रोड़ जंक्शन ।</p>
+<p>३४१ कसूर।</p>
+<p>१२७ पीपरा रोड ।</p>
+<p>२५९ रायवंद जंकुजन ।</p>
+<p>१५५ जोभपुर महल स्टेशन।</p>
+<p>रिवाटी जल्मनमे ।</p>
+<p>२५६ जोधपुर स्टेशन ।</p>
+<p>पूर्वोत्तर १९ मील फरेन्र</p>
+<p>नगर, ३२ मील गुरगांवा</p>
+<p>६१ भरतपुर।</p>
+<p>और ५२ मील दिली जंकू-</p>
+<p>७८ अछनेरा जंकुशन ।</p>
+<p>शन है । और रायवंद जंकू-</p>
+<p>९३ आगरा छावनी।</p>
+<p>शनसे २४ मील उत्तर</p>
+<p>- ९५ आगरा किला।</p>
+<p>लाहौर है।</p>
+<p>अछनेरासे २३ मील ( ३) बांदीकुईसे पूर्व-</p>
+<p>उत्तर थोड़ा पश्चिम.मथुरा</p>
+<p>मोल-प्रसिद्ध स्टेशन-</p>
+<p>छावनीका स्टेशन है।</p>
+<p>भरतपुर से ६१ मील पश्चिम वांदाकुंइ जक्शन, और वांदीकुई जंक्शन से ३० मील उत्तर अलवर का स्टेशन है, जिससे १ मील दूर शहर के प्रधान फाटक तक उत्तम सडक गई है। अलवर राजपूताने में देशी राज्य की राजधानी एक छोटा शहर है, जिसमें कई उत्तम बाग, कई सराय, ५ जैनमान्दिर और कई देवमन्दिर हैं । एके और ठेलागाडी सवारी के लिये बहुत मिलती है।</p>
+<p>इस साल की जन संख्या के समय अलवर में ५२३९८ मनुष्य थे, (२८४६४ पुरुष और २३९३४ स्त्रियां ) जिनमे ३७१२० हिन्दू १३९२६ मुसलमान ११८६ जैन, १५७ क़स्तान, ७ सिक्ख और २ पारसी थे। मनुष्य संख्या के अनुसार यह भारतवर्ष मे ७५ वां और राजपूताने में ५ वां शहर है।</p>
+<p>शहर ऊंची भूमि पर पहाडी किछे के पाद्मूल के पास बसा है, जिसमें ५ प्रधान इमारतें है-१ महाराज का महल, २ महाराज वख्तावरसिंह का समाधि मन्दिर, ३ जगन्नाथ जी का मन्दिर, ४ कचहरी का मकान और मालगुजारी का आफिस, और ५ तरंग सुलतान का पुराना मकवरा । स्टेशन से शहर मे प्रवेश करने पर दुद्दिने अर्थात् पूर्व को जाती हुई १४० गज लम्बी एक चौडी सडक मिलती है, जिसके दोनो वगलो पर प्रायः एकही तरह की दुकाने हैं। इनके आगे के ओसारे टीन से छाए गए है। सडक के पूर्व छोर पर करीव, २०० गज लम्त्रा और इतनाही चौंडा एक चौक है, जिसके चारो वगला पर मजाना के आगे ओसारे और चारों ओर ४ फाटक हैं। यहां चावल इन्यादि अनेक प्रकार के गढ़े विकते हैं। चौकसे पूर्व महाराजकी वनवाई हुई पक्की मुह़ेरेदार वड़ी सरायँ है जिसके चारों वगलांपर करीव १०० कोठरी हैं, जिनके आगे मेहरावदार ओसारे लगे हैं। ठीकेदारसे किराये पर एक कोठरी छेकर उसमें टिका था । महाराजकी शहरकी अश्वशालामें मैंने विविध प्रकार के २०० घोडे देखे।</p>
+<p>प्रधान फाटकसे सीधे उत्तर एक सडक गई है, उसमे आगे जाकर थाएं घृमने पर प्रधान चौफका फाटक मिलता है, जिसके पास पीतलकी ३ तीन तोपे रक्यी है । उससे आगे चौककी ४ सड़कोका मेल है, जहां एक बहुत छोटा बंगला है । पूर्व और दक्षिणकी मड़क करीव चार चार सा गज, और पश्चिम और उत्तरकी सड़कें करीव दे। दें। सा गज लम्बी हैं। संपूर्ण सड़क पत्थरके तखतोंसे पाटी हुई है। इनके बगले। पर हर नरहकी वम्नुओकी टुकान और प्रत्येक छोरांपर एक एक फाटक हैं।</p>
+<p>राजमहल-पश्चिमकी सडरुके पश्चिमी छोरके पास जगनाधजीका मुन्दर मन्द्रि त, जिमम आगे जोन पर चौं मजिला पंच मंजिला राजमहल मिल जाता है, जिसके हातेंग आक्तावीनामक एक सुन्दर इमारत है। दुवार कमरा ७० कीट लम्बा है, जिसमें मार्चुलके सुन्दर स्तम्भ लगे हैं । सागर तालाबकी ओर उत्तम शीशमहल बना है । मलहमें एक मेहरावदार भुस्तकालय है, जिसमें हाथकी लिखी हुई वहुत पुस्तकें और किताबे रक्खी हुई हैं। तोशाखानेमे बहुमूल्य जवाहिरात रक्खे हुए हैं । महलका मुख्य फाटक पूर्व और जनाना फाटक पश्चिम अर्थात् तालावकी ओर है । महलके उत्तर और दक्षिण सुन्दर वाटिका लगी है । हथियारखानेमें उत्तम उत्तम रत्न जड़े हुए तळवारे और दूसरे हथियार एकत्र है । ५० तलवारेंग में सोनेकी मूठ लगी है। बानीसिंहके हथियारोंको बड़े कदके आदमी बांध सकते है । उसके चल्तर, वरछीके नोक, और तळवारमे वड़े बढ़े हीरे जड़े हैं । पारसका वनाहुआ सोलहवीं सदीका एक बख्तर और एक टोप है, जिसको ७ फीट ऊंचा आदमी पहन सकता है।</p>
+<p>सागर नामक तालाब-पहाड़के पूर्व बगलके नीचे राजमहलके पश्चिम करीव १५० गज लम्बा और १०० गज चौड़ा पत्थरसे वना हुआ सागर तालाव है। चारो तरफ़ नीचेसे ऊपरतक सीढ़ियां बनी हैं । पूर्व और पश्चिम चार चार और उत्तर और दक्षिण दो दो खड़े पुन्ते हैं जिनके नीचे ओसारे बने हैं। पहाड़ीके वगल पर तालावके पश्चिम कई कोठरिया और कई एक देवमन्दिर हैं।</p>
+<p>वखतावरसिंहकी छत्तरी-सागर तालाबके फई पर वहुत सुन्दर दो मंजिली छत्तरी अर्थात् समाधि-मन्दिर है। इसके नीचे चारों ओर ओसारे और ऊपरकी मंजिलमे उत्तम मार्छ- लके ९६ स्तंभ लगा हुआ मनोहर मन्दिर है। इसके भीतर वारहदरी मकान है, जिसके चारों कोनो पर चार चार, और चारे। वगले। पर दो दो जगह जोड़े खंभे लगे है । वारहदरीके बाहरी चारे। कोनोंके निकट तीन तीन जगह चार चार और चारो वगले। पर दो दो जगह जोड़े खंमे हैं । वारहद्रोंमे अलवरके महाराज वखतावरसिंहका सुन्दर समाधि-स्थान धना हे ।</p>
+<p>किला-१२०० फीट ऊंचे गावदुमी चट्टानके सिरे पर किला है। वेडौल पत्थरकी सीढ़ियोंकी खड़ी चढ़ाई है। १५० फीटकी ऊंचाई पर एक झोपड़ी है, जहांसे खडी चढ़ाई आरम होती है। इससे आगे गाजीमईनामक स्थानमे दूसरा झोपड़ा है, जहासे चलने पर ४० भिनटमे किलेका फाटक मिलता है। किलेमें १२ फिट लंबी तोप पड़ी है और छोटे छोटे दो तीन कमरे है। किलेमे देखने योग्य कोई वस्तु नहीं है, परन्तु ऊपरसे घाटी और पहाड़ियोका उत्तम दृश्य देखनेमें आता है। ऊपर जानेके लिये झपान मिल सकता है। कहा जाता है कि निक़म्भ राजपुताने इस किलेको वनवायाथा ।</p>
+<p>हाथी गाडी--जहरके एक सकानमे वानीसिंहकी वनवाई हुई दो मजिली हाथी-गार्ट। रक्खी है, जो दुशहरेके दिन काममे लाई जाती है। इस पर ५० मनुष्य बैठ मकते हें। ४ हाथी इसको खींचते हैं।</p>
+<p>कंपनीवाग-रेलवे स्टेशन और जहरके वीचमें महाराजका कंपनीवागनामऊ</p>
+<p>उत्तम उद्यान है, जिसमे जगह जगह सडकें वनवाई गई हैं । कई नक्सी पहाड़ पर लगाए गए हैं।</p>
+<p>वागमें शिमला नामक मनोहर और विचित्र वगला है. जिसमें पाँधे और फूलोरी वेल लगी हैं करीब १५• गज लम्बी और १०० गज चौडी सरोवरके समान नहनी मूमि है । नचि उतरनेको चारो वगलां पर मध्यमे सीढिया हैं। चारों जोर पानीका एक एक पर्वा नठ है। इस गर्तके मध्यमें लोहेका जाल तथा जालीदार टीनसे छाया हुआ फूल पौधेका एक सुन्दर वंगला है, जिसके मध्यसे चारों ओर ४ सड़क निकली हैं, जिनके छोरो पर ४ फाटक हैं। रोष जगहों पर गमलोंमे और पृथ्वी पर पौधे और फूलोंके छोटे वृक्ष लगे हैं, और गमलों में पौधे जमा कर छतकी कड़ियोंमे लटकाए गए हैं । वंगलेमें जगह जगह पुतलियोंके शरीर से जलके फत्र्वारे गिरते हैं और जहां तहां उपरसे जल टपकता है। बंगलेके बाहर चारा ओर बाटिका और जगह जगह सड़के है। गहरी भूमिके ऊपर चारी ओर सड़क और उत्तर एक सूखा हौज है।</p>
+<p>साधारण वृत्तान्त-अलवरसे २ मील दक्षिण एक टीले पर इरंगरमहलनामक तीन महला मकान है, जिसमें समय समय पर महाराज रहते हैं। शहरसे १ - मील दूर रेजीडे- सी है। एक अंगरेजी अफसरके अधीन महाराजकी ८०० फीज रहती है। शहरसे एक मील उत्तर जेलखाना और २ मील दक्षिण तोपखाना है। वहांसे फिरने पर एक मीलके अंतरपर अतापसिंहकी छत्तरी, पानीका झरना, सीताराम, शिव और कर्णके मन्दिर और प्रतापसिंहकी रानीकी ( जो सती होगई थी ) एक छोटी छत्तरी मिलती है । शहरसे ९ मील दक्षिण-पश्चिम एक झील है, जिससे शहरमे और इसके आस पास पानी आता है।</p>
+<p>शहरसे १४ मील तालवृक्षका कुण्ड है । भूमिसे जल निकल कर ३ कुण्डोमे गिरनेके उपरांत वाहर निकला करता है । वहां स्तानके लिये वहत यात्री जाते हें ।</p>
+<p>अलवर राज्य-अलवर राज्य राजपूताना एजेंसी और हिन्दुस्तानकी गवर्नमेंटके पोलिटि- कल सुपरिंटेडेंसके अधीन है। इसके उत्तर गुरगांव जिला, नाभा राज्यका वावल परगना और जयपुर राज्यका कोट कासिम परगना, पूर्व भरतपुर राज्य और मुरगांव जिला और दक्षिण और पश्चिम जयपुर राज्य है। राज्यका क्षेत्रफल ३०२४ वर्गमील है। चट्टानी पहाड़ियोंके समानांतर सिलसिले उत्तर और दक्षिण को गए हैं। पहाडियोमे स्लेट, काला उजला और पिक मार्नुल, लालगेरू, लोहा तांवा सीसा, सज्जी वहुत होती हैं। आधे से अधिक देश में खेती होती है। मुसलमानों में मेओ जाति अधिक है जो कहते हैं कि हम लोग राजपूत थे। इनके प्रामदेवेता वही हैं, जो हिन्दुओ के है। वे लोग मुसलमानों के तिहवारों के अतिरिक्त हिन्दुओं के कई तिहवार मानते हैं। लोहा, कागज, मध्यम दरजे का शीशा यहांकी प्रधान दस्तकारी है। राज्य मे ३ अस्पताल और कई एक स्कूल है, जिनमें लडकियो के ४ हैं । इस वर्ष की मनुष्य- गणना के समय राज्य मे ७६९०८० मनुष्य थे। अलवर राज्य मे राजगढ़ वही वस्ती है, जिसमे इस साल की जन संख्या के समय १०३०२ मनुष्य थे । मन १८८१ की मनुष्य गणना के समय राज्य में ६८२९२६ मनुष्य थे, अर्थान् ५२६११५ हिन्दू, १५१७२७मुसलमान, ४९९४ जैन और ९० छस्तान । हिन्दू और जैनों में ७५९६५ त्राह्मण, ६९२०१ घमार, ५०९४२ अहीर, ४२२१२ वनिया, ३९८२६ ग्जर, ३८१६४ मीना, २७७२५ जाट, २६८८९ राजपृत थे। राज्य से लगभग २६ लाख रुपया मालगुजारी आती है।</p>
+<p>इतिहास-पहले यहां जयपुर और भरतपुर के अवीन छोटे छोटे हुरुमन करनेताले थे। सन १७७५ ईस्वी के लगभग प्रतापसिंह वर्तमान राज्य के दक्षिणी भाग के (जो गज्य का आधा हिस्सा ह) स्वतंत्र राजा बनगए। नन १७८६ ई॰ में उन्होंने भगनपुग्वायों न अलवर और इसके निर्छ को हेलिया । प्रतापसिंह के प्रधान् उनके गोद लिये हुए छउके अग- तावरसिंह अलवर के राजा-हुए, जिन्होने सन १८०३-१८०६ ई० मे महाराष्ट्रो की लडाई के समय अंगरेजो से परस्पर सहायता क्रते की संधि की । अङ्गरेजो की सहायता से उन्होने वर्तमान राज्य के उत्तरी भाग को पाया, जिससे राज्य की मालगुजारी ७ लाख से १० लाख होगई । बखतावरसिंह के पश्चात् वानीसिंह और वानीसिंह के पीछे सहदवनसिंह राजा हुए । जिनके पीछे सन १८७४ ई० मे वर्तमान महाराज सवाई सर मङ्गलसिंह वहादुर जी०सी० एस॰ आई॰ अलवर नरेश हुए। महाराज ३२ वर्ष अवस्था के नरूका राजपूत है। राजकुमार जयसिंह ९ वर्ष के बालक हैं। अङ्गरेजी सर्कार की ओर से अलवर के राजाओ को १५ तोपो की सलामी मिलती है अलवर का सैनिक वल १८०० सवार, ४७५० पैदल, १० मैदान की और २९० दूसरी तोपें और ३६९ गोलन्दाज हैं।</p>
+<p>जयपुर ।</p>
+<p>वांदीक़ुई जंक्शन से ५६ मील पश्चिम ( आगरा से १५१.मील ) जयपुर का स्टेशन है। जयपुर् राजपूताने मे एक प्रख्यात देशी राज्य की राजधानी भारत के अत्युत्तम शहरों म से एक और राजपुताने के संपूर्ण शहरों से उत्तम शहर है। यह २६ अंग ५० कला उत्तर अक्सांग और ७५ अंश ५२ कला पूर्व देशांतर मे स्थित है। स्टेशन से थोडी दूर एक धर्मगा- ला है। उसकी कोठरियों में जंजीर न थी इसलिये मैं उसके निकट किराये के मकान में टिका था।</p>
+<p>इस साल की मनुष्य गणना के समय जयपुर मे १५८९०५ मनुष्य थे, अर्थात् ८४०९५ पुरुष और ७४८१० स्त्रियां। जिनमे १•९८६१ हिन्दु, ३८९५३ मुसलमान, ९७८० जैन,२४४ क्रस्तान, ६४ सिक्ख, २ पारसी, और १ अन्य थे। मनुष्य संख्या के अनुसार यह भारतवर्ष में संत्रहवां और राजपूताने में पहला शहर है ।</p>
+<p>दक्षिण के अतिरिक्त शहर के ३ ओर पहाडियां है जिन पर क्लि वने है। शहरके समीप ही पश्चिमोत्तर पहाडी के सिलसिले के अंत मे नाहरगढ पहाडी किला हे । सिलसिले का चेहरा दक्षिण अर्थात् शहर की ओर टुर्गम और उत्तर आम्वेर की तरफ डाछवां है।</p>
+<p>शहर के चारों ओर औसत २० फीट ऊंचा और ९ फीट मोटा सुन्दर शहरपनाह है; जिस पर बैठ कर गोली चलाने के लिये भंबारिया वनी है। शहरपनाह में ७ फाटक हैं। पूर्व सूर्य्यपोल, पश्चिम चांद्पोल, उत्तर आंवेर दुर्वाजा और गंगापोल और दक्षिण किसुनपोल, संगानेर द्वीजा और घाट द्वीजे है। इनके अतिरिक्त ७ खिडिकियां भी हैं। शहर की लम्याई पूर्वसे पश्चिम तक २ मील से कुछ अधिक और चौडाई लगभग १। मील है।</p>
+<p>यहांकी सड़के चौडाई और दुरुस्तगीके लिये प्रसिद्ध हें शहरके मध्यम पश्चिमसे प्वका एक सड़क गई है, जिसको काटती हुई मध्यके समानान्तरमं दो जगह दा सट़क दक्षिणस उत्तर चली गई हैं। इस प्रकारसे शहरके चौन्नोने ६ हिस्से वन नए हैं । प्रधान सड़क टोनों बगलोंके फुटपाथके सहित पत्थरसे पाटी हुई १११ फीट चौड़ी है, टूसरे दरजेकी सड़क ५५ फीट और तीसरे दरजेवाली सड़क २७॥ फीट चौड़ी है। शहरके मध्यम प्रधान सड़क पर मानिक चौंक है, जिसके दक्षिण जौहरी बाजार सड़क, उत्तर हवामहल वाजार सट्क, पूर्व रामगंज वाजारकी सड़क और पश्चिम जिपोछिया बाजार और चांद्योल वाजारकी साउँ है।</p>
+<p>सड़कोंके दोनों बगलोके संपूर्ण मकान एक रूप और एकही कदके बने है । उन पर एकही प्रकारका चित्र रंग है । जयपुरकी गवर्नमेटके आज्ञानुसार मकानोके मालिकोंको इसी नियमके मकान वनाने पड़ते हैं। मकान ऐसे सुन्दर वर्न हैं, जिससे जयपुरके सौंदर्य्यका अनुभव होता है । भारतवर्षमे यह एकही शहर है, जिसमे एकही नकरो, और एकही प्रकार के मकान बने हैं।</p>
+<p>जयपुर प्रसिद्ध सौदागरी शहर है। देशी द्स्तकारियोंका खास करके वहुत प्रकारके जवाहिरातोका और छापे हुए रंगदार कपड़ोंका यह प्रधान स्थान है । इसमें ७ बड़ी कोठिय जेल और टकशाल है। टकशाल में सोनेकी मुहर; रुपए और तांवके पैसे बनते हैं। सड़कों पर गैसकी रोशनी होती है। शहरपनाहसे वाहर पोष्ट आफिस, टेलीमा क आफिस, और रेजी डेंसी है। शहरसे ४ मील पश्चिम एक धारा है, जो चम्बल नदीमे जाकर गिरती है। उससे नलद्वारा शहरमें जल पहुँचाया जाता है । पंपोग स्टेशन और हीजें चांद्पील फाटकके करीब सामने हैं।</p>
+<p>चैत्रमें रामनौमीके उत्सवका बड़ा मेला जयपुरमें होता है। उस समय जयपुरके राज- सामान देखनेमें आते हैं। मेळेमे दूर दूरसे सीदागर और देखनेवाळे पहुंचते हैं।</p>
+<p>राजमहल-शहरके क्षेत्रफलके सातवे भागमें महाराजके महल, सुन्दर बाग और सुख बिलासकी जमीने शहरके भीतर फैली है। बड़े महलका मध्यभाग अर्थात् चन्द्रमहल ७ मंजिला है। दीवानखास श्वेत मार्बुलका बना है, जो उत्तम सादेपनके लिये हिन्दुस्तानमें खयालके लायक है। बांई ओर हालके मकान हैं, जिनमे महाराजके, उनके मुसाहिबोंके और जनाने -कमरे है । बिना महाराजका आज्ञाके महलके अंदर कोई जाने नहीं पाता ।</p>
+<p>अवजर वेटरी ( प्रहादिदर्शन स्थान ) चन्द्रमहलुके पूर्व है । सवाई ( दूसरे ) जयसिंहने वनारस, मथुरा, दिल्ली, उर्ज्ञेन और जयपुरमे अबजरवेटरियोंको बनवाया। उन सबसे यह वडी है। खुला हुआ आंगन आश्चर्य यंत्रोंसे पूर्ण है। यंत्रोंका सुधार नहीं होता इनमें बहुतेरे बेकाम हैं।</p>
+<p>शाही अस्तवल अवजरवेटरीसे लगा हुआ है, उसके वाद शहरके प्रधान सड़कोमें स ग्एक के किनारे पर हवामहलनामक प्रसिद्ध इमारत है।</p>
+<p>महलके एक आंगनमें राज्यके छापेखानेका आफिस, घड़ीका चुर्ज और लड़ाईके सामान हैं। दीवान आमके पूर्व परेडकी भूमि है, उसके पीछे कानूनकी कॅचहारयां है। प्रधान दर्वाजेके पास राजा ईश्वरीसिंहका बनवाया हुआ ईश्वरी मीनार खगेशूल है।</p>
+<p>मेवमन्दिर-जयपुरमे गोविन्द्देवजी, मद्नमोहनजी, गोपीनाथज्ञो, गोकुलनाथजी, राधादामोद्रजी, रामचन्द्रजी, विश्वश्वर गिव आदि देवताओके सुन्दर मन्दिर हैं। महाराज मानसिंहने वृन्दावनमे गोविन्द्देवजीका मन्दिर सन १५९०'ईस्वीमे वनवाया । जब औरंगजेव ने उसके तोड़नेका हुक्म दिया, तब मानसिंहके वंशवालोंने गोविन्ददेवजीकी मूर्तिको आंवेरमें -छाकर रक्खा । सवाई जयसिंहके समय जयपुरके राजमहलके सम्मुख उत्तम मन्दिर वना- कर यह मूर्ति स्थापितकी गई । गोकुलनाथकी मूर्तिको वह्नभाचार्थ्यने यमुना तीर पाया था, जिसकी स्थापना गोकुलमें की गई थी। यह मूर्ति जयपुरमे कव आई, सो जान नहीं पडता है। विश्वेश्वर शिवके उत्तम मन्दिरमे मार्वुलका बहुत काम है, आगेकी मार्वुलकी दीवारमें सुनहरा काम और उसके ४ वड़े ताकोंमें सुन्दर ४ देवमूर्तियां हैं । जगमोहनके दहिने गणेशजी, मन्दिरोंमें स्थापित है ।</p>
+<p>रामनिवास बाग-जयपुरके महाराज रामसिहके नामसे इसका नाम रामनिवास बाग है। यह भारतके सबसे उत्तम वागोंमे से एक है। वागका विस्तार ७० एकड़मे है। यह ४ लाख रुपयेके खर्चसे बना है। इसमे प्रति वर्ष महाराजके ३०००० रुपये खर्च पड़ते है।</p>
+<p>वागमे सावन भादों नामक मनोहर विचित्र वंगला है, जिसके भीतर सड़कोंके वगलोम पौधे और फूलोके छोटे वृक्ष लगे है। छोटे वगलोमें पौधे जमा कर जगह जगह लटकाए गए हे, और स्तंभों पर जमाए गए है, जिन पर कलका पानी ऊपरसे टपकता है। वंगलेमे जगह जगह पत्थरके दुकड़े रखकर नकली पर्वत बने है, जिनमेसे झरनाके समान कलका पीनी निकलता है।</p>
+<p>बागके पूर्व भागूमे चिड़ियाखाना है, जिसमे विविध प्रकारके पक्षी और वाघ, भाऌ, हरिन, बंदर आदि बहुतेरे वनजंतु पाले गए है। 🤉</p>
+<p>वागके पश्चिमोत्तर अर्छमेयोकी उत्तम प्रतिमा है। यह सन १८६९ से १८७२ तक हिन्दु- स्तानके गवर्नर जनरल और वाइसरायथे, जो १८७२ की फरवरीमें एंडेमन टापूके एक खुनीके हाथसे मारे गए।</p>
+<p>अजायबखाना-रामनिवास वागके एक भागमे एलवर्ट हाल नामक दो मंजिली इमारत है, जिसकी नीव प्रिंस आफ वेल्सने सन १८७६ ई० में दी और वह सन १८८० मे खुली। इसमे एक बडा द्वीर हाल और एक सुन्दर मिडजियम (अजायबखाना) है। द्वीर हालकी दीवारो पर भीतरी चारों ओर जयपुरके राजाओकी कमसे तस्वीरे खींचीं हुई है। तस्वीरोंके पास उनका नाम लिखा है। अजायवखाना भारतवर्षके प्रत्येक विभागोके हालकी मनोहर दुस्तकारी और परिश्रमके कामो और पुराने समयकी प्रतिमा आदि नाना प्रकारकी चीजोकी रिमेसों ( बचत ) से भरा हुआ है। इसमें २२०० वर्षसे अधिककी एक स्नीकी लाग, जो ऐखभीमें मिली, रक्खी हुई हैं ।</p>
+<p>अन्य इमारते-रामनिवास वागमें मेये। अस्पताल पत्थरसे वना हुआ है, जिसमे १५० रोगी रह सकते हैं। यहां घड़ीका एक बुर्ज है। रेलवे स्टेशनके मार्गमें सड़कसे थोडा पश्चिम एक गिर्जा है। एक नई सुन्दर इमारतमें कारीगरीका स्कूल है, जिसमें धातु, मीना, करचो- बी आदिके कामोकी शिक्षा दी जाती है। दूसरे स्थान पर संस्कृत कालिज और एक स्थान पर बालिका-विद्यालय है । महाराजका कालिज कलकत्ता-विश्वविद्यालयके अधीन कर दिया गया है। जयपुरकी जिक्षा दूसरे राज्योंकी जिक्षाकी अपेक्षा अधिक उन्नति पर है। सन १८४४ ई० मे कालिज ख़ुलनेके समय केवल ४० विद्यार्थीये, परन्तु सन १८८५-१८९० म प्रति दिन १००० विद्यार्थियोकी हाजिरी होतीथी ।</p>
+<p>शहरपनाहके वाहर पूर्वोत्तर एक वागमे राजाओकी छत्तरी हैं। वहा जाने पर पहरे उत्तम मार्चुलसे वनी हुई सवाई जयसिहकी छत्तरी देख पडती है, जो बहाकी सब छत्तरिया से सुन्दर है। यह चाँखुटे चयूतरे पर नकामीदार २० म्तंभोंके ऊपर गुंवजवार धर्ना है। जयसिंहकी छत्तरीसे दक्षिण-पूर्व उनके पुत्र मायवसिंहकी छत्तरी है. जिसमें पश्चिम मायवासि- हके पुत्र प्रतापसिहकी छत्तरी है, जिसकी मृत महाराज रामस्टिन अलवरके रजले मार्वुलेस वनवाया ।</p>
+<p>गलीता गद्दी-जयपुरसे १ - मे मील पूर्व आसपासके मैदानसे ३५० फीट उपर एक पहाड़ी पर सूर्यका मन्दिर है और चबूतरेके नीचे एक पवित्र झरनेका पानी गिरता है । इसी स्थान पर रामानुजसंप्रदायका प्रसिद्ध स्थान गलिता गद्दी है।</p>
+<p>आम्बेर-जयपुरसे लगभग,५ मील पूर्वोत्तर पहाड़ी झीलके किनारे पर आम्बेर एक कसवा है, जो सन १७२८ ई० तक जयपुरकी राजधानीथा और उत्तम इमारतोंके लिये प्रसिद्ध हैं।</p>
+<p>सन १८८.१ की मनुष्य-गणनाके समय आम्बेरमें ५०३६ मनुष्य थे। अब तक आम्बेरके किलेमें केदखाना है । और राज्यका खजाना रहता है । बिना महाराजकी आज्ञाके आम्वेरके पुराने महल देखनेका अधिकार किसी को नहीं है । पुराना महल एक वडी इमारत है, जिसका काम लगभग सन १६०० ई० में राजा मानसिंहने आरम्भ किया था । पुराने महल्से ४०० फीट ऊपर पहाडी पर बड़ा किला है पहाड़ीके छोरके पास आम्बेर कसबेमें एक सुन्दर झील है।</p>
+<p>एक बडे आंगनसे सीढियो द्वारा प्रवेश करने पर सुंदर दीवानआम मिलता है । इसमें खंभोंकी दोहरी कत्तार हैं। दीवानआमके दहिर्म कालीजीका एक छोटा मदिरहै। एक ऊंचे स्थान थर सवाई जयसिंहका खास कमराहे । एक सुन्दर फाटकसे वहां जाना होताहे । ऊपर जोलीदार खिडिकियोंके साथ सुहागमन्दिरनामक छोटा मकान है। इसके वाद महलोसे वेरा हुआ एक सन्ज और शीतल बाग है। यहां, मार्बुलका वहुत काम है। वागमें फन्वारे लगे हैं। बाएं जयमन्दिर ( विजयका मन्दिर ) है, जिसमें श्वेत पत्थरके चौखूंटे तख्ते जडे हुए है स्नानका कमरा मार्चुलका है। ऊपर यशमन्दिर है, जिसमें चमकीले पत्थर जड़े हुए हैं। यशमन्दिरके खंभों और मेहरावोमे नकाशीका सुन्दर काम है। पूर्वोत्तरके कोनेके समीप वालकानी है, जहांसे आम्बेर और मैदानका सुन्दर दृत्रय देखपड़ता है । दीवारके वाहर दूसरे जयसिंहसे अधमके राजाओंकी कई एक छत्तरी हैं। जयमन्दिरके सामने सुखनिवास है। चन्दनकी छकड़ीके द्रवाजेमें हाथी-दांत जड़ा है। खीरी फाटकके रास्तेके निकट विष्णुका सुन्दर मन्दिर है,जिसके जगमोहनमें नकाशीसे कृष्ण और गोपियोंकी मूर्तियां बनी हैं। आम्बेरमे पहले वहुतेरे सुन्दर देवमन्दिर थे, परन्तु अब उनमेंसे वहुतेरे उजडे जाते हैं।</p>
+<p>्संगानेर-जयपुरसे करीब ७ मील दक्षिण-पूर्व और संगानेर रेलवे. स्टेशनसे ३ मील दूर संगानेर एक प्रसिद्ध वस्ती है। जयपुरसे रेजीडेंसी और मोती इंगरी होकर संगानेर तक गाड़ीकी सड़क हैं । ६६ फीट ऊंचे ऊजड़ेहुए फाटकसे होकर संगानेरमे जाना होता है । दहिने कल्यानजीका छोटा मन्दिर मिलता है। इसके पास ६ फीट ऊंचा मार्वुलका स्तम है। यहां जहा, विष्णु, शिव और गणेशकी मूर्त्तियां हैं। बाएं ओर पुराने महलकी तवाहियां हैं। इससे उत्तर कुछ पूर्व ३ आंगनोंके सहित वड़ा मन्दिर है।</p>
+<p>जयपुर राज्य-यह राज्य राजपूतानेके उत्तर भागमें है । इसके उत्तर वीकानेर, लोहारू, झंझर और पटियाला, पूर्व अलवर, भरत्पुर और करोली, दक्षिण ग्वालियर, चूंदी, टोंक और मेवाड़, और पश्चिम किसुनगढ़, जोधपुर और वीकानेर राज्य है। राज्यका क्षेत्रफल १४४६५ वर्गमील है। महाराजको लगभग ६१ लाख रुपया मालगुजारी आती है। पहाड़ी, देश होने पर भी इसका अधिकांश भाग समतल है। राज्यमें सब नदियोंसे बड़ी बनास नदी है। बान- गंगा जयपुर राज्यमें पूर्वको वहती हुई, यमुनामें जा मिली है। सावी नदी उत्तर ओर बहती है, जो जयपुर शहरसे २४ मील उत्तरसे निकली है। निमककी सांभर झील प्रख्यात है। मार्बुल और कोट पुतलीमें नीला मार्बुल निकलता है। राज्यमें नाहरगढ, रणधंभोर, आंबेर, अंबागढ आदि बहुतरे पहाड़ी किले हैं। यह राज्य ११ जिलोंमें विभक्त है। जयपुर, देवास, रिाकावती, तारावती, सांभर, हिडउन, गंगापुर, माया; मालपुर, माधवपुर और कोटे कासिम।</p>
+<p>इस वर्षको मनुष्य-गणनाके समय जयपुर राज्यक जयपुर शहरमें १५८९०५, शिकार मे १९८९७, फतहपुरोंग १६५८०, माधवपुरमें १३९७२, हिंडउनमे १२९९६,नवलगढमें १२५६७ सांभर में १२३६२, झुंझुनूमें १२२६७, रामगढ़में १२१९७, डदयपुरमे १०३६३, खंडेलोंमें १००६७ मनुष्य थे । दूसरे १०००० से कम मनुष्योंके २३ कसवे है । पाटन, लालसोत, लक्ष्मणगढ़, मालपुर, कोट पुतली, दोसा, तोडाभीम, श्रीमाधवपुर, विसाऊ, चाकिन, बाभनियाबास, जिऌ, गंगापुर, वासवा, वैरथ, मंडरा, तोड़ा, चिरवा, खेतड़ी, सिंहाना, सूर्यगढ, गिजगढ, और आंबेर।</p>
+<p>इस वर्ष की मनुष्य गणना के समय जयपुर राज्य मे २८२४४८० मनुष्य थे, सन १८८१ मे २५३४३५७ मनुष्य थे, अर्थात् २३१५२१९ हिंदू, १७०९०७ मुसलमान,४७६७२ जैन, ५५२ इस्तान, और ७पारसी। हिंदू और जैनों में ३५१००४ ब्राह्मण, २४२४७४ महाजन और वनिया, २२७३३१ जाट, २२१५६५ मीना, २०९०९४ चमार, १७१६३२ गूजर, १२४३ ४५ राजपत. ५४६६५ अहीर थे।</p>
+<p>राज्य की प्रधान फसिल अन्न, ऊिख, कपास, पोस्ता, तेल के वीज और तंवाकू है। और अघान द्रत्तकारी मार्चुछ की मूर्तियां, और पत्थर की दूसरी चीजें, सोने पर मीनाकारी का काम, ऊनी कपडे इत्यादि हैं। राज्य में वहुतेरे स्कूल हैं, जिनमे लडकियो के पढने के लिये १२स्कूलेंहे।</p>
+<p>सैनिक वल ३५७८ सवार, ९५९९ पैदल, २१६ तोपों के साथ २९ किले ६५ तोपें और ७१६ गोलंदाज है।</p>
+<p>जयपुर राजधानी से २४ मील दक्षिण पूर्व चतसू वस्ती में वर्ष भर में ८ मेले होते हैं- जिनमें से षहुतेरों मे बहुत लोग आते है। राजधानी से लगभग ४२ मील दक्षिण मट्टी की दीवार से घेरी हुई दीगी नामक वस्ती है, जिसमें कल्याण जी का प्रसिद्ध मेला वर्ष में एक चार होता है, जिसमें लगभग १५००० यात्री आते हैं ! हिडउन रोड रेलवे स्टेशन से संडक द्वारा ३५ मील और करौली राजधानी से १४ मील उत्तर जयपुर राज्य में हिडवन कसवा है, जहां वर्ष मे एक मेला होता है, जिसमें लगभग १ लाख मनुष्य आते हैं। जयपुर शहर से लगभग ४३ मील उत्तर माधवपुर कसवा है, जहां ज्येष्ठ और आश्विन मास में मेला हेाता है। प्रति मेलों में लगभग १२००० मनुष्य आते हैं।</p>
+<p>इतिहास-जयपुर राजकुल कुशावह राजपूत हे । (वाल्मीकि-रामायण-उत्तर कांड- १२१ वें सगे में लिखा है कि रामचन्द्र के पुत्र कुश के लिये विंध्यपर्वत के तट पर कुशावती और लब के लिये आवस्ती नगरी बसाई गई )</p>
+<p>.कुशावह वंश के सौरदेव ने ई• सन के दृशवें शतक मे नरवर राज्य से आकर राजपूता- ने के मीना लोगों को जीत धुंधर राज्य की ( जो अब जयपुर का राज्य है ) प्रतिष्ठा की । उस समय माडी (रामगढ़) जनकी राज धानी थी। सौरदेव के पुत्र दूला राव ने सन् ९६७ ई० में वर्तमान जयपुर से ३ मील पूर्व खो ( गांव ) के मीना राजा को परास्त कर वहां राजधानी नियत की । दूला राव के बाद छठवी पुरत मे विर्जुली जी राजा था, जिसके राज्य के समय आम्बेर राजधानी हुआ। ऑबेर को मीना लोगों ने कायम किया था। सन ९६७ ई० तक वह शहर उन्नति पर था । सन १०३७ में राजपूतों ने उसको ले लिया । राजा पृथ्वीराज के परास्त होने पर विजुलीजी के पिता मुसलमानों के अधीन एक सेनापति थे । विजुली जी के पीछे ११ वीं पुरुत में भगवानदास हुए जिन्हों ने अपने भाई के पुत्र मानसिंह को गोदलिया था। मानसिंह अकवर बाद्शाह की सेना के सूबेदार बनाए गए । राजा मानसिंह के समय में राज्य के ऐश्वर्य की वृद्धि होने लगी और तब से आम्बेर के राजाओं ने राव की पदवी छोडकर. राजा कीं पदवी पाई । राजामानसिंहके पुत्र कुमार जगतासिंहकी अकाल मृत्यु होनेपर जगत्सिंह के पुत्र भवसिंह आंबेर के राजसिंहासन पर बैठे। राजा भवसिंह के पुत्र राजा (पहिला) जयसिंह ने औरंगजेब के अधीन दक्षिण में अपना पराक्रम दिखाया। बादशाह ने उनको मिर जा राजा की पदुवी दी । राजा जयसिंह अंत में दक्षिण के संयाम में मारे गए ।</p>
+<p>जयसिंह के पोता सवाई ( दूसरा ) जयसिंह सन १६९९ में राजा हुए, जिन्हों ने सन १७२८ ई० मे जयपुर शहर को नियत कर इसका नाम जयपुर रक्खा बादशाह फर्रखशेर ने जयपुर राज्य को छीन लिया था, तब सवाई जयसिंह ने मारवाड की राज कन्या से विवाह कर उसके पिता की सहायता से अपने राज्य से मुसलमानों को भगा दिया और सांभर पर अधिकार करके मारवाड के राजा सहित उसको बांट लिया । फर्हखशेर के पश्चात् मुगले की द्शा अधिक हीन हुई । भरतपुर के जाट स्वाधीन हो गए। उस समय सवाई जयसिंह ने उनके सद्ार को कैद करके वद्नसिंहनामक एक जाट को भरतपुर का राजतिलक दे दिया। दिल्ली के बादशाह ने इस कार्य से प्रसन्न हो जयसिंह को सारमादाई राजाहाई हिन्दुस्थानकी पद्वींसे सुशोभित किया । सन १७४३ में सवाई जयसिंहकी मत्यु हुई । सवाई जयसिंहके राज्यके पश्चात् कमसे ४ राजाओंने स्वतंत्र शासन किया । सवाई प्रतापसिंहके राज्यके समय मांचेरी ( अलवर ) स्वाधीन राज्य होगया और पिडारी सरदार अमीरखांने टोक राज्य नियत करके जयपुर राज्यका कुछ अंग अपने राज्यमें मिला छिया। सवाई जगतसिहके राज्यके समय सन १८०३ ईस्वीमे अंगरेजोके साथ संधि होनेपर जयपुर करद और भित्र राज्य हुआ । सवाई रामसिंहके राजसिंहासन होनेके १ 😤 वर्ष पीछे राज्यमें अशांति फेली । एसिस्टेट गवर्नर जनरल मिप्टर वेल्क साहव जयपुरमे आए, जो अन्या- यसे मारे गए । इस अपराधसे दीवान रामचन्द्रको फांसी हुई । और सिगी युथाराम चुनारके किलेमे केद हुआ । सवाई रामसिंहके राज्यके समय जयपुरके सौंदर्यकी रुद्धि हुई। सन १८५७ के वलवेके समय सवाई रामसिंहने अंगरेजी सर्कारकी सहायताकी, इसलिये उनकी सलामी २१ तोपोकी होगई।</p>
+<p>सवाई रामसिंह सन १८८० में निस्संतान मरगए, उसके उपरांत उनके वसीयतनामेक अनुसार वर्तमान जयपुर नरेश हिजहाईनेस सवाई सर माधवसिंह वहादुर जी० सी० एस० आई जयपुरके राज सिंहासनपर वैठे, जिनका जन्म सन १८६१ ई० में हुआ था। जयपुरनी क्रमिक वंशावली नीचे है.--- पृथ्वीराज नंबर नाम सौरदेव दूलाराव १८ पूरनमल १९ भीमाजी कंकुलजी २० रतनजी</p>
+<p>२१ अयस्करनजी हनूजी</p>
+<p>२२ भरमल जनार्दनजी</p>
+<p>एक पुत्र</p>
+<p>२३ भगवानदास पाजनजी २४ मानसिह मलसाजी जगतसिंह बिजुलीजी</p>
+<p>एक पुत्र २५ भवसिंह कल्यानजी</p>
+<p>२६ जयसिंह कुतुलजी</p>
+<p>२७ रामसिह जैनसीजी</p>
+<p>२८ किसुनसिह उदयकर्णजी</p>
+<p>२९ सवाई जयसिह ३० ईश्वरीसिंह ३१ माधवसिंह नरसिंहजी वननीरजी ३२.पृथ्वीसिंह ३३ प्रतापसिंह उधारनजी</p>
+<p>३४ जगत्सिह् चन्द्रसेनजी</p>
+<p>३५ जयसिंह पृथ्वीराज</p>
+<p>३६ रामसिंह</p>
+<p>३७ माधवसिंह</p>
+<p>टोंक।</p>
+<p>जयपुरसे करीब ६५ मील दक्षिण जयपुरसे वृंदी जानेवाली' सड़क पर प्रायः दोनोंके वीचमे बनास नदीके दाहिने किनारेसे १ मील दक्षिण राजपूतानेमे देशी राज्यकी राजधानी टोंक एक छोटा शहर है। यह २६ अंश १० कला ४२ विकला उत्तर अक्षांश और ७५ अंश ५० कला ६ विकला पूर्व देशान्तरमे स्थित है। वहां रेलकी सड़क नहीं गई है। शहर दीवार से घेरा हुआ है। घेरेके भीतर मट्टीका किला है। गहरमें नवावका महल, इनकी कचहरियां और कई एक उद्यान देखने योग्य वस्तु है ।</p>
+<p>इस सालको जन-संख्याके समय टॉकमें ४६०६९ मनुष्यथे, अर्थात् २३२८९ पुरुष और २२७८० स्त्रियां । जिनमे २२५७९ हिन्दू, २१९२१ मुसलमान, १५५६ जैन और १३ क्रस्तानथे । मनुष्य-संख्याके अनुसार यह भारतवर्षमें ८६ वां और राजपूतानेमें ७ वां शहर है। टोंक राज्य टोक, हारावती और टोक एजेसीके पोलिटिकल सुपरिटेडेंटके अर्धानराजपूतानेमें यह देशी राज्य है। राजपूतानेमे केवल यही मुसलमानी राज्य है। राज्यका क्षेत्रफल २५०९ वर्गमील है और इसकी मालगुजारी लगभग १२ लाख रुपया आती है। इस वर्षकी मनुष्य-गणनाके समय टोंक राज्यमें ३७९३३० मनुष्य और सन १८८१ में ३३८०२९ मनुष्यथे, अर्थात् २९३७५७ हिन्दू, ३८५६१ मुसलमान, ५६९३ जैन और १८ छस्तान । हिन्दू और जैनोमें ३४०२९ चमार, २०१६८ बाह्यण, १९५०१ महाजन, १६८२५ राजपूत, १६५६८ गूजर, १५७९८ मीना, १४५५३ जाट, १०५०१ अहीरथे। मुसलमानोमें १५५८३ पठान, १०५४९ सेख, २६९६ सैयद, ९१० मुगल और ८८२३ टूसरेथे। राज्यका सौनिक बल ५३६ सवार, २८८६ पैदल, ८ मैदानकी और ४५ दूसरी तोंपें १७५ गोलंदाज हैं।</p>
+<p>इतिहास-वाद्शाह मुहम्मद गाजीके समय तालाखां वोनर देशसे आकर रहेलखंडमे नैकिरी करने लगा । उसके पुत्र हयातखांने कुछ जमीनको अपने कटजेमें किया ! हयातखांका पुत्र अमीरखां सन १७९८ ईट में जब ३० वर्षका था, तब हुलकरके अधीन एक वड़ी सेनाका कमांडर हुआ। हुलकरने सन १८०६ में टोकका राज्य उसको देदिया । अमीरखांने सन १८०९ में ४०००० घोड़सवार लेकर नागपुरके राजा पर चढोईकी. फिरते समय उसकी सेनाने देशको छटा।</p>
+<p>अंगरेजोंने सन १८१७ में पिडारियोंको द्वानेके लिये अमीरखांको टोकका राज्य देकर सुलह कर लिया। अमीरखां सन १८३४ में मरगया। उसका पुत्र वजीर महम्मदखां उत्तरा- धिकारी हुआ । सन १८६४ मे उसके मरनेके उपरांत उसका पुत्र महम्मद अर्छाखां टोककी गद्दीपर वैठा, जो छावाके ठाकुरकी सहायता करनेके अपरावमें सन १८६७ मे तखतसे उतार दिया गया और उसका लड़का राजगद्दीपर वैठाया गया जो टोंकका वर्तमान नवाव सर मुहम्मद इन्नाहिम अल्लीखां वहादुर सैलात जंग जी० सी० एस० आई॰ ४२ वर्षकी अवस्याका वोनर पठान है। टोंकके नव्वावोंको अंगरेजी सरकारकी तरफसे१७ तोपोकी सलामी मिलती है।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0290.jpg" alt="Page 290 of the scan: a picture, a plate or a page with little text." loading="lazy" width="744" height="1152">
+<figcaption><strong>Scan page 290.</strong> Page 290 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 275–291 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p275-1">
+<p>गरीली</p>
+<p>23122</p>
+<p>गरीया 846904&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-2">
+<p>जयपुर जयपुर</p>
+<p>コントレンシ&#160;<a class="footnote-backref" href="#fnref:p275-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-3">
+<p>घरी 58033&#160;<a class="footnote-backref" href="#fnref:p275-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-4">
+<p>भरतपुर भरतपुर</p>
+<p>8. Ch.&#160;<a class="footnote-backref" href="#fnref:p275-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-5">
+<p>दिकारपुर तयपुर 28593&#160;<a class="footnote-backref" href="#fnref:p275-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-6">
+<p>जोघपुर नारनाट</p>
+<p>20259&#160;<a class="footnote-backref" href="#fnref:p275-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-7">
+<p>नागील मागवाट ५६०४० मीगानेर&#160;<a class="footnote-backref" href="#fnref:p275-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-8">
+<p>वीकांगर&#160;<a class="footnote-backref" href="#fnref:p275-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-9">
+<p>55 2 5&#160;<a class="footnote-backref" href="#fnref:p275-9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-10">
+<p>पार्डा</p>
+<p>सारवाल 4=346 अरबर&#160;<a class="footnote-backref" href="#fnref:p275-10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-11">
+<p>अउनर</p>
+<p>15/10 05593&#160;<a class="footnote-backref" href="#fnref:p275-11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-12">
+<p>मन्त्रमर</p>
+<p>जन्मुर&#160;<a class="footnote-backref" href="#fnref:p275-12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-13">
+<p>उद्यपुर मगड&#160;<a class="footnote-backref" href="#fnref:p275-13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-14">
+<p>+ 12 + 2 22524&#160;<a class="footnote-backref" href="#fnref:p275-14" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-15">
+<p>किंगुलगड़ बिगुलगड़ रोंग ও হাঁদ</p>
+<p>2- 25-&#160;<a class="footnote-backref" href="#fnref:p275-15" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-16">
+<p>होग 32522</p>
+<p>22.341&#160;<a class="footnote-backref" href="#fnref:p275-16" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-17">
+<p>जोटा योग</p>
+<p>12051 a contract solution 21&#160;<a class="footnote-backref" href="#fnref:p275-17" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-18">
+<p>চাৰণী इस गान्द्र ह&#160;<a class="footnote-backref" href="#fnref:p275-18" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-21.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</div>
+</div>
+</a>
+<a href="chapter-23.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. तेरहवाँ अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

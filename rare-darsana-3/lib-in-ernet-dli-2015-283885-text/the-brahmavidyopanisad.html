@@ -1,0 +1,568 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-283885-text/the-brahmavidyopanisad.html">
+<link rel="prev" href="the-pasupatabrahmopanisad.html">
+<link rel="next" href="the-mandalabrahmanopanisad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. THE BRAHMAVIDYOPANISAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-the-brahmavidyopanisad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. THE BRAHMAVIDYOPANISAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Yoga Upanisads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yoga-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE YOGA UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advaya-tarakopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADVAYA-TARAKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amrta-nadopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. AMRTA-NADOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amrta-bindupanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AMRTA-BINDUPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ksurikopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KSURIKOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tejo-bindupanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TEJO-BINDUPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trisikhibrahmanopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TRISIKHIBRAHMANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dars-anopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE DARS'ANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dhyanabindupanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DHYANABINDUPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nadabindupanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE NADABINDUPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pasupatabrahmopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PASUPATABRAHMOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. THE BRAHMAVIDYOPANISAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-brahmavidyopanisad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. THE BRAHMAVIDYOPANISAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-brahmavidyopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE BRAHMAVIDYOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-mandalabrahmanopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MANDALABRAHMANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahavakyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MAHAVAKYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yogakundalyupanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE YOGAKUNDALYUPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yogacudamanyupanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE YOGACUDAMANYUPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yogatattvopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE YOGATATTVOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yogasikhopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE YOGASIKHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-varahopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VARAHOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sandilyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE SANDILYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hamsopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE HAMSOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-brahmavidyopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE BRAHMAVIDYOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-the-brahmavidyopanisad">Chapter 11: THE BRAHMAVIDYOPANISAD<a class="headerlink" href="#chapter-11-the-brahmavidyopanisad" title="Permanent link">&para;</a></h1>
+<h2 id="111-the-brahmavidyopanisad">11.1 THE BRAHMAVIDYOPANISAD<a class="headerlink" href="#111-the-brahmavidyopanisad" title="Permanent link">&para;</a></h2>
+<p>Then (after the acquisition, by one, of the requisite attainments for initiation into the secrets of Brahma- Ae vidya is related the Brahmavidydpanisad (for his eo benefit):</p>
+<p>By the grace of Brahman and that of Visnu of mari . _ vellous power of achieving the impossible deeds, they say ; that the steady (innermost) Fire, (by reducing to ashes the prodigious cotton-wool mountain of the phenomenal world of Ignorance and its concomitants), the esoteric</p>
+<p>Truth underlying Brahmavidya, is the Brahman. “Om”,<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">1</a></sup> relate what is its body, its seat and its three durations. Therein are said to be the three Devas, the three worlds, the three Vedas, the three fires, the three Matras (syllables) and the half Matra (half-syllable) of that three-lettered Siva. (1-3)</p>
+<p>THE AMPLIFICATION OF THE Four MATRAS</p>
+<p>OF THE PRANAVA</p>
+<p>The body of the “A” of the Pranava has been explained by the expounders of the Vedanta as the Reveda, the Garhapatya Fire, the Earth and God Brahma. The “U” of the Pranava has been said to be the Yajurveda, Antariksa (the region of mid-Ether), likewise the Daksina Fire and the Lord God Visnu. The “M” of the Pranava has been said to be the Samaveda, and likewise the upper Ethereal region and the Ahavaniya Fire and the Supreme God Isvara. The “A” has its seat in the middle of the forehead, in the middle of the region of the Sun. The “U” resembles the Moon in its brightness and is well placed in the middle of it (the region of the Moon in the middle of the forehead). The ‘‘M” is like the Fire in appearance, is smokeless and resembles lightning. The three Matras (syllables) are similarly to be understood as of the form of the Moon, the Sun and the Fire. Even as the flame of a lamp stands over it, so also. should the Ardhamatra (the half-syllable) be understood as standing over the Pranava. (4-9) BREAKING THROUGH THE NADIs AND THE SUN BY</p>
+<p>BRINGING SUSUMNA TO BEAR ON THEM</p>
+<p>That transcendent (Susumna) flame is seen to be as subtle as the fibre of the lotus-stalk. That transcendent Nadi, resembling the Sun and_ bursting through the Sun and similarly bursting asunder the seventytwo thousand Nadis, pervading all, stands in the head, as if she is the giver of the boons to all beings. (10, 11)</p>
+<p>ATTAINMENT OF LIBERATION BY THE LAYA OR</p>
+<p>DISSOLUTION OF THE SOUND OF THE PRANAVA</p>
+<p>Even as the sound of a bell cast of Bell-metal (purified sixteen times by being tempered in the juice of the Kanaka plant) finally dissolves itself for attaining peaceful silence, similarly should the Omkara of sixteen Matras be turned into account by the Yogin aiming at the attainment of the all, for his final repose. Wherein the sound of the Omkara of sixteen Matras attains its final dissolution, thereafter is the Brahman sung. That Yogin, who dissolves his inner sense (mind) along with the sound of the Pranava of sixteen Matras makes for that immortal state of becoming one with the Brahman, by giving up the delusion of existence apart from the Atman. (12, 13)</p>
+<p>EXPOSITION OF THE REAL FORM OF THE Jiva</p>
+<p>That which is called the Jiva is of three kinds: the Vital air, radiance and so also the Ether. That Jiva is known’ as Prana (vital air) which is made of a hundredth part of the awn of a grain of wild paddy. They see the Jiva in the inner-most Atman partaking of the nature of Fire, taking his stand in the region of the navel, the pure Truth unalloyed, effulgent, like the Sun, with its rays, the all-pervading transcendent existence, the Brahman. (14, 15)</p>
+<p>EXPOSITION OF THE CAUSE OF BONDAGE</p>
+<p>AND LIBERATION</p>
+<p>The Jiva is always reciting as Japa the letters “Sa” and “Ha” (in the form of “‘So’ham”, ze., “' He am I;” with the elision of the sibilants ‘‘S” and “Ha”, it assumes the form of the Pranava). .This form of the Japa which emanates out of the region of the navel and which by constantly going outwards and back again inwards is uncontaminated by connection with worldly concerns, one should know this, for that very reason, as the impartible Brahman. Even as the ghee though different from milk is identical with it at its source, even so, the Jiva becomes one with its prime source, the Paramatman, through the five-fold Pranayamas (viz., Pranayama, Pratyahara, Dharana, Dhyana and Samadhi) and taking its stand in the seat of the heart, with the four-fold aspects (of Vis’va, Taijasa, Prajfia and Turiya) engages itself in the investigation of bondage, liberation and their effects. When the sphere of the Sugumni, shining at the top of the Maladhara and the triangular Svadhisthana Cakras in the physical body is not pierced through by the Ksiradanda (milky-white shaft) of the subtle power of the Susumna then, in this body, without rest, the great bird (Hamsa) takes its residence at once, taking hold of the ignorance of the Atman, and abides, moving restlessly therein, as long as the knowledge of the Atman is attained. With the outgoing of breath from the body, the Jiva attains the state of cessation of diverse aspects (consequent on cessation of functioning of his internal organs) and is released from the bondage of worldly existence (having attained the final end of all existence), on meditating upon the divisionless Brahman standing in the Akasa of the heart. He is sung as the Hamsa, who knows the Hamsa seated in his heart, with the sound of the Anahata Akds’a, the self-luminous consciousness and Bliss. : (16-21) THe ATTAINMENT OF THE PARAMES'VARA POSSIBLE</p>
+<p>ONLY THROUGH HAMSAVIDYA</p>
+<p>After giving up Recaka and Pitraka, the Yogin with a sharp intellect, taking his stand on the Kumbhaka -and having attained equilibrium in the region of the navel, should bring under control the Prana and Apana vital airs. Eagerly drinking the savoury nectar stationed in the head, in a state of mental abstraction and bathing the great god shining like a lamp in the middle of the navel, with that nectar alone, he who recites Japa of ‘“Hamsa”, “ Hamsa”’, for him there is no dotage, death, nor disease in this world. Every day should he practise thus for the attainment of mystic, powers, such as Anima or attenuation. The man who delights in constant practice of this kind attains the state of Isvara (wielding marvellous Yogic powers). Many have, by resorting to various paths, attained the state of perpetual existence. In a world, where the Hamsavidya has ceased to exist, there is no means to be adopted for the state of perpetual existence.</p>
+<p>(21-26)</p>
+<p>RuLE FOR DEVOTION TO THE GURU</p>
+<p>OF HAMSAVIDYA</p>
+<p>He, who bestows the great lore, known as the sacred and superb Hamsavidya, one should always betake to service under him, with superior wisdom. Whatever, in this world, whether productive of happiness or misery or otherwise, is the mandate of the Guru, that the disciple should carry out with pleasure, without any scruple whatsoever. Having acquired proficiency in this Hamsavidya by constant attendance on the Guru, and attained the direct knowledge, of his own accord, that the Atman is no ether than the non-fickle Brahman, that person (the disciple) should renounce, as he would the dust of his feet, all relationship with the body, his kith and kin and the like, along with the Varnas (castes) and Asrainas (stages in life), the Vedas, the Sastras and all other things. A person should ever develop devotion to the Guru, for attaining great excellence. The Guru alone is Hari incarnate; so says the S'ruti. . (26-31)</p>
+<p>THE ATTAINABILITY OF THE PARAMATMAN</p>
+<p>SOLELY THROUGH THE VEDAS AND THE GURU</p>
+<p>What is related by the Veda, that is the supreme end of existence. There is no doubt about it. Therefrom flow all things. Should there be divergence from the Veda, that will not afford sanction. Anything without sanction will contribute towards utter ruin. That which stands in the body has parts. That which is rid of the body is the indivisible one (Brahman). While this (Brahman) is attainable only through sound precept why then should it be said to be lccated in every direction ? Whoever says in whispers, “ Hamsa”’, “Hamsa’’, that Hamsa is Brahman, Visnu and Siva. One should obtain from the mouth of the preceptor the path leading to the Hamsa that is directly cognized and faces in all directions. The Hamsa stands in this body of the Purusa (Isvara), even as the oil is in the oil-seed and fragrance is in the flower. He stands pervading the exterior and the interior. (32-35) DISCRIMINATING BETWEEN THE FINITE AND THE</p>
+<p>INFINITE ForMS OF THE ATMAN Even as a torch-bearer in quest of treasure should, on finding the treasure, give up the torch, one should, on coming to realize, through knowledge, the quest of all knowledge (the Brahman), give up knowledge thereafter. One should know the finite as resembling a flower, while its fragrance is infinite. One should know that a tree has finite branches, but its shadow is infinite. The finite existence and the infinite existence (the Jiva and the Paramatman) prevail everywhere. The expedient is the finite (Jiva), while the end sought is the infinite (Brahman). In the finite (Jiva) is the finite existence, while in the infinite (Brahman) is the infinite existence. The one-measured (A), the two-measured (AU), and the three-measured (AUM), on account of their difference are finite. The haltmeasure should be known as the infinite, the transcendent Brahman, far above the five Atmans with their five seats in the heart, etc.; what is above that, transcends what is transcendent. There is nothing beyond the transcendent. The finite Atman is described as of five different ways with five deities. The seat of the heart is of Brahman; in the throat takes his abode Visnu; Rudra stands in the middle of the palate; Mahes'vara stands on the forehead; one should find the Sadas‘iva (that never swerves) at the tip of the nose; at the end of which is the supreme seat. There is nothing beyond the transcendent as that itself transcends all. This is the conclusion arrived at by the Sastras. That seat one should know as the Dehatita (what transcends the body), wherein is seated the innermost Atman which is twelve digit-lengths from the tip of the nose, At the end of that, one should know that (the all-transcendent Paramatman). Seated there, the almighty (Brahman) pervades everywhere.</p>
+<p>(36-43)</p>
+<p>THE YoGa, HAVING To BE KEPT A PROFOUND . SECRET FROM THE UNQUALIFIED, COULD BE BESTOWED ONLY ON THOSE BEST Ape QUALIFIED FOR IT</p>
+<p>With the mind directed elsewhere, and the eyes let fall on something else, even should it be so, the Yoga of Yogins has an uninterrupted course. This fruit of Yoga is worthy of being kept a profound secret and is conducive of doing great good. There is nothing else beyond this, there is nothing else which is conducive of as much good as the Yoga. Having attained the nectar of pure knowledge, wherewith the transcendent, imperishable existence (the Brahman) could be determined, the profoundest of profound secrets, worthy of being scrupulously hidden from view, worthy of being grasped with great effort, from the mouth of the great preceptor, one should not bestow it.on any account, either on an undeserving son or on an undeserving pupil. This science should be bestowed on a devoted pupil, who looks upon his Guru as God-incarnate, and is ever intent on devotion to the Guru. One should not bestow it on others. Should he do so, the bestower of it reaches hell and shall, at no time thereafter, succeed in its accomplishment, (44-48)</p>
+<p>EVEN FOR ONE POSSESSED OF THE MERE KNOWLEDGE OF THAT SCIENCE THERE IS NOT THE POSSIBILITY OF BEING TOUCHED WITH VICE AND</p>
+<p>VIRTUE</p>
+<p>He who has acquired the knowledge of this science, whether he is a householder or a celibate, or a dweller in a forest, or a mendicant, wherever he may be, having knowledge of the transcendent imperishable existence always, whether functioning or attached to the functions of worldly existence, attains happiness, even when about to enter another body. That man, in whatever of the several states he may be, by the mere knowledge of this science, is not touched, either with the merit earned by the performance of Horse-sacrifices and the like observances or the sin attached to the slaughter of a Brahmana and other sinful acts.</p>
+<p>(49-51)</p>
+<p>THE THREE KINDS OF. PRECEPTORS</p>
+<p>The supreme Guru is known as_ the prompter, the awakener, and the bestower of liberation. The preceptor should be known as of the above three kinds in this world. The prompter would show the pupil the path by pointing out that he should resort to the practice of meditation of the form, “I am the Brahman”. The awakener will point to the Supreme seat by awakening in the pupil the strong belief indicated by “ That thou art, Thou art that”, while the bestower of liberation is the transcendent Brahman, the Isvarawhich imparts to him the truth, ‘ All is of my form.</p>
+<p>Thou wilt attainme. There is not even a speck beyond me”—on knowing which, one attains immortality.</p>
+<p>(51-53) bie THE PERFORMANCE OF SACRIFICE IN THE</p>
+<p>IMMEDIATE PRESENCE OF THE SUPREME BEING,</p>
+<p>BY APPLYING ONE’S SELF TO THE PRANAVA-HAMSA</p>
+<p>Listen, O Gautama, to a brief account of the sacrifice to be performed in the immediate presence of the Supreme Being, in the body itself, by performing which the performer reaches the eternal and undecaying state. In this body should he see the Bindu and the Brahman which has no parts, of his own accord.</p>
+<p>The knower of the pathway always sees the two courses (northern and southern, 2.¢., the junction of the</p>
+<p>Ida with the Pingala and vice versa) and the equinoxes</p>
+<p>(the entry of the Prana in the Murdhan or crest of the head and the Muladhara). Having previously performed the Recaka, Piraka and Kumbhaka, for one Yama</p>
+<p>(three hours) everyday, O son, and having recited as</p>
+<p>Japa (the Omkdra and the Hamsa-mantra) along with ° We the application of his mind to their full import he Ee should, in the proper order, reverently worship the</p>
+<p>Brahman, commencing with prostration and assuming the Cinmudra (and thus being lost in communion with it, and uttering the words “He am I.”) This eclipse of the Sun, O child, is thought of as the direct sacrifice.</p>
+<p>eS (53-57) THE ATTAINMENT OF BECOMING ONE WITH THE BRAHMAN THROUGH THE KNOWLEDGE OBTAINED</p>
+<p>FROM HAMSAYOGA</p>
+<p>It has been said that from knowledge is attained the oneness of the inner and the outer Atmans, even as water becomes one with water. By the travails in the persistent practice of the course of Yoga, these good results flow and the Yogin becomes a Jivanmukta. For the reason that by the practice of Yoga the Yogin becomes divorced from all suffering and pain, he should always practise Yogic meditation and acquire wisdom and, simultaneously with the dawning of wisdom, become merged with the Brahman. He who utters the Hamsa-mantra, “Hamsa am I,I am that Hamsa”, always attains the knowledge and therefrom, simultaneously assumes the real form of the Hamsa, the - transcendent Brahman. (57-59)</p>
+<p>Tue PLACE FoR ACQUIRING HAMSA</p>
+<p>The Hamsa, the unswerving Brahman has his abode in the heart, in the middle of the body of all living beings. The Hamsa alone is the supreme Truth. The Hamsa alone is the true existence. The Hamsa alone is the supreme Vedic Text. The Hamsa alone has the sanction of the Vedas. The Hamsa alone is the absolute Rudra. The Hamsa alone transcends the transcendent. The Hamsa alone is the Mahesvara that takes his stand amidst all the gods. The Hamsa alone is the fifty-one eternal verities commencing from the Prthivi (Earth) and ending with S'iva, He alone the fifty-one letters commencing from “ A” and ending with the Kita (Ksa), that are the constituents of the</p>
+<p>Alphabet. (60-63) Cpe THe PRACTICE OF SAMADHI PRECEDED BY THE</p>
+<p>MEMORIZING OF THE HAMSA-MANTRA</p>
+<p>Nowhere do people recognize a Mantra made up of sounds which have no counterparts in the Alphabet.</p>
+<p>One should seek protection at the hands of that peerless Hamsa radiance, Daksinamirti, well placed in the midst of the gods and facing the South and assume the Jfidanamudra posture. He should ever be engaged in concentration, ever memorizing the Hamsa-mantra reflecting on that clear crystal-like form, the divine form that is peerless, that has its seat in the middle region of the body, the transcendent Hamsa of the form of the Janamudra. ~ (63-66)</p>
+<p>EXPOSITION OF THE POSTURE ASSUMED BY</p>
+<p>THE Hamsa \: j s The five vital airs, Prana, Apana, Samana, ae Udana and Vyana, in conjunction with the five inner senses of motor-action, are enthused by the strength of Kriyas'akti) power of doing deeds) ; the five vital airs Naga, Ktrma, Krkara, Devadatta and Dhanafijaya, in conjunction with the inner senses of perception, are enthused by the strength of Jfidnas’akti the power of knowledge) ; the Harnsa alone stands in the form of the fire in the Muladhara, midway between the two Saktis; the Hamsa, by whom is assumed the Khecarimudra posture, at the tip of the nose and the two eyes, having taken the form of the Sun takes his stand at the cakra of the navel, the tip of the nose and the two eyes. (66-69)</p>
+<p>THe MODE OF PRACTISING THE HAMSA-YOGA</p>
+<p>They say that the Vais'vdnara fire stands in “A” (Maladhara), in ‘“‘U”, the heart, and “ M”’, the middle of the eyebrows: one should kindle it with the power of the Prana (vital air) ; the Granthi or knot of Brahman is situated in “A”, the knot of Visnu in “U” and the knot of Rudra in ‘‘M”: these three one should burst asunder with the air of the knowledge of that Hamsa generated by “A”, “U” and“ M”. In“ A” stands Brahman, in ‘“ U.” stands Visnu and in “ M” stands Rudra: thence, the end of the Pranava is what transcends all, viz., the supreme being (the unqualified Brahman). When, by the Yogin assuming the Siddhasana posture, after constricting the throat with the Jalandharamudra, the root of the Kundalini-nadi, (as well as the vital air, introspection and the like) is arrested with the help of the Kundalini-sakti, this Yogin’s tongue, as also the sixteen-limbed Pranava moving upwards into the Ghantika recess is pressed very much, and with an attenuated form enters the ne ot encs See cavern of the Brahman. Then the Trikiita (the junction of the three Nadis in the middle of the brow) leading to the threefold directions of Golakha (the primordial Akasa or Ether), Nikhara (the Cidakdas’a) and Trisankha (the Brahman devoid of the three kinds of pleasure and pain generated by desire, non-desire and other desire than for itself) and the adamantine Omkara enter the orifice between the two eyebrows with the duct leading upwards. Through this, forcing the Kundalini and the vital airs, bursting through the © Mandala or region of the Moon, performing the Vajrakumbhakas (of Siryojjayi, Sitali and others) he should bind the nine orifices with a pure mind, mounted on vital air, with enthusiasm and at the same time with an equipoised mind. In the seat of the Brahman there will become manifest Nada (sound). The Candrakala, known as Sankhini, will shower nectar. Then the knower of the Brahman should discover the lamp of knowledge (the innermost radiance of the Brahman) which lifts up the six centres of energy (opening downwards) having become one with it. One should always worship God, the Lord of all, inherent in all living beings, after seeing with his own eyes, Him who is of the form of knowledge, the non-ailing, that is manifest with a divine form, himself pervading all and devoid of all taint, and should utter the Hamsa-vakya, “I am the Hamsa, the Hamsa alone am 1”. The Hamsa, abiding in the body of all living beings, is the Grantha of knot of the Prana and Apéana (vital airs) and is styled the Ajapa. The Hamsa, which always rises and falls 21,600 times a day, is known as “ So’ham (z.¢., lam the Hamsa). The ascetic should always meditate on the Adholinga (the Vairajatattva) in the first part (Muladharacakra of the Susumnanadi); on the fame of Fire (in the Anahata, the innermost Atmalifiga) at the end of the Susumnanadi; and on the Jyotirlinga in the middle of the brows, with the realization “I am He”, (69-80)</p>
+<p>Tue REAL Form oF THE ATMAN TO BE COoN-</p>
+<p>TEMPLATED UPON BY THE HAMSA-YOGIN</p>
+<p>The unswerving am I ; the unthinkable am I ; the non-conjecturable am I; the originless am I; the invulnerable am 1; the non-embodied am I; the limbless am 1; the fearless am 1; the soundless am I; the formless am 1; the intangible am I ; the secondless am I; the tasteless am I; the flavourless am I ; the beginningless and the immortal am I; the imperishable am I; the sexless am I; the dotageless am I; the partless am I; the lifeless am 1; the non-mute am I; the incomprehensible am I; the unartificial am I; inherent in the inmost am I; the ungraspable am I; the non-demonstratable am I; the non-descript am |; the clanless am I; the bodyless am I; the eyeless am I; the speechless am I; the invisible am 1; the casteless am I; the indivisible am 1; the marvellous am 1; the unheard of am I; the unseen am I; the quest am I ; the immortal am 1; the airless am 1; the Etherless am 1; the radianceless am I; the non-transgressor am I;- the tenetless am I ; the unborn am I; the subtle am I; the changeless am I; the motionless am I ; the inertia-less am 1; the rhythmless am I; the unqualified am I; the illusionless of the character of experience am I; the oes propless am I; the non-functioning am I; the non-dual i am 1; the Ptrna or full with Akadra or Visnu am I; the we non-affected am I; the immediate am I ; the earless am</p>
+<p>I; the lengthless am I; the indistinct am I; the non-ailing am I; the palpable non-dual Bliss and Wisdom am 1; the unalterable am I; the desireless am I; the impurity-less; the non-doer am I; the peerless am I; hd I am devoid of the consequences of ignorance; I am ee beyond the range of speech and the mind; I am not . mean; I have no sorrow; doubt have I not; nor have</p>
+<p>I (the flame of) anger; I have neither beginning nor the middle nor the end; I am like Ether; I am of the form of the Atma-caitanya (Self-consciousness) ; I am the palpable Bliss and Consciousness; I am of the form of the nectar of Bliss; I take my stand in the</p>
+<p>Atman; I am the interyal; I long for the Atman; I am the transcendent Atman from the Ether; I am the</p>
+<p>Isvara; I.am Ivana; I am the adorable; I am the highest Purusa ; I am the exalted ; I am the all-witness;</p>
+<p>I am higher than any other entity ; I am the absolute;</p>
+<p>I am the farsighted ; I am the controller of all action;</p>
+<p>I am the lord of the senses; I have the Brahmarandhra as my abode; I am the saviour; I am the eye of eyes; 1 am Consciousness and Bliss; I am the</p>
+<p>Supreme Will; I am palpable Consciousness; I am full of Consciousness; I am full of radiance; I am ancient; I am the luminary of luminaries; I am the witness of inertia; I am the Turya-turya; I am beyond darkness; I am divine; I am the God; I am incapable of being seen; I am the revealed Veda; I am the Pole-star; I am eternal; I am the faultless; I am inactive; I am without impurity; I am flawless; I am conceptionless; I am undescribable; 1 am immobile; I am the changeless; I am the ever-hallowed; Iam devoid of qualities; I am devoid of desire; I am devoid of sense-organs; I am the controller; I am devoid of wants; I am devoid of parts; I am the Purusa, the Paramatman; I am the ancient, the Supreme Being; I am the transcendent and the non-transcendent ; Iam the enlightened; I am the tranquillizer of the phenomenal world; I am the excellent nectar; I am the complete overlord; I am the time-honoured ; I am the full Bliss and the one awakening; I am the innermost one essence; I am the well-known; I am the quite tranquillized ; I am the resplendent great Lord; I am that which should be thought of as but one without a second and as differentiating the dual and the non-dual; the awakened I am; the protector of all beings Iam; the lord in the form of radiance am I; I the great god, Mahadeva; I am the great knowable, the Mahes'’vara; I am the liberated ; the all-powerful am I; the adorable and the all-pervading am I; fire am I, the Vasudeva, with eyes glancing from the entire Universe ; the greater than the Universe am 1; the bright Visnu, the creator of the Universe am I; the pure I am; the white, the tranquillizer am I; the eternal am 1; I am the Siiva; I dwell in the inmost hearts of all beings as the Atman; the ever-existing am I; I am what shines always and always take my stand in my own greatness; I am the self-luminous in the interior of all and the lord of all; I am the presiding resident over all beings; I am the all-pervading Svaraj (king holding sway over the Atman); I am the all-witness, the Atman of all; the dweller in the Guha or the heart—caves of all beings; I am the manifestation of all the senses and their gunas (qualities), and yet devoid of all the senses; have my seat beyond the three states (waking, dreaming and sleeping); I bestow my favouronall. I am the Atman, full of Sat or Existence, Cit or Consciousnesss and Ananda or Bliss; I am the receptacle of the Prema or Love of all; I am Existence, Consciousness, and Bliss alone; I am the palpable Consciousness that is self-luminous; I am of the form of satva, inhering in all, as the Atman with accomplished existence alone; I am existence alone, which is the basis of all; I am the breaker of the bonds of all; I am the swallower of everything; I am the all-seeing; I am the enjoyer of everything. He who knows the truth or reality thus is indeed said to be the Purusa—thus the Upanisad. , (81-111)</p>
+<p>[This Upanisad, which is the forty-eighth among the 108 Upanisads and forms part of the Sukla Yajurveda, after dealing with the subtle Astanga-yoga, treats of the essentials of Raja-yoga, by explaining its constituents—the three kinds of Introspection, the fivefold Akas’a, the two-fold Taraka, etc.]</p>
+<p><em>Scan pages 210–228 of the <a href="https://archive.org/details/in.ernet.dli.2015.283885">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p210-1">
+<p>the monosyllable, is the Brahman. This is what has been said by the expounders of the Vedanta. I shall presently&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-pasupatabrahmopanisad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. THE PASUPATABRAHMOPANISAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. THE PASUPATABRAHMOPANISAD
+</div>
+</div>
+</a>
+<a href="the-mandalabrahmanopanisad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. THE MANDALABRAHMANOPANISAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. THE MANDALABRAHMANOPANISAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

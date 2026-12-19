@@ -1,0 +1,580 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg159-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. श्रीशिवतत्त्व - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1935 Tatva Vichar Ishwar Tantra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रसंख्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. तत्त्वविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 श्रीशिवतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. नाममहिमातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भक्तभावतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भगवद्भजनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. साधनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. सुखदुःखतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शरणागतितत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्मतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 श्रीशिवतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: श्रीशिवतत्त्व<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 श्रीशिवतत्त्व<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>श्रीशिक्तन्व</p>
+<p>Carl Star</p>
+<p>बल्टे भक्तजनाश्रयं च वरदं वन्दे शिवं शङ्करम् ।</p>
+<p>(अपराधमक्षनस्तोत्राव्)</p>
+<p>गवान् शिवकी चर्चा सचिदानन्दघन परमेखरकी</p>
+<p>ही चर्ची है। मैं तो यही समझता हूँ कि</p>
+<p>शिवकी महिमा गानेमें हम किसी साम्प्रदायिक</p>
+<p>उद्देश्यको सम्मुख न रखकर उस परात्पर प्रभुकी</p>
+<p>ही मंगलमयी चर्चा करते हैं, जो वेद-शास्रोंमें</p>
+<p>शङ्कर, रुद्र, महेश्वर, विश्वनाय, महादेव</p>
+<p>इत्यादि नामोंसे भी अनेक स्थलोंमें वर्णित है । अतएव कमी मगवान्के किसी नाम-रूपपर, और कमी किसी नाम- रूपपर विचार प्रकट करना युक्तियुक्त ही है। वही लेखनी, वागी और मन सार्थक है जो विश्वपतिके गुण-महिमा-रहस्यका प्रकाश करे । श्रीमद्भागवतमें भी कहा है----</p>
+<p>मृपा गिरस्ता ह्यसतीरसत्कथा</p>
+<p>कथ्यते यद्भगवानघोक्षजः।</p>
+<p>त्त</p>
+<p>श्रीशिवतत्त्व</p>
+<p>808</p>
+<p>तदेव सत्यं तदु देव मङ्गलं</p>
+<p>तदेव पुण्यं भगवद्गुणोद्यम्॥</p>
+<p>नदेय रम्यं रुचिरं नवं नवं</p>
+<p>तदेच शश्वन्मनसो महोत्सवम ।</p>
+<p>तरेव शोकार्णवज्ञीयणं नणां</p>
+<p>यदत्तमश्लोकयशोऽचगीयते ॥</p>
+<p>(22122186-89)</p>
+<p>'जिस कथामें भगवान् अधाक्षजवां चर्चा नहीं है वह असत् और मिथ्या है। जिस कथामें भगवान्के गुणगणवर्णनका प्रसङ्ग हैं. वहीं सन्य महाखदायिना और पुण्यमयी है । जो उत्तमस्रोक भगवान्के यशसे पूर्ण हा वहां परमरमणीय और पल-पलपर नित्य नर्यान है; वहाँ महान् उत्सवखरूप है और वहाँ मनुष्योंके शोक- सागरको सुखानेवाला है । जगत्में जिस प्रकार खान-पान, रहन- सहन, वेश-भूपामें सत्र मनुष्योंकां एक-सी रुचि नहीं होती, वैसे ही भगवत्-उपासनामें भी सबकी एक-सी रुचि होना सम्भव नहीं है। यह अवस्य है कि युक्त और वैध आहार-विहार चाहे भिन्न-भिन्न प्रकारका क्यों न हो, उसका परिणाम शरीररक्षा आदि समान ही होता है; परन्तु उसीके अयुक्त और अवैध होनेपर फलमें समानता नहीं रहती। वैसे ही उपासनामें नाम-रूपका भेद होनेपर भा युक्त और वैध उपासनाका परिणाम सर्वत्र एक ही होता है, अवैध-अयुक्त होनेसे ही फलमें भेद हो जाता है।</p>
+<p>प्राचीन आर्य ऋपियोंने सचिदानन्दघन परमात्माके अनेक नामों और रूपोंके भेदसे भिन्न-मिन्न प्रकारकी उपासनाकी विधि</p>
+<p>तत्त्वविचार १०२ शास्रोंमें बतलायी है। इन सब विभिन्न उपासनाके भेदके मूलमें भाव, उद्देश्य, हेतु सव युक्तियुक्त रक्खे गये हैं । हाँ, यह वात अवस्य है कि जनसाधारण अपने-अपने भाव, उद्देश्य और रुचिके अनुसार नाम-रूपकी उपासनाको पसन्द करते हैं । सकाम उद्देश्य- के अतिरिक्त यदि निष्काममावसे भक्ति-अद्धासे युक्त होकर भगवान्के किसी भी नाम-रूपकी उपासना की जाय तो परिणाम सबका कल्याण ही है । पुष्पदन्त भक्तने कहा है---</p>
+<p>त्रयी सांख्यं योगः पशुपतिमतं वैष्णवमिति</p>
+<p>प्रसिन्ने प्रखाने परसिद्मदः पथ्यमिति च।</p>
+<p>रुचीनां वैचित्र्यादजुकुटिलनानापथजुषां</p>
+<p>नूणामेको गस्यस्त्वमसि पयसामर्णव हव॥</p>
+<p>( शिवमहिम्न ७)</p>
+<p>'तीनों वेद ( वेदविहित मार्ग ), सांख्य ( कापिल्मतानुसार</p>
+<p>मार्ग), योग (पतञ्जलिऋषिनिर्दिष्ट मार्ग), पाद्यपत शाल</p>
+<p>( शैवमत ), वैष्णव ( वैष्णवमत ) इत्यादि अनेक विभिन्न मार्ग हैं;</p>
+<p>इनमेंसे किसीके मतसे कोई मार्ग श्रेष्ठ और हितकर है तो किसीके</p>
+<p>मतसे कोई मार्ग । परन्तु मनुष्योंके रुचिवैचित्र्यके कारण अर्थात्</p>
+<p>रुचिमेदसे सरल और कुटिल अर्थात् कठिन प्रतीत होनेवाले नाना</p>
+<p>मार्गोंसे चलनेवाले मक्त उसी एक देवाधिदेव महादेवको प्राप्त</p>
+<p>होते हैं, जैसे अनेक नदियोंका जल मिन्न-मिन्न मागोंसे सीधा या</p>
+<p>टेढ़ा घूम-फिरकर अन्तमें एक समुद्रमें ही जाकर शान्त होता है।'</p>
+<p>जब हम ताचिक दृष्टिसे शिव-नाम-रूपको विचारते हैं तो</p>
+<p>यही समझमें आता है कि यह उपासना अखिल मुवनपति महेश्वर-</p>
+<p>803 की ही है जो सारे जगत्के उत्पत्तिकर्ता, पालनकर्ता और संहार- कर्ता हैं, जो सारे जगतमें अन्यक्तरूपसे न्याप्त हैं और जिनके अतिरिक्त कुछ भा नहीं है । उपनिपदोंमें कहा है---</p>
+<p>पको हि रुद्रो न हितीयाय तस्ध-</p>
+<p>र्य इमाँलोकानीशत ईशनीभिः।</p>
+<p>प्रत्यङ् जनांस्तिष्टति सञ्चुकोचान्तकाले</p>
+<p>संखुल्य विध्वा भुवनानि गोपाः॥</p>
+<p>( इवेता० ३ । २ )</p>
+<p>‘रुद्र एक है, उन्होंने ( जाननेवालेंने ) दूसरा नहीं ठहराया हैं। जो अपनी शक्तियोंसे सब लोकोंपर शासन करता है, जो सब लोगोंके पीछे दर्तमान है अर्थात् सबमें वर्तमान है और सारे भुवनोंको रचकर रक्षा करता तथा अन्तकालमें समेट लेता है।'</p>
+<p>सर्वभूतगुहाशयः</p>
+<p>सर्वाननकिरोग्रीवः</p>
+<p>सर्वव्यापी स भगवांस्तसात् सर्वगतः शिवः॥</p>
+<p>महान् प्रभुर्चे पुरुपः सत्त्वस्यैप प्रवर्त्तकः।</p>
+<p>सुनिर्मलामिमां प्राप्तिमीशानी ज्योतिरव्ययः॥</p>
+<p>( खेता० ३ । ११-१२)</p>
+<p>‘जिनके सर्वत्र मुख, सिर और ग्रीवा हैं, जो सम्पूर्ण जीवोंके हृदयमें विराजमान हैं, सर्वन्यापी तथा सवके अन्दर रमे हुए हैं वहीं भगवान् शिव हैं । वह शिवमगवान् पुरुप हैं, महान् प्रमु हैं, सत्त्वके प्रवर्त्तक अर्थात् अस्तित्वके आधार हैं; अविनाशो ज्योतिः- खरूप हैं तथा हर एक पदार्थमें अपनी पुण्यतम प्राप्तिके खामी हैं, अर्थात् उन्हीं भगवान् शिवकी कृपासे सर्वत्र उनके पवित्र खरूपकी प्राप्ति हो सकती है।' शाखोंमें कहीं-कहीं शिवको संहारकर्ता</p>
+<p>तत्त्वविचार 808 कहा है, वह भी ठीक ही है; क्योंकि एक ही अखिल भुवनपति महेश्वर तीन रूपसे उत्पत्ति, पाछन और संहारकर्ता वनते हैं। जैसे श्रीमद्भगवद्गीतामें कहा है---</p>
+<p>अविभक्तं च भूतेपु विभक्तमिव च स्थितम्।</p>
+<p>भूतभर्त् च तब्बेयं प्रसिष्णु प्रभविष्णु च ॥</p>
+<p>( 23 1 22 )</p>
+<p>‘वह परमात्मा विभागरहित एक रूपसे ( आकाशके सदश ) परिपूर्ण हुआ भी चराचर सम्पूर्ण भूतोंमें पृथक्-पृथक्के सदश प्रतीत होता है और वह जाननेयोग्य परमात्मा विष्णुरूपसे धारण- पोपण करनेवाला, रुद्ररूपसे संहार करनेवाला और व्रह्मारूपसे उत्पन्न करनेवाला है ।'</p>
+<p>यहाँ कार्यभेदसे एक ही परमात्माके तीन नामोंका वर्णन है। श्रुतिमें भी कहा है---</p>
+<p>सर्वं खल्विदं ब्रह्म तजालानिति शान्त उपासीत।</p>
+<p>(छान्दोग्य० ३।१४।१)</p>
+<p>'यह सत्र ब्रह्म है; क्योंकि उससे उत्पन्न हुआ है, उसीमें लीन होता है और उसीमें स्थित है। अतएव शान्त होकर उसीके घ्यानमें स्थित होना चाहिये।'</p>
+<p>यहाँ भी एक ही परमात्माको भिन्न-भिन्न कार्योंका कर्ती वतलाया है। जगत्पति प्रमात्मा तीन नहीं हैं, एक ही हैं; एकहीके कार्य- भेदसे नाम-रूपोंका मेद पाया जाता है। जो लोग शिवको केवल संहारकर्ता मानकर उपासते हैं वे छोग शिवके एक ही अंगकी</p>
+<p>उपासना करते हैं । उनकी उपासना पूर्ण उपासना नहीं समझी</p>
+<p>श्रीवित्वतत्त्व</p>
+<ol>
+<li>जा सकता । यह वात पाठकोंका सेवामें पहले भी निवेदन की जा चर्का है कि उच कोटिका साधक या भक्त अपने इष्टदेवको किसी भी अंशमें खर्य नहीं कर सकता । उसके इष्टदेवसे ऊँचा और कुछ नहीं है, उसमें अपूर्णता किसी भी अंशमें नहीं है । अपरिमित, अपरिच्छिन शक्तिवाला ही सर्वकाल और सर्वदेशव्यापी होता है। उपर्युक्त वर्णनसे भगवान् शिवके साकाररूपमें कुछ भी विरोध नहीं आता। विष्णु भगवान्के जिस प्रकार दो रूपोंका वर्णन पाया जाता है-एक अव्यक्त ( व्यापक ) और दूसरा व्यक्त ( साकार ), उसी प्रकार भगवान् शिवके भी दो रूप हैं---एक अव्यक्त ( सर्वव्यापक ) और दूसरा ( कैलासपुरीनिवासी साकार शिव ) । साकार शिवकी अनेक छीलाओं और चरित्रोंका वर्णन पुराणोंमें मिलता है । शिव- भक्त शिवकी जिस रूपसे उपासना करता है, सची भक्ति और श्रदा होनेसे उसा रूपमें उनका दर्शन भी पाता है। साकाररूपमें भी प्रधान दो भेद हैं---एक हस्तपदमस्तकादि पूर्णाङ्ग-विशिष्ट दिव्य स्थृल रूप ( यहाँ 'स्थूल' शब्दसे पाश्चमौतिक देह नहीं समझनी चाहिये ) और दूसरा सूक्ष्म रूप अर्थात् शिवलिङ्ग। शिवभगवान्- के सरूपका जो वर्णन पाया जाता है वह उच कोटिके वैज्ञानिक भावोंसे पूर्ण है। उसका किञ्चित् दिग्दर्शन यहाँ कराया जाता है---</li>
+</ol>
+<p>भगवान् शिव विरक्त और त्यागी हैं, स्मशान उनका निवास- स्थान है, भस्म उनका अङ्गराग है, पिशाच उनके सहचर हैं, वे मुण्डमालको धारण करनेवाले हैं—</p>
+<p>श्मशानेप्वाकीडा सारहर पिशाचाः सहचरा-</p>
+<p>श्चिताभस्मालेपः स्नगपि नृकरोटी परिकरः।</p>
+<p>( ज्ञिवमहिम्न २४ )</p>
+<p>तत्त्वविचार 308</p>
+<p>ऐसे प्रभु जिनके उपास्यदेव हैं वे भक्त कभी विषय- भोगाभिलापी नहीं हो सकते । प्रायः शिवके उपासक त्यागी, संन्यासी और विरक्त पुरुप ही देखे जाते हैं, विरक्तकी उपासना विरक्त होनेसे ही वनती है । शिवका वल हैं पशुचर्म, भूपण हैं रुदाक्ष और सर्प, केशप्रसाधनके स्थानमें है जटा, अवल्म्वन भिक्षा, वाहन वृपभ तथा आक-धत्रा आदि गन्वहीन पुष्पोंसे उनकी पूजा होती है। ये सभी वैराग्यके उक्षण हैं। ऐसे त्यागमूर्ति भगवान्की उपासना वैराग्यवान् ही करते हैं, क्योंकि जब खयं प्रमु वैराग्यकी मूर्ति वनकर वैराग्यकी शिक्षा दे रहे हैं तव विपय- भोग-सम्पदायुक्त होकर उनकी सेवा कभी शोभा नहीं देती। शिवप्रेमी क्या मनोरय करता है---</p>
+<p>स्फुरत्स्फारज्योत्साधवळिततले कापि पुलिने</p>
+<p>सुखासीनाः शान्तध्वनिपु रजनीपु द्युसरितः ।</p>
+<p>भवाभोगोद्वियाः शिव शिव शिवेत्यात्वचसा</p>
+<p>कदा स्यामानन्दोद्गतवहुलवाष्पाष्ठृतदृशः</p>
+<p>,( मर्नुहरेः वैराग्यशतके ८५ )</p>
+<p>‘जहाँ गुम्र ज्योत्तना फैली हुई हो, निर्मल स्वल हो, ऐसे</p>
+<p>गंगातटपर सुखसे वैठे रहें; जव सब घ्वनि शान्त हो जाय तव</p>
+<p>रात्रिमें आर्तखरसे ‘शिव-शिव-शिव’ कहते हुए संसारके भोगोंसे</p>
+<p>व्याकुल हों और आनन्दके आँसुओंसे नेत्र पूर्ण हो रहे हों; ऐसी</p>
+<p>अवस्था हमारी कव होगी ?'</p>
+<p>महादेवो देवः सरिदपि च सैपा सुरसरि-</p>
+<p>दुगुहा एवागारं वसनमपि ता एव हरितः।</p>
+<p>श्रीधिावतत्रव</p>
+<p>209</p>
+<p>कालोऽयं वतमिदमदैन्यवतमिद</p>
+<p>सहद्वा</p>
+<p>कियद्वा वर्ष्यामो वटविटप पवास्तु वयिता॥</p>
+<p>( मग्र हरेः वैराग्यशतके १०४)</p>
+<p>'महादेव ही एक देव हों, गंगा ही नदी हो, एक कन्दरा ही घर हो. दिशा ही बल हो. काल ही मित्र हो, किसीसे दीनता न करना ही बत हो और, कहौंतक कहें, बटबूक्ष ही हमारी बछमा हो।' इन्यादि झिवमक्तोंके मार्वीके नमूने हैं। शिवका वर्ण द्वेन हैं, जो वर्णहीन ज़ुद त्रसका प्रतिपादक है ।</p>
+<p>शिवके त्रिनंत्र-त्रिकाल अर्थात् भूत, भविष्यत्, वर्तमानके जान या सर्वजताके प्रतिपादक हैं ।</p>
+<p>शिवका त्रिज्ञूल-आधिदेविक, आधिभौतिक, आध्यात्मिक तीन प्रकारके शुन्शेंसे वचानेवाला है।</p>
+<p>शिवका मुण्डमालाका घारण-मृत्युको स्मरण करानेवाला है, जिससे संसारमें आसक्ति नहीं रह जाती ।</p>
+<p>शिवका विषपान-विषय-भोग ही विष हैं। विषयभोगाभिलापी विपजर्जरित समझे जाते हैं । वे लोग त्याग-वैराग्यकी महिमाको नहीं जानते । संसारमोग ही उनका चरम लक्ष्य है, परन्त विचारवान् ज्ञानी भोग-विलाससे उदासीन रहते हैं और त्याग- वैराग्य ही उनका ल्स्य होता है । कहा भी है-</p>
+<p>या निशा सर्वभूतानां तस्यां जागतिं संयमी।</p>
+<p>यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः॥</p>
+<p>(मगवद्गीता २। ६९)</p>
+<p>इस प्रकारसे जिव विषयमें गरूपी विषकों पान करनेवाले हैं अर्थात इस विपसे छड्ानेवाले हैं।</p>
+<p>यहाँ प्रकृति देवी ही जगन्माना पार्वनीके रूपसे विराजमान हैं. क्योंकि जगत्की उत्पत्ति प्रकृति-पुरुपके संयोगले ही होती है। हमलोग जो शिवके वक्षःस्यलपर कालिकाकी मुनिको देखते हैं उसमें भी यही दिखाया गया है कि निष्क्रिय, युद्ध व्रह्मरूप दिाव शान्तरूपसे स्थित है और प्रकृति या मायारूपी कालिका उस व्रह्मके आश्रित एक देशमें स्थित है । यहाँ एक प्रकारसे जगतका ही सरूप दिखाया जाता है, जो कुछ भी दृझ्य हमलोगोंके इन्द्रिय- गोचर होते हैं वे सब मायिक हैं अथवा प्रकृति देवीके खरूप हैं जो सामने आधेयरूपसे खड़े हुए स्पष्ट दीखते हैं। पर जव साथक गुरुकृपासे शिक्षा प्राप्तकर, प्राकृत सव वस्तुओंसे अपनी दृष्टिको हटाकर, उसके जड़-मूल्में क्या तत्त्व हैं---इस वातकी खोज करता है तव वह शान्तरूपसे स्थित, सबके आधार, कल्याणरूप शिवको पाकर कल्याणको प्राप्त होता है---</p>
+<p>चिश्वस्यैक</p>
+<p>परिवेष्रितारं</p>
+<p>ज्ञात्वा देवं मुच्यते सर्वपाशैः॥</p>
+<p>(द्वेता० ५।१३)</p>
+<p>‘सारे विश्वको बेरनेवाले अर्थात् उसके आधाररूप उस एकमात्र देवको जानकर सत्र फॉसोंसे मुक्त हो जाता है।'</p>
+<p>अव शिवके सूक्ष्म रूपके विपयमें विचार कीजिये । यह भी यक्तियुक्त उपासना है, वास्तविक भावसे अनभिज्ञ होनेके कारण छोग नाना प्रकारकी राङ्काओंके जाल्में पड़ जाते हैं। अद्वापृर्वक</p>
+<p>श्रीशिवतत्त्व</p>
+<p>208 विचार करनेपर ऐसी शङ्काओंके लिये कोई स्थल नहीं रहता। शिवका नुक्म रूप अथवा शिवलिङ्ग शिवखरूपको ही उपासना हैं, शिवके किसी अज़विशेषकी उपासना नहीं है। लिङ्ग शब्दका अर्थ है 'चिह्र'— जैसे विष्णुर्का पूजा झालप्रामझिलामें की जाती है वैसे धी शिवकी पूजा पापाण या मून्मयी शिवलिङ्गमुर्तिमें की जानी है। यहाँ शिवलिङ्ग शब्दमें अन्य किसी प्रकारकी कुत्सित भावना करना अज्ञतामात्र हैं । शाखोंमें अनेक देवताओंकी आराधना उनको हत्तपद्विशिष्ट मृत्तिं न बनाकर अन्य किसी भी आकारके पापाण आदिमें भी करनेकी विधि है और इस आराधनकालमें उस-उस पापाण आदिके आकारकी भावना नहीं रक्खी जाती, वल्कि उन-उन देवांकी ही भावना की जाती है जिनकी पूजा होती है। इस ग्रातको समझनेके लिये अधिक दूर जानेकी आवश्यकता नहीं। केवल आप उन पूजाके मन्त्रोंके अर्थोका ज्ञान कर लीजिये। वस, पता लग जायगा कि वह पापाणकी पूजा नहीं है, देवताओं- को हा पूजा है । उदाहरणरूपमें पार्थिव शिवलिङ्ग वनाकर इस प्रकार ध्यान किया जाता है---</p>
+<p>ध्यायेन्नित्यं महेशं रजतगिरिनिभं चारुचन्द्रावतंसं</p>
+<p>रत्नाकल्पोज्ज्वलाङ्गं परञुम्टगवराभीतिहस्तं प्रसन्नम् । …</p>
+<p>जत्र इस प्रकारके मन्त्रोंको स्मरण करके हम ध्यान करते हैं तत्र हमारी पूजा भी उसीकी होती है जिसका वर्णन मन्त्रमें किया जाता है, अन्यकी नहीं।</p>
+<p>इस प्रकार शिवभगवान्के सभी साकार रूप अत्यन्त</p>
+<p>तत्त्वविचार 280 भावपूर्ण और शिक्षाप्रद हैं, जिनका दिग्दर्शन संक्षेपसे ऊपर कराया गया है । विस्तारभयसे अव यह विपय यहाँ ही छोड़ दिया जाता है और अन्तमें यही निवेदन है कि 'शिव' शब्द कल्याणवाचक, मंगलवाचक है। शिवका नाम 'आद्यतोप' अर्थात् 'र्शाघ्र प्रसन होनेवाला' भी है।</p>
+<p>तुलसीदासजीने कहा है----</p>
+<p>को जाचिये संभू तजि आन।</p>
+<p>हीनदयाल भगत-आरतिहर, खव प्रकार समरथ भगवान ।</p>
+<p>सेवत सलम उदार कलपतर, पारवतीपति परम सजान।</p>
+<p>(विनयपत्रिका ३)</p>
+<p>किसी भी मनुष्यको शैव नाम-रूपसे द्वेप रखकर वैष्णवीय नाम-रूपकी उपासनासे लाम नहीं होता और न वैष्णवीय नाम- रूपसे द्वेष रखकर दौव नाम-रूपकी उपासनासे ही लाभ होता है।</p>
+<p>शास्त्रोंमें तो इस मेदमावको दूर करनेके लिये यहाँतक दिखाया</p>
+<p>गया है कि राम, कृष्ण, विष्णु आदिने शिवकी उपासना की है</p>
+<p>और शिवजीने विष्णु, राम, कृष्ण आदिकी उपासना की है।</p>
+<p>वास्तवमें इनमें कोई मेद नहीं है। उपासना चाहे जिस नाम-रूपकी</p>
+<p>इमलोग करें, किसीमें कोई भी हानि नहीं है; पर अन्य किसी नाम-</p>
+<p>रूपसे द्वेषभाव न रखना ही बुद्धिमत्ता है।</p>
+<p>ॐ यज्ञाग्रतो दूरमुद्ति दैवं तदु सुप्तस्य तथैवैति । दूरक्षमं</p>
+<p>ज्योतिषां ज्योतिरेकं तन्मे मनः शिवसङ्घरुपमस्तु॥ (यजु॰ ३४।१)</p>
+<p>costant</p>
+<p><em>Scan pages 105–115 of the <a href="https://archive.org/details/wg159">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. श्रीरामतत्त्व">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. श्रीरामतत्त्व
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. श्रीशक्ति-उपासना-तत्त्व">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

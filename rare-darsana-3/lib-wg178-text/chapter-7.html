@@ -1,0 +1,704 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-">Chapter 1: भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय<a class="headerlink" href="#chapter-1-" title="Permanent link">&para;</a></h1>
+<h2 id="11-">1.1 भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय<a class="headerlink" href="#11-" title="Permanent link">&para;</a></h2>
+<p>चूर्णकर समुद्रमें फेंकवा दिया। वह चूर्ण समुद्रकी लहरोसे किनारेपर लगा और उसके शेष भाग कीलको एक मछली निगल गई। मछलीको छुब्धक पकड़ ले गया।</p>
+<p>श्रीकृष्णने रात दिन पृथ्वी व आकाशमें उत्पीत देख याद्वोसे कहा कि उत्पातोंकी शांतिके लिये समुद्रपर चलो । सब यादव ऋष्ण और रोम सहित प्रभास क्षेत्रमें गए, निदान जब कुकुर अंधकवंशी और यादव प्रसन्न हो आनंद्से मद्पान करने लगे, तब नाश करनेवाली कलहरूपी आग्ने उत्पन्न हुई। वज्रभूत लकड़ीको ग्रहण कर सब परस्पर लड़ मरे। प्रयुन्न, सांब, कृतवम्मी, सात्यकी, आनिरुद्ध, अकूर आदि सब वज्ररूपी शरोसे परस्पर युद्ध करके हत हुए। कृष्णने भी कुपित हो उनको बहुत मुके मारे । बलदेवजीने शेष यादवोंको मूसलसे मारा ।</p>
+<p>जब बलदेवजीने वृक्षके नीचे आसन प्रहण किया और उनक मुखसे एक महासर्प निकल समुद्रमें प्रवेश कर गया। तब कृष्णने दारुक सारथींसे कहा कि मैं भी इस शरीरको त्यागूंगा और संपूर्ण नगर समुद्रमें डूवेगा, इस लिये द्वारकामें रहना उचित नहीं है। तुम जाकर अर्जु- नसे कहो कि अपनी शक्तिभर जनोंका पाछन करें। जब दारुकने जाकर कृष्णका संदेशा कहा, तब द्वारिकावासियोंने अर्जुन और याद्वोंसहित आकर कृष्णको नमस्कार किया और जसा कृष्णने कहा, वैसाही उन्होंने किया।</p>
+<p>श्रीकृष्ण पैरोंको पैरोंसे मोड़कर योगमे युक्त हुए, उस समय जरानामक छुव्धक मूस- लावशेष लोहेकी कीलसहित वहां आया। उसने मृगके आकारवाले पेरोंको देख उसको तोमरसे वेधा, पीछे भगवानको देख उसने कहा कि हे प्रभो ! सैने हरिणकी शंका करके विना जाने यह काम किया है, आप क्षमा कोजिए। जब भगवान प्रसन्न हुए, तव आकाशमार्गसे एक विमान आया, छुन्धक उसमें बैठ खर्गको गया। छुष्ण भगवानने मनुष्य शरीरको त्याग दिया।</p>
+<p>( ९९ वां अध्याय ) कृष्ण वल्रदेव तथा अन्योंके शरीरोंको देख अर्जुन मोहको प्राप्त हुए । रुक्मिणी आदि आठा रानियोंने हरिके शरीरके साथ अग्निमें प्रवेश किया। रेवती वलरामकी देह सहित सती हुई । वसुदेव की सी, देवकी और रोहिणी भी अग्निमें जल गई । अर्जुनने यथा विधिसे सबका प्रेतकर्म किया। जिस दिन. कृष्ण भगवान स्वर्गको गए, उसी दिन कलियुग उत्पन्न हुआ । समुद्रने उप्रसेनके गृहको छोड कर समस्त द्वारिकाको डुवा दिया।</p>
+<p>अर्जुनने समुद्रके पास वहुतसे धान्य सहित सव जनोका वास कराया। आभीरोंने सलाह की कि यह धनुप वाणवाला अर्जुन ईश्वरको मारकर सियोको ले जाता है, सहसों आभीर अर्जुनके पीछे दौड़े । अर्जुन कप्टसे धनुपपर प्रत्यंचा चढाने लगे, पर चढानेसे उनका मन शिथिल होगया । फिर अर्जुनने शरीको छोड़ा, पर वे भेदन न करसके । निदान अर्जुनके देखते देखते प्रमदोत्तमा (खिये) आभीरोके साथ चली गई। अर्जुन गेदन करने लगे। उसी समय अर्जुनके धनुप, अस्र, रय; और घोडे चले गए।</p>
+<p>अर्जुनने इंद्रप्रस्थमें अनिरुद्व वज्रको राजतिलक दे, हस्तिनापुरमें जाकर युधिष्टिर आदि पांडवोसे सव यत्तांत कह सुनाया । पांडव लोग हस्तिनापुरका राजतिलक परीक्षितको टेकर वनके। चलेगए।</p>
+<p>नस्वेवर्त्त पुराण-( कृष्णजन्मखंड, ५४ वां अच्याय ) श्रीहाणने चयुरेवके प्रभासके यहामे राधिकाका दर्शन किया । उस समय राधिकाका वियोग १०० वर्ष पूर्ण होनेपर श्रीदामा का शाप मोचन हुआ। फिर छुष्णचन्द्र राधिका सहित घुन्दावनमें गए और वहाँ १४वर्ष राधिका सहित रास मंडलमें रहे । कृष्ण भगवाने ११ वर्ष बाल अवस्थामें नन्दके गृह, १०० वर्ष मधुरा और द्वारिकामें और १४ वर्ष अंतके रासमंडलमें रहे । इस तरहसे १२५ वर्ष पृथ्वीमें रहकर कृष्ण भगवान गोलोकमे चले गए। श्रीमद्भागवत-( ११ वां स्कन्ध-६ वां अध्याय ) कृष्णजी १२५ वर्ष} मृत्युलोकमे रहे । इतिहास-मधुरा बहुत पुराना शहर है। चीनका रहेवेवाला यात्री फाहियान सन ४०० ई० में मथुरा आया था । उसने कहा है किं मथुरा बौद्धोंका प्रधान स्थान है । 'हुएत्संग यात्री उससे२५० वर्ष वाद आया था, वह कहता है कि मथुरामें २० बौद्धमठ और ५ देवमन्दिर हैं। सन १०१७ ई० मे गजनीका महमूद मधुरामे आया । उसने यहां २० दिन रहकर शहरको जलाया और मन्दिरोके बहुत असबाब ऌट ले गया। सन १५०० में सुलतान सिकन्दर लोदोने परी तरहसे मधुराको छटा। सन १६३६ मे शाहजहांने मथुराकी देवपूजा उठा देनेके लिये एक गवर्नर नियत किया । सन १६६९-१६७०में औरंगजेवने शहरके बहुतरे मन्दिर और स्थानोंको नष्ट किया । सन १७५६ में अहमदशाहके अधीन २५००० अफगान घोड़सवार एक तिवहारपर मथुरामे आए, उन्होंने सब ऱ्यात्रियोंको बड़ी निर्दुयतासे मारा और बहुतेरोंको कैदी बना लिया।</p>
+<p>वृन्दावन । मधुरासे ६ मील उत्तर यमुना नदीके दहिने किनारेपर वृन्दावन एक म्युनिस्पिल कसवा और प्रख्यात तीर्थ-स्थान है मधुराके छावनी-स्टेशनसे८ मीलकी रेलवे शाखा वृन्दावको गई है, जिसपर छावनी स्टेशनसे २ मील उत्तर मथुरा शहरका स्टेशन है, जहां वृन्दावनके जानेवाले यात्री रेलगाडीमें बैठते हैं। इस सालकी जनसंख्याके समय वृत्रवनमें ३१६११ मनुष्य थे, अर्थात् १६३६९ पुरुष और १५२४२ छियां । जिनमे ३०५२१ हिन्दू, ९७६ मुसलमान, ६५ जैन, २७ सिक्ख आर २२ कस्तान थे। कालीदहको यमुनाने छोड़ दिया है। नीचे लिखेहुए मन्दिरोंके अतिरिक्त वृन्दावनमें शाहजहांपुरवालेका वनवाया हुआ राधागोपालका मन्दिर, टिकारीकी रानीका वनवायाहुआ इन्द्रकिशोरका मन्दिर और दूसरे छोटे बड़े वहुत मन्दिर हैं जो मनुष्य व्रजमें वास करना या उसीमे जन्म विताना चाहते हैं, वे वृन्दावनहीमें निवास करते हैं। यहां कई सदावर्त लगे हैं बहुतेरे पत्थरके मकान बने है । वृन्दावनके पड़ोसमे महारानी अहिल्याबाईकी बनवाईहुई छाल पत्थरकी एक बावली है, जिसमे ५७ सीढिंयां वनी हें। श्रावण मासके शुक्त पक्षके आरंभसे पूर्णिमातक मन्द्रिरोंमें झूलनका वड़ा उत्सव होता है, उस समय हजारों यात्री दुईानके लिये वृन्दावनमे आते हैं । कार्त्तिक, फाल्गुन और चेत्रमें भी यात्रियोकी भीड होती है। वृन्दावनमे जिस स्थानभर बड़े बड़े मन्दिर और मकान बने है, वहां ५०० वर्ष पहले जंगल था। सन् ईस्वीकी सोलहवीं और सत्रहवीं सदीके वनेहुए ४ वड़े मन्दिर है। गोविंददे- वजी, गोपीनाथ, युगलकिशोर और मद्नमोहनका । नए मन्दिरोमे रंगजीका मन्दिर, लाला वावूका बनवाया हुआ मन्दिर, ग्वालियरके महाराजवाला मन्दिर और शाह विहारीलालका मन्दिर अत्युत्तम दर्शनीय है। गोपीश्वर महादेव वहुत पुराने समयके है।</p>
+<p>गोविंदुदेवजीका मंदिर-ग्रन्दावन कसबेमे प्रवेश करनेपर वांई ओर लाल पत्थरसे वना हुआ गोविंददेवजीका विचित्र मन्दिर देख पड़ता है। यह मन्दिर अपने ढवका एकही है, जिसकी शिल्पविद्या और बनावटको देख यूरोपियन लोग चकित हो जातेहैं । यद्यपि यह वहुत बड़ा नहीं है, तथापि इसका मेकदार प्रतिष्ठाके लायक है। वाहरी ओरसे ठीक नहीं जान- पड़ता कि किस तरहसे इसके पूरे करनेका इरादा किया गया था । इसके ऊपर ५ टावरथे, जो नष्ट हो गए है।</p>
+<p>जगमोहनके पश्चिम वगलपर पूर्वमुखका निज मन्दिर है, जिसमें गोविद्देवजीकी मूर्ति थी और अब विना प्राण प्रतिष्ठाकी देव मूर्तियोंका पूजन एक वंगाली बाहाणकी ओरसे होताहै। मन्दिरके पीछे दोनों कोनोंके समीप शिखर टूटे हुए २ मन्दिर हें।</p>
+<p>जगमोहन लगभग १७५ फीट छंचा और इतनाही चौड़ा तीन तरफ खुलाहुआ अपूर्व बनावटका है । इसका मध्यभाग पश्चिमसे पूर्वतक ११७ फीट और दक्षिणसे उत्तरतक १०५ फीट लम्वा है। जगमोहन ४ भागोंसे विभक्त है। मन्दिरके समीपके हिस्सेमे छतके नीचे उत्तर ओर दक्षिण वालाखाने है । इसके पूर्वका भाग बहुत ऊंचा उत्तर और दक्षिणको निकला हुआ हे, जिसमें छतके नीचे वालाखाने हे । इससे पूर्ववाले भागमें छतके नीचे दोमजिले वालायाने हें, और इससे भी पूर्व अंतवाले भागमे पश्चिमके अतिरिक्त ३ और वालाखानें हैं। छनके नीचेके संपूर्ण वालाखाने इस ढवसे वनेहें कि उनमें वैठकर वहुत आदमी जगमोहनके भीतरका उत्पत्र वा नाच अपरसे देख सकें । अङ्गरेजी सर्कारने ३८००० रुपया छणा फर, जिममें जयपुरके महाराजाने ५००० रुपया दिया, हालमें इस मन्दिरको दुरम करवाया है। समय खोदने पर एक मूर्ति मिली, जिसका नाम गोविन्ददेवजी कहा गया । वह मूर्ति पीछे वृन्दावनमें लाई गई । रूपस्वामी और सनातन स्वामी दोनों विष्णवोंके प्रबन्धसे आंवेरके राजा मानसिंहने सन १५९० ईस्वीमें इस मन्दिरको बनवाया और इसमें गोविन्ददेवजीकी मूर्तिकी स्थापना की । पीछे दुष्ट औरङ्ग जेबने इस मन्दिरके तोड़नेका हुक्म दिया, मन्दिरके ऊपरका हिस्सा तोड़ दिया गया । उस समय राजा मानसिंहके वंशके लोग गोविन्ददेवजीको आंवेरमें ले गए, सवाई जयसिंहने जब आंवेरको छोड़कर अपनी राजवानी जयपुर बनाई, तब जयपुरमें राजमहलेक सामने एक उत्तम मन्दिर बनाकर उसमे गोविन्ददेवजीकी मूर्ति स्थापित की ॥ इन्दावनमें श्रीरङ्गीका मन्दिर fi i</p>
+<p>रङ्गजीका मन्दिर--यह मन्दिर द्रविड़ियन ढाचेका मधुरा और वृन्दावनके संपूर्ण मन्दि- रोंसे विस्तारमें वड़ा और प्रसिद्ध है । यह पूर्वसे पश्चिमको लगभग ७७५ फीट लम्बा और उत्त- रसे दाक्षिण ४४० फीट चौड़ा पत्थरसे बना है । गोपुरोमे चारोंओर मूर्तियां बनी हैं । मन्दिर से पूर्व एक बड़ा घेरा है, जिसमें बैरागी लोगोंके रहनेके मकान हैं। और पश्चिम एक दूसरा घेरा है, जिसमें भोजन वा सदावर्त्तके समय कंगले एकत्र होते हैं तथा गाड़ी और एकके खड़े होते है। प्रतिदिन लगभग १०० आदमी मन्दिरमें खिलाए जाते हैं। अनार्य लोग और नीच जातिके हिन्दू मन्दिरके कोटके भीतर नहीं जाने पाते हैं।</p>
+<p>( नं० १ ) रंगजीका निज मन्दिर पत्थरकी ३ दीवारोसे घेरा हुआ है । सबसे भीतरके घेरेके आंगनमें पूर्व मुखका छतदार मन्दिर है, जिसमें तीन देवढ़ीके भीतर रंगजीकी मनोहर मूर्ति है। जिसके समीप धातुविग्रह कई एक चल मूर्तियां हैं, जो उत्सवोंके समय फिराई जाती हैं. मन्दिरसे आगे उत्तम जगमोहन है, जिसके स्तंमोंमें पुतलियां वनाईहुई हैं और फर्शमें मार्बुलके उजले और नीले चौके लगे है समय समय पर मन्दिरका पट खुलता है । जगमोहन से रंगजीकी झांकी होती है । आंगनके चारों बगलोपर मन्दिर और मकान वने हैं, जिनके आगे दालान हैं । पूर्व और पश्चिमके दालानोंमें आठ आठ और उत्तर और दक्षिणके दालानोमें चौवीस २ खंभे लगे हैं। प्रत्येक खंभोंमें आठ२ पुतली बनी हैं। निज मन्दिरकी परिक्रमा करते हुए इस कमसे देवता मिलते हैं । दक्षिण शिखरदार छोटे मन्दिरमे दाऊजी, एक मकानमें नृसिंहजी और सुदर्शन चक्र हैं, उत्तरके मकानोमे बेणुगोपाल, सत्यनारायण, सनकादिक, राम, लक्ष्मण और जानकी, वद्रीनारायण, शिखरदार छोटे मन्दिरमें रामानुजस्वामी और सेठजी के गुरु रंगाचार्य्य स्वामी है। जगमोहनके आगे ६० फीट ऊंचा ध्वजास्तंभ है, जिसपर तांवे का पत्तर जड़कर सोनेका मुलम्मा किया हुआ है। घेरेके पूर्वओर तिन मंजिला गोपुर है।</p>
+<p>( नंबर २ )-- टूसरे घेरेमे चारों वगलोपर अनेक मकान और मकानोंके आगे ओसारे है। पश्चिम-इक्षिणके कोनेके पास शिखरदार मन्दिरमें राम और लक्ष्मण और पश्चिमोत्तर के कोनेके पासवाले मन्दिरमे शयन रंगजी वा पौढ़ानाथ हैं । द्राविड़के श्रीरंगजीके मन्दिर की रीतिसे इसमे मूर्तियां है। रंगजी शेपशायी भगवान शयन करते हैं। इनके पायतावे और मुकुट सोनहरे है। पासमे लक्ष्मी और त्रह्या है। आगे ३ उत्सव मूर्तियां हैं। मंदिरसे पूर्व ४८ म्तंभोका दालान है। इस घेरेके पश्चिम वगल पर ९० फीट ऊंचा ७ खनका गोपुर और पूर्व वगल पर ८० फीट ऊंचा ५ खनका गोपुर है।</p>
+<p>( ३ ) वाहरवाले तीसरे घेरेमें चारा वगले। पर कोठारेयां और कोठरियों के आगे ओसारे है। पूर्वओर मन्दिरके बांए सरोवर, दहिने छोटा उद्यान, और दोनोंके मध्यमें गोपुरके सामने १६ स्तंभोंपर मुरटवा मंडप है। घेरेके पूर्व वगलपर एक खनका गोपुर, पश्चिम वगलके मध्यभागमे ९३ फीट ऊंचा प्रधान फाटक और दोनों कोनोके पास मकान हैं।</p>
+<p>मथुराके मणिरामके पुत्र (पारिखर्जीके दत्तकपुत्र) सुप्रसिद्व सेठ टक्ष्मीचन्द थे, जिनके अनुज सेठ राधाकृष्ण और सेठ गोविंद्दासने ४५००००० रुपयेके म्वर्चसे इस मन्दिरको वनवाया, जिसका काम सन् १८४५ ईसवीमें आरंभ और सन १८५१ मे समाप्र हुआ । मेठोने भोग, राग, उत्सव, मेला, आदि मन्दिर संवंधी खर्चके लिये ५३ हजार गपये वचतका प्रथव जो ३३ गांवोसे आता है, करदिया । पश्चान् इन्होने मन्दिरकी सपत्तिको अपने गुरु रंगाचार्यन को दानपत्रद्वारा दे दिया । स्वामी रंगाचार्य्यने एफ वसीयतनारा छिखकर मन्दिरके प्रबंधके लिये एक कमीटी नियतकर दी । कमिटी द्वारा मन्दिरका प्रबंध होतां है । कमिटीके प्रधान सेठ राधाकुष्णके पुत्र सेठ लक्ष्मण दास सी० आई० ई० है।</p>
+<p>प्रतिवर्ष चैत्रमें मन्दिरके पास ब्रह्मोत्सवनामक मेला होता है, जिसको रथका मेला भी कहते हैं। चैत्र बदी २ से १२ तक रंगजीकी चल प्रतिमा प्रतिदिन भिन्न भिन्न सवारियोंपर</p>
+<p>गोरवर</p>
+<p>रंगजीके मन्दिरका नक्या</p>
+<p>दाक्षिण.</p>
+<p>उत्तर.</p>
+<p>000000000000000000000000000000000000000</p>
+<p>फीट का स्केल</p>
+<p>इनका १५० फीट.</p>
+<p>000</p>
+<p>पश्चिम. हंस, सोनेका गरुड़, सोनेके हनुमान, चांदीका शेष, कल्पवृक्ष, पालकी, शार्दूल, रथ, घोड़ा, चंद्रप्रभा, पुष्पकविमान आदि नाना रंग, नानाभांतिकी सवारी निकलती हैं। काष्ठका सुन्दर रथ चुर्जसा ऊंचा बना है। पौष सुदा ११ से माघ वदी ५ तक रंगजीके मन्दिरमे वैकुण्ठोत्सव की बड़ी धूमधाम रहती है।</p>
+<p>लाला बाबूका मन्दिर-रङ्गजीके मन्दिरके उत्तर बङ्गाली कायस्थ लाला वाबूका वनाया हुआ एक उत्तम मन्दिर है, जो सन १८१० ई० मे वना । मन्दिर और जगमोहन पत्थरके हे। इनके शिखर उजले मार्वुलके और फर्श उजले और नील मार्वुलके है । मन्दिरमें कृष्ण- चन्द्रकी क्यामल मूर्ति जामा और पगड़ी पहने हुई है, जिसके बाएं लहंगा पहने हुई राधा और दहिने ललिता खड़ी है। मन्दिरके आगे छोटी फुलवाड़ी और चारों तरफ दीवार हें। यहां भोग रामकी बड़ी तय्यारी रहती है, बहुत लोग भोजन पाते हैं।</p>
+<p>ग्वालियरके महाराजका मन्दिर-लाला वाबूके मन्दिरसे थोड़ा उत्तर २२५ फीट लम्बे और १६० फीट चौंड़े घरेमें ग्वालियरके महाराजका उत्तम सन्दिर है, जिसको ब्रह्मचाराजीका सन्दिर भी कहते है। कोई कोई राधागोपाछका मन्दिर कहते हैं। निज मन्दिरके ३ द्वार हैं। वी- चके द्वारसे राधागोपालकी दहिनेके द्वारसे हंसगोपाल,नारद और सनकादिककी, और मन्दिरके वाएंके द्वारसे नृत्यगोपाल और राधाकृष्णकी मनोहर मूर्तियोकी झांकी होती है । मन्दिरके आगे लम्बा चौड़ा दोमंजिला उत्तम जगमोहन है, जिसमे ३६ जगह सांभ लगे हें । किसी फिसी जगह दी दो और किसी किसी जगह चार चार खंभे लगे हैं। संपूर्ण खंभोंमें मेहराव । जगमोहनका फर्श उजले और नॉले मार्चुलके टुकड़ोसे वना है, जिसपर रात्रिमे रासलीला होती है। ऊपर छतके नीचे चारो तरफ वालाखाने हैं। घेरेके चारों वगलेपर मकान और उनके आगे दालान ह</p>
+<p>ग्वालियरके मृत महाराज जयाजी रावने सन १८६० ई० में ४००००० रुपयेके खर्चसे ब्रह्मचारीजी द्वारा इस मन्दि्रको वनवाकर मृत्तियोकी प्राणप्रतिष्ठा करवाई । मन्दि्रके आगे त्रह्मचारीजीकी शिलामूर्ति है ।</p>
+<p>गोपेश्वर महादेव-ग्वाळियरके मन्दिरसे उत्तर एक मंदिरमे लिंगस्वरूप गोपेश्वर महादेव हें, जिनकी पूजा जल, पुष्प, वेलपत्र, आदिसे यात्रीलोग करते हें ।</p>
+<p>वंशीवट-गोपेश्वरसे आगे जानेपर एक छोटा पुरानां वटवृक्ष मिलता है, जिसके समीप एक कोठरांमें कृष्णकी मूर्ति और रासलीलाके चित्र हैं।</p>
+<p>राम-लक्ष्मणका मन्दिर-आगे जानेपर यह मन्दिर मिलता है । मन्दिरका फर्श उजले और नीले मार्बुलका है, आंगनके तीनों वगलोपर दोमंजिले मकान है । मधुराके सेठने रत्नजीके मन्दिरसे पहिले इस मन्दिरको वनवाया ।</p>
+<p>गोपीनाथका मन्दिर-आगे जानेपर गोपीनाथका पुराना मंदिर मिलता है, जिसको कच्छवाले राय सीनलजीने (जो बादगाह अरुवरके अधीन एक अफमर थे) मन १५८० ई॰ मे यनवाया । मन्दिर सुन्दर है, परन्तु पुराना होनेसे इसके कग्रे और जगत जगतक पत्यर गिरते जाते है। गोपीनाथके दृहिनी ओर राघा और वाई और छछिनाई। सृति है। नन्दकुमार बोसने बनवाया । मन्दिर सुन्दर है । पूर्वोक्त पुराने मन्दिरके समान इसमें भी तीनों मूर्तियां हैं । दोनों मन्दिरोंमे बङ्गाली पुजारी और अधिकारी हैं ।</p>
+<p>शाह विहारीलालका मन्दिर-चीरहरन घाटसे पूर्व ललितनिकुंजनामक अति मनोहर राधारमणका मन्दिर है, जिसको छखनऊके शाह विद्यारीलालके पौत्र शाह कुन्दनलालने १०००००० रुपयेके खर्चसे बनवाया।</p>
+<p>मन्दिर दक्षिणसे उत्तरको १०५ फीट छम्वा पूर्वमुखका है, जिसमें ४ कमरे वने हैं । दक्षिणके कमरेमे भगवानका सिंहासन और बैठकी इत्यादि शीशेकी सामग्री हैं इससे उत्तरके कम- रेमें राधारमणकी सुन्दर मूर्ति है, जिसके उत्तर मुख्वा जगमोहन बना है । जिसके चारोंओर तीन तीन दरवाजे है, जिनके बीचकी दीवारोमें कई एक रंगके बहुमूल्य पत्थरके टुकड़ोकी भचीकारी करके मूर्तियां बनाई गई है। मन्दिरकी तरफके तीनों द्वारोंके किवाड़ोंमें सुनहरे चित्र और सुनहरी ६ मूर्तियां और उत्तरवाले तीनों द्वारोके किवाड़ोंमें सुनहरे काम और सुनहरे ६ सोर बनाए गए हैं। भीतरकी दीवार और फर्ज मार्चुलके है। दीवारके ऊपर छतके नीचे १२ 'पुतली बनी हैं इससे उत्तरका चौथा कमरा तीनों कमरोंसे लम्बा है, जिसको वसत कमरा कहते हैं। उत्सवोंके समय भगवानकी उत्सव मूर्तियां अर्थात् चल मूर्तियां इसमे वैठाई जाती हैं। इसमे कांच शीशेके उत्तम सामान भरे है। वड़े बड़े २१ झाड़, २०दीवालगीर, १३ वैठकी, दीवारके पास ५ वहुत बड़े और ४ इनसे छोटे आइने हें, इनके अतिरिक्त छोटे वहुत दीवाल- गीर और बैठकी हैं। इसके पूर्व ५ दरवाजे है। सम्पूर्ण दरवाजे वन्द रहते हैं। सर्वसाधारण इसको नहीं देख सकते।</p>
+<p>चारो कमरोके पूर्व बगलपर वड़ा दालान है, जिसमे श्वेत मार्जुलके वड़े और मोटे १२ गोलाकार और १२ ऐठुएं नकाशोके उत्तम स्तंभ लगे हैं। दालानकी दीवार और फर्शभी श्वेत मार्चुछसे वने हैं । दालानके उत्तर भागके फर्शपर श्वेत और नीले मार्चुलकी पचीकारी करके शाह विहारीलालके घरानेकी ९ मूर्तियां बनाई हुई है। (१) शाह विहारीलाल (२) इनके पुत्र गोविंदलाल (३) इनकी खी (४) इस मन्दिरके बनानेवाले गोविंदलालके वड़े पुत्र चाह कुंरनलाल ( ५ ) कुंदनलालकी सी ( ६ ) कुंदनलालके छोटे भाई फुंरनलाल ( ७ ) कुन्द- नलालकी स्त्री ( ८ ) फ़ुंदनलालके पुत्र माधवीशरण और ( ९ वीं ) क़ुन्दनलालकी पुत्री । गाह विहारीलालकी संतानोंमेंसे अब कोई नहीं है। साधवीशरणकी पत्नी वर्तमान है, जो वहुधा यहांहीके मकानमें रहा करती हैं । दालानके ऊपर १७ पुतलियां और दोनो वाजुओपर मार्चुलके बडे वड़े २ सिंह है। दालानके दक्षिण भागमे ५ हाथ लम्वे और ४ हाथ चौड़ी मार्युलकी चौकी है।</p>
+<p>दालानसे पूर्व मार्बुलका फर्श लगा है, जिसके दोनो ओर अर्थात् मन्दिरके दहिने और चाएं फन्चारेकी कल हैं । जिनके उत्तर और दक्षिण मार्बुलके छोटे छोटे एक एक मंडप हैं, जिनके पूर्व पत्थरके बनेहुए आठपहले ट्रोमंजिले एक एक मंडप हैं। जिनके ऊपर आठ आठ पुत्तली बनी हैं।</p>
+<p>चारो कमरोंके पश्चिम वगलपर पत्थरके उत्तम स्तंभ लगेहुए दोहरे दालान हे, जिससे पश्चिम पत्थरकी सड़कें वान्धाहुआ छोटा डचान है। डचानसे पश्चिम वमुनाके किनारे तक वड़ा सकान है। घाट है, जिसपर यात्रीगण स्नान करते हैं। घाटपर पाकरके वृक्षके समीप एक दूसरी तरहके कदंबका पुराना वृक्ष है, जिसकी शाखोंपर कपड़ेके कई एक टुकड़े लटकाए गए हैं। मदनमाहनजीका मन्दिर-यह मन्दिर एक आटके समीप दो वृक्षोंके नीचे ६५ फीट ऊंचा है। मन्दिरपर बहुतेरे सपेँकि सिर बने है। मन्दिरमें अब शालमाम और दो चरणचिह हैं। मदनमोहनजीकी मूर्तिको सनातन०स्वामी लाएथे, जो अब मेवाड़ प्रदेशके कांकरोलीमे है। युगलकिशोरका मन्दिर-केशीघाटके समीप युगलकिशोरका मन्दिर है, जिसको सन १६२७ ई॰ में नंदुकरण चौहानने वनवाया। सेवाकुंज-बड़े घेरेके भीतर बहुत प्रकारकी छताओंका जंगल और तमाल आदिके बहुतरे पुराने वृक्ष हैं। घेरेके भीतर एक छोटे मन्दिरमें श्रीकृष्ण आदिकी मूर्तियां हैं। समय समयपर मन्दिरका पट खुलता है । एक पुजारी बही लिये बैठा रहता है, जो यात्री दो चार आने देता है, उसका नाम वह अपनी बहीमें लिख लेताहै । दूसरे स्थानपर ललिताकुंडनामक वावली है, जिसमें एक ओर पानीतक सीढ़ियां हैं। इस कुंजमें सैकड़ों बन्दर रहते हैं, जिनको यात्रीगण चने वा मिठाई खिलाते हैं। सेवाकुंजके दरवाजेसे वाहर एक मन्दिरमे वनविहारीजीकी मार्ति है । आगे जानेपर एक मन्दिरमे दानविहारीजीका दर्शन होता है। जयपुरकं महाराजका मन्दिर- मथुरासे वृन्दावन जानेवाली पक्षी सड़कके वाएं वगलपर वुन्दावन कसवेके वाहर यह वृहत् मन्दिर वनरहा है, जो तय्यार होनेपर भारतके उत्तम मन्दिरोमेंसे एक होगा । इसका नाम जयपुरके वर्तमान महाराज सवाई माधवसिंहके नामसे माधव- विलास पड़ा है। संक्षिप्त प्राचीनकथा--व्रह्मवैवर्त पुराण---( कृष्णजन्मखंड, ११वां अध्याय ) सत्ययुगमंकेदारनामक राजा था, जो जैगीषव्य ऋषिके उपदेशसे अपने पुत्रको राज्य दे वनमें गया और बहुत कालपर्यंत तपस्या करके गोलोकमें चला गया। केंद्रारकी वृन्दानामक पुत्री कमलाके अंशसे थी। उसने किसीसे विवाह नहीं किया और गृहको छोड वनमें जाकर तपुस्या करने लगी । सहस्र वर्ष तपस्या करनेके उपरांत ऋष्ण भगवान प्रकट हुए । वृन्दाने यही वर मांगा कि मेरे पति आप होइए । इस पर कृष्णने कहा अच्छा । तव वृन्दा ऐसा वर- दान ले कृष्णके सहित गोलोकमें गई। जिस स्थान पर वृन्दाने तप किया, वही स्थान वृन्दावन नामसे प्रसिद्ध हो गया। पद्मपुराण—( पातालखड, ६९ वां अध्याय ) त्रह्यांडफे ऊपर अत्यन्त दुर्लभ नित्य रहने- वाला विण्णुभगवानका वृन्दावननामक स्थान है। वैकुंठ आदिक स्थान उसके अंशके अंश हैं। वहीं अण्ने अंशसे भूतलपर भी वृन्दावनहींके नामसे प्रसिद्ध है। वृन्दावन यमुनाके दक्षिण ओर है। इसमें गोपेश्वरनामक गिवलिंग स्थापित है। वृन्दावन नाशरहित गोविंद्देवजीका परमप्रिय स्थान है। ( ७० वां अध्याय ) १६ प्रकृतियां कृष्णचन्द्रजीको अति प्रिय हें । १ राधा २ छलिना<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">1</a></sup> चंद्ररेखा, इन सबोंमें वृन्दावनकी स्वामिनी राघाजी और चंद्रावली गुण, सुंद्रता और रूफ में समान है।</p>
+<p>(७५ वां अध्याय) भगवानने कहा, घुन्दावनमें रहने वाले पद्य पक्षी कीटादि सव देवता है। जो कोई इसमे बसते हैं, वह सब मरनेपर हमारे समीप जाते हैं। ५ योजन वर्गा- त्मकमें संपूर्ण वृन्दावन हमारा रूप है।</p>
+<p>शिवपुराण-(८ वां खंड-११ वां अध्याय) मथुरा (देशं) में गोपेश्वर शिवलिग है? जिसकी पूजासे गोपोंको अति सुख प्राप्त हुआ ।</p>
+<p>वाराहपुराण-( १४७ वां अध्याय) वृन्दावन विष्णुका सदा प्याराहै । जो मनुष्य वुन्दावन और गोविंदका दर्शन करतेहै, उनकी उत्तम गति होतीहै।</p>
+<p>(१५० वां अध्याय) वाराइजीने कहा, जहां हम (अर्थात् कृष्ण) ने गौओ और गौप बालकोंके साथ अनेक भांतिकी कीड़ा की है, वह घुन्दावन क्षेत्र है। जो घुन्दावनमें प्राण त्यागता है, वह विष्णुळोकमे जाता है । वृन्दावनमें जहां केशी असुर मारा गया, वहां केशीतीर्थ- है, उसमे स्नान करनेसे शतवार गंगास्नान करनेका फल होता है । और वहां पिंडदान देनेसे मयाके समान पितरोंकी तृप्ति होती है। वृन्दावनमे द्वादशादित्य तीर्थ है। वहांही हमने कालिय सर्पका दमन कियाथा और सूर्य्यको स्थापित किया ।</p>
+<p>श्रीमद्भागवन-( द्शमस्कन्ध-११ वां अध्याय ) जब गोकुलमें वड़े उत्पात होने लगे, तब गोकुलवासी वन्दावनमे आबसे।</p>
+<p>( १६ वां अध्याय ) वृन्दावनके कालीद्हमें कालीनागके रहनेसे उसका जल खौलता था। वहां कोई वृक्ष नही ठहर सकता, केवल एक कद्मका अविनाशी वृक्ष वहां था। एक समय गरुड़ अपने मुखमें अमृत लिए हुए उस वृक्ष पर आ बेठा, उसकी चोंच से अमृतका एक बूंद वृक्षपर गिर पड़ाथा, इसलिये उसपर कालीनागका विष प्रवेश नहीं करता। एक दिन छुब्ण जी कद्मके वृक्ष पर चढ़ कालीदहमे कूद पड़े। काली नाग कोध करके दौडा । कृष्णने उसके शिरका मर्दन करके काली सर्पको कालीदृहसे निकाल दिया । उसी दिनसे वहांका यमुनाजल अमृतके समान हो गया ( आदि ब्रह्मपुराणके ७८ वें अध्याय में भी यह कथा है )।</p>
+<p>( २२ वां अध्याय ) कृष्णजी वंशविट जाकर ग्वाल बालोके साथ गौ चराने लगे ।</p>
+<p>वहावैवर्त्तपुराण-( कृष्णजन्मखंड -२७ वां अध्याय ) व्रजकी गोपियोंने एक मास दुर्गांके स्तव पढ़ कर वर्त किया और वर्त समाप्तिके दिन नाना विधि और नाना रंगके वस्तोंको यमुना तटमे रखकर स्नानके लिये जलमे नंगी पैठी, और जलकीड़ा करने लगी रूष्णके सखाओंने उन वस्त्रोको लेकर दूर स्थानपर रख दिया । श्रीकृष्ण कुछ वस्त्र प्रहणकरके कदम्बके वृक्षपर चढ़ गए । गोपीगण विनयपूर्वक कृष्णसे वोली कि वस्त्र देदो । उस समय जब श्रीदामागोंप वस्त्रोको दिखाकर फिर भाग गया, तव राधाकी आज्ञासे गोपियां जलसे बाहर हो गोपोंके पीछे धावती हुई वस्त्रोके समीप पहुंची। जव गोपोने डरकर ऋष्णके हाथमें वस्रोंको दे दिया, तब ऋष्णने संपूर्ण वस्रोंको कदम्वके वृक्षकी शाखापर रख दिया। जब राधाने कृष्णकी स्तुति की, तव गोपियोंके वस्त्र मिल गए। वे व्रत समाप्त करके अपने अपने गृह चली गई। ( श्रीमद्भागवत-१० वें स्कंधके २२ वे अध्यायमे भी चीर हरणकी कथा है )।</p>
+<p>मथुरासे २४ मील नन्दगांव एक छोटी बस्ती है िमथुरासे छातागांवतक १८ मील यको सड़क ह। छाता मथुरा जिलेमें एक तहसीलोका सदर स्थान है, जिसमें सन १८८१ की मनुष्य-गणनाके समय ६०१४ मनुष्य थे। इसके वाजारमें पूरी मिठाई मिलती हैं । उससे आगे खदिरवन होती हुई ६ मीछ कची सड़क है। एका सर्वत्र जाते हैं। नंदगांव एक छोटे टल्लिपर बसा है। मकानोंकी छत महीसे पाटी हुई हैं। यहांके मन्दिरमे कृष्ण, वलदेव और नन्द, यशोदाकी मूर्तियां हैं । टोलेके नीचे पत्थरसे वना हुआ पामरीकुण्डनामक पका सरोवर है। वस्तीके आसपास करीलका जंगल लगा है।</p>
+<p>बरसाने ।</p>
+<p>नंदगांवसे वरसाने तक ४ मील लम्बी कची सड़क है। बरसाने एक अच्छी वस्ती लंबी पहाडीके छोरके नीचे बसी है, जिसके पासही ऊपर लाडिली ( राधा ) जीका वड़ा मन्दिर है, जिसमें राधा और ऋष्णकी मूर्तियां हैं। उससे नीचे एक मन्दिरमे नन्द्जी, उससे नीचे एक मन्दिरमें वृषभानुके पिता महाभानु और महाभानुकी पत्नी, और उससे भी नीचे सूमितल पर एक मन्दिरमे राधाके पिता वृषभानु और माता कीर्तिदा और कई आताओकी मूर्तियां हैं। वरसानेमें कई पके मकान हैं। वस्तीसे बाहर वृषभानुकुण्डनामक पक्का सरोवर है, ाजिसके समीपके मकान उजड रहे है। वरसाने और गोवर्छनमें देशी लोग छल्णका नाम छोडकर केवछ राधाकी जय पुकारते है ।</p>
+<p>संक्षिप्त प्राचीन कथा-(ज्ञह्यांडपुराण-उत्तरखंड. राधाहृद्य दूसरा अध्याय ) श्रीराधा स्टिं करनेको इच्छासे साकार होकर नारीरूपसे प्रकट हुई । पीछे उसने अपने हृदयसे सर्वा- तर्गामि एक पुरुषको उत्पन्न किया, जो अंगुलके एक पोरके वरावर कोटिसूर्य्यके तुल्य प्रकाश- वान था। वालकने एकार्णव जलमे पीपलके एक पत्तेको वहता हुआ देख उस पर निवास किया । मार्कडेय मुनिने उस वालकके मुखमे प्रवेश कर भीतर ब्रह्माण्डको देखा । उस पुरुपकी</p>
+<p>जिसमे अनंतकोटि त्रह्या उपजे और सब अपने अपने नगमिसे कमल डत्पन्न हुआ, ज्ञह्यांडके सृष्टिकर्त्ता हुए ।</p>
+<p>( ४ था अध्याय ) उस पुरुपने जद राधासे कहा कि हे ईश्वरी1 तुम हमारे साथ छुछाचार ( प्रमंग ) करो, तब देवी बोली कि रे दुराचार! तुमने हमारे अंगस जन्म लेकर एमसे पुंधली के समान वाक्य कहा, अतएव मनुष्यजन्म ढेने पर पुश्वलीभावसे तुम्हारा मनेारथ सिद्ध होगा वासुदेवने भी रावाको शाप दिया कि हे अधमे ! प्राकृत मनुष्यको नुम प्राप्त होगी अर्थान प्राकृत सनुष्य तुम्हारा पाणित्रहण करेगा ( ५ वां अध्याय ) प्रख्यके अत होने पर भगवान अपने परम धान गोलोकको गए और सहसाँ रमणीगणों सहिन रम्यमाण होकर असंम्य दन्मर विताए।</p>
+<p>(ध्वां अध्याय) यमुनाके पास गोवद्विन पर्वतके निकट, जहां त्रह्या करके स्थापित राघाकी अष्टमुजी प्रतिमा थी, उसके समीप गोकुल नगरम ललिता आदि मित्रयोंने जन्मप्रहण किया। गोटरका राजा गोपोंका स्वामी महाभानुनामक गोप था, जिनके पृषभानु, रन्नमानु, सुमानु प्रतिमानु ४ पुत्र थ, न्येष्ट पुत्र वृषमानु राजा हुआ, जिसने कीनिंदा नाम्री म्बीमे अपना लिपाह मंत्र प्रहण कर यमुना तीर कात्यायनीके निकट जाकर जपका अनुष्ठान कियां। कात्यायनी प्रगट हुई और वृषभानुके हाथमें एक डिंब देकर अंतर्द्धान हो गई । राजा उस डिंबको छे अपने गृहमें आया । (७ वां अध्याय ) जब युषभानुने कीर्तिदाके हाथमें उस डिवको देदिया, •तब वह दो खंड हो गया; जिससे चैत्र शुक्ठ नौमी को अयोनिसंभवा राधा प्रकट हुई। परमाराध्या देवी उम्र तपस्या द्वारा राधिता होकर राध्य हुइ थी, इस कारण</p>
+<p>वृषभानने उस कन्याका नाम राधा रक्खा ।</p>
+<p>( ८ वां अध्याय ) एक समय सनत्कुमार गोलोकमें कृष्णके द्वारपर गए । द्वारपालने कहा कि इस समय श्रीकृष्ण राधाके साथ गोप्य स्थानमे हैं, थोड़ा विलंब कीजिए तत्र दर्शन होगा, महर्षिने शाप दिया कि तुम अपने स्वामी और पुरवासिया सहित पृथ्वीतलमे जाकर मनध्य जन्म ग्रहण करो। कृष्णके निर्देशसे संपूर्ण गोलोक-वासियोंने पृथ्वीमे जाकर कुरु, वृष्णि, यद, अंधक, दाशाई, भोज और बाह्रीक क्षत्रिय कुलमें जन्म लिया । दूसरे सहस सहस गोप गो- पियोंने गोकुलमें जन्मग्रहण किया। गोकुलमे राधाके अंशसे वृन्दा (तुलसी) और वर्व्वरी जन्मी स्वयं राधाने कीर्तिदाके गृह जन्म लिया । कृष्ण अपने अंशसे कोशल राज्यमें जटिलाके गर्भसं जन्म लेकर आयान नाम से प्रसिद्ध हुए । जाटिलाके तिलक और दुर्मद दो पुत्र और कुटिला- प्रभाकरी तथा यशोदा ३ पुत्री हुई । यशोदा नंद के साथ व्याही गई ।</p>
+<p>( १३ वांअध्याय ) राजा वृषभानुने राधाकी यौवन अवस्था देख कर उसके विवाहके निमित्त कोशल राज्यमें माल्यवान गोपके गृह दूत भेजा । उस समय राधा यमुनातीर जाकर कुष्णकी आराधना करने लगी । जब माधव प्रकट हुए, तब राधा बोली कि हे प्रभो ! मेरा पिता आयान से मेरा विवाह करना चाहता है, तुम अनुप्रह करके मुझसे विवाह करो । भगवान् वोले कि हे राधे ! हमारा मातुल आयान है, हम माता यशोदाके सहित उसके गृह जायंगे । जव मातुल आयानके अंकमें बैठ वृषभानुके गृह पहुंचेगे, तब वहां हम उसको नपुंसक करदेगे ह तुमको हम एक और वरदान देते हैं कि हमारे भक्त हमारे नामके पहिले तुम्हारा नाम लेगे और जो हमारे नामसे पीछे तुम्हारा नाम लेगा, उसको भ्रूणहत्याका पाप लगेगा (१४ वां अध्याय) वृषभानुने अपने गृहमे राधाके विवाहका महोत्सव किया । ( १५ वां अध्याय ) नंद निमंत्रित होकर यशोदा, ऊष्ण, बलराम, उपनंद आदि गोपोके सहित अपने श्वशुर माल्यके गृह गए। गोपराज माल्य अपने पुरसे बरातके साथ वृषभानुके नगरमें पहुंचे । आयान कृष्णको गोदमें लिए हुए रथसे उतरा । वृषमानुने आयानको कन्यादान करनेकी इच्छा की, उस समय आया- नके गोंद्में स्थित श्रीकृष्णने अति रोषसे उसका पुरुषत्व हर लिया, अर्थात् आयानको नपुसक कर दिया। विवाह कालमे कृष्णने आयानको पीछे रख अपना हाथ पसार प्रतिमह-सूचक वाक्य कहा । इसके अनन्तर वृपभानुने बहुत वस्त्र, भूषण, रत्न, सेना और अनेकसंख्याक गर्दभ, ऊंट और महिष और एक शत शाम अपने जामाता आयानको यौतुकमे दिए । गोपराज माल्य वर और कन्याके साथ अपने प्राममें आया।</p>
+<p>( १६ वां अध्याय ) ऋष्णचंद्रने वेणुष्त्रनि करके राधाको वुलाया और निभृत निक्तंजमें राधा संहित रमण करने लगे । आयानकी माता जटिलाने राधाको सर्वत्र ढूंढा; जव वहन मिली माता और गोपियोंको लाकर राधाका सुचरित्र दिखलाया।</p>
+<p>(२४ वां अघ्याय) जव सब गोकुछवासी राधाका कृष्ण सहित 'सर्वदा गुप्त स्थानमें सहवास और परस्पर लीलानुंराग देखकर परस्पर काना कानी करके गुप्त भावसे राधाके कलंक की घोषणा करने लगे, तब राधाने आंकृष्णसे कहा कि हे प्रभो । मुझसे यह कलंक सहा नहीं जाता, मैं विप खाकर प्राण त्याग करूंगी । तब छुष्ण रावाको धैर्ध्य देकर अपनी माया विस्तार कर कपट रोगी वनके अचेत हो गए और दूसरे रूपसे कपटवैद्य वनकर नन्दुके गृह गए। वैद्य- राज, नन्द्से वोले कि एकपतिवाली स्नीसे एकदात छिद्रवाले घड़ेमे नदीका जल मगाओ, उस जलसे कृष्ण चैतन्य होंगे । नन्दने बहुत पतिव्रता स्त्रियोको शत छिद्रवाले घडेको देकर यमुना जल लानेको भेजा । जब जल भरने पर कुंभका जल छिद्रोंद्वारा गिर गया, स्नियां लजायुक्त ही वालू पर घडेको रखकर भाग गई (२५ वां अध्याय) तव नन्दने को शलके अधिकारमें राधाके श्वशुरके गृह दूत भेजा। आयानकी माता जटिला राधा आदि अपनी पुत्रियों और वहत पतिव्रता खियोंको साथ ले नन्दके गृह आई । समस्त पतिव्रता खियां क्रमानुसार एक एक यमुनाम जाकर कुंभ पूर्ण करके चली, परन्तु रात छिद्रवाला कुंभ जलसे शून्य हो गया।जव सब स्त्रियां लज्जित हो भाग गई, तव वैद्यराजने कहा कि हे नन्द्र ! वृषभातुकी पुत्री राधा जो माल्यके पुत्रसे व्याही गई है, एक पतिकी पतित्रता ह, वह यमुनासे जल लावेगी त्तभी कल्याण होगा । नन्द बोले कि हे राधे ! तुम कुम्भमें जल लांकर मुझको विपत्तिसे मुक्त करो। राधाने यसुनामे जाकर कुम्भको जलसे पूर्ण किया । कृष्णने कुम्भके छिद्रोको अनेक क्त्पधरके आच्छादित कर दियाँ । राधाने जलपूर्ण घटको नन्दके गृह लाकर वैद्यराजको देदिया । वैद्यने इस औषधिसे कृष्णको सचेत करदिया। संपूर्ण ठोग राधाको साधु साधु कहने छगे। ( २६ वां) श्रीकृष्ण राधा सहित निभृत निकुआमें अनुदिन विहारासक्त हो कण्ल विताने लगे।</p>
+<p>देवी भागवत-( नववां स्कन्ध, पहिला अध्याय ) गणेशकी माता दुगी, राधा, लक्ष्मी- स्वरस्वती और सावित्री ये ५ मूल प्रकृति हैं। ये पांचो प्रकृतिके पूर्णावतार है । इनके अंशसे गंगा, काली, प्रथ्वी, पष्टी, मंगला, चंडिका, तुलसी, मनसा, निद्रा, स्वधा, स्वाहा, दक्षिणा आदि स्त्रियां हैं ( ५० वां अध्याय ) विना राधाकी पूजा किए कृष्णकी पूजाका अधिकारी कोई नहीं हो सकता ।</p>
+<p>ब्रह्मववर्त्त पुराण-( ब्रह्मखंड,४९ वां अध्याय ) एक दिन राधानाथ गोलोकके वृंदावनमें रिथत शतशृंग पर्वतके एक देशमें विरजा गोपीके साथ कीडा करते थे। ४ दूतियोने इस विषय को जानकर राधिकाको खवर दी । राधा कोध करके उस स्थान पर गई । कृष्णचन्द्रका सहचर सुदामा राधाका आगमन जान कृष्णचन्द्रको सावधान करके गोपगणोंके साथ भाग गया । कृष्णजी राधिकाके भयसे विरजाको छोडकर अंतर्हित हो गए। विरजा राधाके भयसे नदी होकर गोळेकिके चारों ओर बहने लगी । कृष्ण अपने आठों सखाओंके साथ राधाके पास आए । राधाने सुदामाको शाप दिया कि तू शीघ्र ही असुर योनि पावेगा । सुदामाने भी राधाको शाप दिया कि तू गोलोकसे भूलोकमें जाकर गोपकन्या हो १०० वर्ष कृष्णके विरहमेंदिवतावेगी । सुदामा शंखचूड असुर हो शिवके हाथसे मरकर फिर गोलेंकिमे गया । श्रीराधा योके साथ आयानका विवाह हुआ। आयान यशोदाका सहोदर आता और गोलोकके कृष्णका अंश था । राधा अपने कृष्णकी गोद्में बास करती और छायारूप आयानके गृह रहती थी ।</p>
+<p>( कृष्णजन्मखंड, ५० वां अध्याय ) पिता जिस प्रकारसे कन्याको प्रदान करे, विधाता- ने उसी तरह राधिकाको कृष्णके करमें समर्पण किया । राधा अपने गृहमें रहती थी किन्त प्रतिदिन वृन्दावनके रासमंडलमे हरिके सहित क्रीडा करती थी।</p>
+<p>गोवर्द्धन ।</p>
+<p>बरसानेसे १४ मील गोवर्द्धनतक और गोवर्द्धनसे १४ मील मधुरातक पक्की संडक है। मधुरा तहसीलमें गोवर्द्धन पहाडीके छोरके समीप गोवर्द्धन गांव हैं, जहां मानसी गंगाके आस पास बहुतेरे पक्के मकान और देवमन्दिर बनेहें, जिनमें हरिदेवका मन्दिर प्रधान है, जि- सके। आंवेरके राजा भगवानदासेन सोलहवीं सदीमे बनवाया था।</p>
+<p>मानसी गंगा बहुत बड़ा लंबा तलाब है, जिसके चारों बगलें। पर नीचेसे ऊपरतक आंवेंग्के राजा मानसिंहकी बनवाई हुई पत्थरकी सीढियां हैं । मथुराके यात्री कार्त्तिककी अमा- वास्याकी रात्रिमें मानसी गंगा पर द्रीपदान करते हैं। यहांके समान दीपोत्सव किसी तीर्थमें नहीं होता । तालावके चारों ओरकी सीड़ियां नीचेसे ऊपर तक यात्रियों और दीपोसे परिपूर्ण हो जाती है। बहुत लेग मानसी गंगाकी परिक्रमा करते हैं।</p>
+<p>गोवर्द्धन पहाड़ी ४ मीलसे अधिक छंबी है, परन्तु इसकी चौड़ाई और उंचाई बहुत कम है। औसत उंचाई चारे। ओरके मैदानसे लगभग १०० फीटसे अधिक नहीं है। कार्त्तिककी अमावास्याके दिन गोवद्धीनकी परिक्रमाकी बडी भीड़ रहती है । यात्रीगण गिरिराज (गोवर्द्धन) तथा राधेकी पुकार बड़े शब्दुसे करते हैं । परिक्रमाकी सड़कके किनारों पर सैकड़ों कंगले चैठते हैं । भरतपुर राज्यके जाटगग जूथके जूथ परिक्रमा करते समय उन्मत्त होकर गाते वजाते हैं। मार्गमे कुसुम-सरोवर, राधाकुण्ड आदि कई सरोवर मिलते है।</p>
+<p>गोवर्द्धनके समीप भरतपुरके राजाओकी अनेक छत्तरी (समाधि मन्दिर) है, जिनमे वल्र- द्वसिंह ( सन १८२५ में मरे ), सूर्यमल और सूर्य्यमलकी पत्नीकी छत्तरी उत्तम है । इनके अतिरिक्त रणधीरसिह (१८२३ में मरे) आदिकी छत्तरियां है। कई छत्तरियोमे नकाशीके उत्तम काम है । सूर्य्यमलके समाधि-मन्दिरको उसकी मृत्युके वाद तुरतही सन १७६४ मे उसके पुत्र जवाहिरसिंहने बनवाया । गोवर्द्धनेसे १० मील पश्चिम दीगमे भरतपुरके महाराजका किला और मकान है । यहांसे दीगको पक्की सड़क गई है ।</p>
+<p>में मथुरासे एक्के पर गया और पहली रात्रिम वरसाने और टूसरी तथा तीसरी रात्रि- मे गोवर्द्धनमें निवास कर मथुराको छौट आया।</p>
+<p>संक्षिप्त प्राचीनकथा---वाराहपुराण-( १५८ अध्याय ) मथुराके पश्चिम भागमें २ योजन पर गोवर्द्धन क्षेत्र है। जो पुरुप मानसी गंगामे स्नान करके गोवर्द्धन पर्वतमे हरिजी- का दर्शन और अन्नकूटेश्वरका दर्शन प्रदक्षिणा करता है, वह फिर ससारमे जन्म नहीं पाता ।</p>
+<p>श्रीमद्भागवत—( द्राम स्कन्घ, २४ वां अध्याय ) व्रजके गोप परंपरा नियमके अनुसार इन्द्रके यज्ञके निामित्त तय्यारी करने लगे। रुष्णचन्द्रने कहा कि इन्द्रको छोडकर गोवर्द्धन पर्वत- की पूजा करो। सब व्रजवासियोने उनका वचन स्वीकार किया। वह इन्द्रपूजाकी सामग्रीसे गोवर्द्धन पर्वतकी पूजा कर अपने गृहको छौट आए ( २५ वां अध्याय ) इन्द्रने अपनी पूजाका लोप देख व्रजवासिया पर फोप किया और प्रलय करनेवाले मेघोको आज्ञादी कि तुम शीघ्र घोर जलधारा वरसा कर गोओं सहित त्रजका संहार करदो । मेघसमूह .त्रजमे जाकर मूसल- धार जल बरसाने लगे। जब गोप गोपी सब ऋष्णके इारणमें गए, तब ऋष्णचन्द्रने गोवर्द्धन पर्वतको एक हाथसे उखाड़ कर ऊपर उठा लिया। जव व्रजके-सव लोग गौओंके साथ ७ दिन पर्य्यत पर्वतके नीचे रहे, तब इन्द्रने छष्णका प्रभाव देख विस्मित हो मेघोंको निवारण किया । सव गोप गोपी गीओके साथ बाहर निकले । ऋष्णने गोवर्द्धन को जहांका तहां रख दिया (२७ वां अध्याय) इन्द्रने एकान्त स्थानमें आकर कृष्णकी स्तुति कर अपना अपराध क्षमा कराया । सुरभी गौने अपने दुग्धसे और ऐरावत इस्तीने आकाशगंगाके जलसे श्रीकृष्ण- का अभिषेक किया। इन्द्रने देवर्षियोंके सहित ऋष्णका अभिषेक कर उनका नाभ गो।वंद रक्ला। ( यह कथा आदि ब्रह्मपुराणके ७९ वे और ८७ वे अध्यायमें भी है )।</p>
+<p>गोकुल।</p>
+<p>मधुरासे ६ मील दक्षिण पूर्व यमुनाके बांध या पूर्व किनारे पर मधुरा जिलेमें गोकुल एक बस्ती है। मथुरासे वहां अच्छी सड़क गई है। गोकुलके मन्दिर वहुत पुराने नहीं हैं। यमुनाका घाट पत्थरसे बधा है। ३०० वर्षके अधिकसे यह वल्लभाचार्थ्यसंप्रदाय अर्थात् गोकुली गोस्वामि- योका प्रधान स्थान हुआ है। करीब सन १५२० इस्वीमें इस मतके नियत करनेवाले बझम स्वामीने यहां और उत्तरी भारतमे उपदेश दिया कि जीवके मोक्षके लिये शरीरको छेश देनेकी आवश्य- कता नहीं है। नंगे, भूंखे और एकांतमे रहनेसे ईश्वर नहीं मिलते । सुख ऐश्वर्य्यमे रहकर पूजनेसे ईश्वर मिल कसते हैं। वल्लभ स्वामी छष्णका पूजन करते थे। इस संप्रदायके लोगप्रतिदिन ८ वार छष्णकी बालमूर्तिकी पूजा करते हैं। इनका मत है कि जहांतक हो सके, सुखसे कृष्णका पूजन करते हुए जन्म बिताना चाहिए । इस संप्रदायके हजारा यात्री खास कर पश्चिमी हिन्दुस्तानसे यहां आते हैं। उन्होने बहुतेरे मन्दिर बनवाये ह।</p>
+<p>महावन-गोकुलसे लगभग १ मील दूर महावन ( पुराना गोकुल) स्थित है। यह मथुरा जिलेमें एक तहसील का सदर स्थान एक छोटा कसवा और तीर्थस्थान है। सन १८८१ की मनुष्य-गणनाके समय महावनमे ६१८२ मनुष्य थे, अर्थात् ४४७५ हिन्दू, १७०४ सुसलमान और ३ दूसरे । पहिले यहां बड़ा जंगल था । बादगाह शाहजहांने सन १६३४ ई॰ मे यहां शिकारमें ४ बाघोको मारा था । अब चारो ओरका देश साफ है । पुराने समय में यह गोकुल नाम से प्रसिद्ध था। यहा पुराने गढकी जगह करीब ३० एकड में देख पड़ती है, जिस पर गोकुलकी तबाही अर्थात् ईटे और मट्टीका एक टीला है।</p>
+<p>महावन में अधिक हृद्यग्राही नन्द का महल है, जिसके एक भाग पर मुसलमानो ने औरंगजेवके राज्य के समय हिन्दू और वौद्ध मन्दिरों के असवावोंसे एक मसजिद वनवाई; जिसमे १६ स्तंमोके ५ कतार हैं, इससे इसका नाम अस्सीखम्भा पड़ा है । नन्दके महल- में कृष्णकी वाल्छीला दिखाई गई हैं। पायेदार मकानमें पालना है। दीवारके समीप चांदनीके नीचे श्यामलस्वरूप छप्णचन्द्रकी बालमूर्ति है । द्यिमथनके लिये पत्थरका भांडा आर</p>
+<p><em>Scan pages 79–93 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p87-1">
+<p>ज्यामला ४ घन्या ५ हरिप्रिया ६ विज्ञान्वा ७ जैच्या ८ पद्मा ९ फमणिका १० चारुचंट्रा- वर्ता ११ चंद्रावली १२ चित्ररेखा १३ चंद्रा १४ मदनसुन्द्री १५ प्रिया और १६ वं।&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: संक्षिप्त ऐतिहासिक विवरण">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: भारत अमण-प्रथम खंडका सूचीपत्र">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

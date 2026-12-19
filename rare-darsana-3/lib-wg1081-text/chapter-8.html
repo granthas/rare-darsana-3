@@ -1,0 +1,594 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg1081-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. अथ त्रयोदशाध्यायः प्रारभ्यते - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -The Rekha Ganita Geometry In Sanskrit Vol 2 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rekhaganita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE REKHAGANITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ सप्तमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथाष्टमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ नवमाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ दशमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथैकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अथ द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अथ चतुर्दशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ पञ्चदन्नोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: अथ त्रयोदशाध्यायः प्रारभ्यते<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 अथ त्रयोदशाध्यायः प्रारभ्यते<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>यथा अबरेखा कल्पिता । अस्या महत्खण्डम् अर्जं कल्पितम् ९ अदं रेखार्ध कल्पितम् । अर्द्धरेखयानया अर्जं युतं कृतं तसात् जद- वर्गः पञ्चगुणितेन अदवर्गेण तुल्यो भविष्यति । कुँतः । जदरेखोपरि जहं समकोणसमचत्रभेजं कार्यम् । अऌरेखा निष्कासनीया । क्षेत्रं संपूर्ण कार्यम् । अबरेखोपरि अझं समकोणसमचतु- र्भुजं कार्यम् । तजरेखा कचिह्नपर्यन्तं वर्द्धनी- या। अबतुल्या अवरेखा अदरेखातुल्याया अमरेखाया द्विगुणास्ति । तदा अकक्षेत्रं अस- क्षेत्राद्विगुणं भविष्यति। बकक्षेत्रं अबबजघात- तुल्यं अजवर्गतुल्यलसक्षेत्रेण समानमस्ति । तसात् चतुर्गुणअदव- र्गतुल्यं अझसमकोणसमचतुर्भुजं खगरक्षेत्रस्य समानं भविष्यति। यदि अदवर्गो योज्यते तदा सर्वे जहं पञ्चगुणितअद्वर्गतुल्यं भविष्यति ।<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">1</a></sup></p>
+<p>अथ द्वितीयं क्षेत्रम् ॥ २ ॥</p>
+<p>पूर्वप्रकारेण अबबजघातः अजवर्गतुल्योऽस्ति । पुनर् अबअज- घात उभयोर्युक्तः कार्यः । तदा अबवर्गतुल्यः अद्वर्गश्चतुर्गुणः अबअजघाततुत्यद्रिगुणअदअजघातअजवर्गयोगस्य तुत्यो भवि- ष्यति । पुनर् अदवर्गे उभयोर्युक्तः कार्यः । तदा पञ्चगुणित- अदवर्गतत्यो जदवर्गो भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ तृतीयं क्षेत्रम् ॥ ३ ॥</p>
+<p>यस्या रेखाया न्यूनाधिके खण्डे क्रियेते तस्या रेखाया वर्गः पञ्चगुणितैकखण्डवर्गसमो भवति । द्वितीये खण्डे एका रेखा तथा योज्या यथा द्विंगुणप्रथमखण्डतुल्या भवति । तदा द्वितीयखण्डयोज्यरेखायाश्च निष्पत्तिद्वितीखण्डेन तथास्ति यथा द्वितीयखण्डस्य निष्पत्तिर्योगरेखयास्ति ।</p>
+<p>यथा दजरेखा कल्पिता । अस्या वर्गो दअखण्डस्य पञ्चगुणितवर्गतुल्यः कल्पितः जबं योगरेखा कल्पिता । तदा अबरेखा जचिह्नोपरि पूर्वोक्तनिष्पत्तेर्भागद्वयं प्राप्स्यति । महत्खण्डम् अजं भविष्यति ।</p>
+<p>अत्रोपपत्तिः ।</p>
+<p>क्षेत्रं पूर्ववत् पूर्णं कार्यम् । अखक्षेत्रं जहक्षेत्राच्छोघ्यम् । तदा शेषं खगरक्षेत्रं चतुर्गुणअदवर्गतुल्यं भविष्यति । अबवर्गतुल्यं भविष्यति । अकक्षेत्रं मजक्षेत्राद्विगुणमस्ति । मजमहयोगतुल्यमप्यस्ति । शेषं<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">2</a></sup> लसक्षेत्रम् अजवर्गतुल्यं जझक्षेत्रसमानं भविष्यति । इदं अबव- जघातोऽस्ति । ततोऽस्मदिष्टं समीचीनम ॥</p>
+<p>अथ चतुर्थं क्षेत्रम् ॥ ४ ॥</p>
+<p>यदि जदवर्गात् दअवर्गः शोध्यते तदा शेषं दअअजघातस्य द्वि- गुणेन अबअजघातत्रत्येन अजवर्गयुक्तेन र्नेल्यमवशिष्यते । इदं चतुर्गुणितदअवर्गेण -प्रमानं भविष्यति । अबवर्गतुल्यं भविष्यति । गुनर् अबअजवातो द्वयोः शोध्यते तदा शेषः अजवर्गः अबबजघाततुल्यो भविष्यति । ततो- ऽसदिष्टं समीचीनं भविष्यति । क्षेत्रं पूर्वोक्तवत् ज्ञेयम् ॥</p>
+<p>अथ पश्चमं क्षेत्रम् ॥ ५ ॥</p>
+<p>यस्या रेखाया निष्पत्तिर्महत्खण्डेन महत्खण्डलघुखण्ड- निष्पत्त्या तुल्या भवति । पुनर्महत्खण्डस्यार्द्ध लघुखण्डयुक्तं कार्यम् । तदा योगवर्गः पैञ्चगुणितेन महत्खण्डार्द्धवर्गेण समो भविष्यति ।</p>
+<p>यथा अबरेखा कल्पिता। तस्या महत्खण्डम् अर्जं कल्पितम्। मह- त्खण्डस्याईं द्जं कल्पितम् । तसात् द्ववर्गः पञ्चगुणितजद्वर्गसमो भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अबरेखोपरि अहं समकोणसमचतुर्भुजं कार्यम् । बझकर्णः सं-<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">3</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">4</a></sup> योज्यः । पुनर्दवजतरेखे अझरेखायाः समानान्तरे निष्कास्ये । क्षेत्रं संपूर्णं का- र्यम् । अददजरेखयोः समानभावित्वेन</p>
+<p>ন্দ अफक्षेत्रजफक्षेत्रकगक्षेत्रगतक्षेत्राणि मिथः समानानि भविष्यन्ति । मलक्षेत्रसवक्षेत्र- फखक्षेत्रलतक्षेत्राणि चत्वारि समकोणसम- चत्रभुजक्षेत्राणि समानानि भविष्यन्ति । अबबजघातो जहक्षेत्रतुल्यः तरसक्षेत्रतुल्योऽपि अजवर्गस्य मतक्षे- त्रतुल्यस्य समो भविष्यति l चतुर्गुणफखक्षेत्रतुल्योऽपि भविष्यति । पुनः फुखक्षेत्रमुभयोर्धुक्तं कार्यम् । तदा दगक्षेत्रं दबवर्गतुल्यं पञ्चगुणि- तफाखक्षेत्रं भविष्यति । पञ्चगुणितदजनर्गस्यापि समानं भविष्यति ।</p>
+<p>अथ षष्ठं क्षेत्रम् ॥ ६ ॥</p>
+<p>अबबजघाततुल्यः अजजबघातजबवर्गयोगोऽस्ति । अयं दज- जबघातो द्विगुणो जबवर्गयुतस्तेन तुल्योऽस्ति । अयं अजवर्गतु- ल्योऽस्ति चतुर्गुणद्जवर्गतुल्यो भविष्यति । पुनर्द्जवर्ग उभयोर्धुकः कार्यः । तदा दजजबघातो द्विगुणो दजवर्गजबवर्गयुतो दबवर्गतुल्यः पञ्चगुणितदज्जवर्गसमो भविष्यति । ईदुमेवेष्टम् ॥</p>
+<p>अथ सप्तमं क्षेत्रम् ॥ ७॥</p>
+<p>रेखाया द्वे खण्डे तथा कार्ये यथा सर्वरेखाया महत्ख- ण्डेन निष्पत्तिर्महत्खण्डलघुखण्डनिष्पत्तितुल्या भवति । पुना रेखायां महत्खण्डतुल्या रेखा योज्या । तत्र योगेंनी- त्पन्नरेखाया निष्पत्तिः प्रथमरेखया तथा भवेत यथा प्रथम- रेखाया निष्पत्तिर्महत्खण्डेनास्ति ।<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">5</a></sup><sup id="fnref:p200-2"><a class="footnote-ref" href="#fn:p200-2">6</a></sup></p>
+<p>यथा अबरेखाया जचिह्ने तथाविधे खण्डे कृते । अस्याम् अजं महत्लण्डं कल्पितम् । पुनर्महत्लण्डतुल्या अद्रेखा योजिता । त- दोत्पन्नदबरेखाया अचिह्ने तादृशे खण्डे भविष्यतः ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अबस्य निष्पत्तिः अजतुत्यअदरेखया तथास्ति यथा अजनिष्पत्ति- र्जबेनास्ति । तसात् दअअबयोर्निष्पत्तिर्वजजअनिष्पत्तितुल्या भवि- ष्यति । तसात् देववअनिष्पत्तिर्वअअजतुल्यअदनिष्पत्तिसमाना भविष्यति । इदमेवासादिष्टम् ।</p>
+<p>पुनरपि न्यूनखण्डतुल्यं महत्खण्डात्पृथकार्यम् । तदा महत्खण्डं तस्यामेव निष्पत्तौ विभागं प्राप्सति । न्यूनखण्डं च महत्खण्डं भवि- ष्यति । यथा द्वरेखाया अचिह्रे तस्यामेव निष्पत्ता उमे खण्डे क- लिपते । महत्खण्डम् अबं कल्पितम् । पुनर्दअरेखातुल्या अजरेखा अबरेखायाः पृथक् कृता । तसात् अबरेखाया जचिह्रोपरि तस्यां निष्पत्ती द्वे खण्डे भविष्यतः । अजरेखा च महत्खण्डं भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>दबअबनिष्पत्तिर्बअअदतुल्यअजनिबेषत्तिः । तस्मात् दअतुल्य- अजस्य अबेन निष्पत्तिर्जबजअनिष्पत्तेः समाना भविष्यति । तसात् अबअजयोर्निष्पत्तिः अजजबनिष्पत्तितुल्या भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथाष्टमं क्षेत्रम् ॥ ८ ॥</p>
+<p>यँदा रेखायाः स्वमहत्खण्डेन निष्पत्तिर्भहत्खण्डलघुख- ण्डनिष्पत्तितुल्या भवति तदा सर्वरेखाया वर्गो लघुखण्ड- वर्गयुतः सन् त्रिगुणमहत्खण्डवर्गतुल्यो भविष्यति ।</p>
+<p>यथा अबरेखा कल्पिता। जबन्यूनखण्डं तस्यां निष्पत्तौ कल्पितम्। तदा अबवर्गबजवर्गयोगस्निगुणितअजवर्गेण तुल्यो भविष्यति ।</p>
+<p>१ दबनिष्पत्तिः अवेन V., D. २ विभक्तं भविष्यति K., A. ३ निष्प- त्तिसमानास्ति । तस्मात V. ४ यस्या रेखायाः K.,A.</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अबबजवर्गयोगो द्विगुणअबबजघातअजवर्गयोगसमानोऽस्ति । तसात अबबजवर्गयोगः त्रिगुणितेन अजवर्गेण तुल्यो भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ नवमं क्षेत्रम् ॥ ९ ॥</p>
+<p>या रेखाङ्कर्सज्ञार्हा भवति तस्यास्तथा द्वे खण्डे कार्ये थथा सैर्वमहत्खण्डयोर्निष्पत्तिर्महत्खण्डऌघुखण्डयोर्निष्पत्ति- तुल्या भवति । तत्र प्रत्येकं खण्डमन्तररेखा भविष्यति ।</p>
+<p>यथा अबरेखा कल्पितमहत्खण्डं च अर्जं कल्पितम् । पुनर् अदरेला अबार्द्धतुल्या योज्या । तसात् दजनर्गः पश्चगुणितदअ- वर्गतुल्यो भविष्यति । तसात् दअरेखा दजरेखा च मिथो भिन्ना भविष्यति । अनयोर्वगौं केवलमङ्कसंज्ञाहौं भविष्यतः । तसात् अजम् अन्तररेखा भविष्यति । पुनर्यदि अजनर्गतुल्यं अबरेखोपरि क्षेत्रं कीर्यं तदोत्पन्नद्वितीयभुजो जबरेखा भविष्यति । तसात् जबरे- खाप्यन्तररेखा भविष्यति । इदमेवासदिष्टम् ॥</p>
+<p>अथ दशमं क्षेत्रम् ॥ १० ॥</p>
+<p>समपञ्चास्रक्षेत्रमध्ये त्रयः कोणा यदि समाना भवन्ति तदा शेषा अपि कोणाः समाना भवन्ति ।</p>
+<p>यथा अबजदहपञ्चभुजं क्षेत्रं कल्पितम् । अजदकोणाः समानाः कल्पिताः । पुनर्बहबदरेखे संयोज्ये । बहअत्रिभुजे बजदत्रिभुजे अकोणजकोणयोः समानभावित्वेन अकोणजकोणसंबन्धिभुजानां साम्यभावित्वेन तकोणककोणौ समानौ भविष्यतः । एवं बहबद- भुजावपि समानौ भविष्यतः । बहदकोणबदहकोणावपि समानौ भविष्यतः । तसात् संपूर्णो हकोणः संपूर्णदकोणतुल्यो भविष्यति ।</p>
+<p>१ सर्वरेखामहत्ख° V. २ कियते K., A.</p>
+<p>पुनरेवं निश्चीयते बकोणो जकोणतुल्यो भविष्यति । पुनर्जदह- कोणाः समानाः कल्पिताः । जहरेखा च संयोज्या । तदा बदजत्रिभुजे दहजत्रि- अजे जकोणढकोणयोः साम्यात जकोण- दकोणसंबन्धिभुजयोः साम्येन च गकोण- लकोणौ समानौ भविष्यतः । एवं बद- जहभुजावपि समानौ भविष्यतः । वकोण- मकोणावपि समानौ भविष्यतः । तसात दझजझभुजावपि समानौ भविष्यतः । शेषौ झबझहावपि समानौ भविष्यतः । तैसात् नकोणसकोणावपि समानौ भविष्यतः । खकोण- तकोणौ समानावास्ताम् । कुतः । अबअहभुजयोः साम्यात् । त- सात सवीं बकोणः सर्वहकोणतुल्यो जातः ।</p>
+<p>एवं निश्चितम् अकोणो जकोणतुल्यो भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथैकादशं क्षेत्रम् ॥ ११ ॥</p>
+<p>वृत्तक्षेत्रान्तः समत्रिभुजस्य भुजवर्गस्त्रिगुणितव्यासार्छ- वर्गतुल्यो भविष्यति ।</p>
+<p>यथा अबजं समत्रिभुजं क्षेत्रं देंकेन्द्रं अबजवृत्तान्तःपाति कल्पि- तम् । पुनर् अदहरेखा हजरेखा च संयोज्या । तसात अजहचापं वृत्ताईं भ- विष्यति । अजचापं वृत्तत्रिभागो भविष्यति। जहचापं वृत्तषष्ठांशो भविष्यति । अहव- गश्चत्रग्णितअदवर्गतुल्योऽस्ति । अह- वर्गः अजजहवर्गयोगतुल्योऽस्ति । अज- वर्गअदवर्गयोगेनापि समानो भविष्यति ।<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">7</a></sup> तसात् अजअदवर्गयोगश्चतुर्गुण अदवर्गेण समानो भविष्यति । तसात् अदवर्ग उभयोः शोध्यः । तदा अजवर्गस्त्रिगुणअदवर्गतुत्यो- ऽवशिष्यते । इद्मेवासाकमिष्टम् ॥</p>
+<p>अथ द्वादशं क्षेत्रम् ॥ १२ ॥</p>
+<p>वृत्तस्यान्तः समानषड्भुजक्षेत्रमस्ति तथा समानदशभुज- मपि क्षेत्रमस्ति तयोः क्षेत्रयोर्भुजयोगस्य समानषड्भुजेन निष्पत्तिसासत यथा षड्भुजस्य दैशभुजभुजेनास्ति ।</p>
+<p>यथा अबजवृत्ते दशभुजस्य भुजो बजं कल्पितः । बजभुजो दचिद्वपर्यन्तं वर्द्धनीयः । षड्भुजक्षेत्रभुजतुल्यं जदं पृथकार्यम् । ब- दस्य जदेन निष्पत्तिर्दुजजबनिड्पत्तिः ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अबचापं चतुर्गुणबजचापतुल्यमस्ति । तदा अहबकोणश्चतुर्गुण- बहजकोणतुत्यो भविष्यति । पुनर् अहबकोणो बजहकोणात् द्विगु- णोऽस्ति । बजहकोणो दकोणाद्विगुणोऽस्ति। कुतः । जदजहयोः साम्यात् । तसात् अहबकोणश्चतुर्गुणितदकोणतुल्यो भवि- ष्यति । तसात् बहजकोणबद्हकोणौ बजहत्रिभुजे बदहत्रिभुजे च समानौ भवि- ष्यतः । द्वयोस्त्रिभुजयोर्बकोण एक एवास्ति । तसादुभे त्रिभुजे सजातीये भविष्यतः ।</p>
+<p>निष्पत्तिर्बहभुजेन बहभुजबजभुजनिष्पत्तिस- तसात् द्बभुजस्य माना भविष्यति । बहजदौ समानौ साः । तसात् बददजयोर्नि- ष्पत्तिर्दजजबयोर्निष्पत्तिसमाना भविष्यति । इदमेवेष्टम् ॥</p>
+<p>१ दशभुजेनास्ति D. २ कार्यम् । A., K. ३ °निष्पत्तितुल्या भवि- ण्यति V.</p>
+<p>अथ त्रयोदशं क्षेत्रम् ॥ १३ ॥</p>
+<p>वृत्तपश्चमांशस्य पूर्णजीवावर्गः षष्ठांशपूर्णज्यावर्गदशमांश- पूर्णज्यावर्गयोगोन तुल्यो भवति ।</p>
+<p>यथा अबदहजवृत्तं बकेन्द्रं कल्पितम् । पञ्चमांशज्या अबं क- ल्पितम् । पुनर् अवझं व्यासः कल्पितः । वबरेखा संयोज्या । पुन- र्वचिहात् अबरेखोपरि वतकं लम्बो देयः । पुनर् अककबरेखे संयोज्ये । अकरेखोपरि वलमं लम्बो देयः । पुनः कनरेखा सं- योज्या। तदा बमचापं साईं, दर्शमां- शोऽस्ति । बझचापं त्रिगुणदशमांशतुल्य- मस्ति । तदा ववझकोणो द्विगुणबवमको- णतुल्यो भविष्यति । अयं बवझकोणो द्वि- गुणबअवकोणतुल्योऽस्ति । कुतः । बववअभुजयोः साम्यात् । बवनत्रिभुने बवअत्रिभुने बवनबअवकोणौ समानौ स्तः । उभयो- र्वबनकोण एक एवास्ति । तस्सादुमे त्रिभुजे सजातीये भविष्यतः । तसात् अबबवयोर्निष्पत्तिचेबबनयोर्निष्पत्तिसमाना भविष्यति तसात अंबबनयोर्घातो बववर्गतुल्यो भविष्यति । बवं वृत्तषष्ठांशस्य पूर्णजीवास्ति ।</p>
+<p>पुनरपि वलम् अके लम्बोऽस्ति।तसात् अकं लचिह्ने अर्द्धं भवि- ष्यति । नअनकयोः साम्येन नकअकोणनअककोणौ कनअत्रि- भुजे समानौ भविष्यतः । एवं बकअत्रिभुजे कबअकोणकअब- कोणो समानो भविष्यतः । कअबकोणो बकअत्रिभुजे कनअ- त्रिभुजे एक एवास्ति । तसादेते त्रिभुजे सजातीये भविष्यतः । तसात्</p>
+<p>अकमुजेन अकमुजअनमुजयोर्निष्पत्तिसमाना बअभुजनिष्पत्तिः भविष्यति । तसात् नअअबघातः अकवर्गतुत्यो भविष्यति । अकं दशमांशस्य पूर्णजीवास्ति । अबबनघातः अबअनघातयुक्तः अबवर्ग- तुल्योऽस्ति । तस्मात् पञ्चांशपूर्णजीवावर्गः षष्ठांशपूर्णजीवावर्गदशमांश- पूर्णजीवावर्गयोर्योगतुल्यो जातः । इदमेवासाकमिष्टम् ॥</p>
+<p>अथ चतुर्दशं क्षेत्रम् ॥ १४ ॥</p>
+<p>वृत्तान्तः समभुजपञ्चास्रक्षेत्रस्य कोणद्वयसन्मुखजीवयोः संपातो यदि भवति तत्र पूर्णजीवाया निष्पत्तिर्महत्खण्डेन तथास्ति यथा महत्खण्डस्य निष्पत्तिरुंघुखण्डेनास्ति । मह- त्खण्डं च पश्चसमभुजक्षेत्रस्य भुजतुल्यं भविष्यति ।</p>
+<p>यथा अबदहजपञ्चसमभुजे अदपूर्णजीवाजबपूर्णजीवयोः संपातो, झचिह्ने कल्पितः । अबझत्रिभुजबजअत्रिभुजे सजातीये भविष्यतः । कुतः । बअझकोणबजअकोणयोः सा- म्यात् । उभयोर्बकोण एक एवास्ति । त- सात् जबभुजनिष्पत्तिबेअभुजतुत्य- अजभुजेन तथास्ति यथा अजभुजस्य बझभुजेनास्ति । पुनरपि झबअकोणझ- अबकोणयोः समानभावित्वेन जझअकोणः द्विगुणझअबकोणतुल्यो</p>
+<p>भविष्यति पुनरपि जहद्चापं बद्चापाद्विगुणमस्ति । तेन जअझकोणो झअब- कोणाद्विगुणो भवति । तसात् जझअकोणजअझकोणौ समानौ भविष्यतः । तसात् अजं झजं समानं भविष्यति । तसात् बज- जझयोर्निष्पत्तिर्ज्ञझझबयोर्निष्पत्तिसमाना भविष्यति । झजम् अजस· मानमस्ति । एवम् अद्पूर्णजीवा झचिहे एतन्निष्पत्तितुल्या भविष्यति । इद्मेवासाकमिष्टम् ॥</p>
+<p>अध पञ्चदशं क्षेत्रम् ॥ १५ ॥</p>
+<p>यदि वृत्तव्यासोऽङ्कर्संज्ञाहों भवति तदा पश्चसमभुजस्य भुजो न्यूनरेखा भविष्यति ।</p>
+<p>यथा वृत्तं पञ्चसमभुजं च अबदहुजं कल्पितम् । पुनर् अझवास- बवव्यासौ निष्कास्यौ । पुनर् अदरेखा सं- योज्या । पुनस्तबचतुर्थाशतुल्यं तकं पृथ- कार्यम् । तदा अलतत्रिभुजअमदत्रिभुजे अकोणस्यैकत्वेन लकोणमकोणयोश्च स- मानभावित्वेन सजातीये भविष्यतः । त- सात् अतस्य बततुल्यस्य निष्पत्तिर्छतेन ्तथास्ति यथा अदस्य दमेनास्ति । पुन- ्रबेतचतुर्थोशतुल्यतकनिष्पत्तिर्छतेन तथास्ति यथा छदार्द्धस्य दमे- नास्ति । छदार्ईस्य दहार्द्वेनापि । पुनः कछतकयोर्निष्पत्तिस्तथास्ति, यथा हदलस्य निष्पत्तिर्दलेनास्ति । तसात् कलवर्गतकवर्गयोर्निष्पत्ति- हेदलवर्गदलवर्गयोर्निष्पत्तितुल्या भविष्यति । अदं पञ्चसमभुजको- णस्य पूर्णजीवास्ति । दहं पञ्चसमकोणभुजोऽस्ति । एतयोयोंगो यदि भवति तदाऽनयोर्द्वचिह्ने तथा विभागौ भविष्यतो यथा सर्वयोगस्य नि- षपत्तिः अदेन अददहनिष्पत्तित्तव्या भविष्यति । हदछवर्गः पश्चगु- णितदलवर्गतल्यो भविष्यति । तैसात कलवर्गः पञ्चगुणकतवर्ग- तुल्यो भविष्यति । बकं पञ्चगुणतकतुल्यमस्ति । तसात् वककतयो- निष्पत्तिरुककतनिष्पत्तिवर्गतुत्या भविष्यति । तसात् लकं बकतक- योर्मध्यनिष्पत्तौ पतितम् । तसात् बकवर्गः पञ्चगुणऌकवर्गतुल्यो भविष्यति । तस्मात् बककलवर्गौं पैञ्चरूपयोर्निष्पत्तौ भविष्यतः । तदा किं भविष्यति । एते द्वे रेखे भिन्ने भविष्यतः । अनयोर्वर्गौ चाङ्कसंज्ञाहौं भविष्यतः । बकम् अङ्कसंज्ञाईमस्ति । अस्य वर्गः कल- वर्गबलभन्नरेखावर्गयोर्योगतुल्योऽस्ति । तदा बलरेखा चतुर्थ्यन्तर- रेखा भविष्यति । बवबऌघाततुल्यो बअवर्गोऽस्ति । तस्मात् बअं न्यूनरेखा भविष्यति । इदमेवेष्टम् ॥</p>
+<p>१ पत्रकर रूपस च K., A. २ Omitted in K., A.</p>
+<p>मा० २५</p>
+<p>पुनः प्रकारान्तरम् ॥</p>
+<p>दझरेखा संयोज्या । इयं रेखा छतरेखायाः समानान्तरा भविष्यति । कुतः । अदझस्य समकोणत्वात् । अतअझयोर्निष्पत्तिस्तलझदयोर्नि- ष्पत्तितुल्या भविष्यति । तस्मात् लतं दझस्याद्धं भविष्यति । इदं किमस्ति । दशसमभुजस्य क्षेत्रस्य भुजाईं भवति । पुनः कनं तक- तुत्यं प्रथकार्यम् । तसात् तनं षट्समभुजस्य क्षेत्रस्य भुजार्द्वतुल्यं भविष्यति । लनस्य तचिह्ने एतादृशे खण्डे जाते लनस्य तनेन निष्पत्तिः तनलतनिष्पत्तितुल्यास्ति । तसात् लकवर्गः पञ्चगुणतकव- गेतुल्यो भविष्यति । तस्मात् बकवर्गः पञ्चविंशतिगुणतकवर्गतुल्यो, अविष्यति । पञ्चगुणलक्तवर्गेणापि तुल्यो भविष्यति । पुनः पूर्वप्रकारेण एतामुपपत्तिं पूर्णी कुर्मः ॥</p>
+<p>अथ षोडशं क्षेत्रम् ॥ १६ ॥</p>
+<p>गोलान्तश्चतुःफलकः शङ्कस्तथा कर्त्तच्योऽस्ति यथा प्रति- फलकं त्रिभुजं समभुजं भवति । अस्य गोलस्य व्यासवर्गः शङ्कभुजस्य सार्द्धवर्गतुल्यः पतिष्यति ।</p>
+<p>यथा गोलव्यासः अबं कल्पितः । अस्योपरि वृत्ताई कार्यम् । पुन- र्व्यासतृतीयांशं जबं प्रथकार्यम् । जचिह्नात् जदलम्बो निष्कास्यः । अदरेखा संयोज्या । एकमन्यवृत्तं कार्थं यस्य व्यासाईं दजतुत्सं भवति । पुनरस्य वृत्तान्तः कलुमं समानत्रिभुजं कार्यम् । वृत्तकेन्द्रं च झं कल्पितम् । पुनरसात्केन्द्रात् हवलम्बो वृत्तधरातले द्वयोर्दिशोः कार्यः। जअतुत्यं झनं पृथकार्यम् । पुनः कनमनलनरेखाः संयोज्याः। तसात कलमनशङ्करिष्टो भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अबबजयोर्निष्पत्तिः अदद्जनिष्पत्तिवर्गतुल्यास्ति । अबं बजा- त्रिगुणमस्ति । तसात् अद्वर्गो दजवर्गात्रिगुणो भविष्यति । कझ-</p>
+<p>१ व्यासात् V. वर्गादपि त्रिगुणो भविष्यति । तसात् छकम् अद्समानं भविष्यति ।</p>
+<p>अनेनैव प्रकारेण सर्वे मुजाः कार्याः । पुनरपि कझनत्रिमुजदज- अत्रिभुजयोद्वीं कोणौ समकोणौ स्तः । कोणसंबन्धिभुजौ च समा- नौ स्तः । तसात् कनम् अद्तुत्यं भविष्यति । अनेन प्रकारेण सर्वा रेखाः समाना भविष्यन्ति । तसात् सर्वे शङ्कभुजाः समाना भविष्यन्ति । पुन- जीबतुत्यं झतं पृथकार्यम् । तसात् नतम् अबतुत्यं भविष्यति । नते वृत्ताई कार्यम् । तस्योपरि वर्तनं च कार्यम् । तदेदं वृत्तं कचिह- लचिह्रमचिह्रेषु लगिष्यति । कुतः । झकझलझमलम्बा जदतुल्याः सन्ति । तस्मादयं शङ्करिष्टगोलान्तःपाती भविष्यति । अदवर्ग- अबवर्गयोर्निष्पत्तिः अजअबयोर्निष्पत्तितुल्यास्ति । तसात् गोलव्यास- वर्गः शङ्कभुजस्य सार्द्धतुल्यः पतितः । इदमस्माकमिष्टम् ॥</p>
+<p>अथ सप्तदशं क्षेत्रम् ॥ १७ ॥</p>
+<p>गोलान्तर्घनहस्तसंज्ञं क्षेत्रं केर्त्तुमिच्छास्ति तदा गोलव्यास- वर्गो घनहस्तभुजवर्गात्रिगुणो भवति ।</p>
+<p>यथा अबं व्यासः कल्पितः । जचिह्नेऽस्य तृतीयांशः कार्यः । अस्योपरि अदबं वृत्ताईं कार्यम् । जदलम्बश्च निष्कास्यः । बदरेला संयोज्या । अदरेखा संयोज्या । बदरेखातुल्या हझरेखा निष्कास्या ।<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">8</a></sup> हझरेखोपरि झतं समकोणसमचतुर्भुजं कार्यम् । पुनर्झतसमकोणसम- चतुर्भुजोपरि झलं घनहस्तक्षेत्रं कार्यम् । इदमिष्टं भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>हवरेखा सवरेखा च संयोज्या । सवरेखावर्गः सहवर्गहववर्ग- योगतुत्योऽस्ति । हववर्गी झहवर्गझववर्गयोगतुत्योऽस्ति । तसात् सववर्गो हझवर्गात्रिगुणो भविष्यति । बद्वर्गात्रिगुणोऽपि भविष्यति । अबबजयोर्निष्पत्तिः अबवर्गबदवर्गनिष्पत्तितुत्यास्ति । तसात् अब- वर्गो बद्वर्गात्रिगुणो भविष्यति । तसात् अबसवौ समानौ भविष्यतः। यदि सवरेखायामर्द्धवृत्तं कियते तस्य चेद् अमणं कियते तदा हचिहे लगिष्यति । कुतः । सहवं समकोणोऽस्ति । एवं घनद्वस्तस्य सर्वको- णेषु लगिष्यति । तसादयं घनहस्तः अबगोलान्तःपाती भविष्यति । डदमेवासाकमिष्टम् ॥</p>
+<p>अथाष्टादशं क्षेत्रम् ॥ १८॥</p>
+<p>वृत्तान्तरैष्टास्रं घनक्षेत्रं कर्त्तुमिच्छास्ति यँथा प्रतिफलु- कघनहस्ते सर्वभुजानां समत्वात् त्रिभुजं समानभुजं प्रत्यस्रं त्रिभुजं समानभुजं पतत्यस्य गोलस्य व्यासवर्गो घनक्षेत्रभु- जवर्गाद्विगुणे पतिष्यति ।</p>
+<p>यथा अबं व्यासः कल्पितः । अयं द्चिहेऽद्धितः कार्यः । अजबम्</p>
+<p>१ कृतम् K., A. २ आगणं V. ३ अष्टफलकघनक्षेत्रं K., A. ४ यथा अर्द्ध वृत्तं कार्यम् । दजलम्बो निष्कास्यः । जबरेखा च संयोज्या । पुनर्जबतुल्या हझरेखा निष्कास्या । पुनर्हझरेखोपरि हवं समको- णसमचतुर्भुजं कार्यम् । पुनईवरेखा झकरेखा च संयोज्या । एते रेखे तचिह्ने संपातं करिष्यतः । पुनस्तचिह्नात् लमलम्बः समकोणसमचतु- र्भुजस्य घरातले उभयतः कार्यः । पुनर् अद्तुल्यं नतं तसं च पृथ- कार्यम् । पुनईनझनवनकनहसझसवसकसरेखाः संयोज्याः । तसात् हनझवकसम् इष्टघनक्षेत्रं भविष्यति ।</p>
+<p>अत्रोपपत्तिः ।</p>
+<p>बदजदसमानरेखावर्गयोगतुल्यो बजवर्गोऽस्ति । बजवर्गो हझव-</p>
+<p>र्ल्ड र्गतुत्योऽस्ति । हझवर्गी हतझतसमानरेखयोर्वर्गयोगतुत्योऽस्ति । त- सात् तहं तझं प्रत्येकं दबतुल्यं भविष्यति । पुनस्तवं तकं दबस- मानं भविष्यति । तनतसौ दबतुल्यावास्ताम् । तसात् नचिह्ने सचिह्ने समकोणसमचतुर्भुजकोणेषु यावत्यो रेखा लगिष्यन्ति ताः सर्वाः समाना भविष्यन्ति । तदाष्टौ भुजाः समाना भविष्यन्ति । यदि नसरेखायाम् अबरेखातुल्यायां वृत्ताई कियते तदा तैद्धमणेन तत्सम- कोणसमचतुर्भुजकोणेषु लगिष्यति । कुतः । सर्वेषां लम्बानां दजतु- ल्यत्वात् । तसादिदं घनक्षेत्रं गोलान्तर्गतं भविष्यति । अबवर्गो बज-</p>
+<p>१ तज्जामणेन D., V. तदा तत् V., D. वर्गोद्विगुणोऽस्ति । तदा गोलव्यासवर्गो घनक्षेत्रभुजवर्गाद्विगुणो भवि- ष्यति । इदमेवेष्टम ॥</p>
+<p>अथैकोनविंशतितमं क्षेत्रम् ॥ १९ ॥</p>
+<p>गोलान्तर्विंशतिफलकयुतं क्षेत्रमुत्पादयितुं थैथेष्टमस्ति प्र- तिफलकं त्रिभुजं समानभुजं यथा भवति। यदि गोलव्यासोऽ- ङ्कसंज्ञाहों भवति तदास्य क्षेत्रस्य भुजो न्यूनरेखा पतिष्यति ।</p>
+<p>यथा अबं व्यासः कल्पितः । अस्मात् पञ्चमांशो बजं प्रथक् कार्य- म् । अबव्यासोपरि अदबम् अर्द्धवत्तं कार्यम् । पुनर्जदलम्बो नि- ष्कास्यः । बदरेखा च संयोज्या । पुनरेकं वृत्तं कार्यं यस्य व्यासार्द्धं बद्तुल्यं भविष्यति । तद्वृत्तं हझवं कल्पितम् । तद्वृत्तान्तईझतवक- पैञ्चसमभुजं कार्यम् । पुनरस्य पञ्चचापानां रुमनसगचिद्वेष्वर्द्ध कार्यम् । ततो दशपूर्णजीवाः संयोज्याः । प्रथमपञ्चसमानभुजानां पञ्च- कोणेभ्यो वृत्तव्यासाद्धेतुल्याः पञ्च लम्बाः स्थाप्यास्ते च लम्बा हफझ- खतरवशकतसंज्ञकाः कल्पिताः । पुनर्दशभुजकोणेषु रेखाः संयोज्याः। तसात् लमनसगपञ्चसमानभुनं वृत्तेऽन्यत् क्षेत्रं भविष्यति । पुन- र्दशभुजकोणेभ्यो लम्बमस्तकेषु च दशरेखाः संयोज्याः । एता रेखाः प्रत्येकं वृत्तान्तः समपञ्चभुजभुजेन तुल्या भविष्यन्ति । पञ्चत्रिभुजानि समभुजान्युत्पन्नानि भविष्यन्ति । एषां भूमिर्वृत्तान्तः पञ्चभुजस्य<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">9</a></sup> भुजा भविष्यति । पुनस्त्रिभुजानां शीर्षे रेखाः संयोज्याः । एता रेखाः समानाः समानान्तरा वृत्तान्तः पञ्चभुजमुजेन समानाः पति- ष्यन्ति । पुनः पञ्चक्षेत्राणि त्रिभुजानि भविष्यन्ति । पुनर्वृत्तकेन्द्रं सचिह्नं कल्पितम् । सचिह्नात् वृत्तोभयदिशि धरातलयोर्लम्बो निष्कास्यः । ततो लम्बात् सखरेखा वृत्तषडंशस्य पूर्णजीवातुल्या पृथकार्या । वृत्त- दशमांशस्य पूर्णजीवातुल्या खझरेखा पृथकार्या । एवं द्वितीयदिशि छसं वृत्तदशमांशपूर्णजीवातुल्यं प्रथकृतम् । पुनः सहव्यासार्द्धं योज- नीयम् । खफरेखा सहरेखायाः समाना समानान्तरा च योज्या । पुनरुपरितनपञ्चसम्भुजकोणझचिह्रयो रेखाः संयोज्याः । तस्मात् पञ्चत्रिभुजान्यन्यान्युत्पद्यन्ते । पुनर्वृत्तान्तः पञ्चसमभुजकोणछचिह्नयो रेखाः संयोज्याः । तसादिष्टं क्षेत्रं संपूर्णं भविष्यति । संयुक्ता रेखाः प्रत्येकं पञ्चसमभुजस्य भुजा भविष्यन्ति ।</p>
+<p>सझरेखायाः खचिह्रे एतादृशौ विभागौ जातौ सझरेखाया निष्पत्तिः सखरेखया तथा जाता यथा सखरेखाया निष्पत्तिः खझरेखयास्ति । तसात् सझरेखातुत्यछखरेखाझखरेखयोर्घातः सखरेखावर्गतुल्यो भविष्यति । खफरेखावर्गतुल्योऽपि भविष्यति । तसात् खफरेखा छखखझरेखयोर्मध्यनिष्पत्तौ पतिष्यति । यदि छझरेखायामर्द्धं वृत्तं कियते तदा फचिह्ने लगिष्यति । पुनः क्षेत्राणां सर्वेषु कोणेषु लगि- ष्यति । पुनः सखरेखा अचिह्रेऽद्वीकृता । तसात् झअरेखावर्गः पञ्चगुणितखअरेखावर्गतुल्यो भविष्यति । छझरेखासखरेखयोर्नि- ष्पत्तिईअखअरेखयोर्निष्पत्तितुल्यास्ति । तसात् छझरेखावर्गः पञ्च- गुणखसरेखावर्गतुल्यो भविष्यति । अबरेखावर्गः पञ्चगुणबदरेखावर्ग- तुत्य आसीत् । कुतः । एतौ द्वौ अबवर्गबदवर्गौ अबबजयोर्नि- ष्पत्तौ स्तः । तसात् छझ्रेरेखा अबतुल्या भविष्यति । तसादिदं क्षेत्रं गोलान्तर्गतं भविष्यति । अस्य भुजः पश्चसमभुजभुजतुल्योऽस्ति । तस्मादस्य भुजो न्यूनरेखा भविष्यति । इदमिष्टम् ।</p>
+<p>पञ्चसमभुजस्य भुजो न्यूनरेखा ततो भवति यतो वृत्तव्यासोऽङ्कसं- ज्ञाहीं भवति । अत्र तु गोलव्यासोऽङ्कसंज्ञाहीऽस्ति । वृत्तव्यासोऽङ्कसं- ज्ञाहें। नास्ति । परं तु वृत्तव्यासाद्धेवर्गो गोलव्यासवर्गस्य पञ्चमांशोऽस्ति । तदा वृत्तव्यासः केवलमङ्कसंज्ञाहों भविष्यति । यस्य वृत्तस्य व्यासोऽ- इसंज्ञाहों भवत्यन्यवृत्तव्यासवर्गः केवलमइसंज्ञाहों भवति तदा प्रथमव्या- सनिष्पत्तिर्द्वितीयवृत्तव्यासेन तथा भवति यथा प्रथमवृत्तान्तः पञ्चसम- भुजभुजस्य निष्पत्तिद्वितीयवृत्ते पञ्चसमभुजभुजेनास्ति । यदि द्वयो- व्यांसयोर्वगौं मिलितौ भवतस्तदा द्वयोर्भुजयोरपि वगौं मिलितौ भवि- ष्यतः । तसादस्य क्षेत्रस्य पञ्चसमभुजस्य भुजो न्यूनरेखया केवलवर्ग- मिलितो भविष्यति । न्यूनरेखया या मिलिता रेखा स्यात् सा केवल- वर्गेमिलिता भविष्यति । तदा सापि न्यूनरेखा भवति । तसादस्य क्षेत्रस्य भुजो न्यूनरेखा भविष्यति ॥</p>
+<p>अथ विंशतितमं क्षेत्रम् ॥ २० ॥</p>
+<p>गोलस्यान्तः समभुजद्वादशफलकं क्षेत्रं कर्त्तुमिच्छास्ति यथा प्रत्येकं फलकः पञ्चसमभुजः समानकोणो भविष्यति । अस्य क्षेत्रस्य मुजोऽन्तररेखा भविष्यति यदि व्यासोऽङ्कसं- ज्ञाहों भैविष्यति ।</p>
+<p>यथा अबअजे उमे धरातले अगोलान्तर्गतघनहस्तक्षेत्रस्य कल्पिते। एकं धरातलं द्वितीये धरातले लम्बवत् कल्पितं भवति । पुनरेतद्वयो- र्धरातऌयोः सर्वभुजानां वतकऌमनसचिहेष्वद्धं कार्यम् । पुन- रेतचिहेषु मिथः संपातकारिण्यः धरातल्रभुजानां समानान्तरा रेखाः संयोज्याः । प्रत्येकं तफरेखाकफरेखागऌरेखानां रचिह्रखचिह्रश- चिह्रेष्ठु द्वैविमौ तथा कार्यौ यथा प्रत्येकस्य स्वमहत्खण्डेन तथा निष्पत्तिर्भवति या महत्खण्डस्य लघुखण्डेनास्ति । एतासां महत्ख- ण्डानि फरफखगशसंज्ञानि कल्पितानि पुनः खरज्ञचिह्रेभ्यः</p>
+<p>9 भवति K., A. २ संपातकर्ग्य: V. ३ द्वौ विभागौ V. लम्बाः फखरेखात्रल्या उभयोर्धरातलयो- र्निष्कास्याः । एते लम्बाः</p>
+<p>खथरसशघाः कल्पिताः । पुनर् अखअघअर्थथमस- झझघरेखाः संयोज्याः । तसात तफवर्ग- तखवर्गयोः अतवर्गतखवर्गयोर्वा योगः अखवर्गतुल्यो भवति । अयं त्रिगुणख- फनर्मत्रल्योऽस्ति । त्रिगुणखथनर्भस्यापि तुल्योऽस्ति । पुनर् अथवर्गश्चतुर्गुणखथव-</p>
+<p>ত্র र्गतुल्योऽस्ति । तसात् अथरेखा द्विगण- खफरेखातुल्या भविष्यति । तदा खरतुल्या भविष्यति । थसतुः ल्यापि भविष्यति। एतत्प्रकारेण निश्चितम् अघरेखा घझरेखा झसरेखा थसरेेखा समाना भविष्यन्ति । तसात् अथथससझझघघअँभुजाः</p>
+<p>भविष्यन्ति समाना</p>
+<p>पुनः फझलम्बः अजधरातले खफतुल्यः निष्कास्यः । पुनर्झऌलखरेखे संयोज्ये । तदा फततुल्यफलरे- खाया निष्पत्तिः शघतुत्यखफरेखया कीदृश्यस्ति । यादृशी झफ- रेखातुल्यखफरेखाया निष्पत्तिः शलुरेखातुल्यतखरेखयास्ति । फुलु- रेखा शघरेखायाः समानान्तरास्ति । तदा झफरेखा छशरेखायाः समानान्तरा भविष्यति । तस्मात् झलघं सरलैका रेखा भविष्यति । अलझं सरलैका रेखास्ति तसात् अथसझघं पञ्चसमभुजं एकधरातले भविष्यति यँतो झलघरेलाअलझरेलयोर्धरातल्मस्ति । तस्मिन् पुनर असं अरं द्वे रेखे संयोज्ये । तररेखा फचिह्ने एतादद्क्खण्डितास्ति यथा सर्वरेखाया महत्खण्डेन निष्पत्तिर्महत्खण्डस्य लघुखण्डेन चास्ति । अस्या महत्खण्डं तफमस्ति । तस्मात् तरवर्गरफवर्गौ तरवर्गरसवर्ग- तुल्यौ स्तः । तद्योगः तअवर्गतुल्यसं तफवर्गत्रिगुणोऽस्ति । पुनस्त- अवर्ग उभयोर्थोज्यः । तसात तरवर्गरसवर्गतवर्गाणां</p>
+<p>योगः</p>
+<p>9 अत V. २ V. has रघ aftar घअ. ३ अतसझघं V. ४ यत् V.</p>
+<p>भा० २६ असवर्गतुत्यचतुर्गुणतअवर्गेसमानो जातः । अझवर्गस्तु चतुर्गुण- अंतवर्गसम आसीत् । तसात् असरेखा अझरेखा च समा भवि- ष्यति । तस्मात् अझसअसझकोणौ समानौ भविष्यतः । एवं निश्चीयते रसझकोणस्तयोः कोणयोः समानो भविष्यति । तस्मात् पञ्चभुजस्य कोणाः समाना जाताः । इदं पञ्चभुजं क्षेत्रं घनहस्तस्यैक- भुजे पतितम् । घनहस्तस्य द्वादशभुजाः सन्ति । यदि प्रत्येकभुजे पञ्च- भूजोपरि एतादृशं कियते चेत्तदा क्षेत्रं पूर्णं द्वादशासं भविष्यति । प्रत्येकफलके पञ्चपञ्चभुजा भवन्ति ।</p>
+<p>पुनईाफरेखा निष्कास्या यथा धनहस्ते कर्णे छचिह्ने संपातं क- रोति । तसात् फछरेखा घनहस्तकर्णाई करिष्यति । इयं फछरेखा घनहस्तस्य भुजाईतुल्यास्ति । पुनइछसरेखायाः फचिह्रोपर्येताहशौ विभागो जातो सर्वरेखाया महत्खण्डेन निष्पत्तिस्तथास्ति यथा मह- त्लण्डस्य लघुलण्डेनास्ति । छझवर्गझफवर्गयोगः छझझथवर्गयो- गतुल्यइछथवर्गतुल्योऽपि त्रिगुणछफवर्गसमोऽस्ति । छफं घनहस्तस्य भूजार्द्धमस्ति । घनहस्तकर्णार्द्धं घनहस्तार्द्धस्य त्रिगुणस्य सममस्ति । या रेखाइछचिह्नात् पञ्चभुजकोणपर्यन्तं निःसरिष्यन्ति ताः सर्वा अपि समाना भविष्यन्ति । तसात् घनहस्तावेष्टको गोल एतत्क्षेत्रावेष्टकोऽपि भविष्यति । यदि घनहस्तभुजस्योभे खण्डे एतादृशे कियेते यथा सर्वभुजस्य महत्खण्डेन यथा निष्पत्तिभेवति तथा महत्खण्डस्य लघु- खण्डेन भवति तदा पञ्चभुजस्य भुजो घनहस्तभुजस्य महत्खण्डं भवेत्। तस्मादियमन्तररेखा भविष्यति । इदमेवास्माकमिष्टम् ॥</p>
+<p>अथैकविंशतितमं क्षेत्रम् ॥ २१ ॥</p>
+<p>एतन्निश्चयं कर्त्तुमीहामहे । किं तत् । यानि पञ्चक्षेत्राणि गोलान्तर्गतान्युक्तानि यद्येतानि एकगोले भवन्ति तदैतेषां भुजा एकगोले भवितुमईन्ति नवेति विचार्यते ।</p>
+<p>) अल in V. २ सचिहे in V.</p>
+<p>यथा अबं गोलव्यासः कल्पितः । व्यासोपरि अझवमर्द्धवृत्तं कार्यम् । अबं हचिहेऽद्वितं कार्यं जचिहे तृतीयांशः कर्त्तव्यः । हझजदलम्बौ निष्कास्यौ । पुनर्बझरेखाअदरेखावदरेखाः संयोज्याः । तदा अदं शङ्कभुजो भविष्यति । बदं घनहस्तभुजो भविष्यति । वझं अष्टास्रघनक्षेत्रस्य भुजो भविष्यति । पुनर् अतलम्बः अबतुल्यः अबरेखोपरि निष्कास्यः । तहरेखा संयोज्या । पुनः कल्ठरेखा तअरेखायाः समानान्तरा निष्कास्या । तसात् तअअहयोर्निष्पत्तिः कललहयोर्निष्पत्तितुल्या भविष्यति । तअं अहाद्विगुणमस्ति । कलं लहाद्विगुणं भविष्यति । तअवर्गश्चतुर्गुणअहवर्गतुल्योऽस्ति तसात् कलवर्गश्चतुर्गुणलहवर्गतुल्यो भविष्यति । कहवर्गतुल्यो अहवर्गः पञ्चगुणलहवर्गतुल्योऽस्ति । अ- वकलयोर्निष्पत्तिः अहलहयोर्निष्पत्तितु- ल्यास्ति । तसात् अबवर्गः पञ्चगुणकलु- वर्गतुल्यो भविष्यति । तसात् कलं विंश- त्यस्रक्षेत्रस्य व्यासाईं भविष्यति । अवं वहाद्विगुणमस्ति । अर्जं च बजात् द्विगु- णमस्ति । तसात् जबं जहात् द्रिगुणं भविष्यति । तसात् हबं अहतुल्यं त्रिगु- णहजतुल्यं भविष्यति । तसात् अहवर्गे नवगुणहजवर्गतुल्यौ भविष्यति । पञ्चलहवर्गतुल्यश्चासीत् । तसात् लहं हजादधिकं भविष्यति । हमं लहतुल्यं प्रथकार्यम् । मनलम्बो निष्कास्यः प्रत्येकं लमं मनं च लकतुल्यं भविष्यति । लअं मचतुल्यं भवि- ष्यति । लमं विंशतिफलकक्षेत्रवृत्तस्य व्यासार्द्धतुल्यमस्ति । प्रत्येकम् अलं मबं दशांशस्य पूर्णज्या भविष्यति । पुनर्बनरेखा संयोज्या । तदा पञ्चभुजस्य भुजो भविष्यति । अयं विंशत्यसक्षेत्रस्य भुजो जातः । पुनर्दबस्य सचिहे द्वी विभागी कार्यौ महत्खण्डं बसं कल्पितम् । तत्</p>
+<p>208 द्वादशास्त्रभुजो भविष्यति । इदं प्रकटमस्ति । अदं गोलान्तर्गतशङ्क- भुजोऽष्टासभुजस्य बझभुजादघिकोस्ति । पुनर्बझं बद्घनहस्तभु- जाद्धिकमस्ति । बदं विंशत्यसभुजाद् बनाद्धिकमस्ति । तदा बनं द्वादशफलकभुजात् बसादधिकं भविष्यति । कुतः । अजवर्ग- श्चतुर्गुणबज्जवर्गतुत्योऽस्ति । द्ववर्गस्निगुणबज्जवर्गेण तुल्योऽस्ति । तसात् अजं दबादधिकं भविष्यति । अममत्यधिकं भविष्यति । प्रत्येकम् अमे दमे च उभे महत्खण्डे मलबसे साः । तसात् मलतुल्यं मनं बसादधिकं भविष्यति । बसमत्यधिकं भविष्यति । इदमेवेष्टम् ॥,</p>
+<p>श्रीमद्राजाधिराजप्रभुवरजयसिंहस्य तुष्यै द्विजेन्द्रः</p>
+<p>श्रीमत्सम्राड् जगन्नाथ इति समभिधारूढितेन प्रणीते ।</p>
+<p>मन्थेऽसिन्नामि रेखागणित इति सुकोणावबोधप्रदात-</p>
+<p>र्यध्यायोऽध्येतृमोहापह इह विरतिं विश्वसंख्यो गतोऽयम् ॥</p>
+<p>॥ इति त्रयोदशोऽध्यायः ॥ १३ ॥</p>
+<p><em>Scan pages 197–218 of the <a href="https://archive.org/details/wg1081">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p197-1">
+<p>यस्या रेखाया V. D. तथैकरेखाया खण्डद्वयचिकीर्षास्ति यथा संपूर्णरेखाया निष्पत्तिर्महत्खण्डेन महत्खण्डलघुखण्डयोनिष्पत्तितुत्या स्यात् तत्र रेखार्ध महत्ख. ण्डेन युक्तं तद्वर्ग: पत्रगुणितरेखार्द्ववर्गतुल्यो भवति ॥ K., A. २ अद्म् अर्द्ध- रेखा कल्पिता । अनया अर्ज V. ३ अस्रोपपत्तिः K., A.&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>द्वितीयक्षेत्रम् and so in other places. V. २ प्रथमखण्ड- द्विगुणतुल्या K., A. ३ पूर्वोक्तनिष्पत्तेः is omitted in K., A.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>तुल्यं चतुर्गुणित &amp;c. D., V. २ पुनस्तत्रैव महत्खण्डस्यार्धं चेद्योज्यते&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>पश्चगुणितमहत्खण्डार्धवर्गसमो भवति K., A.</p>
+<p>মাত ২४&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>पूर्णे K., A. २ थोगो द्रिगुणद्जजबाधातेन जबवर्गयुतेन तुल्यो भवति K., A. ३ योंज्य: K., A. ४ इष्टमिदमेव K. ५ योगोत्पन्न° B.&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-2">
+<p>भवति B.&#160;<a class="footnote-backref" href="#fnref:p200-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>पुन: K., A. २ जातौ K., A. ३ A. and K. insert हि aftr एवम. ४ दकेन्द्रजावत्तान्तः V.&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>V. inserts पुनः here. २ कियते K., A. ३ V. omits अद्रेखा संयोज्या ।.&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>इतान्तं° K., A. २ इध्यते परंतु प्रतिफलकं &amp;c. K., A. इष्टमस्ति । प्रतिकलकं V. ३ समानाः V.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. अथ द्वादशोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. अथ द्वादशोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. अथ चतुर्दशाध्यायः प्रारभ्यते">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. अथ चतुर्दशाध्यायः प्रारभ्यते
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,629 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-34301-text/the-resistance-of-cylindrical-conductors-at-high-frequencies.html">
+<link rel="prev" href="electrostatic-problems-connected-with-thick-cylindrical.html">
+<link rel="next" href="illusions.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-the-resistance-of-cylindrical-conductors-at-high-frequencies" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brain-and-skull-of-a-paleoniscid-fish-from-the-early.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BRAIN AND SKULL OF A PALEONISCID FISH FROM THE EARLY PALEOZOIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quantum-counter-amplifiers-for-gamma-ray-detection-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. QUANTUM-COUNTER AMPLIFIERS FOR GAMMA RAY DETECTION, AND APPLICATIONS TO ROUTING EXAMINATION OF RADIOACTIVE PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-chytridiaceous-inhabitants-of-submerged-insect-exuviae.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SOME CHYTRIDIACEOUS INHABITANTS OF SUBMERGED INSECT EXUVIAE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="postnatal-growth-of-the-external-nose.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. POSTNATAL GROWTH OF THE EXTERNAL NOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="human-typogeny.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. HUMAN TYPOGENY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-mexican-puzzle-yucca-howard-smithii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A MEXICAN PUZZLE (YUCCA HOWARD SMITHII)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="race-a-factor-in-human-metabolism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. RACE: A FACTOR IN HUMAN METABOLISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-significance-of-certain-oriental-plant-names-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ON THE SIGNIFICANCE OF CERTAIN ORIENTAL PLANT NAMES IN RELATION TO THEIR GEOGRAPHIC DISTRIBUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-biological-study-of-the-sub-arctic-mollusca.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A BIOLOGICAL STUDY OF THE SUB-ARCTIC MOLLUSCA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-distribution-of-electricity-on-two-cylinders.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="electrostatic-problems-connected-with-thick-cylindrical.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-resistance-of-cylindrical-conductors-at-high-frequencies.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-the-resistance-of-cylindrical-conductors-at-high-frequencies" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="illusions.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ILLUSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-paleocene-rodent-paramys-atavus.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. A PALEOCENE RODENT, PARAMYS ATAVUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-some-species-of-marine-mollusks-occurring-in-both.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. A NOTE ON SOME SPECIES OF MARINE MOLLUSKS OCCURRING IN BOTH POLYNESIA AND THE AMERICAN PACIFIC COAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="francois-andre-michaux-the-botanist-and-explorer.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FRANCOIS ANDRE MICHAUX, THE BOTANIST AND EXPLORER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="neolithic-sites-in-the-yugoslavian-portion-of-the-lower.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. NEOLITHIC SITES IN THE YUGOSLAVIAN PORTION OF THE LOWER DANUBIAN VALLEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-study-of-the-electrical-responses-of-the-ear.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. A COMPARATIVE STUDY OF THE ELECTRICAL RESPONSES OF THE EAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correlation-of-frequencies-of-seismic-disturbances-with-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CORRELATION OF FREQUENCIES OF SEISMIC DISTURBANCES WITH THE HOUR ANGLE OF THE MOON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war-complex-of-the-plains-indians.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE WAR COMPLEX OF THE PLAINS INDIANS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-the-resistance-of-cylindrical-conductors-at-high-frequencies" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-the-resistance-of-cylindrical-conductors-at-high-frequencies">Chapter 12: THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES<a class="headerlink" href="#chapter-12-the-resistance-of-cylindrical-conductors-at-high-frequencies" title="Permanent link">&para;</a></h1>
+<h2 id="121-the-resistance-of-cylindrical-conductors-at-high-frequencies">12.1 THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES<a class="headerlink" href="#121-the-resistance-of-cylindrical-conductors-at-high-frequencies" title="Permanent link">&para;</a></h2>
+<p>the waves, an approximate value for the resistance of unit length of one of the cylinders is given by the expression,</p>
+<p>ES ds *</p>
+<p>R= (2zurp)! [a] o is the surface density of the charge on the conductor in the corresponding problem of the distribution of electricity on the cylinders, the integrals being taken around the contour of the evlinder in the plane of the waves, r is the specific resistance of the conductor, u its magnetic permeability, and p is equal to 2x times the number of vibrations per second.</p>
+<p>The only problems for which a solution has been obtained for any frequency are those of two coaxial circular cylinders and two parallel circular cylinders external to each other. It is shown that the limiting values for high frequencies deduced from these solutions are the same as those given by the expression quoted above. This is then applied to some problems for which the general solution has not been obtained, but for which the corresponding electrostatic problems have been solved. These problems are those of two circular cylinders, one inside the other, but placed eccentrically; two semi-circular cylinders separated a short distance; and two thick circular cylindrical shells.</p>
+<p>The seli-inductance and capacity of unit length of circuits formed of two of these cylinders are also given,</p>
+<p>1. If plane electric waves are guided by any cylinders of perfect conductivity, the axes of the cylinders being perpendicular to the plane of the waves, the electric force terminates normally upon the cylindrical surfaces; there is no component of electric force in the axial direction. Under these conditions we can speak of a charge on the surface of the cylinders and a surface current upon them. If v be the velocity of propaga- PROCEEDINGS OF THE AMERICAN PHILOSOPHICAL BOCIETY, vol. 78, No. 2, DECEMBER, 1037 1 tion, and ¢ the surface density of the charge, the surface current density is given by ve. The component of magnetic force in the plane of the waves tangential to the cylinders is discontinuous at their surfaces; just outside the surface the tangential component of the magnetic force is given by</p>
+<p>H = 4xva. According to Poynting’s theorem there is no flow of energy into the conductors and so there is no dissipation.</p>
+<p>If the conductivity of the conductors is not perfect, but the periodic time very small, there is an effective thickness, h, just within the surface of the conductors, in which the whole current may be supposed to flow. This thickness is given by !</p>
+<p>; ~ {3m ] Sl where 7 is the specific resistance, u the permeability and 2=/p the periodic time. Inside this layer there is therefore an axial electric force; and as the latter must be continuous at the surface, just outside the cylinder it is given by</p>
+<p>Tal By Poynting’s theorem there is now a flow of energy per unit of time and unit of length into the conductor given by</p>
+<p>BW = 3 [ EH ds. ds is an element of length of the contour of the cylinder and the integration is taken completely around if in the plane of the wave. But we have also,</p>
+<p>W = RC, where R is the resistance of unit length of the conductor and C the current. Since</p>
+<p>C= IE ds = pl),<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">1</a></sup> () being the charge per unit length, we get a ds</p>
+<p>ER = (2xpurp)t TQ (2) If, therefore, the electrostatic problem of determining the surface density of the charge on a cylinder has been solved, equation (2) may be used to determine its resistance to currents of high frequency.</p>
+<p>Equation (2) has been used by Cockeroft! to calculate the high-frequency resistance of a single conductor of rectangular cross-section. The same method was used by Butterworth * to get the high-frequency resistance of two parallel circular cylinders with the currents in the same direction. And Strutt * used this method to find the high-frequency resistance of a single cylinder with an elliptical cross-section.</p>
+<p>If the electric waves are guided by two cylinders, one of which forms the return for the other, the capacity, S, and the self-inductance, L,, both per unit length of the circuit, are, in the case of perfect conductivity, related by</p>
+<p>L Te) = (Cu, (3) ¢ being the dielectric constant and u the permeability of the medium. The solution of the electrostatic problem gives S, and therefore L, may be found. But if the conductivity be not perfect, there will be a small addition to the magnetic energy contributed by the field inside the conductor. Inside the conductor the magnetic force may be taken to be</p>
+<p>H = He, where z is measured normally inwards from the boundary, and</p>
+<p>H, = 477, the magnetic force at the surface. The magnetic energy in-<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">2</a></sup><sup id="fnref:p306-2"><a class="footnote-ref" href="#fn:p306-2">3</a></sup><sup id="fnref:p306-3"><a class="footnote-ref" href="#fn:p306-3">4</a></sup> side unit length of the cylinder of permeability u, is therefore</p>
+<p>2? [ 0? as e2ihdz = ial i</p>
+<p>120?</p>
+<p>0 Pp In the return conductor there is a similar amount of energy with R: replacing R,. The magnetic energy in the conductors contributes a term L.*(*2 to the whole magnetic energy, and therefore,</p>
+<p>Bit The self-inductance of unit length of the circuit is now</p>
+<p>L = Ly == Ls, (3) where L, is given by (3) and L, by (4). Two Pararien CircurArR CYLINDERS, EXTERNAL To EAcH</p>
+<p>OreER, CARRYING Equan axp OrrosiTE CURRENTS</p>
+<p>2. Let a, b be the radii of the two cylinders and 2d the distance between their axes so that 2d &gt; a +b. The transformation, z = if cot dw, (6) where w = u + iv, withv = a and v = — 8, yields two circles of radii a = f cosech a, b = f cosech 8, 7) Their centers are at a distance 2d apart, where</p>
+<p>2d = f(coth a + coth 8). If, therefore, we take the complex potential,</p>
+<p>X= ¢ + iy = idw, ¢ will have constant values on each of the two circles. The difference of potential between them is ea — on = — Ala + 8), and the charge on unit length of the cylinder of radius a is</p>
+<p>Q = — 14, with an equal and opposite charge on unit length of the cylinder of radius b. Thus the capacity of unit length of the pair of cylinders is</p>
+<p>Et ty = to cosh ( Sab I</p>
+<p>= Jed? — gq — Bb =1 where ¢ is the dielectric constant of the medium between the cylinders.</p>
+<p>The electric intensity is given by dx 20Q</p>
+<p>= 7 ( 1 — cos uw), and so the surface density on the cylinder of radius a is</p>
+<p>T = 5,7 (cosh a — COS U). As the element of are is f du cosh o — cos u’ we find fo ds = Zz coth a. Therefore by (2) the resistance of this cylinder per unit of length is given by coth a</p>
+<p>R, = rump) 5—— ’ (8)</p>
+<p>2ra where the subscript 1 refers to the cylinder of radius a. Similarly, the resistance of unit length of the cylinder of radius b is given by coth 3</p>
+<p>R: = (2rparap)? (9) In terms of the dimensions of the cylinders we find,</p>
+<p>SU 4d: + (a — Bb?)</p>
+<p>4d? — (a* — bY) The resistance of the circuit consisting of unit lengths of the two cylinders is now,</p>
+<p>BR = R, SE R.. (11)</p>
+<p>If a =0&gt;b, gy = ps, and 71 = 74, so that the two cylinders have equal radii and are made of similar materials, the resistance of the circuit given by (11) is the same as the first and most important term in the result given by Mie.! Snow,’ in a wholly different way, obtained (11) for wires of equal radii but different materials.</p>
+<p>Our expression for the self-inductance of unit length of the circuit, (5), gives for conductors of equal radii and similar materials the first two terms of Mies result. Mie gives a third term which, for sufficiently high frequencies, is negligible. Snow (lL.c., Eq. (141)) obtained the same result as (5) when applied to cylinders of equal radii. A CrrcvrAR CYLINDER PARALLEL To AN INFINITE PLANE</p>
+<p>CoxDpUCTOR</p>
+<p>3. If, in the case just considered, the two cylinders have equal radii and equal and opposite charges, the infinite plane perpendicular to and bisecting the line of centers is an equipotential surface. On this plane w = u, and u varies from = at the origin to 0 at infinity. The difference of potential between the cylinder and the plane is — Aw, and the charge on unit length of the cylinder is — A/2, with an equal and opposite charge on unit length of the plane. Hence the capacity<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">5</a></sup><sup id="fnref:p309-2"><a class="footnote-ref" href="#fn:p309-2">6</a></sup> of unit length of the circuit consisting of cylinder and plane is ¢ being the dielectric constant of the medium, and cosh a = a where d is the distance of the axis of the cylinder of radius a from the plane. The surface density on the plane is given by a= 2x7 1 — 0S Uj, and the element of length by</p>
+<p>&amp;= hs a</p>
+<p>— COS U Without changing the solution on the side of the plane containing the cylinder we may suppose the plane to be the bounding surface of a semi-infinite conductor. So we have or the plane,</p>
+<p>[oras = coth a. The resistance of unit length of the plane is accordingly, coth a</p>
+<p>= (27uars 7) Li or rd 3 where cotha = d= a)’ The resistance of unit length of the wire, R,, is given by (8), and then R, + R. gives the resistance of unit length of the circuit. If the radius of the wire, a, is small compared with its distance from the plane, d, coth a is nearly unity, and we get the same result that was obtained by Snow ! for the problem of a horizontal antenna above the conducting earth.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">7</a></sup></p>
+<p>The self-inductance of unit length of the circuit is given by</p>
+<p>L = 2ua + where u is the permeability of the medium. We can also write,</p>
+<p>ER ui</p>
+<p>Two Circvrar CyrLiNpeErs, ONE IxsipE tHE OTHER,</p>
+<p>Carrying Euan anp OpposiTE CURRENTS</p>
+<p>4. The transformation (6), withv = aand rv = 8, gives two circles of radii a and b, given by (7), with their centers at a distance d, given by d = f(coth 3 — coth a). This is the case of a cylindrical core, of radius a, surrounded by a cylindrical sheath, of internal radius b, with their axes at a distance d apart. The thickness of the sheath is immaterial provided it be greater than the thickness of the skin given by (1). The resistances of the core, per unit length, R,, and of the sheath, R., are given by (8) and (9), but we now have in place of (10), cotha = fled SE</p>
+<p>CTE =a) + &amp; = 2a + BV</p>
+<p>Cth he b* — a* + d*</p>
+<p>The capacity of unit length, S, is given by fo otal</p>
+<p>2c — 8)’ where cosh (ex — A) Ee als la il</p>
+<p>2ab Therefore the seli-inductance of unit length of the circuit formed of core and sheath is given by</p>
+<p>L = 2u(a — 8B) +</p>
+<p>If d = 0, the core and sheath are coaxial and the problem reduces to that of the submarine cable. When d = 0, « and #8 are infinite, coth « = coth 8 = 1, while cosh (a — 8) The latter equation may be written, a—p=log- Therefore for the coaxial core and sheath the resistance of unit length of the circuit is</p>
+<p>_ (2xpimip)! (2m psrap)! = p= gr) pik, 2 and the self-inductance is</p>
+<p>L=2% log + (13) Equations (12) and (13) are the limiting values for high frequencies that come from the complete solution of the problem of the cable.</p>
+<p>The effect of increasing d, the distance between the axes of the core and sheath, is to increase the resistance and capacity and to decrease the self-inductance of the circuit.</p>
+<p>Two SEPARATED SEMI-CIRCULAR CYLINDERS</p>
+<p>5. In a paper just preceding this one in these Proceedings,” the distribution of electricity on two cylinders that have approximately semi-circular cross-sections, and are separated a</p>
+<p>LJ. J. Thomson, Recent Researches in Electricity and Magnetism, Art. 274, Eqs. (42) and (43). Heaviside, Electrical Papers, Vol. 2, p. 193.<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">8</a></sup> short distance, was found. Figure 8, in I, is a fair representation of what would be obtained by cutting a circular cylinder by a plane passing through its axis, separating the two halves a short distance, and rounding off the sharp corners. For two such cylinders with equal and opposite charges the surface density was found in I (66) to be given by dai 7 where is the charge on unit length of the positive cylinders, K’ the complete elliptic integral of the first kind to the modulus £’, and A is given, for very small modular angles, by the equation,</p>
+<p>1 , 8V2V(K'—1)</p>
+<p>pet gravy In this,</p>
+<p>V = ge, where v defines the position of a point on the cylinder and varies from 0 to K’. For very small modular angles we may use the approximations, qg=e K = p25" = — The radius of the circular cylinder is f, and the separation, 2x, between the two halves, is given by</p>
+<p>Lid The element of arc is ds = duh, and so we find, rg... @&amp; rm (4+ VHdy</p>
+<p>Je fois nd V1 + 2672 + Voir in which b is an abbreviation for b=14+8K'(K'— 1).</p>
+<p>By the change of variable, V* = z, the integral becomes a standard form; since ¢ and ¢K’ are negligible in comparison with unity, we get</p>
+<p>2d @&amp; 2 fo 8 = PORE +b) The high-frequency resistance of unit length of a circuit consisting of two such approximately semi-circular cylinders, when one of them is the return for the other, is therefore, by (2),</p>
+<p>R = |(2ruirip)! + (2mpsrap)t] 7 where</p>
+<p>“BK Bg +b) The expression for the resistance has been written as the sum of two terms to allow for making the two cylinders of different materials.</p>
+<p>The largest modulus that can be used with our approximations is k = 10~*. The following table gives the values of the factor B, as well as the relative separation, 2x,/f, of the two k B Aral</p>
+<p>{1} Si en Se : FRE 17 3 Ir 0.1804</p>
+<p>I. ee eae AGG2 A541 cylinders. The resistance of the circuit is therefore increased by bringing the two cylinders nearer together.</p>
+<p>The capacity of unit length of a condenser consisting of the two cylinders was found in I (63), and is, with a = 8 = 1/2,</p>
+<p>27K’ putting in ¢, the dielectric constant of the medium. Therefore, by (3) the high-frequency self-inductance of unit length of the circuit is given by</p>
+<p>If instead of a circuit consisting of two equal, nearly semi-circular cylinders with equal and opposite currents flowing in them, the currents are in the same direction in both cylinders, the electrostatic surface-density is given by I (69), in which Q/2 is the charge on unit length of either cylinder. With the same approximations for small modular angles, we now find,</p>
+<p>[ 02 as = 22 (1 -%) sin! T+ aK (K = Dost</p>
+<p>_ 2 N= 4K'(K' — The resistance per unit length of the conductor consisting of the two separated approximately semi-circular cylinders is therefore given by cr R = @nurp)i (1 -%) sin 5 + 4K (K’ — 5) H</p>
+<p>1 Es EI 4K'(K' — 1) ! If k = 0, this becomes</p>
+<p>RE = (2rurp) Zr]</p>
+<p>= (2 fo the high-frequency resistance of a single circular cylinder of radius f.</p>
+<p>Two Trick CYLINDRICAL SHELLS</p>
+<p>6. As a final example we shall consider the two cylinders obtained by cutting a tube, the external and internal radii of which are b and a, by two planes passing through the axis of the tube and inclined to each other at an angle » — 2a. If the portions of the tube included within the two planes be removed, the remaining portions form two thick cylindrical shells, each subtending an angle 2« at the axis. The electrostatic problem of the distribution of electricity on these shells was solved in a recent paper.! When the two shells have equal and opposite charges, = @, the electric intensity is given by II (57), de’ L wf) sn28 (snd — sniM)Hen' § — dn* 5 sn*A)} dz zK,/sn*éen 28 dn t “Electrostatic Problems Connected with Thick Cylindrical Shells.” This paper will be referred to as 11. From II (6) we get, dividing by 2 because that equation refers to a single shell, ar 2sn?den® den 28 dn? Xd dw ="C"+idé = 25(sn* 5 — sn: A) (ens — dn®dsn)) On the convex surface, r = b, and A = iv, where v varies from 0 to K’. On the concave surface, r = a, and A = K + i», where v varies from 0 to K’. So we find, f tis (PK’' cn® Gsn 28</p>
+<p>TE = IK Fmt oen 25° where the integration is extended over the whole convex surface of one of the shells. We get the same result for the integral taken over the concave surface except that b is replaced by a.</p>
+<p>Over the ends, A = 1K’ + u, where u varies from 0 to K. Integrating over the two ends we find, f Soares Q* en*ésn25 (Kdn f * = 1K, Asn? ben 26 a. If the shell is not too thick, the error made by substituting for r in the integral its value for u = K/2 will be small. This value is r = (ab)!. The high-frequency resistance of unit length of the circuit consisting of the two shells when one forms the return for the other is therefore given by be (2xurp) ik’ sn di ( 2) (2);</p>
+<p>R=akr em |X (1 1a) TRG The resistance is infinite for infinitely thin shells for which k=0, K' = =. The modulus k, is given by sn bd r= Fos</p>
+<p>The following table shows how the high-frequency resistance varies for circuits formed of shells of different dimensions. The first column gives the ratio b/a of the external to the internal radii of the shells; the second column gives the angle « subtended by half a shell at the axis; the last column gives the quantity,</p>
+<p>R= Grup)?’ R being the high-frequency resistance of unit length of the circuit.</p>
+<p>bla = R</p>
+<p>FH A TT 79° 10.9 0.9473</p>
+<p>4 Tn cio Ci le B34 3 1.2048</p>
+<p>1 EE re ee ne AE eR el 85° 15.6 1.4269</p>
+<p>HLL Er RE EC Sr 81102 2.0869</p>
+<p>For currents flowing in the same direction along the two cylindrical shells, the solution of the electrostatic problem is given by II (58). The electric intensity is now dr he 2Q sn 23(cn* 5 — dn? § sn*))</p>
+<p>dz z snéenden28dn dh The evaluation of the integral in (2) for the convex and concave surfaces and for the ends requires the three complete elliptic integrals of the third kind, given by,</p>
+<p>KS de ET hi</p>
+<p>J 1 —sntédn"v titans dnd ox + KZ) i dv o snd +endsne cn bd 1 wb 3</p>
+<p>K du ; sn é</p>
+<p>° rar Eilts b dn os The accents on the elliptic functions denote that the complementary modulus, £', is to be used. For the high-frequency resistance, I, of unit length of the two cylindrical shells, with the currents in the same direction, we find, m= f1- (143) %) bR 1 b &amp;</p>
+<p>1 |dn*5sn2é ¥X !.- If 5 = 0, « = im, and the two shells form a complete circular cylinder of radius b; its high-frequency resistance accordingly is given by</p>
+<p>_ (2rurp)} bare t= ud or a il bal [Die Aisi == oF - : : - Vid Fi” ’</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0319.jpg" alt="Page 319 of the scan: a picture, a plate or a page with little text." loading="lazy" width="672" height="1020">
+<figcaption><strong>Scan page 319.</strong> Page 319 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 304–319 of the <a href="https://archive.org/details/in.gov.ignca.34301">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p305-1">
+<p>Jeans, Electricity and Magnetism, Art. 537.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>Proceedings of the Royal Society, 122, p. 533, 1925.&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-2">
+<p>Proceedings of the Royal Society, 107, p. T06, 1925.&#160;<a class="footnote-backref" href="#fnref:p306-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-3">
+<p>Annalen der Physik, 85, p. 781, 1928,&#160;<a class="footnote-backref" href="#fnref:p306-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>Annalen der Physik, 2, p. 230, 1900. Eq. (62).&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-2">
+<p>Proceadings of the International Mathematical Congress held al Toronio, 1924, Vol. ii, p. 212, Eq. (140).&#160;<a class="footnote-backref" href="#fnref:p309-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>L.e., Equation (143).&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>4The Distribution of Electricity on Two Cylinders.” This paper is referred to as I.&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="electrostatic-problems-connected-with-thick-cylindrical.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</div>
+</div>
+</a>
+<a href="illusions.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. ILLUSIONS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. ILLUSIONS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

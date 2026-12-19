@@ -1,0 +1,433 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg247-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>भूमिका । - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+भूमिका ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1903 -Vratotsav Chandrika (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+व्रतोत्सव-चन्द्रिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+भूमिका ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+भूमिका ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+व्रतोत्सव-सूची ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. वतोत्सवचन्द्रिका ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वैशाख-मासके व्रतोत्सवोंका विवरण ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. आषादः मासके व्रतोत्सवोंका विवरण ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. श्रावण मासके त्रतोत्सवोंका विवरण ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. भाद्रपदमासके त्रतोत्सवेंका विवरण।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">भूमिका ।<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">भूमिका ।<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>भूमिका ।</p>
+<p>जो भारतवर्ष उष्टिके बादिकालसे ही आध्यात्मिक पर्य श्राधिमौतिक उन्नतिका केन्द्र वन रहा था, समय पाकर वह आज अनेक परिस्थितियाँके कारण इतना नीचे गिर गया है, कि इमको अपने प्राचीन चैभवका स्मरगा तक भी नहीं रहा। किया-रूपसे कार्यके विस्मरण हो जानेपर उसका स्मरण- रूप संस्कार ही पनः उद्दोधन या उपति अधवा क्रियारूपमें लानेका कारण वनता है। जिन लोगोंके अन्तः करणमें अपने प्राचीन गौरयका स्मरण नहीं रहता. उनके उस संस्कारको जागृत फरनेका सर्वोपरि उपाय प्राचीनगौरवका स्मरण कराना ही है। स्मरण होनेसे मनोगत आन्दोलन-व्यान-होता है। ध्यानसे वाणीमें आना है और पुनः अचिरकालमें ही यह गौरव कियास्पमें परिएत हो जाता है। इसीका नाम पूर्णोंप्रति है। उपनिपट्में भी लिखा है :---</p>
+<p>“यन्मनसा ध्यायनि तदुवाचा चद्ति ।</p>
+<p>यदाचा चदति तत् करोति तदभिसम्पद्यते ॥”</p>
+<p>कोई भी कार्य ध्यान और वाणीमें आये यिना कियाऊपमें परिएत हो नहीं सकता। अतः सम्पूर्ण भारतियोंके अन्तःकरणमें प्रथम प्राचीन गौरवा- न्वित वैभवका स्मरण कराना ही देशोन्नतिका प्रथम सोपान है।</p>
+<p>जिन लोगोंको अपनी अज्ञानताके कारण प्राचीन चैभवका स्मरगा नहीं है, उनको तो स्मरण कराना अभीष्ट ही है, परन्तु जो लोग पढ़ लिखकर और पण्डितम्मन्यताका ग्रमिमान करते इप भी प्रणोन्नत प्राचीन गौरवको तच्छ मानते हैं पर्व उस गौरवयुक्त वैभवके उत्पाहक अपने पूर्वजीको मुखं तथा असभ्य फहने ही में अपनी विज्ञता तथा परिखताई प्रकट करते हैं और देशमें इसी प्रकारकी शिजाके प्रचारको श्रेथ मानते हैं, उन लोगोंको प्राचीन वैभवका स्मरण कराना ही मुख्य प्रयोजन है। मेरी समरूम जो लोग उपर्युक्त शिलाको भारतमें प्रचलित करना चाहते हैं, वे देशरत्तक नहीं, किन्तु देशमलक हैं झौर देशको अधोगतिमें लेजानेके कारण वनते हैं। दौर्माग्यवश श्राजकल देशमें हम इसी प्रकारके पुरुषोंकी अधिक संख्या देख रहे हैं। अर्थात् जो लोग देशके मगुआ कहलानेमें अपनी शोभा खममते हैं, वेही लोग देशके प्राचीन पुरुषोंसे घुणा करते हैं । यहांतक कि देशकी प्राचीन रोति-नीतिको चुरा ही नहीं कहते। किन्त भारतकी खान-पान और भाषा पोशाकसे भी नफरत करते हैं।</p>
+<p>आजसे पांच हजार वर्ष पूर्व जब इस भारतमें गऊ एवं गोपालोकी अधोगति पराकाष्ठापर पहुँच चुकी थी और एक अत्याचारी राजाके भीवग- दमनसे पृथ्वी कम्पित हो रही थी. तय भगवान कृष्णचन्द्रका आविर्भाव हुआ था। आविर्भाव होनेके पश्चात् मगवानने स्थिर किया था.- "मैंने जिल जातिको उद्धार करनेके लिये ग्रवतार धारण किया है, उस जातिकी रीति- नीति, पोशाक और खान-पान पर्व भाषासे जवतक प्रेम न होगा, तग्तक उस जातिकी उन्नति होना असंभव है। " इसी कारण त्रिलोकीनाथ होनेपर भी समस्त वैभवीको छोडकर उस नटनागरने गोपोचित गुआझोंके झाभूषणोंसे अपने आपको अलंकृत किया: लदमीनाथ होनेपर भी अपने जगदवन्द्य मस्तक- को मयूरपिच्छांके मुकुटसे सजाया और शंख, चक, गदा, पद्मको बैकुंठमें ही छोड़कर निज करकमलोंमें गोपोंके सहश लकुटियाको लेकर, गोकुलकी रत्ता कंरते हुए भाएडीरक श्रादि वनोंमें ममण किया। सारांश यह है, कि जिस देश अथवा जातिकी उन्नति करना अंभीए हो, उस देशकी रीति-नीतिका श्रवलम्बन करना आवश्यक है।</p>
+<p>पक वस्तुको सूच्मरूपसे स्थूलरूपमें लेजाना ही उन्नति है ; न कि, उसके सूदमकपको नाशकर, स्थूलकपमें परिवर्त्तन करना । उदाहरण स्थलपर देखो.-- “हमको एक वटके वृत्तकी उन्नति करनी है, तो उस वटवृत्तके छोटेसे वीजमें जो संस्काररूपसे स्थूलवट समाया हुआ है, उसीको संस्कार-रूपसे स्थूलरूपमें लाकर विशाल वट बना देना ही “वटोन्नति ” है । यदि कोई अवि- चारी मनुष्य उस वटके बीजमें किसी श्रीषधिका पुट देकर—उससे गूलरका वृद्ध उत्पन्न करदे, तो कोई भी समसदार पुरुष उसको वटोन्नति नहां कहेगा; -किन्तु सव लोग वटका नाश एवं गूलरकी उन्नति ही कहेंगे। ठीक इसी मकार जो लोग विदेशी रीति-नीति, भाषा और खान-पान पूर्वक विदेशीय व्यक्तियौंको स्नादर्श मानकर भारतकी उन्नति करना चाइते हैं ; वे मानो, भारत- के बीजरूप श्रायंप्रग्रालीके विरुद्ध सारतीय बीजमेंसे विदेशहृत्त निकालना चाहते हैं। इससे झात होता है, कि भारतको नाशकर और हिन्दु जातिको डुवो- कर, विदेश एवं विदेशियोंकी उन्नति करना ही इस प्रकारके लोगोंका ध्येय है।</p>
+<p>इन दिनौ देशके वहुधा अगुआओके अन्तःकरणोमें ञव यह विषय अच्छी प्रकार स्थान पा गया है, कि जबतक इमारे देशकी प्राचीन रीतिनीति एवं प्राचीन पुरुषोंमें म्राद्र दुद्धिं न होगी, तवतक हम म्रोदर्शके विना देशोम्नति कदापि नहीं कर सकते, यह देशका परम सौभाग्य है। इससे भी अधिक आनन्दकी वात यह है. कि इस परम प्रयोजनीय नियमके प्रचारार्य हमारे वहुत्से नेता चडा भारी प्रयत्न कर रहे हैं और अपने ग्राचरणोंसे भी इसको वहीं पाठ पढ़ा रहे हैं। परमात्मा इस प्रकारके जात्यभिमानी एवं देशा. भिमानी महापुरुवोंके परिश्रमको सफल करे, यही प्रार्थना है।</p>
+<p>पाठकवर्ग । हमलोगोंकां प्राचीनकालमें रोतिनीति किस प्रकारकी थी, इसका निर्णय हिन्द्र त्यीहारोंसे ग्रनायास ग्रीर ग्रच्छा हो जाता है, यतिक जय तक इमारे देशमें त्यीहारो-उत्सची-का लोगोको ठीक ग्रान न होगा, तवतक माचीन इतिहासपर ध्यान जाना असंभव है। यद्यपि त्यौहार श्रय भी हमारे देशमें प्रचलित हैं ; परन्तु उनका प्रचार ग्रानपूर्वक नहीं किन्तु रुढी-मूलक है। यही कारण है, कि वर्त्तमान कालमें अशिदित समाजके लोग त्यौहारोंका पालन विशेष रूपसे करते हें और शिक्षित समाज उत्तरोत्तर त्यौहार-प्रणाली- से उदास हो रहा है। बल्कि कितने ही शिक्तिनेने तो इस त्यौहार-प्रणालीको अशितितोका सनातनधर्म मान लिया है और इसी कारण ये लोग इस मथाका वडे जोरसे खएडन करने लग गये हैं। इस चैमत्यके कारण ही आजकल हिन्दु समाजमें शिसित और अशिकितोंका भेद हो गया है और वह भेद ग्रापसकी फ़रका एक प्रधान श्रङ्ग वन गया है।</p>
+<p>गितित समाज जवसे अशिचितोंके कार्यका तिरस्कार करने लगा. तवसे अशित्तित समाजने भी शित्तितौके कार्यकी दुराई करना प्रारंभ कर दिया। परिणाम यह हुआ, कि शित्तित समाज अपनेको देशका नेता मानकर, जिस “ करीति " से म्रशिक्तित समाजको हटाना चाहता है; वह अशिचित समाज इनकी चातको सनता ही नहीं और जो सुनता है, तो इनके समर्थित विषयका खण्डन करना ही अपना धर्म समसता है। इस कारण देशकी हालत दिन. व दिन नीचेको गिरती जाती है। लारांश, अशिदित समासमें ही कुछ कुछ त्यौहारोंका प्रचार देखा जाता है, परन्तु खेद है, कि वह जड़श्रदा एवं अन्ध-</p>
+<p>विंग्वासपर स्थित है। जड़अद्धा एवं श्रन्ध-विश्वासपर जिस कार्यकी नींव</p>
+<p>रक्खी जातो है, वह बालूकी मींवके सडश तत्काल ही किसी ,परिवर्तनके वेगमें</p>
+<p>बह जाता है ; परन्तु झानपूर्वक जो भी पारंम होता है, वह युगान्तरकी वायुसे</p>
+<p>श्री नहीं कम्पित होता। इसी कारए प्रत्येक देशहितकारी कार्यको शिहित,</p>
+<p>समाजमें पहुँचानेकी बड़ी भारी स्नावश्यकता है।</p>
+<p>यह "वतोत्सव-चन्द्रिका " नामक पुस्तक इसी कारणसे बनायी गयी है, कि विइसमाज समुचितरूपसे हिन्दुओंकें त्यौहारोंपर दृष्टिपात करके देखे. कि प्रत्येक त्यौहार हमारी देशोलति, समाजोलति झौर धर्मोल्नतिपर फितना गहरा प्रकाश डालता है।</p>
+<p>“ हितोपदेश ” एवं “ पंचतंत्र ” आदि प्रन्धोमें जिस मकार श्याल और कवृतरोंके इतिहासोंकी पोशाक पहनाकर समाजनीति, राजनीति और धर्मनीतिके तत्त्वोंको भर दियां है; उसी प्रकार हिन्दू त्यौहारांको भी वाछा. घटनाओंकी पोशाक पहनाकर, उनमें देश, धर्म और राजनीतिके तरकोकी इमारे पूर्वजीने किस प्रकार भरा है, इसका पता विश्व पाठकीको इस पुस्तकसे भली भांति लग जायगां।</p>
+<p>यद्यपि चैत्रशुक्ता प्रतिपदासे लगाकर चैत्ररूण्णा ३० तक हिन्दु मौके अनेक त्यौहोर आते हैं, परन्तु जिन त्यौहारोंसे हम केवल एक ही घटनापर पहुंच संकते हैं, इस प्रकारके सब त्यौहारोंको छोड़कर, जिन त्यौहारोंसे अनेक. तरवोंका स्पष्टीकरण होता है, उस प्रकारके ४४ त्यौहारोंका ही इस प्रस्तकमें प्रतिपादन किया गया है।</p>
+<p>"त्यौदार " शब्दसे बहुधा उत्तवका वोध होता है, परन्तु उत्तव दो प्रकारके होते हैं। एक वह उत्सव जो किसी प्राचीन व्यक्ति या घटनाका स्मारंक हो और दूसरा वह जो वर्त्तमान व्यक्ति या घटनाके होनेपर हो। इनमेंसे प्राचीन व्यक्ति या घटनाके स्मारकमें जो उत्सव किया जाता है, उसी- को "त्यौहार " कहा जाता है। आचीन व्यक्ति अथवा घटनाका स्मारकढप उत्सच जो प्रतिवर्ष किया जाता है, उसका ताश्यर्थ्य यही है, कि सालमें पक दिन उस प्राचीन व्यक्ति त्रथवा घटनांसे हमारे अन्तःकरएका तादातम्यभाव हो जाय। जिस व्यक्ति अथवा घटनामें देशके कल्याण गुजगणोंका कोश भरा हो, उसके साथ तादात्म्यमाच हो जानेसे उन जगदुद्धारक गुणौका पुञ्च हमारे अन्तः करणमें आकर विराजमान हो जाता है। अर्थात् उनके गुणोसे गुणा- न्वित होकर हम भी अपनी जाति अधवा देशका कल्याण कर सकते हैं।</p>
+<p>प्राचीन कालमें कुलशेखर नामका एक राजा नीलाचल पर्वतपर रहता. था, जो सीतारामका बहुत बड़ा भक्त था। एक समय यह राजा श्रीमद्राल्मीकि---- रामायणको कथा अवण कर रहा था। जिस समय कथा व्यासने कही,----- " श्रीरामचन्द्रजीकी मनुपस्थितिमें रावग्र आया झौर जगजन्दी जलपत्नवित्ती- को पञ्चवटीसे चुराकर ले गया।” इस घटनोको गुनकर शोकसन्तप्त राजा कुल्लशेखर अपने आपको भूल गया और अतीत वृत्तान्तको वर्त्तमानमॅ जानकर, डसी समय खड्गको हाथमें लेकर, लंकापुरीकी श्रोर प्रस्थित होकर, सेतुवन्ध- के पास चार्रासन्धुके तटपर खड़ा होगया। चाहता था, कि समुद्रमें कुद्कर, दुए रावग्रको दरण्ड देकर, सीतामाताको फिर पीछी लाऊं, परन्तु यह उसके तादात्म्यमावका आतिशय्य था। कारण कि, तादात्म्यमाव अन्तः फरणुके गुगोंका तत्वरूप कर चकता है; पदार्थीके गुएंको नहीं पलट सकता। यदि राजा समुद्रमें गिर गया, तो इसके प्राणु जानेका डर है, यह विचार कर श्रीरामचन्द्रजी सीताके सहित नौफामें दिखलाई दिये श्रीर कहा,-"राजन् ! में सीताको ले आया, अब तुम्हारे जानेकी आवश्यकता नहीं है। " इस प्रकार राजाको सन्तोप हुआ।</p>
+<p>पाठकवर्ग ! यह तो कथाके तादात्म्यभावका नमृना है, परन्तु त्यीहार वा उत्सवका मनाना तो कथाका अभिनय है। यदि अभिनयमें लोगोंको तादातम्य भाव न हो, तो उस प्रकारका त्यौहार मनाना व्यर्थ है।</p>
+<p>सारांश. स्वौहारके समयपर जो लोग स्वौहार मनावें, उनमें तादात्म्य- भाव अवश्य होना चाहिये । यदि वह न हो, तो सौहारका मनाना न मनाना वरावर है। आज यदि अवन्धति-व्रतके दिन हिन्दु ललनाम्रोंके अन्तःकरणोंमें परम पतिवता श्ररूपतिका तादात्म्य होजाय, तो फिर क्या हमारे देशमें दरा- चारकी सुष्टि उत्पन्न हो सकेगी ? कदापि नहीं। परन्तु खेद है कि, अरुन्धति. वतकां पालन होते हुए भी देशमें अनेक अनथोंकी उत्पत्ति हो रही है। जिसके कारण देश रसातलको जा रहा है। यदि भविष्यमें भी यह परिपाटी इसी प्रकार चली गयी, तो एक दिन हिन्दुजाति नामशेष होजायगी।</p>
+<p>इसी प्रकारसे ग्रन्य त्यौहारोंको भी समझना चाहिये। यदि रामनवमीके त्यौद्दारको मनाते हुए हम भारतीयोंके अन्तःकरणमें भगवान् रामचन्द्रजीके श्रुभ गुर्खोका तादात्म्य होता, तो आज भारतमें चातृभावकी मन्दाकिनी हिलोरें ले रही होती ; जिससे देशमें सर्वत्र एकता नटीका नाट्य देखनेमें आता और भारतमें निवास करते हुए ही हमलोग खर्गीय नन्दनवनके छुखोंका डपभोग करते, परन्तु कहां इस अभागे देशमें तादात्म्यभाव हो सकता है ? इस तादात्म्यभावके अभावका ही कारण है, कि आजकल भारतमें मुकदमे और साथ साथ अनन्त क्रगड़े वढ़ रहे हैं।</p>
+<p>निष्कर्प यह है, कि यदि हमलोग रामनवमीके त्यौहारको मनाते हुए उसके तादात्म्यभावको प्राप्त होते. तो भगवान् रामचन्द्रजी, भरत और शत्रघ्रके पारस्परिक आत्रभावकी पवित्र धारा हमारे ज्ञन्तःकरणोंमें वहे विना न रहती ; जिससे पारस्परिक विद्वेषका मूल नाश होकर देशमें सर्वत्र आनन्द् छा गया होता. परन्त खेटके साथ कहना पडता है, कि रामनवमीका त्यौहार मनानेपर भी नहीं मनाया जाता।</p>
+<p>पाठकोंको उपरोक्त दोनों उदाहरणोंसे हात इया होगा. कि देशोम्नतिके लिये प्राचीन त्यौहार-प्रणलीको उत्तेजना देनेकी कितनी झावश्यकता है। यदि सुशिदित समाज इस झोर ध्यान दे, तो इस प्र णालीका उदार अनायास, ही हो सकता है।</p>
+<p>अन्तमें परम छपालु भगवान छम्णचन्द्रके चरणोंमें प्रार्थना है, कि भगवन् ] जिस देशके उद्वारार्थं ग्रापने समय समयपर श्रनेक श्रवतारोंको धारण किया है, आज उसी देशकी नौका समयके प्रवल भँवरमें पड़ी है। छपाकर एकचार फिर भी इस पर दया करो और सम्पूर्ण भारतीयोंकी वुद्धिकोः सत्वग्रणी बनाकर देशमें त्यौहार-प्रणालीका पुनः प्रचार करो ।</p>
+<p>धन्धकत्ती ।</p>
+<p><em>Scan pages 8–13 of the <a href="https://archive.org/details/wg247">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: प्रस्तावना।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+प्रस्तावना।
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: धन्यवाद।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+धन्यवाद।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

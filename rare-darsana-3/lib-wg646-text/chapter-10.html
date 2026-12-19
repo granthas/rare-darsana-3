@@ -1,0 +1,794 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg646-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. आदाधिकारिणः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. आदाधिकारिणः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1920 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fourth-mayukha-shraddha-mayukha.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE FOURTH MAYUKHA / SHRADDHA MAYUKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राद्धमयूखस्थावेषयाणामनुः मणिका. / विषय:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीगणेशाय नमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आइलक्षणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथान्वष्टकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. महालयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. प्रतिपदादिश्राद्धानि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. त्रयोदशीश्वाद्धम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सांवत्सरिकआदम
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. पिण्डदाने कालनिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. आदाधिकारिणः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. आदाधिकारिणः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 आदाधिकारिणः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. गौणपुत्राणां विश्वेषः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. कालदेशकर्तुणामैक्ये
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्राह्यद्रव्याणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. श्राद्धे सांसविखारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. क्रानिरूपणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अर्घपात्राणि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. आहे प्रवस्ता बाह्यणाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. वज्यां त्राह्मणाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. विभक्तिनिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सव्यापसव्यनिर्णयः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. विप्रनिमन्त्रणादि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. विप्रपूजा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. अग्रीकरणम
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. परिवेषणमा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. यजमानजप्यानि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. छन्दोगजप्यानि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भोकतत्वमाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. विकिरेतिकर्तव्यता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षिण्डदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. पिण्डदानस्थानकल्पना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. पिण्डपरिमाणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. दक्षिणादाणादि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. कातीयानां प्रयोगः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. संसवग्रहणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. त्तर्पणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. साग्रेवें श्वदेवकालः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. सङ्ख्यश्रादम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. आद्धे आमहेमादिविधिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. श्राद्धे जहविचारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. सपिण्डनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. व्योत्सर्गः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. मृतशयदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. आभ्यदयिकश्रादम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. नित्यआहम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. जीवच्छादम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+गुजराती' मुद्रणालयस्थानि ऋय्यसंस्कृतपुस्तकानि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 आदाधिकारिणः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8">Chapter 8: आदाधिकारिणः<a class="headerlink" href="#chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="81">8.1 आदाधिकारिणः<a class="headerlink" href="#81" title="Permanent link">&para;</a></h2>
+<p>आदाधिकारिणः । व्यासः— पुष्करेष्वक्षयं श्राद्धं जपहोमतपासि च ।</p>
+<p>महोद्धौ प्रयागे च कादयां च कुरुजाङ्गले ॥ इति ब्रह्माण्डपुराणे आद्धकल्पे चतुर्दशेऽध्याये---</p>
+<p>त्रिराङ्कोर्वर्जयेदेशं सर्व द्वादशयोजनम् ।</p>
+<p>उत्तरेण महानद्या दक्षिणेन च कैकटम् ॥</p>
+<p>देशसैशङ्कवो नाम वर्ज्यों वे आद्धकर्मणि । इति कचित्पाठः । महानदी फल्गुस्तस्यास्तीरे प्रत्येकं द्वादशयोजनानि कैकटमित्यर्थ: ।</p>
+<p>इति आद्धदेशाः ।</p>
+<p>अथ आद्धाधिकारिणः । शङ्ककात्यायनौ-</p>
+<p>पितुः पुत्रेण कर्तव्या पिण्डदानोदककिया।</p>
+<p>पुत्राभावे तु पत्नी स्यात्तत्न्यभावे तु सोद्रः ॥ पुत्रमहणं पौत्रप्रपौत्रयोरुपलक्षणम् । यथाह विष्णुः----</p>
+<p>पुत्रः पौत्रः प्रपौत्रो वा भ्राता वा भ्रातृसन्ततिः ।</p>
+<p>सपिण्डसन्ततिर्वापि श्राद्धार्हा नृप जायते ॥ इति । मनु:-</p>
+<p>पुत्रप्रतिनिधीनाहः कियालोपान्मनीषिणः ॥ इति । पुत्रप्रतिनिधीन् दत्तकादीन् । कियालोपात्कियालोपभयादित्वर्थः । औरसादीन् द्वांदशपुत्रानुपकम्य याज्ञवल्क्योऽपि---- 9 तेच-</p>
+<p>औरसो धर्मपत्नीजस्तत्समः पुत्रिकासुतः ।</p>
+<p>क्षेत्रजो क्षेत्रजातस्तु सगोत्रेणेतरेण वा ॥</p>
+<p>गृहे प्रच्छत्र उत्पन्नो गृढजस्तु सुतः स्मृतः ।</p>
+<p>कानीनः कन्यकाजातो मातामहसतः स्मृतः ॥</p>
+<p>अक्षतायां क्षतायां वा जातः पौनर्भवस्तथा।</p>
+<p>दयान्माता पिता वाऽयं स पुत्रो दत्तकः सुतः ॥</p>
+<p>क्रीतश्व ताभ्यां विकीतः कृत्रिमः स्यात्स्वयंकृतः ।</p>
+<p>दत्तान्मातुः स्वयं दत्तो गर्भे विन्नः सहोढजः ॥</p>
+<p>उत्सष्टो गृह्यते यस्तु सोऽपविद्वो भवेत्सुतः ॥ इति याइत्रल्यस्मृतावकाः ।</p>
+<p>आद्धमयुखः</p>
+<p>पिण्डदोंऽहाहरश्चेषां पूर्वाभावे परः परः । इति । [ अत्रं 'यद्यपि 'पुत्राभावे तु पत्नी स्यात्पत्न्यभावे तु सोद्रः' इत्यौ- रसपुत्राभावे पत्नी तद्भावे सोद्र इति क्रमः प्रतीयते तथापि पुत्रपद्स्य याद्वन्त्रयवचसा द्वाद्शविधपुत्रोपलक्षणत्वेनौरसपुत्रपत्नीक्रमेऽवद्यं वा- भिते, सकृत्यवृत्तायाः किमवगुण्ठनेनेतिन्यायेन ‘पुत्रः पौत्रः प्रपौत्रो वा? इति विष्णुक्तयोः पौत्रप्रपौत्रयोरपि द्वाद्शविधपुत्रोत्तरं पत्न्याश्च पूर्वो निवेशः । पत्न्यभावे तु दुहिता । अपुत्रस्य तु या पुत्री साऽपि पिण्डप्रदा भवेन्' इति ऋष्यशृङ्गः । अत्र यद्यपि 'पुत्राभावे तु पत्नी स्यात्' इत्यनेन पुत्राभावे पत्न्याः 'अपुत्रस्य तु या पुत्री' इत्यनेन दुहितुरधिकारप्रतीतेः पुत्राभावे पत्नीकन्ययोर्नियामकाभावेन विकल्पप्रसक्तिः , तथापि 'यो- ऽर्थहरः स पिण्डदायी' इति विष्णुनोक्तस्य धनप्रहणवत्त्वस्य पिण्डदातृ- विशेषणस्यापीदृशविषये नियामकत्वाङ्गीकारेण वक्ष्यति । धनम्रहणा- धिकारश्च 'पत्नी दुहितरश्चैव' इत्यादिना पूर्व पत्न्यास्तद्भावे दुहितुः स्पष्ट एव । इदं चार्थहरत्वं सर्वेषां आद्धाधिकारिणां विशेषणम् । तथा सत्यविभक्तासंसृष्टसोद्रसत्त्वे पत्न्या धनग्रहणेऽनधिकाराच्छ्राद्धेऽप्यन- षिकारः स्यान् । स्याच दुहितृसत्वे तत्पुत्रादीनां मातृथनेऽनधिकाराच्छा- द्रेऽनधिकार इति । नचेष्टापत्तिः ।</p>
+<p>पुत्राभावे तु पत्नी स्यात्पत्न्यभावे तु सोद्रः ।</p>
+<p>पुत्रेषु विद्यमानेषु नान्यं वै कारयेत्स्वधाम् ॥ इत्यादिवचनैः पत्नीपुत्रयोरेवाधिकारस्येष्टत्वात् । दुहित्रभावे दौ- हित्रः । ] तथा च स्मृतिसङ्घहे---</p>
+<p>पुत्रः कुर्यात्पितुः आद्धं पत्नी तु तदसन्निधौ ।</p>
+<p>धनहार्यथ दौहित्रस्तद्भाता चाऽथ तत्सुत: ॥ चशव्दादुहिता ।</p>
+<p>आतुः सहोदरो आता कुर्यादाहादि तत्सुतः।</p>
+<p>ततस्त्वसोद्रो आता तद्भावे तु तत्सुतः ॥ दौहित्रो ज्येष्ठ इत्यर्थः । तद्भाता कनिष्ठ इत्यर्थः । यत्तु'आतृशब्देना- सोदरआतृव्याख्यानं तदाचारविरोधात्तत्सुतशब्देन च दौहित्रसपल-<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">1</a></sup></p>
+<p>आद्वाधिकारिणः । आतृसुतग्रहणेन आतृपुत्राद्ौ सत्यत्यन्तविप्रकुष्टस्य कियाप्रसक्तेरुपेक्षणी- यम् । अत्र यद्यपि धनहारिण एव दौहित्रस्याधिकारः प्रतीयते तथापि केवलोऽपिण्डं कुर्यात् । तथाच भविष्यत्पुराणे----</p>
+<p>यथा व्रतस्थोऽपि सुतः पितुः कुर्यात्कियां नृप ।</p>
+<p>उदकाद्यां महाबाहो दौहित्रोऽपि तथाऽईति ॥ इति । यथा व्रतस्थः सुतः पितुः क्रियां कुर्यादेवमधनहरोऽपि दौहित्रो मातामहस्य कुर्यादित्यर्थः । व्यवहितभ्रातृपुत्रस्याप्यभावे पिता । ततो माता । तदुक्तं तत्रैव---</p>
+<p>उत्सन्नवान्धवं प्रेतं पिता भ्राताऽथवायजः।</p>
+<p>जननी वाऽपि संस्कुर्यान्महदेनोऽन्यथा भवेत् ॥ इह कमो न विवक्षितः । तद्वोधकस्याथशव्दादेरभावात् । यस्तु कातीयनिषेध:-</p>
+<p>अपुत्रायाः पतिर्देद्यात्सपुत्राया न तु कचित् ।</p>
+<p>न पुत्रस्य पिता दद्यात्रानुजस्य तथाऽमजः ॥ इति स स्नेहविशेषामावे वोध्यः</p>
+<p>अपि स्नेहेन कुर्यात्तां सपिण्डीकरणं विना ।</p>
+<p>गयायां तु विशेषेण ज्यायानपि समाचरेतु ॥ इति बौधायनोक्तः । मातुरभावे स्तुषादयः । तथाच द्वैतनिर्णये ₹म्टतिसङ्ग्रहे—</p>
+<p>पत्नी भ्राता च तत्पुत्रः पिता माता स्तुपा तथा ।</p>
+<p>भगिनी भागिनेयश्च सपिण्डः सोदकस्तथा ॥</p>
+<p>असन्निधाने पूर्वेषामुत्तरे पिण्डदाः स्मृताः ॥ इति अगिन्यां विशेषः कात्यायनेनोक्तः---</p>
+<p>अनुजा वाम्रजा वाऽपि भ्रातुः कुर्वीत संस्कियाम् ।</p>
+<p>ततस्त्वसोदरास्तद्वत्कमेण तनयास्तयोः ॥ इति । तद्भावे मातृसपिण्डो मातुलादिः । तदुक्तं विष्णुपुगणे----</p>
+<p>तेषामभावे पूर्वेषां समानोदकसन्ततिः ।</p>
+<p>मातृपक्षस्य पिण्डेन सम्बद्धा याजनेन वा।</p>
+<p>कुलद्वयेऽपि चोत्सन्ने स्त्रीभिः कार्या नृप किया ॥</p>
+<p>तत्सङ्घातगतैर्वाऽपि कार्या प्रेतस्य संस्कृतिः ॥</p>
+<p>आहमयुखः तद्भावे शिष्यर्त्विगाचार्याः । यथाह गौतमः “ पुत्राभावे सपिण्डा मातृसपिण्डाः शिष्याश्च द्युस्तद्भावे ऋत्विगाचायौँ तद्भावे जामाता सखा च क्रमेण ” । तदुक्तं मार्कण्डेये----</p>
+<p>सख्युरुत्सन्नबन्धोश्च सखा च श्वशुरस्य च ॥</p>
+<p>जामाता स्नेहतः कुर्यादखिलं पैतृमेधिकम् ॥ इति । तदभावे स्त्रीहारी धनहारी च । ‘ स्त्रीहारी धनहारी च कुर्यात्पिण्डो- दककियाम्' इति काष्णीजिनिवाक्यात् । पितुः पुत्रेण कर्तव्या पिण्ड- दानोदकक्रियेत्यत्र पुत्रशब्देनौरसादिद्वादशविधपुत्रमहणं तथा पत्नी- शब्देनापि सकलविवाहोढामहणमपि प्रतिभाति । जामात्रभावे खीहारी तद्भावे धनहारी । यद्यपि तयोः क्रमबोधकमथशब्दादि नास्ति तथापि पाठकमादेव पूर्व स्त्रीहारी ततो धनहारी कार्ष्णाजिनिवाक्यान्। यश्चार्थहरः स पिण्डदायीति विष्ण्वापस्तम्बस्मरणाच । धनहारी यदि न करोति तदा राज्ञा कारणीयः । सोऽपि सजातीयः । तदुक्तं मार्क- ण्डेयपुराणे-</p>
+<p>सर्वाभावे च नृपतिः कारयेत्तस्य रिक्थतः ।</p>
+<p>सजातीयेर्नेरै: सम्यक् दाहाद्याः सकलाः कियाः ।</p>
+<p>सर्वेषामेव वर्णानां बान्धवो नृपतिर्यतः ॥ अयं चात्र कमः । प्रथममौरसः पुत्रः स त्वनुपनीतोऽपि कुर्यात् । अन्ये तूपनीता एव----</p>
+<p>नाभिव्याहारयेद्रह्य यावन्मौजी निवध्यते ।</p>
+<p>मन्त्राननुपनीतोऽपि पठेदेवैक औरसः ॥ इति सुमन्तुस्मृतेः । त्रह्म वेदः । अनुपनीतं विशिनष्टि स एव-</p>
+<p>अनुपेतोऽपि कुर्वीत मन्त्रवत्पैतमेधिकम् ।</p>
+<p>यचसौ कृतचूडः स्याचदि च स्यात्रिवत्सरः ॥ इति । यतु ‘ छतचूडस्तु कुर्वीत उदकं पिण्डमेव च । स्वधाकारं प्रयुजीत वेदोचारं न कारयेत् ' इति व्यावप्रचेतसो वचनम् , यत्त---</p>
+<p>छतचूडोपनीतस्तु पित्रोः आद्धं समाचरेत् ।</p>
+<p>उदाहरेत्स्वधाकारं न त वेदाक्षराण्यसौ ॥ इति स्मृत्यन्तरं तत्प्रथमवर्षेकृतचृडविपयम् । यत्तु मनुवचनम्----</p>
+<p>आदाधिकारिणः।</p>
+<p>न हास्मिन्युज्यते कर्म किञ्चिदा मौजिबन्धनात् ।</p>
+<p>नाभिव्याहारयेद्रह्म खधानिनयनाहते ॥ इति । तत्तृतीयवर्षकृतचूडविषयम् । यत्तु नव्यैर्व्याघ्रवचनं मनुवचनविरोधा- द्नाइतमित्युक्त्वा प्रथमवर्षकृतचूडविषयव्याख्यानमपि उक्तसुमन्तुवचने ‘ यदि च स्यात्रिवत्सरः ’ इति पृथगुपादानाद्वर्षत्रयात्पूर्वमपि कृतचुडस्य मन्त्रवद्धिकारावगमाद्युक्तमित्युक्तं तद्युक्तम् । विधेयकर्तृविशेषणद्वय- स्यापि विवक्षितत्वेन त्रिवर्षकृतचुडस्यैव मन्त्रवत्यधिकारात् । त्रिवत्सरत्व- स्य पृथगुपादानं तु प्रथमादिवर्षव्यावृत्त्यर्थमिति स्पष्टमेव । प्रथमवर्षस्या- ष्यग्निदानं समन्त्रकमन्यद्मन्त्रकम् । तथाच कात्यायनः---</p>
+<p>असंस्कृतेन यत्नाच ह्यग्निदानं समन्त्रकम् ।</p>
+<p>कर्तव्यमितरत्सर्वे कार्येदन्यमेव हि ।। इति । अत्र कारयेदिति मन्त्रपाठपरं न त्वौर्ध्वदेहिकपरम् । यदाऽशक्त- परम् । अत एव-</p>
+<p>यज्ञेषु मन्त्रवत्पत्नी कर्म कुर्याद्यथाविधि।</p>
+<p>तथौर्ष्वदेहिके सा हि मन्त्राही धर्मतः स्मृता ॥ इति स्कान्दे सामान्यतो मन्त्रवद्धिकारः सङ्गच्छते । अग्निदानेऽप्य- कृतचूडस्य नाधिकारः---</p>
+<p>पत्रः स्वोत्पत्तिमात्रेण संस्कुर्यादणमोचनात् ।</p>
+<p>पितरं नाव्दिकाचौछात्पितृमेधेन कर्मणा ॥ (?) इति समन्तूक्तेः । कालादर्शे च स्पष्टमुक्तम् ।</p>
+<p>चौलादादव्दिकादवांड्र कुर्यात्पैतृमेधिकम् ॥(?) इति । एतादृशौरसपुत्राभावे तु पुत्रिकाद्यः । तद्भावे पौत्रस्तद्भावे प्रपौत्रः। यदा त दत्तकपुत्रीरसपीत्रयोः समवायस्तदा तु दत्तक एव कुर्यात् । गौ- णस्यापि तस्य पुत्रज्ञाव्देन झहणात् । तद्भावे पत्नी । तद्भावे रिक्थप्राही दौहित्रः । यदि रिक्थप्राही न भवति तदा ‘ पत्न्यभावे तु सोदरः ’ इति वाक्यात्सोदरः कनिष्ठः । ततस्तत्सतत्सावेऽसोदरः । ततस्तत्सतस्तद्- भावेऽरिक्थयाही दौहित्रः रिक्थयहामावे उत्क्रप्टदौहित्रस्य सोदरादीनां वद्धकमत्वेन मध्ये निवेशासंभवादन्ते निवेशः । यस्तु स्मृतिसङ्ग्रहीय- वाक्ये भ्रानृपुत्रोत्तरं पितुः पाठ', स दौहित्रस्य रिक्थप्राहित्वेऽत्र निवे- शाभावादुपपन्नो नावद्यं भ्रातृपुत्रोत्तरमरिक्थमाहिणं दौहित्रं वाधते ।</p>
+<p>आहमयुखः ततस्तत्पत्रस्ततो यदि स्नेहस्तनो ज्येष्ठन्नानपितरौ क्रमेणाश्विकारिणो। ततो माता । मातुरभावे स्तुषा । ततः कमेण अपेष्ठकनिष्ठे भगिन्यौ । त्ततत्पत्रः । ततो मातुलादिः । ततः सपिण्डाः समानोदकाः प्रत्याः सत्तिकमेण । ततः शिष्यर्त्विजौ । तदभावे सखा । तद्भावे जामाता । अत्र ‘ कुछद्रयेऽपि चोच्छिन्ने स्वीभिः कार्या नप किया ’ इतिवाक्ये सीम्रहणं भार्यापरमभिप्रेत्य मातुलाद्यभावे आसुरादिविवाहोढा किया- कारिणीति तातचरणाः । [ प्रमाणं त्वत्र ‘ सर्वाभावे स्त्रियः द्वर्युः स्वभर्तणाममन्त्रकम् ’ इति कालादर्शलिखितस्कान्द्वचनम् । न चेदं ब्राह्मविवाहोढापरमिति वाच्यम् । ‘ यज्ञेषु मन्त्रवत्पत्नी ’ इत्याहि- वचनैस्तस्याः समन्त्रककर्मणो विधानात् । किंच । ‘ पुत्राभावे तु पत्नी स्यात ' इत्यनेन तस्याः पुत्रामावे विधानेन सर्वामावे विधानासंभ- वाच ] ] किञ्च । यथा ‘ पितुः पुत्रेण कर्तव्या पिण्डदानोद्क किया ’ इत्यत्र पुत्रशब्देनौरसादिद्वादशविधपुत्रमहणं तथा पत्नीशब्दुनापि सकल- विवाहोढाग्रहणमपि प्रतिभाति । जामात्रभावे स्त्रीहारी । तद्भावे धनहारी । यद्यपि तयोः क्रमवोधकमथशब्दादि नास्ति तथापि पाठक- मादेव पूर्व स्त्रीहारी ततो धनहारी । दायाभावेऽपि पुत्रादयः दुर्वी- रनेव । तदुक्तं मार्कण्डेयपुराणे----</p>
+<p>पुत्रो आता च तत्पुत्रः पत्नी माता तथा पिता ।</p>
+<p>वित्ताभावेऽपि शिष्यश्च कुर्वीरन्नौर्ध्वदैहिकम् ॥ पुत्रग्रहणं द्वाद्शविधपुत्रोपलक्षणम् । आतृग्रहणं सोटरासोद्रोपल- क्षणम् । धनहारीतिवाक्यं पूर्वोक्तेष्वपि नियामकम् । यदा भ्रात्रोदौंहि- जयोवी मध्ये एको धनग्राही परश्च न तदा धनग्राह्येव कुर्यादिति । यत्त गुरुचरणैर्ज्येष्ठस्यान्धपङ्ग्वादेरधनहारित्वात्कनिष्ठस्य तद्वारित्वेन किया- दिप्रसङ्ग इत्युक्तं तदिष्टापत्त्या परिहर्तुं शक्यम् । नन्वेवं ज्येष्ठस्य संसु- ष्टिनो धनहारित्वात्कनिष्ठस्यासंस्ट्रश्चिनोऽधनहारिणः क्रियानधिकारः। प्रसज्येतेति चेत् प्रसज्यतां नाम । तस्मिन् भ्रातृत्वं धनहारित्वं चेति निमित्तद्वयांसाद्भावात्। तत्र कियाभेदेन कर्तृव्यवस्था विष्णुपुराण उक्ता-</p>
+<p>पूर्वाः किया मध्यमाश्च तथा चैवोत्तगः क्रियाः।</p>
+<p>त्रिप्रकाराः किया होतास्तासां भेदान् शृणुष्व मे ।। १ ङ. कुण्डलितः पाठोऽधिकः । २ द्वयसद्भावादिति सर्वत्र पाठः ।</p>
+<p>आदाधिकारिणः।</p>
+<p>3'19</p>
+<p>आचाहाद्वादशाहात्तु याः क्रिया मध्ययोगतः ।</p>
+<p>पूर्वास्ता मध्यमा मासि मास्येकोदिष्टसंज्ञिताः ॥</p>
+<p>प्रेते पितृत्वमापन्ने सपिण्डीकरणाद्नु ।</p>
+<p>कियन्ते याः कियाः पित्र्याः प्रोच्यन्ते ता नपोत्तराः ॥</p>
+<p>पितृमातृसपिण्डेस्तु समानसळिळेस्तथा ।</p>
+<p>तत्सङ्घातगतैश्चैव राज्ञा वा धनहारिणा ॥</p>
+<p>पूर्वाः किया मध्यमाश्च पुत्राद्येरेव चोत्तराः ।</p>
+<p>दौहित्रैर्वा नरश्रेष्ठ कार्यास्तत्तनयैस्तथा ॥ इति ।</p>
+<p>अस्यार्थः । एवं पूर्वासु राजान्तानां कर्तृत्वम् । मध्यमासु पुत्राद्या- नाम् । आद्यशब्देन पौत्रप्रपौत्रयोरपि । उत्तरासु पुत्रप्रभृतिभ्रातृसंतत्य- न्तानां दौहित्रतत्तनयानामपीति । वा शब्दोऽप्यर्थे । एवं च---</p>
+<p>एकादशाद्याः क्रमशो ज्येष्ठस्य विधिवत्कियाः।</p>
+<p>कुर्यादेकैकशः आद्धमाब्दिकं तु प्रथकपृथक् ॥ इति । अनेनाप्यैकार्थ्यं भवति । तत्सङ्घातगतैरेकसार्थान्तर्गतैः । राज्ञा वा धनहारिणेत्यत्र मार्कण्डेयपुराणवाक्ये सजातीयैस्तस्य रिक्थतः कारये- दिति प्रयोजककर्त्रत्वावगमादिहाऽपि तथैवाङ्गीकार्यम् । न च राजसजा- तीये मृते साक्षात्कर्तृत्वं विजातीये तु प्रयोजककर्तृत्वमिति वाच्यम् । एकस्मिन् शब्दे वैरूप्यापत्तेरिति । सपिण्डीकरणे तु पुत्रसद्भावे तद्स- त्रिधानेऽपि स एवाधिकारीति स एव क़र्यात ।</p>
+<p>आद्धानि पोडशादत्वा क्र्यांत्र त सपिण्डनम् ।</p>
+<p>प्रोषितावसिते पुत्रः कालाद्पि चिराद्पि ॥ इति वायुपुराणे प्रोषितस्यापि पुत्रस्यैवाधिकारप्रतिपादनात् । यत्तु कचिद्रन्थे इदं च प्रेतश्राद्धसहितं सपिण्डीकरणमसंन्यासिनां पुत्रा- दिभिः कर्तव्यमित्यत्रा दिशब्देनान्येषामपि कर्तृत्वं प्रतिभाति तत्पुत्रा- सदावे न त तदसन्निधौ । अनेन च वायुपुराणस्थेन विशेषविधिना ‘ पुत्राभावे तु पत्नी स्यात् ’ इत्यादि सामान्यशास्त्रं सपिण्डीकरण- विपये बाध्यते । तद्वाधनं विनाऽस्य गत्यन्तराभावात् । पुत्रेष्वपि ज्येष्ठ एव कुर्यान् ‘एकाद्शाद्याः ऋमशो ज्येष्ठस्य विधिवत्कियाः ’ इति मदनरत्ने प्रचेतोवाक्यात् । षोडशआद्धेष्वपि तस्यैवाधिकारः, ‘आद्धानि वोडज्ञापाद्य विद्धीत सपिण्डताम् ’ इति समानकर्तृत्वस्मरणात् ।</p>
+<p>आहमपुखः ‘ मध्यमाः पुत्राद्येरेव च ’ इत्यत्राद्यमहणं पौत्रादिप्रास्यर्थम् । तच ज्येष्ठा- दिनाशे न त्वसन्निधाने, वायुपुराणे प्रोषितप्रहणात् । यान्यपि----</p>
+<p>कात्र्यादिषु गयायां च प्रेतकार्यं तु यत्कृतम् ।</p>
+<p>सपिण्डैरसपिण्डैर्ना पुत्रैरेव कृतं भवेत् ॥ इत्यादीनि वाक्यानि तान्यनाकराणि । साकरत्वेऽपि तीर्थमेवं प्रशस्तं यत्र येनकेनापि आहे. कृते पुत्रकर्तकश्चाद्धफलं भवतीति प्रशंसार्थ, न तु सपिण्डीकरणं कर्तव्यमित्येवंपरम् । नन्वेवं ज्येष्ठस्यै- वाधिकारे---</p>
+<p>यवीयसा कृतं कर्म, प्रेतशब्दं विहाय तु ।</p>
+<p>तज्ज्यायसापि कर्तव्यं सपिण्डीकरणं पुनः ॥ इति वाक्ये प्रेतशब्दनिषेधानुपपत्तिः, त्वदुक्तरीत्या कनिष्ठस्यान- धिकारादनधिकारिणा च क्रतेन सपिण्डीकरणेन प्रेततानपायान् । जातायां च प्रेतत्वनिवृत्तौ पुनरावृत्तिविधानवैयर्थ्यात् । अतः कथमेत- द्वाक्योपपत्तिरिति चेदुच्यते । पूर्वछिखितमद्नरत्नवचनेन अष्ठस्यैवाधि- कारः सिद्धः स यदि कनिष्ठ आहिताग्निवैद्विवोंपस्थिता तदाऽपोद्यते । तथाहि---</p>
+<p>नासपिण्ड्याऽग्निमान्युत्रः पितृयज्ञं समाचरेत् ।</p>
+<p>न पार्वणं नाभ्युदयं कुर्वत्र लभते फलम् ॥ इति सपिण्डीकरणं विना पिण्डपितृयज्ञानधिकारादिपण्डपितयज्ञस्य च औतसपिण्डीकरणेन बाधासंभवात् साग्निकस्य कनिष्ठस्यावदयकर्त- व्यत्वात्तादृशं प्रति सपिण्डीकरणं विधीयते । तेनैव च प्रेतत्वनिवृत्ति- रूपे फले जाते ज्येष्ठस्य पुनरावृत्तिः केवलं वचनात् । न च ज्येष्ठं प्रत्ये- वेदं विधानं भवति न कनिष्ठं प्रतीति वाच्यम् ।</p>
+<p>यजमानोऽग्निमान् राजन् प्रेतो वाऽप्यग्निमान्भवेन् ।</p>
+<p>द्वादशाहे तदा कार्यं सपिण्डीकरणं सतैः ॥ इत्यनेनैव तं प्रति प्राप्तत्वादिदं कनिष्ठं प्रत्येव विण्टविन्यज्ञ प्रयुक्तं सपिण्डीकरणं विधीयते । पत्न्यादीन् प्रति त्वेवमनन्यथासिद्धवचना- भावात्राधिकारः । एवं च यद्यपि तैर्भ्रमादिना कृतं तदा ज्येष्ठो यथा- विध्येवार्चयेत्र प्रेतशब्दत्यागेनेति । यद्वा ऋद्धिकामानां पुत्राणां पृथक् प्रथक्त पिण्डी करणमुक्तं तत्र यदि कनिष्ठेन काम्यं तरकृतं तदा तनैव</p>
+<p>आदाधिकारिणः । प्रेतत्वनिवृत्तौ प्रेतशब्दं विहायेति पुनर्विधानं युक्तमेव । वृद्धौ तु येन केनापि कृते नावर्तनीयम् । तथाच ऌघुहारीतः---</p>
+<p>आता वा आतृपुत्रो वा सपिण्डः शिष्य एव वा।</p>
+<p>सहपिण्डक्रियां कृत्वा कुर्यादभ्युद्यं ततः ॥ इति । अत्र यस्य कस्यापि सगोत्रसपिण्डस्य सपिण्डनं तत्पुत्रे प्रोषितेऽपि व्यवहितोऽपि सपिण्डः कुर्यादिति केचित् । युक्तं तु यस्याभ्युदयिक- आद्धान्तर्गतदेवताभूतस्य सपिण्डनं विना न तन्निर्वहति तस्यैवेह वाक्ये सपिण्डनं विधीयते । आकाङ्कितविधानात् । अन्यथा भिन्नजातीय- गुरोरपि सपिण्डनं शिष्येण कार्यं स्यात् । मासिकानामप्यपकर्षः पुन- रपकर्षणं च ज्ञेयम् ।</p>
+<p>सपिण्डीकरणाद्वांगपकृष्य कृतान्यपि ।</p>
+<p>पुनरप्यपकृष्यन्ते वृद्धयुत्तरनिषेधनात् ॥ इति शाठ्यायनिस्मरणात् । अत्र यद्यपि वृद्धयुत्तरनिषेधनादिति हेतुस्तथापि ‘ सव्यं हि मनुष्याः प्रथममजते ’ इतिवद्प्राप्तत्वाद्विधिः कल्पनीयः । कात्यायनेनापि स्पष्टीकृतः । ‘ निर्वर्त्य वृद्धितन्त्रं तु मासि- कानि न तन्त्रयेत् ' इति । वृद्धिं कृत्वा मासिकानि न कुर्यादित्यर्थः । तथाच कनिष्ठे साम्निके पिण्डपितृयज्ञार्थे कामनया तु तिष्ठासौ वा ज्येष्ठ- त्वमात्रापवादः वृद्धौ तु पुत्रस्यापीति निर्णयः । ननु पुत्राद्यभावे दौहि- त्रसत्त्वे पत्न्या अनधिकारः प्रसज्येतेति चेन्न । पुत्राभावे तु पत्नी स्यादि- त्यस्मिन् दौहित्रैर्वा नरश्रेष्ठ इत्यनेन वाधितेऽपि ‘अपुत्रा पुत्रवत्पत्नी पुत्रकार्यं समाचरेत्’ इत्यनेनाधिकारिणी । न च ‘पुत्राभावे तु’ इत्यनेने- द्मेकार्थं तस्य नाशासत्रिध्योः प्रवृत्तत्वात् । 'अपुत्रा' इत्यस्य चा- सांनिध्येऽप्रवृत्तेः । अपुत्रायाः पत्न्याः पतिरौर्ध्वदैहिकं</p>
+<p>क्रयोत । अतः पुत्राद्यभावे पत्नी तदभावे दौहित्रः एवं पितव्यादीनामपि । यथाह जातूकर्ण्यः---</p>
+<p>पितृंच्यभ्रातृमातृणामपुत्राणां तथैव च।</p>
+<p>मातामहस्यापुत्रस्य आद्धादि पितृवद्भवेत् ॥ इति पितृवदित्यावश्यकत्वार्थे न तु पार्वणविधानार्थमिति हेमाद्रिः । मातृपदं सपत्नमातृपरम् ।</p>
+<p>पितृव्यभ्रातपुत्राणामेकोद्दिष्टं न पार्वणम् ॥</p>
+<p>आइमयुखः इति कात्यायनोक्तेः । आतुरपि ज्येष्ठस्यैव । यथाह मनुः---</p>
+<p>प्रतिसंबत्सरं कार्यं मातापित्रोर्म्रतेऽहनि ।</p>
+<p>पितृव्यस्याप्यपुत्रस्य आतुर्ज्येष्ठस्य चैव हि ॥ इति । अत्रिरपि-</p>
+<p>आत्रे भगिन्ये पुत्राय श्वशुरे मातुलाय च ।</p>
+<p>पित्तव्यग्रवे आद्धमेकोहिष्टं न पार्वणम् । एकवचनं छान्द्सम् । नचैवममावास्यादिष्वपि आद्धप्रसक्तिरिति वाच्यम् । पूर्वछिखितजातूकर्ण्यवाक्यस्य क्षयाहं प्रकृत्य पाठात् । अतआ क्षयाहआद्धमावश्यकं नान्यत् । दौहित्रस्य त्वमावास्यादौ मातामहआ - द्रमावश्यकमेव.</p>
+<p>पितरो यत्र पूच्यन्ते तत्र मातामहा अपि ।</p>
+<p>अविशेषेण कर्तव्यं विशेषान्नरकं त्रजेत् ॥ इति धौम्योक्तेः । एवं पित्रादीनां पार्वणं पितृव्यादीनामेकोद्दिष्टमेव 🛽 दाक्षिणात्यास्तु पितृव्यभ्रातृसापत्नमात्रादिश्राद्धे पार्वणमाचरन्ति । तज्य मूलं पितृवदिति पार्वणत्वस्याप्यतिदेश इति केचित् । वस्तुतस्तु,</p>
+<p>पितृव्यभ्रातृमातॄणां ज्येष्ठानां पार्वणं भवेत् ।</p>
+<p>एकोहिष्टं कनिष्ठानां दुम्पत्योः पार्वणं मिथः ॥</p>
+<p>श्राद्धदीपकलिकाधृतचतुर्विंशतिमतवचनाज्ज्येष्ठानां पार्वणां इति कनिष्ठानामेकोदिष्टम् । एवं च पूर्वोक्तात्रिकात्यायनवचसी कनिष्ट- पितृव्यादिपरे । यत्तु----</p>
+<p>‘ आतुज्येंष्ठस्य कुर्वीत ज्येष्ठो आताऽनुजस्य च।</p>
+<p>दैवहीनं तु तत्कुर्यादिति धर्मविदब्रवीत ॥ दैवहीनमेको दिष्टं कार्यम्।</p>
+<p>अनाद्यगर्भज्येष्ठोऽपि भ्राता सद्भितिंगद्यते ।</p>
+<p>ऋते सपिण्डनात्तस्य नैव पार्वणमाचरेत् । इति तथा- प्रतिसंवत्सरं कार्यमेकोद्दिष्टं नरैः स्त्रियाः । तथा— सपिण्डीकरणादूर्घ्वमेकोद्दिष्टं विधीयते ।</p>
+<p>अपुत्राणां च सर्वेषामपत्नीनां तथैव च ॥ इति पृथ्वीचन्द्रोदयमात्रधृतवृद्धपराशरशातातपमार्कण्डेयप्रचेतोवच- सामाचारतो व्यवस्थेति ' साप्यतिदेश इति तु सर्वे शिवम् ।</p>
+<p><em>Scan pages 35–44 of the <a href="https://archive.org/details/wg646">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p36-1">
+<p>कुंडलितः पाठो ङ. पुस्तके हर्यते ।&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. पिण्डदाने कालनिषेधः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. पिण्डदाने कालनिषेधः
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. गौणपुत्राणां विश्वेषः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. गौणपुत्राणां विश्वेषः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

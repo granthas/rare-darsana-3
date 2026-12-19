@@ -1,0 +1,491 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-17060-text/early-tools.html">
+<link rel="prev" href="the-ice-age.html">
+<link rel="next" href="the-early-types-of-man.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. Early Tools - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-early-tools" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. Early Tools
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Corridors of time (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-corridors-of-time-i-apes-men.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Corridors of Time -I- APES & MEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Origin of Man
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-introduction-to-the-earth-s-story.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. An Introduction to the Earth's Story
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-glimpse-of-the-evolutionary-process.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A Glimpse of the Evolutionary Process
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-descent-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Descent of Man
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ice-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Ice Age
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. Early Tools
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="early-tools.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. Early Tools
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-early-tools" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Early Tools
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-early-types-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Early Types of Man
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chronological-summary.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chronological Summary
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index of Proper Names
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-early-tools" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Early Tools
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-early-tools">Chapter 6: Early Tools<a class="headerlink" href="#chapter-6-early-tools" title="Permanent link">&para;</a></h1>
+<h2 id="61-early-tools">6.1 Early Tools<a class="headerlink" href="#61-early-tools" title="Permanent link">&para;</a></h2>
+<p>a time when metal was unknown. In the Book of Genesis it is stated that Tubal-Cain, the seventh in descent from Adam, was the first to instruct men how to work in bronze; Hesiod, too, while mentioning that the use of bronze preceded that of iron, clearly intimates that man existed prior to the discovery of that alloy. But Lucretius, who wrote his poem, ‘De Rerum Natura,’ about 58 3. c., was the first to state explicitly that before metal was known, men had used tools of stone and boughs of wood. For many centuries after this men seem to have been uninterested in their early beginnings, and though stone implements were often found, and generally used as amulets, a curious folk-lore survival, we find no further mention of the early use of such implements until Sir William Dugdale in his Antiquities of Warwickshire, published in 1650, wrote of stone celts as ‘weapons used by the Britons before the art of making arms of brass or iron was known’. Pére Montfaucon in his Antigquité expliquée, published in 1722, described the discovery at Evreux of some skeletons with stone hatchets alongside of them, and added, ‘it appears that these barbarians had not any use either of iron or copper or of any other metal’, and Nicholas Mahudel in 1734 read a paper, entitled ‘Sur les prétendues pierres de foudre’, which was published in the Histoire de P Académie des Inscriptions in 1740. In 1750 Eckard, in his work on the origin of the Germans, refers to the subject, as did Goguet in 1758, in his Origins of Laws, Arts and Sctences, and Bishop Lyttleton in his Observations on Stone Hatchets in 1766. But it was a Dane, Christian Thomsen, the Director of the National Museum in Copenhagen, who in 1836 first suggested that there had been a definite Stone Age, and arranged his collections on that basis. Up to this time surface finds, consisting mainly of polished celts and arrow-heads, had attracted the attention of archaeologists, but in 1841 M. Boucher de Perthes, head of the custom-house at Abbeville, collected at Menchecourt worked flints from the gravels of the Somme, where they were found in deposits containing the bones of extinct mammals, In 1846 he published a volume on these discoveries, entitled De VP Industrie primitive, ou les Arts et leurs origines, and in the following year another under the title of Antiguités celtiques et antédiluviennes. This discovery, as well as the inferences drawn from it, was received with universal scepticism, until in 1853, Dr. Rigolot examined similar gravels at St. Acheul, near Amiens, found several implements and was converted. Two years later he published his opinion in a Mémoire sur des Instruments en silex trouvés a St. Acheul, prés Amiens, but the new opinions continued to be viewed with distrust. In 1858 Dr. Hugh Falconer, the English geologist, happened to be passing through Abbeville and saw the collection of M. Boucher de Perthes, and was convinced of the value of these discoveries. He informed some of his English colleagues, and early in April in the following year he paid another visit to the site, accompanied by Professor, afterwards Sir Joseph Prestwich, and Mr., afterwards Sir John Evans, who took with him his little boy Arthur, now Sir Arthur Evans. These English scientists were at once satisfied that they were dealing with objects that were the works of man, and had been fashioned when beasts, long extinct, had lived in the north of France. Immediately on their return, on the 19th May 1859, Prestwich communicated a paper on the subject to the Royal Society, ne ee ot on eee Fic. 26. Implement found in Gray’s Inn Lane. while Evans read a paper on the implements before the Society of Antiquaries on the 2nd June of the same year, which was that in which Darwin and Wallace gave their paper, ‘ The Origin of Species.’ On his return to England, Evans found a record of the discovery of similar implements at Hoxne in Suffolk, by Mr. J. Frere in 1797, and at the British Museum another implement, discovered in Gray’s Inn Lane, London, together with an elephant’s tooth, by Mr. Conyers in 1690. The authenticity of these finds in the gravel drift of the Somme valley was thus definitely established, and fresh discoveries were soon made in similar deposits in England. In the next year Edouard Lartet and Milne Edwards began explorations of caves in central and southern France, and the former published his conclusions in 1861 in the Annales des Sciences naturelles. With Mr. Henry Christy he continued his investigations for some years, and in 1864 they published jointly a brief account of their work, though it was not until 1875, after the death of both explorers, that their magnum opus, Reliquiae Aquitanicae, was given to the world. Meanwhile, in 1865, Sir John Lubbock, afterwards Lord Avebury, suggested the division of the Stone Age into two, the Palaeolithic or Old Stone Age, to include remains from the gravels and the caves, while the surface finds and implements from tombs he relegated to the Neolithic or New Stone Age. After the discoveries of Lartet and Christy had become well known, it was recognized that the Palaeolithic Age must be subdivided into two periods, the Drift Period and the Cave Period. Many more discoveries, both in the drift and in caves, in France, in the British Isles, and elsewhere, were made in rapid succession, and it was found that there were different types of Palaeolithic implements, sometimes in different strata, in both classes of sites. The study of these objects advanced considerably when in 1869 Gabriel de Mortillet produced a paper on the classification of such implements. This able archaeologist recognized five stages of culture within the Palaeolithic Age, which he named after the sites where the most typical specimens had first been found; for reasons based on the relative positions of strata, he placed them in the following order, the earliest at the bottom.! 5. Magdalenian. Cave of La Madeleine, near Les Eyzies,</p>
+<p>Dordogne ; fine flint flakes and numerous bone implements. 4. Solutréan. Solutré,near Macon, Saéne-et-Loire; beautifully worked leaf-like implements. 3- Mousterian. Moustier, a rock shelter near Les Eyzies;</p>
+<p>flints mainly worked on one side only. 2. Acheulean. St. Acheul, near Amiens, Somme ; the hand-axes of St. Acheul. 1. Chellean. Chelles-sur-Marne, Seine-et-Marne ;_ bold, partly worked hand-axes. In 1896 E. Piette made some important discoveries of a new and later culture in the cave of Mas d’Azil, Ariége, and described an industry which he called Azilian. This was for ‘many years considered as an early stage of Neolithic culture, then it was placed at the close of the Palaeolithic Age, where it is, by most authorities, considered more properly to belong. Some writers have, however, quite recently suggested that this, and some later cultures, should together form a Mesolithic Age. About the same time many archaeologists became interested in certain types of pigmy flints, which, though found on many sites, were especially plentiful at Fére-en- Tardenoise, Aisne. ‘These were thought by G. de Mortillet<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">1</a></sup> to belong to some part of the Neolithic Age, and were termed by him the Tardenoisian industry. In 1912 the Abbé Breuil and H. Obermaier found flints of this type in the cave of Valle in North Spain, together with typical Azilian remains, and the two cultures are now considered to be contemporary. In 1906 Breuil came to the conclusion, which he had been suspecting for some years, that many of the flints hitherto believed to be Magdalenian, were anterior to Solutréan. A careful examination of the evidence proved this to be the case, and so at the meeting of the International Congress of Anthropology and Prehistoric Archaeology, which met at Monaco that year, he announced this conclusion, which met with general acceptance, and he termed this culture Aurignacian, from the cave of Aurignac, Haute-Garonne. Thus at this time there were seven stages of the Palaeolithic Age generally recognized and accepted, those named from Chelles, St. Acheul, Moustier, Aurignac, Solutré, La Madeleine, and Mas d’Azil. Of these the two first, which have been found only in the drift, are considered as belonging to the Lower Palaeolithic, the third, found both in the drift and in the caves, constitutes the Middle Palaeolithic, while the remainder form the Upper Palaeolithic, unless, following recent suggestions, we transfer the Azilio-Tardenoisian culture to a new Mesolithic Age. In this volume we propose to deal only with the Lower and Middle Palaeolithic cultures, leaving the Upper Palaeolithic industries for a future volume. Ever since 1867 there had been some writers who claimed that they had found humanly fashioned flints far older than those of Chellean type. In that year M. PAbbé Bourgeois, director of the College of Pontlevoy, described certain flints from an Upper Oligocene deposit at Thenay, which he maintained had been humanly fashioned. The artificial nature of a a ee these flints was vigorously denied by most archaeologists at the time, and, to-day, few, if any, believe them to be the work of man. These, and other implements of pre-palaeolithic type, were in 1900 relegated by G. de Mortillet to an Eolithic Age.</p>
+<p>The best known type of eolith is that found in considerable numbers by the late Benjamin Harrison on the plateaux near</p>
+<p>Skction A~B Ightham in Kent. In 1889 they were brought to the notice of Sir Joseph Prestwich, who read a paper about them before the Geological Society; on the other hand, Sir John Evans denied that they were of human workmanship, Since then they have been found on many sites, and in gravels of varying ages, and the students of early man are divided into two camps as to their artificial origin. They have many enthusiastic supporters, but their artificial nature has been vigorously denied by Boule, Macalister, Hazzledine Warren, and others, Rutot has been, perhaps, the most distinguished defender of their artificial character, and in 1902 he drew up a scheme, showing eight distinct stages of culture earlier than that of Chelles.</p>
+<p>PLEISTOCENE 8, Strépyan culture of Strépy, Belgium. 7. Mesvinian culture of Mesvin, Belgium. 6. Mafflean culture of Mafile. 5. Reutelean culture of Reutel, West Flanders.</p>
+<p>PLIOCENE 4. Prestian culture of St. Prest, Eure-et-Loir. 3. Kentian culture of the Kent plateaux.</p>
+<p>Lower Priocens or Upper Mrocens 2. Cantalian culture of Le Puy Courny, near Aurillac, Cantal.</p>
+<p>Mippte OLicocene 1, Fagnian culture of Boncelles, Ardennes. The Strépyan, more often termed by others pre-Chellean, are accepted under the latter name by most archaeologists as being merely a very early type of Chellean. The Mesvinian, though very rude, have been shown recently to be contemporary with Acheulian. .'The two other Pleistocene cultures of this scheme are no longer recognized. About the two Pliocene cultures, which may both be termed eoliths, controversy is still raging, though recently there have been many converts in France, owing to certain discoveries to be mentioned later. The idea that the flints from Cantal have been made by some tool-fashioning animal has lately been revived, and it has been admitted by a strong opponent of the eolithic theory that they ‘are certainly more like genuine artefacts than most of the chips that have been labelled eoliths ’. The Fagnian eoliths were found in 1907 by E. de Munck and A. Rutot, in a bed of Middle Oligocene Age at</p>
+<p>Aad Fic. 28. Cantal eoliths. 3993-5 Boncelles in the Ardennes. A committee was immediately formed to study the question in situ, and this committee unanimously rejected them as humanly made tools, and stated that the flaking was due to the pressure of the overlying strata. We now come to a series of discoveries which have been made in East Anglia by Mr. J. Reid Moir. In 1910 he discovered what he believed to be implements in a deposit, which occurs under mid-glacial sands, resting unconformably upon London Clay, in the clay-pit at Ipswich. This deposit has been definitely considered to be Red Crag by competent geologists. The most important objects found here were flints of a new type, one side of which was formed like the keel of an upturned boat, while at the end there was a kind of beak. For this reason Ray Lankester called them rostro-carinate implements. Soon they were found in some other pits in the neighbourhood, but their occurrence was in no place common. The discovery of this new type of tool was received with some scepticism by archaeologists, but the new implements received the powerful support of Sir E. Ray Lankester, who read a paper on the subject before the Royal Society. Similarly shaped flints were found in 1913 at Selsey Bill, in Sussex, by Professor Sollas, who regarded them as due to natural causes. MM. Breuil and Boule examined Mr. Moir’s specimens, but rejected the idea of human workmanship. Early in January 1919, Mr. Moir examined a pit at Foxhall, near Ipswich, and there found at a depth of sixteen feet, and several feet below the top of the Red Crag, yet thirteen feet from its base, a layer containing burnt flints, pot-boilers, bones, and flint implements for boring and scraping. M. Breuil visited the site the following year and examined the flints and expressed himself convinced that they were definitely of human workmanship. Lastly, in 1921, Mr. Moir described</p>
+<p>Ee ee eee Fic. 2 Rostro-cari implements.</p>
+<p>carinate imp a number of implements, which he considered to be of early Chellean type, which he had found on the foreshore at Cromer, and which, he believed, came from the Cromer Forest beds. In December of the same year, M. Capitan wrote in Savoir that both he and M. Breuil were prepared to accept, as of human workmanship, the flints of the Cromer Forest bed and</p>
+<p>Fic. 30. Worked flint from Foxhall. the Red Crag, including those foand at the base of the Crag, as indubitable evidence of the existence of man in the Pliocene epoch. M. Boule, however, has so far declined to express a definite opinion on the subject. There are many others, not only in France, but especially in this country, who are extremely sceptical of the human workmanship of these flints. In a letter to Nature in March 1924, Mr. Moir pointed out that eoliths, similar to those found on the Kentish plateaux by Mr. Benjamin Harrison, were found beneath the Red Crag, in the same layer as the rostro-carinates, but in an abraded condition. He claims, therefore, that these Kentish eoliths, and all those from similar sites, must belong to a still older age, somewhere earlier in the Pliocene. We must now turn to the difficult problem of bringing the</p>
+<p>SECTION A-B.</p>
+<p>SECTION A-B.</p>
+<p>Fic. 31. Flints from the Cromer Forest bed. different types of implements and the deposits in which they have been found into relation with the different phases of the Ice Age as set out by Penck and Briickner. Now certain deposits in the Somme valley yield a fully developed Chellean industry, accompanied by remains of a fauna indicating a temperate climate, while above these lie two others, containing respectively early and late Acheulean implements, with evidence from the fauna that the climate was growing colder. Above these again are deposits containing Mousterian implements with a decidedly cold fauna. M. Boule, quoting some discoveries made by M. Tardy in the Ain valley, states that Acheulean implements occur overlying the moraines of the Riss glaciation, but not those of the Wiirm, and on these grounds the Chellean culture was placed in the warmest part of the Riss-Wiirm interglacial period, the Acheulean following it as the climate became cooler, and the Mousterian taking its place as the Wiirm glaciation was approaching. Another point of view, however, was advanced in Germany. At Taubach, near Weimar, was found a tufa, known as the Older Tuff, lying beneath a Later Tuff and above glacial gravels. The lowest deposit of the three is obviously glacial, and the fauna found in the Later Tuff betokens a period of extreme cold. On the other hand, the Older Tuff contained bones of animals requiring a milder climate, and clearly belongs to an interglacial period. In this middle layer were found implements, bearing a general resemblance to the Mousterian industry of France, though exhibiting somewhat more primitive forms. The middle layer was attributed to the warmest part of the Riss-Wiirm interglacial period, and the Chellean industry was relegated by most German writers to the warm Mindel-Riss interglacial period. Thus two schools arose, and various views were advanced as to the relations between the different industries and the successive glaciations. In 1915, and again in 1918, Dr. H. Fairfield Osborn of New York put forward a scheme not unlike that favoured in France, for he relegated the pre-Chellean, Chellean, and Acheulean industries to the Riss-Wiirm interglacial stage, and the Mousterian to the Laufen retreat. In rate wanted 1922 he had come round more to the German view, and had placed the Chellean in the Mindel-Riss interglacial phase, _with the Acheulean at its close, while the warm Mousterian of Taubach he placed in the Riss-Wiirm interval with the cold Mousterian following as the Wiirm glaciation approached. But others have pointed out recently that the Mousterian industry of Taubach is more primitive than that found in the</p>
+<p>Fic. 32. Abraded Kentish colith. Somme valley or in the cave of Moustier, and that, while Acheulean culture is only a more advanced stage of Chellean, the Mousterian industry, which has tools made from flakes rather than from cores, indicates the arrival of a new people with a different culture. They have suggested, therefore, that the Mousterian people were dwelling near Weimar at the time when the Chellean people were occupying the valley of the Somme. Then, as the climate deteriorated with the oncoming of the Wiirm glaciation, the Acheulean folk,” the descendants of the Chelleans, migrated southwards, and the Mousterian folk took their place. Further examination of the Somme terraces and their contents seemed to show that the Chellean implements, which had been relegated to the Riss-Wiirm interglacial phase, were of a very developed type, called by the French Chelles évolué, while more primitive forms, also classed as Chellean, belonged</p>
+<p>Surface soil El Lower Loess ZABrick-Eorth Tertiary sands SUpper lowss Ml Old raiin-wash MAuuvium O) Gravels</p>
+<p>Fic. 33. The Somme terraces. to an earlier period. As a result of this and other evidence, Professor Sollas suggested in 1923 the following scheme</p>
+<p>Wiirm glaciation. 1st or lowest Somme terrace, Mousterian</p>
+<p>16-18 m. Acheulean -</p>
+<p>Chellean évolué Riss-Wiirm.</p>
+<p>Riss glaciation. and Somme terrace, 32 m. Chellean (type) Mindel-Riss,</p>
+<p>Mindel glaciation. grd Somme terrace, 56-9 m. Pre-Chelléan Giinz-Mindel.</p>
+<p>Giinz glaciation. 4th or uppermost terrace, 103 m. Noimplements . ° «. PERI] BRITISH &amp; OTHER ODS DEPOSITS GLACIATIONS INDUSTRIES</p>
+<p>WURM 11</p>
+<p>Laufen retreat</p>
+<p>Hessle boulder cy WURM 1</p>
+<p>Intenedy Chalk bot badig Lower Mousterten ar Riss-Wiirm Inter] Acheulesn bl gieciel Developed Chellean z Purp la boulder-ela: B Chath Kimpmart s RISS EG Mindel - Riss Inter:</p>
+<p>ant. boulder</p>
+<p>North Saa drift, Con’ GiineMindel Inter:</p>
+<p>bourn Cra: os</p>
+<p>Gilford bade SUNZ</p>
+<p>Norwich Crag</p>
+<p>Red Grag Foxholl i Rostro-cartnales G Geralline Crag - 8 Lanham beds Kentian Eoliths</p>
+<p>PONTIAN Cantal Foliths 9 SARMATIAN 8 HELVETIAN 2 BURDIGALIAN with Eolithic, Ear} we phate Pelresunhiel industries. Fig 3h. Chart,showing ses of the [ee Age correlatad Won The date in ordar of time, From the bottom upwards Obermaier, as early as 1906, showed from an examination of the Garonne terraces that the Mousterian culture not only preceded but immediately followed the last glaciation, or, as he succinctly phrased it, the Mousterian straddles the Wiirm. This scheme, as outlined by Professor Sollas, coincides absolutely with the evidence cited from the pit in Foxhall</p>
+<p>Fic. 35- Pre-Chellean, Chellean, and developed Chellean. Road, Ipswich, by Mr. Moir, if we assume that the three glaciations noted by Professor Boswell are the last three of Penck and Briickner, and that the period of the Giinz glaciation gave Britain the Weybourn Crag, indicating very cold conditions, but not an ice sheet. This view is by no means generally accepted, though it appears to the authors to be the most acceptable scheme yet advanced, and, if we may include all the Pre-Chellean industries, the human origin of some of which we are not yet prepared to accept, the following chart Fic. 36. Acheulean implements. seems to indicate the solution which at the moment seems to us the most probable. As this goes to press we hear that the Abbé Breuil has advanced a view that the Mousterian industry in Western Europe began at the close of the Mindel-Riss interglacial phase, and continued until the Wiirm glaciation was passing away. If this view wins favour, the Acheulean and Chellean phases must be moved back one stage. It remains now only to give a brief description of the industries which have been mentioned, but as a full description in words conveys but a slight impression to those who have not seen the specimens themselves, and is superfluous for those who have, a few words only will be devoted to the salient features, and readers are referred for a fuller appreciation of their forms to the accompanying illustrations, or to those in the British Museum Guide to the Stone Age ; better still will it be to consult the many representative collections which are to be found in most of our more important museums. Eoliths are flat pieces of flint, often of tabular flint, the edges of which have been flaked, often so as to produce semi-circular notches. Their forms are very varied, and seem to have been fashioned on no particular design. ‘Those from the British deposits are usually a deep ochreous brown, while those from Cantal are not; the latter differ from the former also in shape. Rostro-carinates are large flints with a kind of hooked beak at one end and a keel running the whole length of the object; they, too, are usually stained with an ochreous glassy patina, The Foxhall flints are of different types, small flakes and borers predominating ; their surfaces are white, porcellaneous, and lustrous. The pre-Chellean, typical Chellean, and developed Chellean implements are all of the same general type, though they differ in size and in the finish of their workmanship. In the earlier lenients, From G, and A. de Mortillet, Musée prébistorique, rian imp Fic. 37. Mouste specimens much of the original crust of the flint is left on the base or butt of the implement ; this becomes less in the later specimens, and disappears altogether in the developed types. The Acheulean implements are a further development of the Chellean ; the specimens become thinner and flatter, and the flakes smaller than in the earlier types. The great majority of the above implements, with the exceptions of the eoliths, may be considered as various stages. in the evolution of two types of tools, which are essentially shaped cores. This evolution reaches its culmination in Europe in the late Acheulean period, though specimens showing a still more advanced technique have lately been found by M. Regass near Tebessa, on the northern borders of the Sahara desert. These are all ‘ core implements ’, that is to say, tools made by striking away flakes from the original flint until the desired shape has been achieved. A few ‘ flaked implements’ occur, however, from Chellean times onwards, and become more numerous with the appearance of what is known as the ‘ Levallois flake ’, towards the close of the Acheulean period. The Mousterian implements, qn the other hand, are flakes, and have been made by shaping the tool on the side of the flint block, and then striking off the desired portion with one sharp blow. This results in one side being flat; the edges of the other side are often retouched by striking off small flakes. A few ‘ core implements’ are found, however, in Mousterian deposits. . _ BOOKS Burxrt, M,C. Prebistory (Cambridge, 1925). Macauisrer, R. A. S, A Text-book of European Archacology, vol. (Cambridge, 1921). Sortas, W. J. Ancient Hunters and their Modern Representatives (3rd edition, London, 1924). Ongnmater, Hugo. Fossil Man in Spain (New Haven and London, 1924). In chapter 4 we described in outline some of the changes involved in the development of the physical characters of mankind. We noted especially the growth of the brain, the diminution of jaws and teeth, the assumption of a more upright posture with related alteration of the foot from a grasping organ to a support or base, and the loss of hair; one might</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0094.jpg" alt="Page 94 of the scan: a picture, a plate or a page with little text." loading="lazy" width="556" height="835">
+<figcaption><strong>Scan page 94.</strong> Page 94 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="556" height="835">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0102.jpg" alt="Page 102 of the scan: a picture, a plate or a page with little text." loading="lazy" width="556" height="835">
+<figcaption><strong>Scan page 102.</strong> Page 102 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0110.jpg" alt="Page 110 of the scan: a picture, a plate or a page with little text." loading="lazy" width="556" height="835">
+<figcaption><strong>Scan page 110.</strong> Page 110 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0112.jpg" alt="Page 112 of the scan: a picture, a plate or a page with little text." loading="lazy" width="556" height="835">
+<figcaption><strong>Scan page 112.</strong> Page 112 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 92–113 of the <a href="https://archive.org/details/in.gov.ignca.17060">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p96-1">
+<p>This table was subsequently amplified, see pages &#36;8 and go.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ice-age.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. The Ice Age">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. The Ice Age
+</div>
+</div>
+</a>
+<a href="the-early-types-of-man.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. The Early Types of Man">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. The Early Types of Man
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

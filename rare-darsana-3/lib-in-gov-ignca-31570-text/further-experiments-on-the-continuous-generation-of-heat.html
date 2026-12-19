@@ -1,0 +1,677 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31570-text/further-experiments-on-the-continuous-generation-of-heat.html">
+<link rel="prev" href="the-relation-of-leaf-surface-to-wood-formation-in-pine-trees.html">
+<link rel="next" href="standard-photometric-and-visual-scales-of-magnitude.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>23. FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#231-further-experiments-on-the-continuous-generation-of-heat" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+23. FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="titles-of-papers-vol-lxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+TITLES OF PAPERS, VOL. LXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abstracts-from-the-minutes-of-the-meetings.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABSTRACTS FROM THE MINUTES OF THE MEETINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hyrax.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE HYRAX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recent-development-of-geology-as-an-applied-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. RECENT DEVELOPMENT OF GEOLOGY AS AN APPLIED SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="magnetic-definitions-from-the-circuital-standpoint.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MAGNETIC DEFINITIONS FROM THE CIRCUITAL STANDPOINT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-growing-overhead-in-government.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GROWING OVERHEAD IN GOVERNMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-reorganization-of-local-government.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE REORGANIZATION OF LOCAL GOVERNMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="structural-improvements-in-the-administration-of-foreign.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STRUCTURAL IMPROVEMENTS IN THE ADMINISTRATION OF FOREIGN AFFAIRS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recent-development-of-the-amending-power-as-applied-to-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. RECENT DEVELOPMENT OF THE AMENDING POWER AS APPLIED TO THE FEDERAL CONSTITUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memorial-of-richard-alexander-fullerton-penrose-jr.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MEMORIAL OF RICHARD ALEXANDER FULLERTON PENROSE, JR.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="william-williams-keen-promoter-of-useful-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. WILLIAM WILLIAMS KEEN PROMOTER OF USEFUL KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prehistoric-research-in-the-near-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PREHISTORIC RESEARCH IN THE NEAR EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jivaro-shamanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. JIVARO SHAMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="archeological-discoveries-in-the-maya-area.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ARCHEOLOGICAL DISCOVERIES IN THE MAYA AREA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marine-fossils-from-new-jersey-indicating-a-mild.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MARINE FOSSILS FROM NEW JERSEY INDICATING A MILD INTERGLACIAL STAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heights-and-train-drifts-of-leonid-meteors-of-1932.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HEIGHTS AND TRAIN-DRIFTS OF LEONID METEORS OF 1932
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="loureiro-and-his-botanical-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LOUREIRO AND HIS BOTANICAL WORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-unusual-chimera.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. AN UNUSUAL CHIMERA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="orthogenesis-and-the-power-and-infirmities-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ORTHOGENESIS AND THE POWER AND INFIRMITIES OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theoretical-and-practical-studies-of-atomic-and-molecular.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THEORETICAL AND PRACTICAL STUDIES OF ATOMIC AND MOLECULAR FORMS OF THE HYDROGEN ISOTOPES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progressive-chondrification-in-the-stegocephalia.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PROGRESSIVE CHONDRIFICATION IN THE STEGOCEPHALIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fish-fauna-of-beartooth-butte-wyoming.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE FISH FAUNA OF BEARTOOTH BUTTE, WYOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-forehead.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE FOREHEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-relation-of-leaf-surface-to-wood-formation-in-pine-trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE RELATION OF LEAF-SURFACE TO WOOD FORMATION IN PINE TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+23. FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="further-experiments-on-the-continuous-generation-of-heat.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+23. FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-further-experiments-on-the-continuous-generation-of-heat" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="standard-photometric-and-visual-scales-of-magnitude.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. STANDARD PHOTOMETRIC AND VISUAL SCALES OF MAGNITUDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="american-eusmiloid-sabre-tooth-cats-of-the-oligocene-epoch.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. AMERICAN EUSMILOID SABRE-TOOTH CATS OF THE OLIGOCENE EPOCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-further-experiments-on-the-continuous-generation-of-heat" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-23-further-experiments-on-the-continuous-generation-of-heat">Chapter 23: FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT<a class="headerlink" href="#chapter-23-further-experiments-on-the-continuous-generation-of-heat" title="Permanent link">&para;</a></h1>
+<h2 id="231-further-experiments-on-the-continuous-generation-of-heat">23.1 FURTHER EXPERIMENTS ON THE CONTINUOUS GENERATION OF HEAT<a class="headerlink" href="#231-further-experiments-on-the-continuous-generation-of-heat" title="Permanent link">&para;</a></h2>
+<p>minerals, artificial silicates, etc., in an attempt to establish the existence of such a source of heat in the materials forming the earth’s crust. Dr. Brush measured the temperature at the center of the material in a Dewar flask referred to the temperature of an ice bath when both the Dewar flask and the ice bath were in a space kept at 0° C. The technique employed in these experiments was apparently good, and the precautions taken to eliminate experimental errors were numerous and appropriate. The possibility remained, however, that the positive result found was due to some purely experimental error, and Dr. Brush accordingly sponsored the performance of further experiments at the Bureau of Standards. It was recognized also that it would be advantageous to employ methods and apparatus of a different kind, rather than merely to duplicate the earlier experiments. The description of the later experiments constitutes the subject matter of this paper.</p>
+<p>Dr. Brush realized that his results were received with considerable skepticism, and was somewhat concerned lest preconceived ideas of the investigator should influence the findings. The measurements were accordingly undertaken as a purely experimental investigation, the magnitude of the effect to be looked for being known from the results of Dr. Brush’s work, and the calculations described later in this paper were not made until after the experimental work was completed.</p>
+<p>II. Descrirrion or MetrHop anp APPARATUS a. The Calorimeter</p>
+<p>The fundamental part of the apparatus was a calorimeter so designed that a sample of the material was so thoroughly isolated from external influences that any appreciable generation of heat in the material might be observed as a rise of temperature of the calorimeter. The apparatus was arranged to permit measurements of temperatures over long periods of time and also, when desired, measurements of the exchange of energy between the calorimeter and its surroundings.</p>
+<p>The calorimeter consisted of a brass cylinder 10.6 cm. long, 7.8 cm. inside diameter, and 0.3 cm. wall thickness, containing the parts necessary for introducing energy and for measuring small temperature differences. Its construction may be seen by reference to the illustrations:</p>
+<p>Figure 1 is a photograph of the unassembled parts of the calorimeter, while Fig. 2 shows the whole apparatus in section.</p>
+<p>The calorimeter could be used with either of two covers, one (Fig. 1, 4) to close off the calorimeter, and the other (B) to allow the calorimeter and the jacket to be exhausted simultaneously. The joint between the calorimeter and cover A was made tight by a lead wire gasket. The calorimeter was exhausted by connecting it to a vacuum pump by a glass tube sealed over the small copper tube (4 — 1) with Khotinsky cement. This glass tube was sealed off near the copper tube when exhaustion was sufficiently complete. Cover 4 was always used when it was desired to exhaust the calorimeter separately from the jacket.</p>
+<p>To promote uniformity of temperature in the calorimeter a heat distributing system (D) was installed. This system consisted of a set of sixteen brass plates about § cm. long, eight of which were soldered to a central brass tube so that the plates were radial and parallel to the axis of the calorimeter. The heating coil (£), in which electric energy could be converted into heat added to the calorimeter system, fitted closely into the central tube. The outer edges of all of the plates were soldered to a brass tube which fitted snugly into the calorimeter and made good thermal contact withit. Thus the maximum distance from any point in the material under investigation to some point in the metal was comparatively small (not over 4 mm.). In this way a uniform temperature distribution throughout the material was obtained.</p>
+<p>The copper wires (No. 32) leading to the heating coil passed through a sealed joint in the Bakelite cap (4 — 2) in the cover, and were connected to thermal “tie-downs” ? (7D) on the inside of the jacket, the object of which was to prevent</p>
+<p>336</p>
+<p>HL TL</p>
+<p>1 To PUMP</p>
+<p>Fig. 4. heat conduction along the wires from the outside. The heater leads (HL) passed through a Khotinsky joint from the vacuum system to the outside.</p>
+<p>b. The Jacket</p>
+<p>The calorimeter was supported by three small ivory pins which were fitted into metal supports soldered to the bottom of a cylindrical jacket (), Fig. 1, which was made of heavy brass tubing 0.8 cm. thick, 16.5 cm. long, and 12 cm. inside diameter. Its cover rested on a lead gasket and was held down by 30 screws.</p>
+<p>The jacket provided the means of isolating the calorimeter from extraneous sources of energy. The space between the</p>
+<p>Fre. 2. calorimeter and the jacket was evacuated through a side-tube in the jacket by means of a two-stage mercury vacuum pump. Heat leakage by radiation from the calorimeter was minimized by heavily nickel-plating and highly polishing the outer surface of the calorimeter and the inner surface of the jacket, while the flow of heat along the necessary metal connections was made extremely small by using fine wires.</p>
+<p>c. The Ice Bath</p>
+<p>An ice bath, the function of which was to control the jacket temperature, was contained in a cylindrical copper tank (CT) 18 inches deep and 18 inches in diameter. This bath was divided into two sections—an inner bath (J #) and an outer bath (OB)—by a double-walled insulated vessel (#’). The inner cylinder of this double-walled vessel was 10 inches in diameter and 11 inches high, while the outer cylinder was 12 inches in diameter and 12 inches high. The inclosed space, one inch wide, between these cylinders was filled with mineral wool. There was also a double-walled insulated cover. This insulated vessel, with the calorimeter and its jacket supported centrally within it, was packed with a mixture of water and lumps of ice about the size of chestnuts, and the cover was put on. The whole was then placed in the larger tank so as to provide a space about three inches wide all around which was filled with ice and water. With this arrangement the temperature of the jacket remained extremely constant. A drain was installed in the side of the copper tank to keep the level of the ice-water in the outer bath about an inch above the top of the insulated vessel.</p>
+<p>The copper tank was entirely surrounded by more than four inches of good insulating material, all of which was contained in a wooden box.</p>
+<p>ad. Thermoelement Installation</p>
+<p>The mean surface temperature of the calorimeter relative to that of the jacket was measured by a differential multiple thermoelement (7'E) with one set of junctions distributed on the outside of the calorimeter and the other set on the under side of the jacket cover. The multiple thermoelement consisted of five pairs of chromel and copel wires (No. 32). Chromel and copel were chosen because of their comparatively high thermoelectric power and relatively low thermal conductivity. Samples of the wires were calibrated at 5°. 30% 15°, 50°, and 100° C., and were found to have a thermoelectromotive force at temperatures near o° C. of 58 microvolts/* C., so that for the multiple thermoelement 1 microvolt corresponded to 0.00345° C. The total resistance of the thermoelement was 77 ohms.</p>
+<p>The method of constructing the thermoelements and of attaching them to the chosen points on the apparatus was devised and described in detail by Osborne, Stimson, and Fiock.* Each of the two copper wires (No. 32) leading from the thermoelement through the exhaust tube to the outside at (TL) was connected to two thermal “tie-downs” on the jacket to intercept heat conduction from the outside.</p>
+<p>e. Accessory Apparatus</p>
+<p>Since the temperature differences to be measured by the thermoelement were very small, observations were made by direct galvanometer deflections. A Leeds and Northrup type HS galvanometer, having an external critical damping resistance of about 80 ohms, was connected to the thermoelement through a copper-wire reversing switch similar in principle to one used by Dr. Brush.! The scale for observing the deflections was mounted at a distance of 2 meters from the galvanometer.. The sensitivity of the galvanometer under these conditions was 9.8 mm./microvolt, a value which did not change more than 1 per cent during the entire period of its use. Thus, 1 mm. deflection (2 mm. on reversal) on the scale was equivalent to a difference of temperature between the calorimeter and the jacket of 0.00035° C.</p>
+<p>III. THe Matertars</p>
+<p>The materials investigated in this apparatus were complex silicates or silica,—Sandusky clay, cobalt-nickel silicate, beryl crystal, beryl ore, quartz crystal, and Ottawa sand. The clay and the double silicate of cobalt and nickel were provided by Dr. Brush; the beryl crystal, the beryl ore, and the quartz crystal were furnished by Mr. C. B. Sawyer of The Brush Laboratories Company of Cleveland, Ohio; and the Ottawa sand was obtained from the Clay and Silicate Products division of this Bureau.</p>
+<p>Petrographical analyses of these materials yielded the following information: Sandusky clay—mostly clay mineral (kaolinite, i... hydrated aluminum silicate), some quartz, a little calcite, and a very little hydrated ferric oxide. Cobalt-nickel silicate—nearly pure, with a very little sodium silicate. Beryl crystal—pure beryllium aluminum silicate. Beryl ore—mineral beryl (nearly all beryllium aluminum silicate). Quartz crystal—pure silica. Ottawa sand—practically pure silica.</p>
+<p>Each of these materials was compared, as regards radioactivity, with uranium oxide, and the comparison in each case indicated that the material was entirely inactive—certainly having an activity less than 1 per cent of the alpha ray activity of uranium oxide.</p>
+<p>The Sandusky clay was prepared by Dr. Brush in 1926 by washing it free from sand and coarse particles and by airdrying at room temperature to leave it in its natural condition. It was tested by Dr. Brush in 1926, and gave “moderate but undoubted heat generation.” He tested it again early in 1927, and found “no change in its activity.” (Dr. Brush stated that he “could easily have detected a change of 10 per cent in its heat generating activity.”’)</p>
+<p>The clay used in the present experiments had been exposed to the atmosphere of the laboratory for over two years. It was not dried at all before being put in the calorimeter, and it was broken between the fingers only enough to allow the pieces to go between the plates of the heat distributing system; fine or powdered material was sifted out. The clay was pushed down with the fingers, but in no case was it pounded. About 310 grams, or 120 cm.’, of the clay was sufficient to fill the calorimeter.</p>
+<p>The cobalt-nickel silicate was prepared by Dr. Brush in October, 1926, “by precipitating a dilute solution of cobalt and nickel sulphates with a dilute solution of sodium silicate in slight excess; boiling to insure complete reaction; washing and filtering the precipitate to get rid of soluble impurities; and drying it in a hot air bath until it ceased to lose weight.” The sample investigated was kept in a paper box, not sealed; and contained a very little hygroscopic moisture. 180 grams of it were used in the calorimeter.</p>
+<p>The beryl crystal was a very good one, about 6 cm. in diameter and 5 cm. high, weighing 450 grams. It was chosen from several samples because of its good appearance and excellent condition, and because it filled quite well the space in the calorimeter when the heat distributing system was removed. Cover B was used on the calorimeter in this case, and the calorimeter and the jacket were exhausted at the same time.</p>
+<p>The beryl ore had been broken into pieces varying in size from 2 mm. to 10 mm. About 500 grams-of it-were used. The ore was dried in an oven at 98° C. for twenty-four hours, when the cover was put on, and the calorimeter exhausted while it was still hot.</p>
+<p>The quartz crystal was selected for its size and condition. It was about 6 cm. in diameter and 8 cm. long, and weighed 410 grams. It was a clear, unpolished specimen, and did not appear to have been crushed or abraded. Cover B was used when investigating this material.</p>
+<p>The Ottawa sand was grade 4, and it consisted of uniform grains between No. 20 and No. 30 mesh. — 500 grams of it were used in the calorimeter.</p>
+<p>IV. MeEasuREMENTS AND REsuLTs a. Experimental Procedure</p>
+<p>The experimental procedure was as follows: For a blank run the empty calorimeter was put in the jacket, which was exhausted and tested for leaks. Air was next let into the jacket until the pressure was about 1 cm.; ice was then put in the baths, and the apparatus allowed to stand until uniform temperature distribution was obtained, as indicated by zero deflection of the thermoelement galvanometer. The calorimeter and the jacket were exhausted again. This produced at first a slight cooling of the calorimeter due to adiabatic expansion of the air in it, but radiation from the jacket heated the calorimeter in a day or two to o° C., and this temperature could be held indefinitely. Each day during the course of the experiment a few lumps of ice from the outer bath were added to the inner bath. This ice had been in contact with water since the preceding day and its temperature could not have differed materially from o° C. Then freshly cracked ice was added to the outer bath. Readings of room temperature, pressure in the apparatus, and galvanometer deflections were made several times daily. The following are typical of a day’s observations:</p>
+<p>Blank Run (Calorimeter Empty)</p>
+<p>November 9, 1929</p>
+<p>Seale Reading</p>
+<p>Room Average See een Time Tem- Prsseurs Reversing Switch Defiec- Gaperence as tien minus Jacket)</p>
+<p>Open Normal Reverse AM. 2c mm. cm. cm. cm. mm. °c 8:30 20.0 =0.0001 [] +o0.05 -+0.05 fs] [] 11:20 22.0 A o —o.05 —0.05 o o 1:00 24.0 re ° —0.05 ce] =—0.1 — 0.00004 3:00 ay.§ “ o =0.03 —Oc02 —a1 — 0.00004 4c10 a= = o ° =—o.0g 4-02 + o.00007</p>
+<p>Ice was added at 8:45 acu.</p>
+<p>A similar procedure was followed when investigating the several materials. The calorimeter was filled with the material and the air was exhausted until the pressure was of the order of 0&amp;.001 mm. The calorimeter was then sealed off and put in the jacket. A typical day’s observations are given in the following table.</p>
+<p>b. Determination of Heat Leakage</p>
+<p>To correlate temperature differences in terms of rate of heat leakage, the calorimeter was electrically calibrated. This was done as follows. A measured current was passed through the heating coil in the calorimeter for two days, and</p>
+<p>Sandusky Clay</p>
+<p>May 21, 1929</p>
+<p>Scale Reading Time Tem- Sree! Reversing Switch Deflec- Diderence</p>
+<p>Te tone</p>
+<p>Room Average</p>
+<p>Soaarre Hon minus Jacket)</p>
+<p>Open Normal Reverse AM. -c. mm. cm. cm. cm. mm. ‘Cc 8:70 22.0 &lt;0,0001 o +o45 —O4l 43 C.001 5 12:00 M. 22.0 = o +o42 —o.4go 4. O.0014 20 22.5 i a +o43 —0.37 4-0 o.0014 re 23.0 bi o ogy 0.42 43 0.0015</p>
+<p>Tce was added at 8:40 a.m. then increased a little and held for three days. Galvanometer deflections due to temperature differences between calorimeter and jacket were observed several times each day. From these data and the resistance (R) of the heating coil the rate of electrical energy input to maintain a difference of 1° C. between the calorimeter and the jacket could be calculated. The data follow: Tria! as urren : on DB) ata i ic ati) Deflection ( Ti a 620 47-6 0.0142 b 680 45.0 o.o1sh</p>
+<p>Resistance of heating coil = 936 ohms</p>
+<p>IfR (620-10~*)? &amp; 936 (a) D, 37.6 9.6-10~ watts/mm.<sup id="fnref:p422-1"><a class="footnote-ref" href="#fn:p422-1">1</a></sup> Therefore the rate of generation of energy required to maintain a difference of temperature_of 0.0015° C. was 2.7-107? *% 1.5-10 = 4.0-10 watts. ‘</p>
+<p>If the rate of heat loss from the calorimeter when the temperature difference was 0.0015° C. is calculated from the physical characteristics of the calorimeter, it is found that the rate of loss by conduction along the ivory pins, the thermocouple wires, the heater lead wires, and through the residual air is negligibly small compared with the rate of loss by radiation. It can be shown that a value of the emissivity between 0.15 and 0.20 would account for the observed rate of heat loss. ~~~;</p>
+<p>c. Experimental Results</p>
+<p>Observations of the room temperature, of the pressure in the jacket, and of the temperature difference between the calorimeter and the jacket were recorded from three to six times each day. The room temperature was usually between 22° C. and 26° C., and the pressure in the jacket was always less than 0.0001 mm. The variation of the temperature difference during the day seldom exceeded 0.0005° C.</p>
+<p>The experimental results are shown graphically in Fig. 3, where each point represents the average of a day’s observations of temperature differences. Beginning at the bottom of the figure, the average temperature differences are plot ted for the cases when the calorimeter was empty and when it contained Sandusky clay, cobalt-nickel silicate, beryl ore, quartz crystal, Ottawa sand, or beryl crystal. (In case of the beryl ore the points represent observations taken on alternate days.)</p>
+<p>The precision of the experiments indicated by the results in the blank run is of the order of 0.0002°C. Where a positive result is indicated (as in Sandusky clay) the variation from time to time was greater than in the blank run, and the results were even erratic at times, so that an average value of the temperature rise determined from the observations is subject to a very large error. Oo2 aG°0e [a]</p>
+<p>Fa] BERYL CRYSTAL l o oo</p>
+<p>OVvI932 DECI932 00! DOGG</p>
+<p>- 90009°050,0 ©, 0 90009,090° sand © ase i931 So CH-APRIL MAY loa) p01 = =</p>
+<p>0 o,~C00 QUARTZ ones —— FFeisss 4 Mkhose 00! Sentence — y 090000 2900000"" Co%ERYL ORE °° 00 o aor 1930 E] APRIL 19 30 APRISae] 3 1059 29 6 0% 09 © a9°° 40900 lid u ° 1930 JANUARY Ia uo ele) &gt; O99 o SANDUSKY ;- 00 G2902%0 2% 00 9° CLAY &lt; APRIL 1929 MAYI929 _MAY 1929 = 1 00H—</p>
+<p>000 o° eo—2250, Pas okt ere — soPUNE22 OCTOBER 1929 Nov.i929 ©6«- Fe.</p>
+<p>BLANK RUN 1932</p>
+<p>TIME</p>
+<p>Fic. 4.</p>
+<p>A break in the continuity of the observations is indicated by a break in the reference line. In the blank run the jacket was not opened between June and November, 1929, and the observations during that period correspond to but one assembling of the apparatus.</p>
+<p>The investigation of Sandusky clay was interrupted twice —once to determine the heat leakage, and once to repair a leak in the vacuum system—but the calorimeter was not disturbed at all during the course of the experiment.</p>
+<p>The observations of cobalt-nickel silicate were interrupted once by a leak in the vacuum system, but the jacket was not opened.</p>
+<p>Three separate investigations of beryl ore were made, the first being interrupted for a few days by a crack in the glass tube leading from the apparatus to the mercury pump.</p>
+<p>The observations on quartz were preceded by a blank run (not shown in Fig. 3). They were also interrupted in January, 1932, to install a new thermoelement and to conduct a blank run (shown in figure), and again in February to repair a leak in the jacket.</p>
+<p>The investigations of Ottawa sand were interrupted in March, 1931, to repair a leak, but the calorimeter was not disturbed at that time. In May, 1931, air was let into the calorimeter, and the calorimeter and jacket were exhausted at the same time, and the observations in May followed.</p>
+<p>When the beryl crystal was used the observations were not interrupted.</p>
+<p>Positive results are indicated in Sandusky clay and in beryl crystal, and perhaps in beryl ore and cobalt-nickel silicate, but the effect in Ottawa sand and in quartz crystal appears to be zero at times and positive at other times.</p>
+<p>d. Comparison with Results Obtained by Dr. Brush</p>
+<p>The conditions under which the temperatures were observed in the Brush and in the Bureau of Standards apparatus were materially different. Dr. Brush measured the temperature at the center of the material in the calorimeter referred to the temperature of the ice bath when the space containing the calorimeter and the ice bath was kept at o°-C., while the temperature in the present experiments was determined at the surface of the calorimeter. Sandusky clay was chosen for this comparison because Dr. Brush! attached “much importance to the Sandusky clay experiment because it doubtless represents clays in general,” and because the radioactivity of clays in general js extremely low.</p>
+<p>It can be shown by the theory of heat conduction that, for a cylinder of material as used in either the Brush calorimeter or the Bureau of Standards calorimeter without a diffusion system, the difference of temperature between the center and the surface is given by the equation t—-t =—or e a” 4k z where r = radius of calorimeter = 4 cm. (approx.),</p>
+<p>K = conductivity of the clay = 0.001 watt/cm. °C.</p>
+<p>a = heat generated in watts ‘per cm.* of the clay. Since the observations indicated that the 125 cm.’ of clay used in the Bureau of Standards calorimeter generated heat at the rate of 4.0-10~ watts, the corresponding value of a is 3.2-1077 watts/cm.*.</p>
+<p>If it be assumed that the same value of ‘“‘a” applies to the clay used in Dr. Brush’s experiments, it would follow that the 350 cm.’ of clay used in his calorimeter would have generated heat at the rate of 1.12-10 watts or 0.086 calories/hour. Using the value of the heat transfer coefficient (13.7 calories/hour °C.) obtained by Dr. Brush, the temperature (f,) at the center of the clay in the Brush calorimeter was calculated to be approximately 0.007° C. above the temperature of the ice bath. This result is of the same order of magnitude as the “excess” of temperature for the clay observed by Dr. Brush,! i.c., t = 0.0136° C. The results of the present experiment are therefore substantially in agreement with those found by Dr. Brush.</p>
+<p>e. Discussion of Results</p>
+<p>The positive results obtained in these experiments and in those of Dr. Brush are too large to permit of their being reconciled with the known facts concerning the temperature gradients existing near the surface of the earth’s crust. Assume, for example, that a large flat section of the earth were covered with a slab of clay of thickness Z (in cm.) and of conductivity K = 0.005 watts/em. °C., and that heat were generated in it at the rate a = 3.2-1077 watts/cm.’. After a steady state had been reached no heat would be lost from the bottom, and if the upper surface were kept at o° C., the temperature at the bottom of the slab would be given by the equation</p>
+<p>7 KE s Thus, if L = 3000 cm. (100 feet), the temperature at the bottom of the slab would be</p>
+<p>2-10-77</p>
+<p>Peet ee</p>
+<p>\: x 0.005 * (3-10*)? = 300° C. (approx.)</p>
+<p>. t= 2 - a</p>
+<p>There seems to be no escape from the conclusion that, if the effects observed in these experiments and in those of Dr. Brush are real, and not the result of some undiscovered experimental error, they cannot be characteristic of any appreciable mass of material in the earth’s crust. In fact, a value of “a” consistent with the known facts about temperature gradients in the earth’s crust (a = 1-10-12 watts/cm.") would require that the temperature differences to be expected either in these experiments or in those of Dr. Brush should be of the order of 1-107? °C,</p>
+<p>Bacterial action in the clay may have caused part of the heating effect in that material, even under high vacuum. If heat were generated in that way the amount would have been relatively greater (larger value of “a”) for small quantities of material than for large. However, such a source of heat probably did not exist in the other substances investigated.</p>
+<p>In conclusion, a positive heating effect was indicated for which there is no complete explanation. The fact that the indicated effect was observed both in the experiments of Dr. Brush and in those of the Bureau of Standards lessens the probability that it was due to experimental error. Therefore, while not excluding the contingency of experimental error common to the two methods accounting for the effect, the possibility remains that it may be due to some process as yet unknown.</p>
+<p>AcKNOWLEDGMENTS</p>
+<p>The author desires to express his appreciation to all who aided in this investigation. The idea was original with Dr. Charles F. Brush, and he not only supported generously the work at the Bureau of Standards, but he also contributed much by his active interest and advice. Dr. Brush’s heirs, Mr. Roger G. Perkins and Mrs. Dorothy Brush Dick, made it possible to continue the work. Mr. E. F. Mueller, under whose direction the experiments were performed, and Dr. M. S. Van Dusen made many valuable suggestions during the course of the investigation and in the interpretation of the results. Miss C. L. Torrey examined the materials for radioactivity and Dr. H. Insley made the petrographic analyses.<sup id="fnref:p428-1"><a class="footnote-ref" href="#fn:p428-1">2</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0415.jpg" alt="Page 415 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="997">
+<figcaption><strong>Scan page 415.</strong> Page 415 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0429.jpg" alt="Page 429 of the scan: a picture, a plate or a page with little text." loading="lazy" width="648" height="1000">
+<figcaption><strong>Scan page 429.</strong> Page 429 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 413–429 of the <a href="https://archive.org/details/in.gov.ignca.31570">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p422-1">
+<p>[Skt.] (680-107)? X 936 Zs = (5) om 45.0 9.7-107* watts/mm.</p>
+<p>Since a deflection of 1 mm. was equivalent to a rise of temperature of 0.00035° C., the rate of electrical energy input, or the rate at which energy must have been generated in the material, to maintain a constant difference of temperature of 1° C., was 9.6-10-*/3.5-10- = 2.7-1077 watts.&#160;<a class="footnote-backref" href="#fnref:p422-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p428-1">
+<p>[Skt.] 1. Cuantes F. Bausn, Proc. im. Phil. Soc., 54, p. 154, 1915; 65, p. 207, 1926; 66, p.</p>
+<p>251, 1927; 67, p- 105, 1928; 68, p. 55, 1929. 2. N. 5. Osnoane, H. F. Stauson, ano E. F. Froce, Bureau of Standards Journal of</p>
+<p>Research, [Skt.] p. 411, 1930; R. P. No. 209.&#160;<a class="footnote-backref" href="#fnref:p428-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-relation-of-leaf-surface-to-wood-formation-in-pine-trees.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 22. THE RELATION OF LEAF-SURFACE TO WOOD FORMATION IN PINE TREES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+22. THE RELATION OF LEAF-SURFACE TO WOOD FORMATION IN PINE TREES
+</div>
+</div>
+</a>
+<a href="standard-photometric-and-visual-scales-of-magnitude.html" class="md-footer__link md-footer__link--next" aria-label="Next: 24. STANDARD PHOTOMETRIC AND VISUAL SCALES OF MAGNITUDE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+24. STANDARD PHOTOMETRIC AND VISUAL SCALES OF MAGNITUDE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

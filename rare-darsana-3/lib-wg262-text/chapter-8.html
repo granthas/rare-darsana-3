@@ -1,0 +1,450 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg262-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. परिभाषाकी जांच - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. परिभाषाकी जांच
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1926 -Hindutava (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. हिन्दू नाममें क्या है
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. हिन्दू नामकी उत्पत्ति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. हिन्दुस्थान और म्लेच्छस्थान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. हिन्दवानेकी ढाल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. हिन्दुत्वके तीन लक्षण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. हिन्दुत्वकी परिभाषा
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. परिभाषाकी जांच
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. परिभाषाकी जांच
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 परिभाषाकी जांच
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिन्दूजातिकी शक्ति
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 परिभाषाकी जांच
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: परिभाषाकी जांच<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 परिभाषाकी जांच<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>परिभाषाकी जांच</p>
+<p>१२३ उल्लेख कियां जाता है तब उसमें दोनों ही तट आ जाते हैं और इसलिये सिन्धू नदीके पश्चिम तटका सारा प्रदेश निसर्गतः ही “सिन्धुस्थान” का ही अंश है और इसलिये वह हमारो परि- भाषाके अन्दर आ जाता है। सिंधु नदीके इस पश्चिम तटप्रदेश- पर जो लोग रहते हैं वे निःसन्देह प्राचीन सिंधुओंके वंशुज हैं और उन्होंने आजतक अपना और अपनी भूमिका प्राचीन नाम नहीं बदला है---चे आज भी सहस्रों वर्ष पूर्वकी तरह ‘‘सिंधुदेश’’ की संतान "सिन्धी" ही कहलाते हैं। दूसरी बात यह है कि मुख्य भूमिके आस-पासकी भूमि भी मुख्य भूमिके नामसे ही पुकारी जाती है और तीसरी बात यह है कि सिंधुके उस पार रहनेवाले ये हिन्दू परम्परासे इस हे हन्दुस्थानको ही अपनी पितृ-भू और पूण्य-भू मानते आये हैं। उन्होंने कभी अपने रहनेके छोटेसे प्रदेशको हो “पितृ-भू” और “पुण्य-भू” मान बैठनेकी मातृ- धातक कल्पना करनेका पाप नहीं किया। प्रत्युत हमारी जो काशी, कैलास और गंगोत्री है वही काशी, कैलास और गंगोत्री उनकी भी है। वैदिक कालसे ही वे भारतवर्षके एक प्रधान अंग हैं। रामायण और महाभारतमें “सिन्ध् शिविसौवीरों” का उहु ख है और वे महान हिन्द्र जातीय संघ और राष्ट्रके अंग ही हैं। वे हमारे राष्द्र, जाति और संस्कृतिके ही हैं ; इसलिये वे हिन्दू हैं और हमारी परिभाषाके अन्दर आते हैं।</p>
+<p>परन्तु यदि कोई इस बातको न भी माने कि किसी नदीका अपनी हदके अन्दर होना उसके दोनों तटोंका उस सीमाके अंदर</p>
+<p>हिन्दुत्व 888 r होना है तो भी उससे हमारी परिभाषामें कोई दोष नहीं आता. और, और भी कुछ कारण हैं जिनसे यह परिभाषा हमारे सिन्धो भाइयोंपर पूरे तौरपर घटती है। सिंधु नदीके उस पार रहेनेवाले इन सिन्धी भाइयोंके अतिरिक्त, हमारे और भी बहुतसे हिन्दू भाई हैं जो संसारके भिन्न भिन्न भागोंमें बसे हुए हैं। कोई समय आ सकता है जब हमारे ये उपनिवेशवासी हिन्दू जो आज भी उन उन उपनिवेशोंमें संख्या, व्यापार, योग्यता और बुद्धिमत्तामें बडे माने जाते हैं, किसी किसी प्रदेशके मालिक बन सकते हैं और अपना खतन्त्र राज्य स्थापित कर सकते हैं। परन्तु हिन्दुस्थानके बाहर किसी अन्य देशमें जा बसनेसे ही कोई हिन्दू क्या अहिन्दू हो जायगा ? कदापि नहीं, कारण, हिन्दुत्वका प्रथम लक्षण यह नहीं है कि वह हिन्दुस्थानके बाहर रहनेवाला मनुष्य न हो, बलकि यह है कि वह और उसके वंशज जहां कहीं भी हों हिन्दुस्थान- को अपनी पितृ-भूमि मानें। और यह केवल मानने न मानने- का ही प्रश्न नहीं है। जिस किसीके पूर्वज हिन्दुस्थानसे जाकर कहीं बाहर बसे होंगे उसको यह मानना ही पड़ेगा कि हमारी पितृभूमि हिन्दुस्थान है। इस तरह हिन्दुत्वकी इस परिभाषामें हिन्दू-जातिके चारों ओर फैलनेकी पूरी गुंजायश है। हमारे जो लोंग भिन्न भिन्न उपनिवेशोंमें बसे हुए हैं वे अपनी सारी सामर्थ्य लगाकर ‘भारत” को “महाभारत” या “हिंदुस्थान” को “विराट हिन्दुस्थान" निर्माण करनेका उद्योग बराबर करते रहें और हिन्दू-संस्कृतिमें जो कुछ उत्तम है उसे मानच-जातिके उद्धारमें</p>
+<p>परिभाषाको जांच</p>
+<p>_ १२५ लगाते रहें, एक भ्रुवसे दूसरे भ्रुवतक इस समग्र पृथ्वीके लोगोंको अपने सद्गुणोंसे सम्पन्न करें और अन्य देशोंमें जहां जो कुछ उत्तम हो उसे लेकर उससे अपने देशको भी समृद्ध कर । हिन्दुत्व हिमाल्यके गरुड़ोंके पँख नहीं काटता प्रत्युत उनकी उड़ानकी शक्तिको बढ़ाता है। जबतक, हे हिन्दू भाइयो, तुम अपने हिंदुस्थान देशको अपनी पितृ-भू और पुण्यभू मानते हो और हिन्दू-जातिकी संस्कृति और हिंदू-जातिके रक्तका अभिमान तुम्हारे अन्दर है, तबतक आगे बढ़े चलो, संसारमें अपने उप- निवेश कायम किये चलो। हिंदुत्वकी भौगोलिक चतुःसीमा पृथ्वीकी चतुःसीमा है।</p>
+<p>अब हमारी परिभाषामें जाति-रुंबंधी जो लक्षण है, हम नहीं समभते कि कोई भी उसपर कोई आपत्ति कर सकता है। जिस प्रकार इंग्लैंडमें इवेरियन, केल्ट, आंग्ले, सैक्सन, डेन आदि भिन्न भिन्न लोग, परस्पर विवाह-संबंधी जातीय प्रतिबंधोंके रहते हुए भी, एक जाति बन गये हैं; उसी प्रकार प्राचीन आय, कोलार, दाविड तथा अन्य लोगोंमें परस्पर-विवाह-संबंधी जातीय प्रति- बंधोंके रहते हुए भी वे एक जाति हुए हैं और अब वे प्रतिबन्ध प्रतिबंध नहीं माने जा सकते । हम पिछले परिच्छेदोंमें इस विष- यका विस्तारके साथ प्रतिपादन करके यह दिखला चुके हैं कि विवाहके जिन प्रतिलोम और अनुलोम प्रकारोंको हमारे धर्म- शास्त्रमें स्थान मिला हुआ है उन्हींसे यह प्रमाणित हो जाता है कि उसी समय ये भिन्न भिन्न वंश एक दूसरेमें इस हदतक मिल ૧૨૬</p>
+<p>हिन्दुत्व गये थे कि संपूर्ण राष्ट्र शरीरमें एक ही रक्त प्रवाहित होता था। जहां रूढ़िने विरोध किया वहां स्वयं प्रकृतिने उन वांधोंको तोड़ डाला। आयोंमें अकेले भीमसेन ही नहीं हुए जिन्होंने हिडिं- बासे प्रयण किया हो। भोल और संथाल जातिको दस-बीस लड़- कियोंमेंसे भो यदि किसो लड़कोको उठाकर किसी कन्यापाठ- शालामें छोड़ दूँ तो उसको आकृति या नैतिक संस्कारसे कोई यह पता लगाना चाहे कि यह किस जातिको है तो वह नहीं लगा सकेगा। आय, कोलार, द्राविड़ आदि वंशकि संमिश्रणसे जो जाति उत्पन्न हुई वह ठीक ही है कि आर्य, कोलार या द्राविड़ न कहलाकर, हिंदू-जाति कहलाती है-अर्थात् वह जाति जो एक हो मातृ-भूमिकी संतति और एक हो पुण्यभूकी उपासक है। इसलिये संधाङ, घोवर, मोल, पंचम, नमःशूद्र और ऐसी अन्य सब जातियां हिंदू हो मानी जातो हैं। यह हिंदुस्थान जितना आयों के पूर्वपुरुषोंका देश है उससे यदि अधिक नहीं तो कमसे कम उतना ही वह उनका भो है। उनमें वही हिंदू-रक्त है, उनमें वही हिन्दू संस्कृति है। उनमें कुछ लोग ऐसे भो हैं जो अभा किसी कहर पुराणप्रिय हिंदू सम्प्रदायके पूर्ण प्रभावके अन्दूर नहीं आये हैं तौमी वे ऐसे देवताओं और साधु-सन्तोंका नाम छेते हैं, ऐसे ही ‘‘धर्म’’ का पालन करते हैं जो देवता, साधु और धर्म संप्रदाय केवल इसी देशसे सम्बद्ध हैं और इसलिये यह भूमि उनकी केवल पितृभू नहीं, पुण्यभू भी है ।</p>
+<p>हिन्दुत्वका जो सांस्कृतिक पहलू है उसपर भी कोई आपत्ति</p>
+<p>परिभाषाकी जांच</p>
+<p>१२३ हों हो सकती; पर “हिन्दुत्व” और ‘हिन्दू-धर्म” इन दोनोंको क ही वस्तु मानकर लोग भ्रममें पड़ जाते हैं। हम इन दोनों हत्वनाओं के बीच जो मेद है उसे स्पष्ट रूपसे दिखला चुके हैं तौर यह भी बतला चुके हैं कि हिन्दूधर्मको 'सनातनधर्म' हहना या हिन्दुत्वको हिन्दूधर्म कहना ये--दोनों बातें ठीक नहीं हैं। यह जो दोहरी गलती होती है कि हिन्दुत्वको हिन्दूधर्म समभा जाता है और हिन्दुत्व तथा हिन्दूधर्मसे सनातनधर्म संप्रदाय माना जाता है, इससे सनातनेतर धर्मसंप्रदाय चिढ्ते हैं और कुछ लोग इस भ्रमका भण्डा फोड़नके बदले एक दूसरी, और वह भी बड़ी भारी, गठती करते हैं जो अपने हिन्दू होनेका दावा हो उठा छेते हैं। इमें आशा है कि हमारी हिन्दुत्वकी इस परिभाषासे इस तरहकी गलती करनेकी किसोके लिये भी गुआ- यश न रहेगी। उसो प्रकार यह परिभाषा सत्यके सुदृढ़ आधार- पर खड़ी होनेसे इसे अखिल हिन्दू समाजके सममदार लोग मान लेंगे, परन्तु अबतक इस प्रश्नके सामान्य विवेचनमें हम कोई किसी समाजका उदाहरण हेकर जांच न कर सके सो अब</p>
+<p>सबसे पहले अपने सिखसंघका उदाहरण लीजिये। करते हैं । कोई भी सिख इतना मूर्ख न होगा जो सिन्धुस्थानको-आसिंधु सिंधूपर्यंता भारतभूको अपनी पितृ भूमि न माने--- जहां वैदिक कालसे अबतक उसके पूर्वपुरुष जीये, जहां रहकर उन्होंने भजन किये और जहां उनकी समाधि लगी। दूसरी बात, उनके शरोरमें भी उतना ही हिन्दूरक है जितना मद्रास या बंगालके શ્રેર્ર</p>
+<p>हिन्दुत्व किसी हिन्दूमें। महाराष्द्र और बंगालके हिन्दुओंमें अधिकि रक्तके साथ वहां बसनेवाली जातियोंका भी रक्त मिला हुआ है। परन्तु सिख तो अभिमानके साथ यह दावा कर सकते हैं कि हम तो उन्हीं प्राचीन सिन्धुओंके ही प्रत्यक्ष वंशज हैं, और हिन्दू-जीवनकी यह गंगा नीचे आकर बहने लगनेके पूर्व ही उस गंगाके उद्गम स्थानमें हमारा जन्म हुआ है। तीसरी बात, हिन्दू संस्कृतिकी संपत्ति बढ़ानेमें उनका भी हाथ है और इसलिये हिन्दू- संस्कृतिके हमारी तरह वे भी अधिकारी हैं। कारण सरस्वती विद्या और कलाकी अधिष्ठात्री देवी मानी जानेके पूर्व पञ्जाबमें एक नदी थी। आज भी हिन्दुस्थानभरमें लाखों-करोड़ों हिन्दू वही स्तुति गाते हैं जो, हे सिख भाइयों, तुम्हारे पूर्वज 'सिन्धू' उस नदीके किनारे जहां हमारी संस्कृति और सभ्यताका बीज बोया गया, गाते थे और गाकर अपनी छतज्ञता ज्ञापन करते थे। “अंबितमें नदीतमें । देवितमें सरस्वति !” यह संस्वर मंत्र: पाठ आज भी होता है। वेद जैसे हमारे हैं वैसे ही सिखोंके भी हैं। वे वेदोंको अपौरुषेय न मानते हों जैसे हम मानते हैं, यह बात दूसरी है। पर वेदोंमें भी प्रकृतिकी शक्तियोंको स्वकार्य- साधनमें लगानेके मनुष्यके प्रथम प्रचंड प्रयत्नका वर्णन हे— स्वर्गीय सुधाको अन्धकारमें कैद् कर रखनेवाले और इस तरह आइमज्योतिकी किरणोंका प्रकाश मानवी मनसे रोककर चैतन्यको अचेतन बना रखनेवाले अज्ञानके साथ मनुष्यके तुमुल संग्रामका<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">1</a></sup></p>
+<p>परिभाषाको जांच</p>
+<p>850 होकर अयोध्याके राजमहलों और लंकाकी समर-भूमिसे होता हुआ लहुसे लाहोरकी नींव पड़ती देखता और कपिलवस्तुसे प्रस्थान करते सिद्धार्थके दशन करना, त्रिनापरम्ध मनुष्यको मुक्तिका उपाय ढूंढनेके लिये गुफाओंमें जा छिपता है। हमारे साथ सिख भी पृथ्वीराज की हारपर अश्रुपान करने हैं और हिन्दूके नाते हिन्दुओंके दुर्माग्य और दुःखोंका अनुभव करते हैं। उदासी, निर्मले, गहनगंभीर और सिन्धो सिख संस्कृत भाषाको केवल अपने पूर्वजोंकी भाषा ही नहीं मानने प्रत्युत उसे अपने देशकी पवित्र भाषा - देववाणी मानते हैं। अन्य सिखोंको भी इन अपने पूवजों की भाषा और उन गुरुमुखी और पञ्जाबीकी जननी मान- कर पूजना ही पड़ना ह जो गुरुमुखी और पद्माबी अभी अपनी बाल्याचस्यामें हैं और जो जननीके स्तनसिंही अपने जीवनका पोषक रस पान करती हैं। अन्तम बान यह है कि यह “आसिंघु सि खु-पर्यता" भूमि न केवल उनको पितृभू है, बहिक पुण्यभू भी है। गुरु नानक और गुरु गाविन्द, श्री बंदा और रामसिंह हिन्दु- स्थानमें ही पैदा हुए और पर्ठ, हिन्दुस्थानके ही सरोवर अमृतसर और मुक्तसर हैं, हिन्दुस्थान ही हो भूमि गुरुद्वार और गुरु- गृह है। सचमुन हो यद किसा जानिके हिन्दू होनेमें कुछ भी कोर-कसर नहीं ह नो गढ निख- जानि ही है। कारण, ये सिख सप्तसिन्घुके तटपर गानेगाळे आदि निवासा है और “सिन्धु” अधवा “हिन्दु” के प्रत्यक्ष वंशज हैं। आज जो सिख है वह कल हिन्दू था और आजका हिन्दू कारका लिख हो लकता है। मैपमें,</p>
+<p>हिन्दुत्व 830 रहन-सहनमें, नित्यके जीवनकी किसी बातमें कोई परिवृतन् जानेसे ही किसीका रक्त या बीज नहीं बद्छ जाता न इतिहास ही मिट सकता है।</p>
+<p>लाखों सिखोंका हिन्दुत्व खयंसिद्ध ही</p>
+<p>सहजधारी. उदासी, निमॅले, गहनगंभीर और सिंधी सिखोंको, जाति और राष्ट्रके विचारसे, अपने हिन्दू होनेका पूर्ण अभिमान है। उनके गुरु जब हिन्दु-सन्तान थे तब उन्हें कोई अहिन्दू कहकर उनका कोध-भाजन हुए बिना कैसे रह सकता है ? गुरुप्रन्थको पूज्य मानकर सनातनी भी पढ़ते हैं और सिख भी। दोनोंके पर्व और त्योहार एकसे हैं। “तत्खालसा” पन्धके सिख भी अधिकांशमें अपनेको हिन्दू ही मानते हैं और हिन्दुओंमें हिन्दुओंकी तरह ही रहते हैं। उनसे जाकर यदि कोई कहे कि आप लोग हिन्दू नहीं हैं तो वे चकित स्तम्भित हो जायंगे---उनके हृदयको बड़ा भारी धका लगेगा। हमारो जातीय एकता इतनी संशय-रहित, प्रत्यक्ष और पूर्ण है कि सिख और सनातनियोंमें विवाह-सम्बन्ध भी होते हैं।</p>
+<p>अब यह बात है कि कभी कभी कुछ सिख-नेता यह कहा करते हैं कि हम हिन्दू नहीं हैं। इसका कारण क्या है ? कारण यह है कि “हिन्दू-धर्म” का अर्थ गलतीसे “सनातनधम” माना जाने लगा। यदि इन शब्दोंके अर्थके सम्बन्धमें ऐसी गडबड न होती तो उनकी यह आवाज भी किसीको न सुनायी देती कि “हम हिन्दू नहीं हैं”। “हिन्दू-धर्म” के अर्थके सम्बन्धमें भ्रम और</p>
+<p>परिभाषाकी जांच</p>
+<p>232 उसके अयथार्थ प्रयोगकी इस गडबडीसे यह आत्मघात करनेवाली प्रवृत्ति उत्पन्न हुई जो समय समयपर भाई भाईमें बैर कराती है। हम यह स्पष्ट रूपसे दिखला चुके हैं कि हिन्दुत्वको कसौटी कोई धार्मिक कल्पना नहीं है। यहां हम फिर वही बात कहते हैं कि सिख यदि चाहें तो "सनातनधर्म" की उन सब बातोंको, यहांतक कि चेदोंके अपौरुषेयत्वको भी अन्धविश्वास कहकर अस्वीकार कर सकते हैं। ऐसा करनेसे वे सनातनी नहीं रहेंगे, पर तौभी हिन्दुत्वपर उनका पूरा अधिकार रहेगा। हिन्दुत्वकी हमारी जो परिभाषा है उसी परिभाषाके अनुसार सिख हिन्दू हैं, किसी धार्मिक कल्पनाके अनुसार नहीं। सम्प्रदायतः वे सिख हैं, जैसे जैन जैन हैं, लिंगायत लिंगायत हैं या बैष्णव बैष्णव हैं। पर जाति, राष्ट्र और संस्कृतिके नाते ये सब एक अखण्ड जाति और राष्ट्र हैं और सनातनसे हो ये सब हिन्दू कहलाते चले आते हैं। यही हिन्दू नाम ही इनके लिये यथार्थ है। और कोई दूसरा नाम हमारी जातीय एकताको अभिव्यक्त नहीं कर सकता। भार- तीय शब्दसे भी वह संपूर्ण माव नहीं प्रकट होता, यह हम विछले परिच्छेदोंमें दिखला ही चुके हैं। भारतीय शब्द इससे अधिक व्यापक है, उससे भारत या हिन्दुस्थानमें रहनेवाले व्यक्तिमात्रका वोध होता है-हम सब हिन्दुओंकी जातीय एकताका नहीं। हम सिख हैं, हिन्दू हैं और भारतीय हैं। हम एक साथ तीनों हैं, अलग अलग कुछ भी नहीं।</p>
+<p>हमारे कुछ सिख भाई जो अपनेको हिन्दुओंसे पृथक् गिनाने وَعَخ</p>
+<p>हिन्दुत्व लगे, उसका एक कारण तो यह हुआ कि उन्हें यह भैंय था कि अपनेको हिन्दू कहनेसे हम सनातनी समभे जायंगे; इसके साथ हो एक और दूसरा कारण भी हुआ और वह कारण राजनोतिक है। यहां "विशेष प्रतिनिधित्व" के गुण- टोपोंकी चर्चा करना उचित न होगा। सिख अपने समाजके विशिष्ट अधिकारोंकी रक्षा चाहते थे, और यदि मुसल्मान अपने ‘ लिये जिशिष्ट और सांप्रदायिक प्रतिनिधित्वका अधिकार पा सकते हैं तो कोई कारण नहीं है कि नारतवर्षके अन्य अल्प- संख्यक समाज वैसा ही अधिकार न मांगें। परन्त यह उक्तर हे कि लिखोंको अपनी मांगकी पृष्टिके लिये ऐसी निराधार और आत्मघात करनेवाली देळोलका सहारा न लेना चाहिये था कि हम हिन्दू नहीं हैं। सिख अपने सांप्रदायिक सार्थों की रक्षाके लिये एक महत् अहेपसंख्यक सामाजके नाते विशिष्ट सांप्रदायिक प्रतिनिधित्व मांग सेकते थे और उसमें उन्हें यश भी मिलता, जैसा कि अब्राह्मणों और अन्य समाजोंको मिला है । इसके लिये वे हिन्दुत्वका अपना जन्मसिद्ध अधिकार क्यों छोई ? हमारे सिख भाइयोंका समाज सुनल्मानोंके समाजसे किली प्रकारसे भी कम महत्वका नहीं है-हम हिन्दुओंके लिये तो हिन्दुस्थानके किसी भी अहिन्दू समाजसे यह समाज अधिक महत्वका है। विशिष्ट और सांबदायिक प्रतिनिधित्वसे हानेवाली हानि उतनी बड़ी नहीं होती जितनी जातीय अलगावकी मनोभावनासे होती है। सिख, जैन, लिंगायत, अब्राह्मण और ब्राह्मण भी यदि चाहें तो</p>
+<p>परिभाषाकी जांच</p>
+<p>१३३ अपने अपने विशिष्ट और सांप्रदायिक प्रतिनिधित्वके लिये लडें, यदि वे समझते हैं कि इसके विना उनके समाजकी उन्नति नहीं हो सकती। कारण, इन समाजोंकी उन्नति ही तो समय हिन्दू- जातिकी उन्नति हैं। प्राचीन कालमें भी हमारे चार वर्णोंको राज- सभा और स्थानिक संस्थाओंमें संप्रदायमुलक पृथक् प्रतिनिधित्व प्राप्त था। सब वर्ण यह विशेष अधिकार भोगते थे, पर इसके लिये उन्हें हिन्दुत्वसे पृथक् होनेकी आवश्यकता न होती थी। सिख अपने धर्म-संप्रदायके नाने सिख वने रहें, पर जाति, राष्ट्र और संस्कृतिके नाते वे हिन्दू हैं और उन्हें हिन्दू ही कहलाना चाहिये।</p>
+<p>जिन चीरोंने सैकड़ोंकी संख्यामें घातकके खड़ुवर अपने निर कटा दिये पर अपने गुरुका वचन नहीं टाला- "धर्म हेत शाका जिन किया। सिर दिया पर सिरइ न दिया !" क्या वे अपना बीज भुला देंगे, क्या अपने पूचजोंको ही धिकारेंगे और एक छोटीसी चीजके लिये अपना जन्म-सिद्ध अधिकार बेंच देंगे ? ईश्वर ऐसा न करे ! हिन्दू-जातिमें जो अध्पसंख्यक समाज हैं वे इस बातको ध्यानमें रखें कि संघमें शक्ति है तो हिन्दुत्व ही वह दूढ़तम और प्रियतम बन्धन हे ज़िससे हमारो जातिका वास्तविक, विरस्थायी और शक्तिशाली संघ का सकता है। आप यह समफते होंगे कि अभी तो अलग रहनेमें ही फायदा है, पर इससे इस प्राचीन जाति और सम्यताकी अशेष हानि होगी-विशेषकर आपकी हानि होगी। आपका हित आपके अन्य हिन्द्र भाइयोंके हितमें १३४</p>
+<p>हिन्दुत्व ऐसा मिला हुआ है कि उसे उससे अलग नहीं कर सकते अतीतकालकी तरह भविष्यकालमें भी जहां कहीं चिदेशियोंक। हिन्दू सभ्यतापर आक्रमण होगा, वहांपर वह आपके लिये र उतना ही प्राणान्तक होगा जितना अन्य किसी भी हिन्दू-समाज- के लिये। अतीतकालकी तरह भविष्यकालमें भो जब कभी यह समग्र हिन्दू-जाति किसी शिवाजी या रणजीतके नायकत्वमें, रामचन्द्र या युधिष्ठिरके नायकत्वमें, अथवा किसी अशोक या अमोघवर्षके नायकत्वमें पूर्ण चैतन्य लाभ कर,विकम और गौरव- के शिखरपर आरोहण करेगी तब उसकी प्रभा आपपर भी उतनी ही पड़ेगी जितनी हिन्दू-जातिके अन्य किसी भी समाजपर। इसलिये, प्यारे भाइयो, छोटी छोटी बातोंके लोभमें पड़कर या इतिहासका विप्रीत अर्ध प्रहण कर हतबुद्धि मत हो । एक बार एक प्रन्थीसे मेरी भेंट हुई। था तो प्रन्थी, पर एक ब्राह्मणके घरपर डाका डालनेके अपराधमें इसे सजा हुई थी। उस ब्राह्मणको यह कजदार था और इसने उसका खून किया था। इस ग्रन्धीने मुफसे कहा कि सिख हिन्दू नहीं हैं और किसी ब्राह्मणको मारनेमें कोई पाप नहीं है; क्योंकि गुरु गोविन्दसिंहके बेटोंके साथ एक ब्राह्मण रसोइयेने दगा की थी। सौभाग्यवश वहां एक और सिख महाशय थे। ये भी प्रन्थी थे और यथार्थमें प्रन्थी थे। बड़े बड़े सिख विद्वान इन्हें मानते थे। इन्होंने उस प्रन्धीकी बातका खंडन किया। मतिदास आदि ब्राह्मणोंने गुरु गोविन्दंसिंहको आश्रय दिया था और अनेक ब्राह्मणोंने सिखोंकी</p>
+<p>परिभाषाको जांच</p>
+<p>१३५ सहायता करते करते अपने प्राण अपण किये थे इत्यादि उदाहरण देकर उन्होंने इसका मुंह बन्द किया। शिवाजी महाराजके साथ उनके अपने लोगोंने और उनके पोते शाहू महाराजके साथ पिसाल जो हिन्दू था उसने दगा की। पर इससे क्या शिवाजीने अपनी जातिको छोड़ दिया या हिन्दुत्वसे नाता तोडा ? वीर बंदाके साथ कितने ही सिखोंने विश्वासघात किया। उसी तरह अंगरेजोंके साथ खालसाका जो अन्तिम युद्ध हुआ उसमें भी अनेक सिखोंने अपने पन्थके साथ दगा की। स्वयं गुरु गोविन्दसिंहको उस धमासान युद्धमें अकेळा छोड़कर अनेक सिख भाग गये और उसीसे उस नराधम “ब्राह्मण” को गुरुके बेटोंके साथ विश्वासघात करनेका मौका मिला। परन्तु इस ब्राह्मणके पार्थके कारण हम लोग हिन्दु- त्वसे ही नाता तोड़ें तो उन विश्वासघातक सिखोंके कारण सिख- पन्थसे भी नाता तोड्ना पड़ेगा।</p>
+<p>हिन्दू-जातिके अल्पसंख्यक या बहुसंख्यक समाज कुछ आकाशन नहीं टपक पड़े हैं। ये सब समाज एक ही ऐसे वृक्षके फल हैं जिसकी जड़ें एक ही संस्कृति और एक ही भूमिमें बहुत दूरतक चली गयी हैं। किसी मेमनेको पकड़कर उसे कच्छ और कुपाण धारण कराके आप उसे सिंह नहीं बना सकते ! गुरु गोविन्दसिंह जो शहीदों और योद्वाओंकी एक सेना खड़ी कर सके उसका कारण यही है कि उनके वीर खालसाको जिस जातिने उत्पन्न किया उसमें यह सामर्थ्य थी। सिंहके बीजसे ही सिंह पैदा होते हैं। पौधेकी डारपर खिला हुआ फूल यह नहीं</p>
+<p>हिन्दुत्व ર્શ્રફ कह सकता कि, ‘देखो मैं कैसे खिलना हूं, हसता सुगन्ध देता हूं, और यह सब इम डंठेसे निकलनेकी बदौलत ! पौधेकी जड़से तो में नहीं निकला-उससे मेरा क्या संबंध !” जब आप किसी निखकी ओर संकेत करके महते हैं कि यह गुरुका सचा अनुयायों भा तब आप विना कहे ही यह कहते हैं कि यह हिन्दू अपने गुरुका सच्चा अनुयार्थी निकला, क्योंकि सिख होनेके पहले वह हिन्दू था और निख होनेके बाद भी वह हिन्दु ही रहता है। जबतक सिख अपने सिख-धर्मको सचाईने साथ मानते रहेंगे तबतक चे हिन्दू ही बने रहेंगे; क्योंकि तबनक यह भारत- भूमि ( आसिन्ध् सिन्ध-पर्यन्ता) उनकी पितृभू और पुण्यभू रहेगी। जब वे सिख-धर्मसे ही च्युन हो जायंगे तभी वे शायद हिन्दुत्वसे भी च्युत हो सकते हैं।</p>
+<p>सिख लोगोंके संबंधमें हमने किसी कदर विस्तारके साथ ही यहांतक विचार किया। कारण, इस विचारमें जो जो बाने और दलीलें अपनी प्ररिभाषाको सिखोंके हिन्दुत्वपर घटानेमें पेश की गयीं वे सब ऐसे ही अन्य सभी अवैदिक पन्थों और संप्रदायोंपर घटनेवाली हैं। उदाहरणार्थ, देवसमाजी निरीश्वरवादी हैं। परन्तु निरीभ्वरवाद या नास्तिकवादसे हिन्दुत्वका क्या लेना-देना है ? देवेसमाजी इस भूमिको अपने पूर्वपुरुषोंकी भूमि-पितृभू मानते हैं। उसी प्रकार पुण्यभू भी मानते हैं। इसलिये वे हिन्दू हैं। अब इतना सब कह चुकनेके बाद यह कहनेकी आवश्यकता ही नहीं रहती कि आर्यसमाजी भाई भी हिन्दू ही हैं। कारण, हिन्दुटवके</p>
+<p>परिभाषाकी जांच</p>
+<p>ર^રુ ૭ लक्षण तो उनमें इतनी प्रधानताके साथ विद्यमान हैं कि उन्हें हिन्दुओंके भी बीचके हिन्दू कहना चाहिये। सचमुच हमें तो एक भी ऐसा उदाहरण नहीं दिखायो देता जिससे हमारी इस परि- भाषामें किसी प्रकार अञ्याप्तिका दोष आवे ।</p>
+<p>एक ही बात ऐसी है, जिसमें कुछ कठिनाई भी सालूम होती है ! उदाहरणार्थ, भगनी निघेदिता क्या हिन्दू कहला सकनी हैं ? अपवादसे नियम सिद्ध होता है, यह बात यदि सब है तो वह बान यहां पूरे तौरपर घटनी है। हमारी इस देशभक और उदारहृदय बहनने इल आसिन्धु लिन्धु ग्यता भूमिको अपनी “पितृभू” माना था। इस देशको वे सत्रमुच ऐसा हो मानती थीं और यदि हमारा राष्ट्र स्वतंत्र होता तो ऐसी पुण्यात्माको सबसे पहले हम इस देशके नागरिकत्वका अधिकार भेंट करते । हमारो परिभाषाके अन्तर्गत प्रथम लक्षण तो इस तरह भगिनी निवेदि- ताके उदाहरणपर घटना है। पर ऐसे उदाहरणोंमें, परिभाषाके अन्तर्गत जातीय रक्तका जो दूसरा रुक्षण है वह कभी नहीं घट सकता। तथापि इस कठिनाईमें विवाह-बन्धनका मार्ग खुला रहता है। कारण यह स्पष्ट ही है कि विवाह-बन्धनसे कोई भो दो व्यक्ति एक हो जाते हैं। भगिनी निवेदिताके संवंधमें इस प्रकारकी कोई बात नहीं है, तौमी हिन्दुत्वकी परिभाषामें जो तीसरा लक्षण है उससे अन्हें) हिन्दू कहलानेका अधिकार प्राप्त हो सकता था। कारण, उन्होंने हमारी संस्कृतिको स्वीकार किया था और वे इस भूमिको पुण्यभू मानकर इसकी पूजा करने यहां आयी थीं।</p>
+<p>हिन्दुत्व १३८ वे अपने अन्तःकरणमें यह अनुभव करती थीं कि मैं हिन्दू हूं, और यही एकही बात और सब बातोंसे बढ़कर है और हिन्दुत्व परंख- नेकी सची कसौटी है। पर इस बातको भूलनेसे काम न चलेगा कि हम हिन्दुत्वके लक्षण बहुजन समाजके संस्कारोंकी बुनियाद- पर ही स्थिर करते हैं। और इसलिये हमें यह कहना पड़ेगा कि अहिन्दू माता-पितासे उत्पन्न कोई मनुष्य तभी हिन्दू हो सकता है जब इस देशको स्वदेश मानकर इस देशमें अपना रक्त-संबंध करे और इस तरह इसे यथार्थमें पितृम् मानकर पूजे, और हमारी संस्कृतिको मानकर इस देशको अनन्य भावले अपनी पुण्यभू माने । इस प्रकारके सम्बंधसे आगे होनेवाली सन्तति निश्चय हो हिन्दु होगी। इसके आगे अब हम नहीं बढ़ सकते।</p>
+<p>परन्तु, हिन्दूके किसी धर्म-सम्प्रदायको माननेसे कोई भी विदेशी मनुष्य सनातनी, सिख या जैन कहळा सकता है और ये सब धर्म-सम्प्रदाय हिन्दूद्वारा ही प्रवर्त्तित होनेसे ये सब हिन्दू- धर्म भी माने जाते हैं और इसलिये इनमेंसे किसी भी सम्प्रदायमें सम्मिलित मनुष्य धर्म-सम्प्रदायके नाते ‘‘हिन्दू” कहला भी सकता है। परन्तु ध्यानमें रखनेकी बात यह है कि इस प्रकारसे श्रामिक विश्वास और संस्कार-संस्कृतिसे हिन्दू बना हुआ विदेशी मनुष्य हिन्दुत्वके तीन लक्षणोंमेंसे केवल इस एक ही लक्षणसे युक्त है अर्थात् केवल किसी हिन्दू-धर्म-सम्प्रदायको माननेसे हा वह [हिन्दू नहीं माना जाता । हमारी मातृ-भूमि और संस्कृतिकी जो अमूल्य सेवा भगिनो निवेदिता या एनी बेसंट जैसो विदुषियों-</p>
+<p><em>Scan pages 139–154 of the <a href="https://archive.org/details/wg262">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p144-1">
+<p>वणन हैं इस नाते वेद उनके लिये भी पूज्य हैं। सिखोंका इतिहास भो. अन्य सब हिन्द-समाजोंके समान. यथार्थमें वेदोंसे ही आएंम&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. हिन्दुत्वकी परिभाषा">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. हिन्दुत्वकी परिभाषा
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. हिन्दूजातिकी शक्ति">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. हिन्दूजातिकी शक्ति
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

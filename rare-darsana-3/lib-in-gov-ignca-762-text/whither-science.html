@@ -1,0 +1,962 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-762-text/whither-science.html">
+<link rel="prev" href="from-mineral-to-man.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>24. WHITHER SCIENCE? - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#241-whither-science" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+24. WHITHER SCIENCE?
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Where theosophy and science meet (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="where-theosophy-and-science-meet.html" class="md-nav__link">
+<span class="md-ellipsis">
+WHERE THEOSOPHY AND SCIENCE MEET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-the-editor-s-preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+FROM THE EDITOR'S PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS' NOTE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS NOTE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scheme-of-the-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SCHEME OF THE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I: NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-stimulus-to-modern-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A STIMULUS TO MODERN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-epitome-of-theosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AN EPITOME OF THEOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-theosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. WHY THEOSOPHY ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theosophy-and-modern-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THEOSOPHY AND MODERN SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="microcosm-and-macrocosm.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MICROCOSM AND MACROCOSM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-and-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAN AND THE UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="archaeology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ARCHAEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meaning-of-symbols.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE MEANING OF SYMBOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scientific-corroborations-of-theosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SCIENTIFIC CORROBORATIONS OF THEOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="methods-of-research.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. METHODS OF RESEARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="relativity.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RELATIVITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modern-mathematical-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MODERN MATHEMATICAL THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="physics-light-sound-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PHYSICS (LIGHT, SOUND, ETC.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="matter-and-the-atom.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. MATTER AND THE ATOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-atomic-energy.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE STORY OF ATOMIC ENERGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atomic-bomb-a-challenge-to-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE ATOMIC BOMB: A CHALLENGE TO MAN?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-occult-chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. A NOTE ON OCCULT CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="evolutionary-biology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. EVOLUTIONARY BIOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-mineral-to-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. FROM MINERAL TO MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+24. WHITHER SCIENCE?
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="whither-science.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+24. WHITHER SCIENCE?
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#241-whither-science" class="md-nav__link">
+<span class="md-ellipsis">
+24.1 WHITHER SCIENCE?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publications-of-the-adyar-library.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLICATIONS OF THE ADYAR LIBRARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#241-whither-science" class="md-nav__link">
+<span class="md-ellipsis">
+24.1 WHITHER SCIENCE?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-24-whither-science">Chapter 24: WHITHER SCIENCE?<a class="headerlink" href="#chapter-24-whither-science" title="Permanent link">&para;</a></h1>
+<h2 id="241-whither-science">24.1 WHITHER SCIENCE?<a class="headerlink" href="#241-whither-science" title="Permanent link">&para;</a></h2>
+<p>ical efforts of man to gain an understanding of the world heesteee = in which he lives. It should not be reserved exclusively for the work of modern times, Since man, the investigator, is himself an evolving being, it follows that the manner of his research will change with the course of his own unfoldment. It is the purpose of this monograph to review briefly some of the changes which have already taken place in the past, and have prepared the way for science in its modern form, and then, by a process akin to mathematical exterpolation, to attempt to outline the direction in which scientific research is likely to proceed in the future, Obviously, in a matter of this sort, only general principles can be given, so that the lay reader need not fear that he will be carried out of his depth in technicalities,</p>
+<p>Fundamentally the problem is a psychological one, since man is himself a psychological being. Both the objective of his The Psychological experiments and the methods which he employs at any Age of Humanity given period of history depend upon the “ psychological age of humanity at that time. The conquests and achievements of the past, as they have been won through millennia of struggle during the slow progress of racial evolution, are summarized and recapitulated in terms of psychological growth and faculty in the life of every individual as he passes from infancy to maturity. This gives a valuable clue to the early evolution of. man, serving to draw together and corroborate the scattered evidence of historical or semi-historical records. The observable phases of individual growth are, perceptive, active, emotional (puberty), mental analysis and criticism, often destructive (later adolescence), followed by an associative or synthetic mental stage when maturity arrives, These last three correspond to the Lemurian (Negroid), the Atlantean (Mongoloid) and the Indo-European (Aryan) races respectively. Today one can perceive the emergence of a new psychological level to which the name of “intuition ” is being applied. a}</p>
+<p>Research itself has two aspects. There is, firstly, the self-conscious level of the investigator as briefly noted above, and, ive nee secondly, the faculty or instrument of consciousness which he employs for the purposes of research. The former represents the psychological level of evolution to which he has attained, and the latter is usually one stage lower, being that of his most recent self-conquest. The child at the active stage, for example, is master of his perceptive faculties; at puberty he dominates his capacity for action, being able to walk, run, play, speak, etc. with complete freedom. During adolescence he can use emotion as an instrument of self-expression, and on reaching maturity he is master of the processes of thought. Translating this back into terms ot racial history, and omitting the very earliest races of which no external trace now remains save in the realms of mythology, it can be shown that in the days of Lemurian splendour the self-conscious level of the investigator was emotional, and hence activity, the most recently conquered faculty, was available as his instrument of research. Progress in Atlantean times brought humanity one step forward. The emotions had now been objectified in large measure, so that feeling became a faculty or instrument of consciousness which the investigator could use, while the level of his own self-consciousness had risen to that of mental analysis. When the Indo-European peoples reached maturity, with the birth rather more than a century ago of “modern” science, analysis reached the stage of being a faculty, and mental synthesis became the self-conscious level of the investigator.</p>
+<p>It will be observed that a distinction is being drawn between the</p>
+<p>“instrument” of research, #.e. the faculty or faculties of Faculty and consciousness which the investigator employs. in his Apparatus experimental work, and any “apparatus” which he may devise for extending the range of his perceptive or muscular powers (e.g., telescope, microscope, chemical balance, etc.).</p>
+<p>There is a certain difficulty in describing the “ science”’ of the Lemurians since there are practically no pure remnants of this race left. The present day Negroids have a considerable infusion of Atlantean blood. One must rely mainly on fragmentary evidence such as is provided by the discoveries relating to primitive man, on the one hand, together with a study of child psychology on the other hand, This can, however, be corroborated and supplemented by the researches of competent</p>
+<p>; occultists such as H. P, Blavatsky, Annie Besant and sore nve _ C. W. Leadbeater (see The Secret Doctrine, Man:</p>
+<p>Whence, How and Whither, etc.), While the average scientist may not be prepared to admit. this last source as evidential, nevertheless a number of statements derived in this way have subsequently been proved correct by scientific methods recognized as valid, However, the writer does not wish to invest this means of research with scientific authority, it being sufficient for the purpose to indicate it as a source of corroborative evidence, and a possibly useful hint with regard to the future,</p>
+<p>Taking, then, these various sources into consideration, it seems clear that the scientific research of the Lemurians lay Pata chiefly in the realms of action, consisting of experiments in cooking, building huts, villages and defences, adapting caves for habitation, fashioning primitive weapons, pottery and ornaments, a restricted use of colour for decorative purposes, and, to a minor extent, the cultivation of the soil. In a word, it was confined almost exclusively to the problems of maintaining physical life in growing security and comfort. Thus was the science of action made to serve the emotion of safety and happiness. Those active factors which contributed to a feeling of expansiveness and well-being were welcomed while those which</p>
+<p>(boty made for misery or frustration were avoided. Memory,</p>
+<p>Allayance in the sense of foresight and provision for the future, seems to have been largely in abeyance, for memory belongs to the mind level of consciousness, with its power to look backwards and forwards. The Lemurian, like all emotional people, lived in the present, with but hazy notions of past and future.</p>
+<p>Atlantean science was a very different affair because the approach to experience was from ano » this ti Sees aati the oe of self-consciousness me ie Be a ence e analytical mind, and therefore the emotions became the principal instrument of research. For those who have undergone scientific training today it is by no means easy to realize what science meant to the Atlantean investigator, even with the help of an analogous period in the Middle Ages. There was, for example, neither chemistry nor astronomy as ‘these are understood today, their place being taken by alchemy and astrology, Science then contained a strong mystical element which is lacking in its 19th century descendant but which to some extent has reappeared in modern times. By the Atlanteans the whole of Nature was regarded as a living organism. Her phenomena were due to the activities of intelligent beings, and not to the operation of impersonal “laws” working like a soul-less mechanism. It was therefore necessary to invoke or placate these beings by the use of appro-</p>
+<p>ELT tae priate ceremonial or magic. The Atlantean probed life through Feeling through feeling and not by thought. He used his faculty of sympathy to establish contact with the objects around him and thus gained some realization of their essential nature. This method is feebly reproduced in modern times by the magnetic rapport established by psychics and mediums. This kind of psychism is not to be confused with the seership of a trained occultist, whose methods are very different, being anticipatory of a future age.</p>
+<p>The information gained in this affective manner passed into the analytical self-consciousness of the Atlantean, being laid Phenomenal side by side with other experiences of a similar charac-</p>
+<p>Memory ter. By means of the phenomenal memory for detail which is characteristic of this stage, and which survives among the Chinese, these experiences were classified and worked up into a number of abstract analytical concepts regarding the universe.</p>
+<p>This is in sharp contrast to the methods of the scientific age of the 19th and early 20th centuries, and necessarily so because the progress of racial evolution has once again raised the level both of self-consciouness and of its instrument of research. The self-conscious level of the investigator has now reached the synthetic mind, and analysis has become the instrument of research. It is the peculiar faculty of this instrument to examine details with minute care. The earlier mysticism has been swept away and the modern scientist has become a worshipper of cold facts, To be scientific in the modern sense implies strict accuracy, meticulous care, and painstaking exactitude in the detailed examination of phenomena.</p>
+<p>It is not enough to know about things in general terms. Characteristics of</p>
+<p>The limits set by the ordinary sensory-mechanism are a Scientist entirely inadequate, hence apparatus of increasing delicacy and discriminative power is constantly being devised, so that facts may be known with greater precision. Thus is exhibited a true analytical mind passion for detail, The feelings, once so important a factor in research, are definitely regarded as a hindrance, and must be eliminated as far as possible. The modern scientist must be cold and dispassionate in research. He may not use his “ feelings". The personal equation must be reduced to a minimum. Whereas Lemurian science panel 4s Sought to make life happy, today it is no longer important</p>
+<p>Sara Sale if a discovery be pleasant or otherwise, whether it contributes to the increase or diminution of human happiness. The pursuit of knowledge for its own sake is the scientific ideal of the times.</p>
+<p>The vast array of facts thus accumulated is classified and then</p>
+<p>; marshalled before the bar of the synthetic mind, whose Pye anne function it is to assemble these classifications and deduce from them some fundamental principle, which is then enunciated as a “law of nature", Such a law is not the decree of an omnipotent Being. It is man's attempt to explain the nature and relationship of a collection of observed phenomena, As such it The Discovery Sue ge aii : of Principles is liable to constant revision in the light of further knowledge. Facts need not conform to the “law but, on the contrary, the law must be fitted to the facts. In other words the work accomplished by self-consciousness at the level of the synthetic mind is the discovery of principles or formative forces.</p>
+<p>While this serves admirably for the present phase of human</p>
+<p>\: evolution it will be as transient as the former modes Ure abba have proved themselves to be. Science will change in in tie Fudire the future as fundamentally as it has done in the past.</p>
+<p>Indeed, it already shows indications of such a change. It will therefore be appropriate at this point to attempt an evolutionary exterpolation, and forecast the probable tendency of research in the future. The first result of such an attempt will doubtless come as a profound surprise to the scientist of today. His passion for facts had already been noted but, scientifically speaking, facts in the future are likely to become just as important to research as feelings are today.</p>
+<p>Having already crossed the threshold of a new age, it is becoming increasingly clear that a new layer of self-consciousness has begun to emerge. It is still very much in its infancy and may require some<sup id="fnref:p467-1"><a class="footnote-ref" href="#fn:p467-1">1</a></sup></p>
+<p>This new level of consciousness is being called intuition. There are two elements in its composition. On the one hand</p>
+<p>Intuition it possesses certain qualities akin to the emotions which have caused Prof. Bergson to describe it as an “ overtone of the emotions ”. On the other hand there is also an ingredient of intellectual understanding. These two elements have been neatly combined, also by Prof. Bergson, in the descriptive phrase “ intellectual sympathy". Many attempts have been made to define intuition, but at this carly stage of its irruption into the field of normal self-consciousness there is no adequate language in which to express its real nature. There is no doubt that intuition differs considerably from the mind in nature, methods and technique. Certain of these differences can be indicated with some degree of clearness,</p>
+<p>Being essentially an instrument for examining phenomena in an objective manner, the mind is fundamentally dualistic. Tig Mabet of There is a clear distinction between subject and object, between the examiner and the object of his regard. Intuition, on the other hand, knows no such distinction. Its method is to enter into union with the object (cf. the etymology of in-tuition) which then ceases to bean “ object". It becomes instead part of the conscious life of the investigator, a mode of his self-realization.</p>
+<p>From mental dualism it seems impossible to escape. The moment any sort of mystical or interior experience of consciousy Pincora ba ness enters the mental field it ceases to be regarded as ledge ” scientific. And yet there is a mysticiam of knowledge as well as one of feeling, and it is just this kind of reality which the word intuition seeks to designate. In the new age, therefore, a new method of discovery by “ interior knowledge " should gradually become available. The investigator will then no longer be limited to that which can be ascertained by an objective examination of phenomena—appearances are notoriously deceptive, even The Doctrine of the in the scientific world. By his intellectual sympathy</p>
+<p>One Life he may be expected to extend his own self-consciousness to include such phenomena, thereby uniting himself with the life or force which is their main cause. If there be any truth at all in the theosophical doctrine of the One Life, of that which the Hindu philosopher calls “ The One without a second "’, then it must surely mean that the causes of all that is in the world we see around us are to be found in the inner life of man himself, even though they. may also be discoverable in the world outside. “ The One without a second " disposes of all dualism. There can be no division between self and not-self, but only a distinction. That distinction is mdyd, illusion, and it is the aim of science to dispel illusion by discovering reality.</p>
+<p>The foregoing represents a distinct goal to be realized probably only by those in whom the buddhic consciousness ts fully active. The early beginnings of this will not normally be available to man until the Sixth Root Race has reached maturity. Its full splendour will only be evident when human life bas reached the closing stages of the Sixth Round. All that the Aryan or the Fifth Root Race (of this Fourth Round) can be expected to achieve is a preliminary opening up of the mind to receive illumination from a higher world, somewhat after the manner in which an attic chamber can be flooded with sunshine by uncovering a skylight in the roof, Nevertheless even this will mark a very considerable advance.</p>
+<p>At present the mind is illumined only by windows round its sides. These are the five senses through which the observer looks out upon the phenomenal world, The occurrences he uses are his facts, only such information as comes through these channels being recognized as factual. All else is speculation, which may appear useful or fantastic according to the nature of the individual.</p>
+<p>The immediate next stage is likely to be the admission to the factual realm of information received into the mind through the skylight of intuition. This would constitute the mysticism of knowledge already mentioned. In this stage the synthetic mind still remains the central pivot of life, and knowledge will continue to be brought before the bar of intellect, before it is accepted as truth, Of this there are already many known instances. Scientists, such as Einstein, have made an intuitive leap in the dark, and have put forward certain ideas, and have mentioned the “ facts" which would prove them true. It has taken years of subsequent research and experiment te discover these facts by ordinary scientific methods.</p>
+<p>As this mode of self-consciousness grows it will gradually objectify the synthetic mind and convert it in i t The Synthetic Mind to an instrumen Seed of research, 3 When this happens another scientific</p>
+<p>Research revolution will have occurred. The synthetic mind is not concerned with the collection of facts, Its work lies in the field of ideas, in the realm of archetypes whence facts and phenomena are derived. Research, therefore, will most likely be in the direction of understanding the formative forces of the world which,</p>
+<p>; incidentally, are responsible for producing facts already peer omrire. 4g known, but which can equally well be made to create new facts to suit their requirements. To create the facts necessary to establish truth sounds like rank scientific heresy. But the heretical notions of ome age sometimes lead to the truths of a later epoch, These intimately known forces of the mind we may expect to sec gathered up into a self-conscious intuition, where they will be recognized as modes of manifestation of the One nes in which all things live and move and have their being.</p>
+<p>That day, indeed, would seem to be nearer at hand than one might suppose. Already an interesting controversy is current among some of the leading scientists concerning the nature of knowledge itself, and ways whereby it can be obtained—legitimate or otherwise according to the point of view adopted.</p>
+<p>Dr. Dingle and others maintain that scientific progress and a i knowledge of nature must be based upon the observation Nana eeR Ee of facts. Prof. Milne and his colleagues, on the other hand, are of the opinion that “theorems exist in their own right”, whether or not they correspond to structures in nature.’ This is a distinct blow to the worshipper of facts above all else, Milne's “Cosmological Principle” would, indeed, appear to be an adumbration of the day when science will place major emphasis upon the study of principles, while facts will assume the secondary place of adjuncts to these principles.</p>
+<p>These ideas are by no means easy to understand, but the science of medicine offers a partial analogy which may assist in pe Srarsieafat comprehending this condition of affairs. The doctor fixes his attention chiefly on what his medicine can do (i.¢., its potency); the fact that it may be pink or greeh, sweet or bitter, pleasant or nauseating, solid, liquid or gaseous may be interesting but it is unimportant. It may be desirable to disguise a nauseating flavour by “‘creating" a new taste, but this is entirely a secondary consideration. It is the potency that matters. Even so will facts take a second place in the future science, and potencies will occupy the position of major importance.<sup id="fnref:p470-1"><a class="footnote-ref" href="#fn:p470-1">2</a></sup></p>
+<p>It may be argued that the potency of a medicine is alsova fact, and that the doctor merely discriminates between one set of facts which he considers important and another set to which he need not pay particular attention. But this is only partially true, for it is well known that patients react differently to the same treatment, and it is by no means a fact that a given medicine will always produce a specific result. The most that can be claimed for it isa potency in some special direction, the precise effect of which will depend upon a number of other factors individual to the patient. Hence the analogy, though far from satisfactory, may serve as a suggestion.</p>
+<p>Even that will not be the end, for the process of evolution is continually opening up fresh vistas and new faculties, Pe issue ESR but as much has been said with regard to the more immediate future as is reasonably possible in the light of our present knowledge. Indeed even this might be too much were it not that the science of the future exists already in our own day under the name of occultism. Through the scientific practice of certain types of meditation it is possible to achieve that fusion of consciousness between self and the forces of the universe which makes observer and abject temporarily one. It is beyond the scope of this monograph to show how the occultism of one age has become the science of a succeeding era, but the fact that this has been so in the past leads one to expect its probable repetition in the future.</p>
+<p>Each age develops its own technique. There are many to pursue the orthodox technique of modern times, but there must Qe needs also be a few whose eyes are looking to the future.</p>
+<p>It is the earnest hope of the writer that some of these will, both by theory and experiment, challenge the hypothesis put forward above, either overthrowing, modifying or conforming it, so that in due course the foundations of the true technique of the future may by laid. Humanity is not the most advanced kingdom of nature in existence. As the plant is the stepping-stone towards the animal; ag the animal is a prelude to man; so is man but a stage on the road to superman.</p>
+<p>There are already those in existence who have crossed the human stage and have entered the realms of consciousness</p>
+<p>“Men beyond A</p>
+<p>Mankind” which lie beyond. They are called the “Men beyond</p>
+<p>Mankind”, the “ Masters of the Wisdom", for They are masters of the true science of life. They reveal the way, step by step, that man has yet to tread until he can cross the threshold of divinity. There are always a few among mankind who, not content with living at the average level of their fellows, are imbued with the spirit of pioneer exploration, seeking to open up the road of The Spirit of future human progress. Such people address themselves Thiraeactee to the task of research into the inner recesses of their own consciousness, and, by their strict discipline of life under competent guidance, they bring out new faculties from latency to power. This is the process known as yoge.</p>
+<p>And so the occultist of one age opens the road for the scientist who follows him. The former finds faculties in his own consciousness; the latter discovers the identical forces in the world of nature around him, for there are not two worlds, the human and the natural, but only one world, and only one life within the infinite variety of differing forms.</p>
+<p>Resume. For purposes of quick comparison, the foregoing evolutionary sequence may be summarized in the following manner:</p>
+<p>The Lemurian engaged in practical activity in order to discover the emotion of the universe. His quest was happiness;</p>
+<p>The Atlantean experienced the feeling of things in order to find the facts of the universe. Hie question was “‘ What ?”;</p>
+<p>The Aryan examines facts in an endeavour to know the principles of the universe, his question being ‘ How ?";</p>
+<p>The future race will experiment with forces in an attempt to realize the life of the universe. His question will be “ Why ?”, H. P, BLAVATSEY : The Secret Doctrine (6 vals.) A. Besant &amp; C. W, LEADBEATER: Man: Whence, How and Whither J. E. Mancautt &amp; I. A. HAWLICZEK: The Evolution of Man (second edition) E, W. PRESTON AND C. G. TREW: Studies tn Evolutionary Psychology G, 5. ARUNDALE: Mount Everest H. Bercson: Creative Evolution F, Kunz: The Men beyond Mankind G, COSTER : Yoga and Western Psychology K. WILD: Intuttion G. N. DRINKWATER: Screnisfc Corroborations of Occult</p>
+<p>Eouinib moat x2 ne nnn rot a) eae eat on abil ac ar Oe of cligy'e Sacre</p>
+<p>Riana ate ote by liltieaty ‘Se hag War piel aT epttoeoKr Aun woarink Sat aa &lt;i seule ‘Anebitene ts ae ren bes teas (atrret t pois hart idaawrl var) tere eg sini slyedboe, Sri hans, alg. eee at som mille Arormiynicd. daiap Tits Hato</p>
+<p>Bape s yea a elt vel ivi os ie al 4 ad 4 air rere a</p>
+<p>20 Ore ae wane: oat: i ere</p>
+<p>Wit ete 0] 1c ‘he weap” eetltens awe</p>
+<p>LAL ICS? ae P igelpiyty was pee TB tw Sea isgecs Miter ee a PHASE MOLT vin Pai Ue (pose? ac! Ar tao as ote =svnal - kein sie) WASMCHWare.. who wai</p>
+<p>Lilet es - ' weet in eS We, ato. wc “heeded Ph wae Si aye Sto Va aeoreiie rn. allie</p>
+<p>; euicvamgerede</p>
+<p>PAGE</p>
+<p>PAGE</p>
+<p>Analysis, the method of Tree-Ring 129 ACTIVITY 288, 303 the methad of Varve-clay 129 divine 255, 256</p>
+<p>Anderson, Sir John 324 Adept 224+</p>
+<p>Anglo-Helvetium 340 Adjustment, right xiii</p>
+<p>Angularities 186 Advances, recent—in mathematical</p>
+<p>Animal instinct 382 thought 224</p>
+<p>—man 361 “Adyarium" 329, 330, 338, 341, 346 philosophizing xlviii Aeolian harp, human 233</p>
+<p>—ranges 353 Aerial survey, the use of 134</p>
+<p>—stage 381 Aeroplane, a view from the 186</p>
+<p>—world 379</p>
+<p>Ant-eater fe 359 Aesthetic continuum "” 33</p>
+<p>Anthropogenesis vill Age, atomic REMIX, ZO7 bronze 71, 120</p>
+<p>Anthropoid ape 352, 361 four—s 70</p>
+<p>—stem 361 golden 71,358</p>
+<p>Anthropologists 359 ice 100, 104</p>
+<p>Anthropology 180 iron 71</p>
+<p>Antiquity of man 96 new 588, 392</p>
+<p>Anti-science groups xlv new—in consciousness 6</p>
+<p>Anu, the 331 —of atomic power xii</p>
+<p>Apparatus and faculty 385 —of mammals 360</p>
+<p>Apprehension, direct 383 —of reptiles 360</p>
+<p>Arcana 225 —of specialisation 12</p>
+<p>Arc, ascending 73 descending 73 —of the earth 168 psychological—olf humanity 384 scientific 387</p>
+<p>Archaeopteryx 359 silver 71</p>
+<p>Archetypal world 361</p>
+<p>Archetypes 351, 390 traditional—of the earth 77 Aim of the book xi</p>
+<p>Argon 271 Akaésha 53</p>
+<p>Aristippus, Cyrenaic 218 Alchemists, dream of the 27</p>
+<p>Aristotle's Principle 19] Alchemy 157</p>
+<p>Aristotle, the philosophy of 191, 363 study of 298</p>
+<p>Arnold, Sir Edwin 220 Alcmaeon 363</p>
+<p>Arrangement, ideal 325 Alexandrian school 363</p>
+<p>Arther, James 94 Allah Vill</p>
+<p>Artium [nstaurator 193 Alphabetical letters, classification of 236</p>
+<p>Arundale, Dr, G,. &#36;. ix-x, xlv, 367</p>
+<p>Aryan, the 393 Alpha particles 62, 210, 311 Altruism 122</p>
+<p>As above, sobelow" 285, 300, 367<sup id="fnref:p474-1"><a class="footnote-ref" href="#fn:p474-1">3</a></sup> 396</p>
+<p>PAGE</p>
+<p>PAGE</p>
+<p>Axioms, esoteric is 75 Aspect of the Logos, third 288 Astatine 340</p>
+<p>BACKBONE 357 Asteroid theory 337</p>
+<p>Bacon, Francis 20, 192, 193, 197 Astronomy 166 method of 195 atomic aaf</p>
+<p>Roger 364+ system of Ptolemaic 192</p>
+<p>Bacteriophage 352 Astrophysical Journal 342</p>
+<p>Bankruptcy of thought xlix Astrophysicist 342</p>
+<p>Basilides 20 Astrophysics 61</p>
+<p>Basis of social structure 319 Atlantean blood 385</p>
+<p>Bateson 200 —investigator 387</p>
+<p>Becquerel, Henri 284, 293-4, 310,311 —sciance 386, 387</p>
+<p>Bee, social life of -s 381 the— 387, 393</p>
+<p>Behaviour, dual—of light and matter Atlantis 87, 90, 91</p>
+<p>240 Atmadristi 56</p>
+<p>Being, integrated xi Atman 56</p>
+<p>Beliefs, metaphysical xlviii Atom 210</p>
+<p>Bergson, Prof. Henri 193, 194, 197; assembly of—bomb 316</p>
+<p>374, 389 —bomb 287, 296, 316</p>
+<p>Bernal, J. D. xliv, xlv crystalline structure of 267</p>
+<p>Beeant, Dr. Annis xxxv, xl, xlwvii, disintegration of 363, 297 xlviii, 175, 181, 243, 256, 270, formation of 288</p>
+<p>277, 283, 285-6, 318, 327, 328, formation of new -5 264, 288</p>
+<p>333, 336, 368, 396 ionized 268</p>
+<p>Bhabha, H. J. 246 matter and the 252</p>
+<p>Bias 186 physical 333, 377 spiritual 13 imordial 287 “shape " of the -s 265</p>
+<p>Bibliography —s of the clairvoyant a70</p>
+<p>Biology 369, 333 - structure of 265</p>
+<p>Chemistry 309 ultimate physical 270, 331</p>
+<p>Geology 94 Atomic 332</p>
+<p>Mathematics 215-6 - —age xxxix, 2R7</p>
+<p>Physics 251 —astronomy 227</p>
+<p>Relativity 215-6</p>
+<p>Symbology 157 —bomb, a challenge to- man 319</p>
+<p>Biology 177 -—bomb, the ethics of 319 from—to psychology 380 control of—enerzy 323</p>
+<p>Biophysics 366 —aenergy REXVI, 245</p>
+<p>Bird of civilization lii -- future of —energy 316</p>
+<p>Birth of modern science 192 invisible—bombs 320</p>
+<p>Bishop of Ripon xlv light is 239</p>
+<p>Blavatsky, H. P. viii, 6, 36,65, 7%) —number 311;-346, 347</p>
+<p>78, 94, 154, 157, 189, 207,238, --partial control of —energy 316</p>
+<p>241, 244, 248, 251, 277, 295, 299, -story of —energy 310</p>
+<p>307, 368, 386 --tables of —weights 348-50</p>
+<p>Blunder xivi —twins 311</p>
+<p>Body xiii, 1, 50,188 Attack, methods of 332 astral 26, 28 Aura, making the—visible 234 mental 26, 28 Authority 16 organisation of ‘25 Avatiiras 78 physical ~ 26, 28 Axioms - 218 Boehme 20 Challenge, meet the 322 Bohr : 211, 212 —to man xlv, 296, 322 Bomb, atomic _ 36,319 Chance, no—in nature 228 Bordas-Desmoulins 217 Change, climatic 103 Borderland phenomena 7 Change of mental attitude Born, Max 202 threshold of a great 320 Boscowitch 209 Chariot, society's xl Bose, Sir Jagadish Chandra 189 state xl Bounds of knowledge 260) world xhi Boycott, Prof. 244 Charles, King—II 193 Bragg, Sir William 239, 301 Charter of spiritual liberty lii Brahma 156 © Chemical Messengers" 367 age of 72 Chemistry 172,275 day of 72 aim of a75° Brahman +8, 56 occult 327 Brain 357, 358, 363, 379 scope of 275 —and nervous system 379 Children, become as little 65 Brauner, B. 336 Chimpanzee 361 Breath, the great 292 China 130 Brotherhood li, 19, 22,302 “ Chooser", the lii —in nature 302 Chromosomes 355, 366 universal 22 Cinema RXEVI Broom, Dr. 359 (Circle and a cross 65 Bruno, Giordano xii, 20, 192 —of light 330 Brute among men vi Civilization, American NERVE Bubbles 287 bird of lii Buddha vi crumbling NXXVIL Buddhist philosophy 56, 57 decaying ° RXXVIii the -s viii enduring XXXVI Bullock-cart x] European XXXVILi Bushman, rockpaintings 118 evidence of 97, 118 features of XXMAVIL fe glorious RXEVL new xxxIx, 298 prehistoric 115 CADUCEUS, the rod of 288, 291-2, 332 Sumero-Iranian 109 Cains of the human race 299, 321 technological RXXVIi Carpenter, Edward 157 threshold of a new 298 Carus, Paul 221 tottering XEXIX Cassius, purple of 305 virile XXMVIT, AXXVIII Catastrophe of 9564 B.c. 101 Clairvoyance 32, 121, 327 Cavalry 330 normal 5 295 Cell, birth of a 378 trained 39 —s 43,355 Clairvoyant, the atoms of the 270 Chadwick, James 310, 312 Clara Le Vene 95 Chain reaction 315 Climatic change 104 Chains, earth 74 Coat, wrongly buttoned xiii Planetary 73 Code of honour 320 Chakras 367 “ Cogito ergo sum" 58 Chaldea 116 Collaboration 7 Chaldeans, the 137 international 326 Challenge 319, 322, 323 Colossal failure 32) 398</p>
+<p>PAGE</p>
+<p>PAGE</p>
+<p>Crookes, Sir William 200, 267, 291, Competition 321</p>
+<p>292, 294, 300, 307, 310,311, 331, Complex, from the simple to the 380</p>
+<p>. 335,336 Compulsion liv</p>
+<p>Crossed-Bars " 330 Concentration, practice of 29</p>
+<p>Cross-breeding 353 Concept, dual 188</p>
+<p>Cross-roads, humanity atthe 317 -riune 188</p>
+<p>Crowther 210, 241 Concordance mill</p>
+<p>Crump, Basil 44 " Conodonts " 358</p>
+<p>Crystallised, matter is—light 231 Cansciousness 23, 225</p>
+<p>Crystal systems 304 awakening of self 380</p>
+<p>Cubes 330 depths of XKXV</p>
+<p>Cubic 304 double 32</p>
+<p>Culture li, 189 intuitional 9, 368 the Bronze Age 132 ‘new age in 6</p>
+<p>Cultures 131, 305 —of the Logos 243 confluence of 41 phases of 362 sequence of 129 social mind 140</p>
+<p>Curie, M. and Mme. 293-4, 311 Conservation of energy 310</p>
+<p>Curie Joliot, Irene 294, 312, 314 —of mass 310</p>
+<p>Cuvier 364 Consonants 236</p>
+<p>Cycle 373, 376 Constant, Planck's universal 239 law of 304 Constitution of man 277 new 293 —of matter 381</p>
+<p>—of periodicity 362 Contempt vi opening of a new 293 Continents, floating 99</p>
+<p>Cycles, law of 297 sunk 99</p>
+<p>Cyclic law 135 Continuity 24</p>
+<p>Cyclotron 296 Control, international 524 —of atomic energy 323 Co-operation 321</p>
+<p>Dace, Sir Henry 323-4 Copernicus 192</p>
+<p>Daly, R. H. 101, 127 Corpuscles, ultra-atomic 293.4</p>
+<p>Damocles' sword 319 Correspondencies 139, 230</p>
+<p>Dante 201 Corroborations xi</p>
+<p>Dare, Seek, Find, and Share xix —of occult Archaeology 97, 105</p>
+<p>Darrow, Karl EK. 161 —of Theosophy 1, 158</p>
+<p>Dart, Prof. 119, 120 scientific 117</p>
+<p>Darwin 200, 365 scientific—of Theosophy 158-82</p>
+<p>Data, metaphysical 225 Cosmic Logos 284</p>
+<p>Deadlocks xii, xxxv, sli, xlix —process vii</p>
+<p>Dedication 300, 308 —rTays 210, 366</p>
+<p>—to service 300) —repulsion 63</p>
+<p>Deluge, biblical _ 156 Cosmogenesis Vili</p>
+<p>Chaldean 156 Cosmogony 65</p>
+<p>Cosmic 156 research into 139</p>
+<p>Mahabharata 156 Cosmological principle 391</p>
+<p>Demiurge 197 Cosmos, visible and invisible vii</p>
+<p>Denaturing 325 Creation, hymn, etc. of 49</p>
+<p>Descartes 58, 209 Creative Power 254, 256</p>
+<p>Design, Divine ix Crisis xii, XXXViii, MXXIX</p>
+<p>Determining factor xiviti Criteria of proof 191</p>
+<p>Determinism and free will 300-1 Crocodilians 359 Deuteron 210 Earth, configuration of the 88 Development, all round li motions of the 70 lopsided xi, li origin of the 69, 168 Diagnosis rare -s 271, 335, 336, 337 Dialogue xlwi scheme of 72 Difference in degree 307 East and West, the meeting of 53 Difference of type 307 Ebb and flow Dingle, Dr. Herbert 3, 195,391 Ecology 362 Dionysus 65,143 Economics xli, xliv, aly Dipnoi 358 —and politics xl Dirac 200,210 “ Ectoplasmic " 352 Direct knowledge 368 Eddington, Sir Arthur 62, 159, Discipline 328 169, 173, 200, 211, 246, 249, 307, 374 beauty of 14 admirable work of 263 new variety of xii Edge, H. T. 371 training and &amp; Editor, Nature 299 Discontinuity, the principle of 366,367 Education 190 Disequilibrium xxxvili Educators, duties of 55 Disintegration 296 Egg, the mundane 65 Dislocation, psychological xi the world in the form of an 65 Displacement—theory, Wegener's 8+ Ego, the reincarnating 27, 29 Divine Mind 328 )0«=—Egypt 363 —Nature vii Egyptian ritual 65 —Plenum 301 Ejinstein, Albert 52, 55, 200, 204, —Will 3] 209, 214, 310, 311, 323-4 Doctrine, correspondence 47 = Elan-vital 374 of evolution 50 Elasmobranchs 358 —of involution 50 Electron 59, 195, 210, 312 similarities in 20 discovery of -s 227 Theosophy as a 19 dual behaviour of -s 211 Dogmas kill life 147) Elements, chemical 172, 173,174 Doles xii discovery of new 175, 176, 177 Doppler-Fizeau effect, the 61 ” family ” of 264, 330 Draper, J. W. 182 formation of 262 Dreamland x genesis of 262 Dreams, coherent 28 Periodic law of 269 Driesch, Hans 162, 374 ,, Fadioactive 264 Drinkwater, G. Nevin 96, 127 Elixir of Life " 297, 298 Drought xxxvii Embryology 363, 365 Dual aspect 196 Empedocles 363 —behaviour 211 Empiricism 371, 372 —nature 211 Emmpiricist, the Idealist and the 371 Dualism 389 Ends and Means xviii Duality causes conflict 149° Endeavour, co-operative XV Duckbill 359 Energetics 195 Ductless glands 367 rgy, atomic 245, 295-6, 316 " Dumb-Bells " 330, 336 conservation of 310 Dupuis 157 control of atomic 317, 323 Dzyan, the Stanzas of 65 dual aspect of 210</p>
+<p>E intra-atomic 298 law of the conservation of 195 EARTH, age of the 69, 168 the story of atomic 310 400</p>
+<p>PAGE PAGE</p>
+<p>Experiments, hypnotic Engineering xii science and xl mesmeric</p>
+<p>Exploitation Enigma, evolutionary 359 xly</p>
+<p>Exploration Entelechy 375</p>
+<p>393 Environment 365 pioneer<sup id="fnref:p479-1"><a class="footnote-ref" href="#fn:p479-1">4</a></sup><sup id="fnref:p479-2"><a class="footnote-ref" href="#fn:p479-2">5</a></sup><sup id="fnref:p479-3"><a class="footnote-ref" href="#fn:p479-3">6</a></sup> Forea, World 391 Glands, endocrinal 367 Forces, beneficent 1 pineal 359, 368 formative—of the world 391 pituitary 367-8 intelligent sup 367 liberation of spiritual xlvii Gnostics, the 18 living 225 Gobi-sea 106, 108 Form, shackles of . 380 the 105 —supreme in mineral kingdom 377 Gad among men vi transcending both life and 285 direct knowledge of 18 Forms, life behind 372 feometrizes 289 Fossil 358, 359 immanence of 18 Fouilles 68 —is law liv Foundations, spiritual 322 manifested 21 stable XXXViii transcendence of 18 Foundation-stones 277 Trinity of the manifested Zi Francis, St.—of Assisi 68 unity of 21 Fraternity, occult 41 Goethe 201 Freedom, atmosphere of 323 Gorilla 360 Freedom and Civilization liv “Gospel truth" xliv, 192 Free will 213, 214, 300 Goudey, R. F. 289 determinism and 300-1 Government, principles of xi Frequency 229-32 Grand Geometrician 201, 329 Fritsch 313,314 Greece 363, 364 Frustration of science 322 Greed XXXVI Function creates the organ 151 Group-reservoir 382 Fungi 357 —soul 367, 381, 382</p>
+<p>Growth in a spiral 305 GALAXY 60 Galileo 364 HAECKEL 200, 293, 365 Gamma-rays 246 Hahn, Otto 310, 313, 314 Gamut of radiations 230 Haldane, Prof, G.B.S. 363 (anoids 358 Harp, olian 233 Gaps 340 Harvard Geologists 132 Gardner, E. L, 66, 73,94 Harvey, William 364 Gathas 20 Hawaian legends 20 Genera 366 Hawliczek, Iwan A. 157, 369, 384 Genes 366, 382 Heart 359 Genesis of elements 268, 290-1 change of 8, 327 Genetics 366 Heaven xivi Genius 32 the kingdom of 67 Geochronology, science of 129 Heidelberg 361 Geology 167 Heim 195 Geometrician, Grand 201,329 Heisenberg 195, 199, 200, 242 Geometric patterns 178 Heitler 246 Geometrics, Euclidean 218 Hell xvi non-Euclidean 219 Heraclitus 199 systems of 218-9 Hercules, the new 150 Ghost, the Holy 65 Here and Now 150 Gibbon 361 Heredity and Variation 179 Glands, ductless 367 the laws of 355, 365</p>
+<p>PAGE</p>
+<p>PAGE</p>
+<p>Imagination 207 Heritage RXXVIii</p>
+<p>Immetallize 373, 377 Hettinger, J. 39</p>
+<p>Immortality of the soul 2+ Hexagonal 304 thread of milk Hierarchy of beings : 22</p>
+<p>Indeterminacy 242 occult 78 Hill, Thomas 217 principle of 195 Hippocrates 363</p>
+<p>India , 130</p>
+<p>Individuality, quality of 381 History 136</p>
+<p>Individualization 380 Hive, The Spirit of the 381</p>
+<p>Inductive method 193 Hedson, Geullrey 235</p>
+<p>Industries, Flake 131 Holes, Dirac's idea of 210 Holiness 189</p>
+<p>Inertia 290, 303 path of 30 stability and 377 Holism 374</p>
+<p>Infinite, logic of the 219</p>
+<p>" [nfinitesimally small" 329 Holy Ghost 65 Homoculture liv</p>
+<p>Information, sources of 191</p>
+<p>Inheritance, Mendelian 365 Homo sapiens 361</p>
+<p>Inquiry, scientific method of 37 Hooke, Robert 364+ Hormones 367</p>
+<p>Theosophical method of 38</p>
+<p>Insecurity RXXVili Horse, evolution of 360 Human individual, the new really 149</p>
+<p>Inspection board 325 —values 299</p>
+<p>Inspiration 328 Humanity 319, 327</p>
+<p>Instinct 194 advanced 276-7 animal 382 evolution of 276:7</p>
+<p>Instinctual, response largely 382</p>
+<p>Institutions xii, xviii hermaphrodite 136</p>
+<p>Nadiya 15 service of 308 Hume 268</p>
+<p>Nalanda ; 15</p>
+<p>Takshashila 15 Huxiey, Aldous xl viii Huxley, J. : 359</p>
+<p>Vikramasila 15 Huxley, T.H. 199, 200</p>
+<p>[astrument of research 385</p>
+<p>Instruments xi Hydrogen, varieties of 242:+5</p>
+<p>Integration xii, 13, 347 negative 342 Hymn of creation 48, 49</p>
+<p>—of knowledge 44 —to the sun 68</p>
+<p>Intellect to intuition 185, 189 Hypothesis 207, 392</p>
+<p>Intellectual sympathy 389 stimulating 4</p>
+<p>Intelligence, supreme Vii</p>
+<p>Planetary 139 the bridging continents 83 working 4</p>
+<p>International body 324</p>
+<p>—collaboration 526</p>
+<p>—central 524</p>
+<p>—force 324</p>
+<p>—outlook 326 IAMBLICHUS vii</p>
+<p>Interperiodics 335 Ideal arrangement 3235 Idealism, bridge between Materialism</p>
+<p>Intuition li, 38, 39, 41, 58, 194. 197, and 300, 301</p>
+<p>389 Idealist and the Empiricist, the 371 flashes of 195 Ideals 150 method of 389 Spiritual xlvii nascent faculty of 15] Ideas 390 new technique of 190 —rule the world xbviii scientific 275 Idiosyncracies 367 use of 39 Intuitional principle 383 Kingsland, W, 158, 240, 247, 249 Investigation, method of 329 Knowledge for its own sake 388 Ionization 266 integration of 44 lon, positive 265 interior 389 Tranians, the 109 —is power XXXV Traq 131 mysticism of 390 Ishvara Viii resurveying of 44 — Krishna 198 unification of 47 Island, the Easter 91 withholding of 300 Isotope 269, 271, 311,314 Know thyself 56</p>
+<p>Knudsen, A. F. 69</p>
+<p>J Koilon 243, 285, 291 JANSEN 364 nature of 286 Jeans, Sir James 76, 80, 94, 200, Kosmos 225</p>
+<p>206, 231, 248, 383 Kowarski 314 Jinarijadisa, C.- 94, 191, 243, 255, Krypton 313</p>
+<p>277, 285, 290, 308, 329, 330, Kundalini . 289</p>
+<p>331, 336, 371 Kunz, Fritz L. 42, 54, 233 Joliot, Irene Curie 294, 312, 314 Joliot, M. 294, 312, 314 L Jung, C,C, lii</p>
+<p>\: LAMARCK 364, 365</p>
+<p>EK Lampreys 358 KABALA 20 Lancelet 358 Kabalists 369 Language, common 324 Kalapesi, A. 5, 94 «=Lan-tze 19 Kali Yuga 204 Law ix, 184, 225 " Kalon " 339, 347,349 — cyclic 135, 182 Kalpa 71 God is liv Kanga, Prof. D. D, 275,310, 319, 327 intelligent 293 Kanga, R, D. 225 no unconscious 245 Karma 214 occult 285 Keith, Sir Arthur 111 —of action and reaction 29 Kekulé 195 —of correspondence 230 Kelvin 200, 224 —of cycles 297 Key, anthropological 153 —aof equivalence 310 astrological 153 —af evolution 10 astronomical 138, 153 —of heredity 365 geometrical 154 —of life xxxIX, 361 méteorological 154 —of matter 375 physiological 154 —of periodicity 229, 230, 240, 305 psychic 153 periodic 291 related to creative man 154 periodic—of elements 269, 331 seven -5 153 septenary 297, 302, 303, theosophical 151 304, 307, 308 K. H., Master 268, 294 supreme viii Kilner, Dr. Walter 234 the great 291 Kingdom of Heaven 67 Laya, seven—centres 291 Kingdoms, formation of 288 Leadbeater, C. W. xv, 94, 95, 105, animal 288 109, 110, 116, 127, 157, 270,327, mineral 288 328, 386 vegetable 288 Leeuwenhoeck 36+</p>
+<p>AND SCIENCE MEET</p>
+<p>PAGE</p>
+<p>PAGE Legend 126</p>
+<p>Light is atomic 239 —of the fallen man 297 mystery of 202 Leisure SUXV theories of 238 the question of 44</p>
+<p>—years 60 Lemaitre 64, 206</p>
+<p>Linnaeus 363, 364 Lemniscate 292</p>
+<p>Limitations of sense 225 Lemur 360)</p>
+<p>Link, evolutionary 359 Lemuria 89, 90</p>
+<p>“ Liesegang rings " 305 Lemurian science 3586</p>
+<p>Lise Meitner 313, 314 —splendour 385</p>
+<p>Literacy 43 Lemurians, scientific research of 386</p>
+<p>Lives, ladder of 22 the 385</p>
+<p>Living in a paradoxical world xxxvi Leonardo da Vinci 364</p>
+<p>Western mode of EXXVI Letters, alphabetical 236</p>
+<p>Lizard 359 rhythmical arrangement of 23h</p>
+<p>Lockyer, Sir Norman 342 Level, change in psychological 1</p>
+<p>Lodge, Sir Oliver 200, 228, 287 function of higher -5 18s</p>
+<p>Logie of the Infinite . 219 psychological 327 Lewis, G, H. 220 activity of the 288 Liberation of spiritual forces xlvii aspects of the 290 Life xii, 285 cosmic 284 —a controlling factor 374 energy of 286 balanced view of xi first 289, 290 —behind forms 372 functions of the differant aspects democratic way of liv of the 290 doctrine of the One 389 life of the 303 planetary 73, 284, 285, 334 dynamism of 148 emotional xivii second 288, 289, 290 —enerpies 378 solar 285, 289, 334 eternity of 68 third 287, 288, 290, 331 ethical ; KV triple function of the 291 —force 331</p>
+<p>Logoi, planetary 333-4 intellectual xlvii</p>
+<p>Longfellow 62 interdependence of xliv</p>
+<p>Lonis de Broglie 242 meaning of xii, lil</p>
+<p>“Lower mind period" 364 Organic —, origin of 352</p>
+<p>Lowson, J. M, 247, 249 philosophy of xi, xil, xxxix</p>
+<p>Lyell 200 physical plane xlvii Purpose in x11 respect for xl rhythm of 378</p>
+<p>MACBRIDE, PROF, 355 science of ix, xi</p>
+<p>Machine xxxvi spiritual xlvii</p>
+<p>Macrocosm vii, xi, 42, 48, 51 superficial XXXVI; XEXVII</p>
+<p>Maeterlinck, Maurice 207, 214, 381</p>
+<p>Magicians 275 transcending both—and form 3483 unity of xliv, 68, 150</p>
+<p>Magnetic support 201 values of xii, xl</p>
+<p>Magnetism, solar and terrestrial 165 —waves 287, 331, 373</p>
+<p>Maitreyi 56 whole 1</p>
+<p>Maladjustments, fundamental xii, x], withdrawal of 82 zlii Light 169, 225.51</p>
+<p>Malinowski, Branislaw liv, 325 —&lt;trystallized 241</p>
+<p>Malthus</p>
+<p><em>Scan pages 463–483 of the <a href="https://archive.org/details/in.gov.ignca.762">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p467-1">
+<p>centuries to reach a degree of maturity which will entitle it to be regarded ns scientific,&#160;<a class="footnote-backref" href="#fnref:p467-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-1">
+<p>Nature, 8th May 1937, p. 784, and 12th June, 1937, pp. 997-1012.&#160;<a class="footnote-backref" href="#fnref:p470-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p474-1">
+<p>As a man sows, so does hereap” — liv Amphibia 358 Amphbioxus 358 Aspect, dual _ 196 Analysis 129 —s of Divine Power 258, 267&#160;<a class="footnote-backref" href="#fnref:p474-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-1">
+<p>225</p>
+<p>Explorer Equivalence, law of 310</p>
+<p>Express-train Era 3451</p>
+<p>358, 359</p>
+<p>Eye new 383</p>
+<p>368</p>
+<p>cyclopean Eras 351, 352, 353</p>
+<p>359</p>
+<p>median cainozoic 82, 352, 360</p>
+<p>359, 368</p>
+<p>third mesozoic 80, 352 palaeozoic 80, 352 quaternary 8+ rounds and 79</p>
+<p>Fact tertiary 82, 84</p>
+<p>Fact-land Esoteric axioms 75</p>
+<p>387, 388, 390 —symbolism 147, 224</p>
+<p>Facts</p>
+<p>225</p>
+<p>Faculties, dormant Esotericism 147, 292</p>
+<p>198</p>
+<p>psychic Eternal, the XXXV</p>
+<p>385</p>
+<p>Faculty —in the fleeting [Skt.]</p>
+<p>328 Ether, the Divinity of 287</p>
+<p>a new Etheric 332</p>
+<p>ultra-perceptive</p>
+<p>Faith, blind —double 336</p>
+<p>Fall of man, legend of</p>
+<p>257 Ethics xli, 319</p>
+<p>Families of elements</p>
+<p>330 —and spirituality xl</p>
+<p>Family relationship</p>
+<p>2596 _—of Theosophy 30</p>
+<p>Famine Eucharist, the Christian 143</p>
+<p>Fantasies Euclid 218</p>
+<p>Fantasy, from —to practical politics 314 Eustachian tubes 363</p>
+<p>Farrington, Prof, GB. 363 Event, Divine ix</p>
+<p>Fatigue in mineral 2R9 Everest ix</p>
+<p>Fauna and flora a7&#160;<a class="footnote-backref" href="#fnref:p479-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-2">
+<p>Everything flows " 199</p>
+<p>Faust, Goethe's 201 Evidence, corroborative 386 geological 86</p>
+<p>Feathers 359</p>
+<p>Feet, webbed 359 new Q7</p>
+<p>Fermi, Enrico 313, 314, 315, 342 occult 86</p>
+<p>Field, of evolution 276 —of ancient civilizations 97</p>
+<p>—of research 306 Evolution vii, 29, 161, 162, 199, 324,</p>
+<p>353, 358, 359, 392</p>
+<p>the scientific 260</p>
+<p>—s of observation 40 basis of 365</p>
+<p>Final, naught can be x creative 371, 374</p>
+<p>Fingers 358 ladder of 140</p>
+<p>Fishes 358 matter, field of 252 —of the stars 266&#160;<a class="footnote-backref" href="#fnref:p479-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-3">
+<p>Flora, fauoa and 87 plan of 6,17</p>
+<p>Flower 283</p>
+<p>Flidd 20 survey of the field of 372</p>
+<p>Fobat 211, 286, 293, 331, 333 Theosophical view of 372</p>
+<p>Food, destruction of xi the next step in 140</p>
+<p>Force, centrifugal XEXVi Beolution and Ocenltism xlviii</p>
+<p>centripetal xxxvil Ewing, Sir Alfred 298</p>
+<p>nature of 287 Excavations at Kish and Ur 111</p>
+<p>—substance (247 Experience, other kinds of 52&#160;<a class="footnote-backref" href="#fnref:p479-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="from-mineral-to-man.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 23. FROM MINERAL TO MAN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+23. FROM MINERAL TO MAN
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

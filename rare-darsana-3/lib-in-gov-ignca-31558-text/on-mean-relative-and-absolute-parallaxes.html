@@ -1,0 +1,538 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31558-text/on-mean-relative-and-absolute-parallaxes.html">
+<link rel="prev" href="entelodonts-from-the-big-badlands-of-south-dakota-in-the.html">
+<link rel="next" href="the-nature-and-origin-of-the-fishes-of-the-pacific-slope-of.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. ON MEAN RELATIVE AND ABSOLUTE PARALLAXES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-on-mean-relative-and-absolute-parallaxes" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. ON MEAN RELATIVE AND ABSOLUTE PARALLAXES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-american-philosophical-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE AMERICAN PHILOSOPHICAL SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eigenmannfishes-of-south-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EIGENMANN—FISHES OF SOUTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="growth-in-trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. GROWTH IN TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-action-of-bases-and-salts-on-biocolloids-and-cell.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ACTION OF BASES AND SALTS ON BIOCOLLOIDS AND CELL-MASSSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-natural-group-of-unusual-black-oaks.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A NATURAL GROUP OF UNUSUAL BLACK OAKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fixed-glacial-anticyclone-compared-to-the-migrating.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE FIXED GLACIAL ANTICYCLONE COMPARED TO THE MIGRATING ANTICYCLONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituary-notices-of-members-deceased.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARY NOTICES OF MEMBERS DECEASED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discussion-of-a-kinetic-theory-of-gravitation.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DISCUSSION OF A KINETIC THEORY OF GRAVITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rose-atoll-american-samoa.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ROSE ATOLL, AMERICAN SAMOA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tobits-blindness-and-saras-hysteria.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TOBIT’S BLINDNESS AND SARA’S HYSTERIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-hoplophoneus-from-the-titanotherium-beds.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A NEW HOPLOPHONEUS FROM THE TITANOTHERIUM BEDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-control-of-the-foreign-relations-of-the-united-states.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE CONTROL OF THE FOREIGN RELATIONS OF THE UNITED STATES: THE RELATIVE RIGHTS, DUTIES,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-turtle-oreodon-layer-or-red-layer.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE “TURTLE-OREODON LAYER” OR “RED LAYER,”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minutes.html" class="md-nav__link">
+<span class="md-ellipsis">
+MINUTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="entelodonts-from-the-big-badlands-of-south-dakota-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ENTELODONTS FROM THE BIG BADLANDS OF SOUTH DAKOTA IN THE GEOLOGICAL MUSEUM OF
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. ON MEAN RELATIVE AND ABSOLUTE PARALLAXES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-mean-relative-and-absolute-parallaxes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. ON MEAN RELATIVE AND ABSOLUTE PARALLAXES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-on-mean-relative-and-absolute-parallaxes" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 ON MEAN RELATIVE AND ABSOLUTE PARALLAXES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-origin-of-the-fishes-of-the-pacific-slope-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE NATURE AND ORIGIN OF THE FISHES OF THE PACIFIC SLOPE OF ECUADOR, PERU AND CHILI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-star-diameters-by-the-interferometer-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MEASUREMENT OF STAR DIAMETERS BY THE INTERFEROMETER METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peopling-of-asia.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE PEOPLING OF ASIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-electro-chemical-theory-of-normal-and-certain.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. AN ELECTRO-CHEMICAL THEORY OF NORMAL AND CERTAIN PATHOLOGICAL PROCESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-coudersport-ice-mine.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE COUDERSPORT ICE MINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituary-notices.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARY NOTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-on-mean-relative-and-absolute-parallaxes" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 ON MEAN RELATIVE AND ABSOLUTE PARALLAXES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-on-mean-relative-and-absolute-parallaxes">Chapter 13: ON MEAN RELATIVE AND ABSOLUTE PARALLAXES<a class="headerlink" href="#chapter-13-on-mean-relative-and-absolute-parallaxes" title="Permanent link">&para;</a></h1>
+<h2 id="131-on-mean-relative-and-absolute-parallaxes">13.1 ON MEAN RELATIVE AND ABSOLUTE PARALLAXES<a class="headerlink" href="#131-on-mean-relative-and-absolute-parallaxes" title="Permanent link">&para;</a></h2>
+<p>By KEIVIN BURNS.</p>
+<p>(Read April 22, 1024.) In computing the mean parallax of a group of stars by comparing the radial velocities with the proper motions, it has been the custom to proceed in one of two ways. Knowing the apices of the sun's way, a great circle is passed through these points and the star. The total proper motion is then divided into two parts, one at right angles to the plane of this great circle, and the other in the direction of the circle. The former is called the tau component and the latter the upsilon component. The tau component is evidently free from any motion due to the motion of the sun, while the upsilon component contains all of the effect of the solar motion. Knowing the sun’s velocity, the mean parallax of a group of stars distributed at random over the whole sky can be derived from a study of the mean algebraic upsilon component taken for each part of the sky. The formule used in this and the following method are found in “ Stellar Motions,” by W. W. Campbell, page 214 and following. It is seen that for the average of a group of stars ’-—=4.74(r+/r), where ’, denotes the radial velocity freed from the motion of the sun. For each star Pn —=4.74(p/7), Vm being the total velocity across the line of sight. Let /’- be the total radial velocity, then for the mean of a group /m=1.57!’r. For, denoting the cross velocity freed from the motion of the sun by Mm, Campbell shows that in the mean, 7’,,—=1.57/’,, and Sp=—=1.575r, S being the velocity of the sun with respect to any star, the sub-scripts denoting cross and radial motion as above. The individual values of S- and I’, unite by addition and subtraction to form the values of V,, and the quantities 5, and I» unite in the same manner to form V_. Hence we have Van —=F(Sm, Mm) =57F X (Sr, ¥-) = 1.57". The relationship deduced by Campbell, Pia = 1.57V’r, holds equally well if we choose a codrdinate system fixed</p>
+<p>496 with respect to the sun. In that case the two last-mentioned equations are identical; that is, the motion across the line of sight with respect to the sun is equal to the motion in the line of sight affected by the factor 1.57, for the mean of a large number of objects distributed and moving at random. The unit of I is kilometers per second, and of » is seconds of arc per year. Substituting for Pm we find</p>
+<p>» 474"</p>
+<p>% 1.57), S02 y,</p>
+<p>In case the data can be represented by curves somewhat similar to the probability curve, the average parallax is given by the formule of the last paragraph by comparing average radial velocities with average proper motions. If the data fit the probability curve well, we may use mean values of » and I’, as the ratio of the mean is the same as that of the average. We may still use mean values if, as is the case with the data under discussion, the curves for » and F are of the same form and depart but little from the error curve. By “average” is meant such a value that there are as many data larger as smaller. The mean is 18 per cent. larger than the average, so we have for the mean parallax rey r= 3.50 V, * (a)</p>
+<p>Formule similar to the foregoing are only strictly valid in case the objects involved are distributed at random and moving at random. Any tendency toward systematic motion places certain restrictions on the use of these formule. For instance, if we had accurate proper motions of all the planetary nebule, the parallax as derived from the tau components would be too small, for the radial velocities of these objects show that they are moving sensibly parallel to the galactic plane. The apices of the sun's way lie near to this plane, therefore the tau components are very small in comparison with the radial velocities and total proper motions. The use of the upsilon components would be free from this latter dif- *ficulty. The use of total motions also avoids this difficulty, and has the further advantage of saving a great deal of labor. By this last-named method, the average parallax was computed for each spectral class, using the data for all stars brighter than mag. 5.6. The “First Catalogue of Radial Velocities” by Voute was of great assistance in this work. It at once becomes evident from an examination of the data that the selection of the fainter stars for observation of the radial velocity has been largely influenced by the consideration of large proper motion. In the case of stars fainter than the sixth magnitude this effect is quite noticeable, and it begins to be seen in Classes F and G, even among stars of magnitude 5.2. The motions of the stars of large proper motion are directed more nearly across the line of sight than would result from random distribution, and so these data are not suited to studies like the present investigation. The effects of this type of selection are not of importance in the case of Classes other than F and G when stars brighter than 6,0 are considered: and the results for stars brighter than 5.6 of Classes F and G are not greatly influenced by selection.</p>
+<p>To obtain the average velocity and proper motion, these data were plotted by spectral classes. The probability curve which best represented each group was found, and the average value was taken from the curve. The data in most cases fit the curve fairly well, the departure being in the sense of too many large velocities for the number of small ones. This excess may be due entirely to the element of selection among the stars fainter than 5.0. In the case of Class G the proper motions would suggest that we are dealing with two distinct groups of stars, the larger group being at about the distance of stars of Classes K and M of the same magnitude. The smaller group, about ten per cent. of the whole, appear to be much closer, Among stars of Class F there are just as many large proper motions as in Class G but there is no break in the curve. There are but few large velocities or motions among stars of Classes K and Ma-c. The data for the latter class fit the curves particularly well. The data for Class Md do not fit any smooth curve and they were not included in the discussion.</p>
+<p>Taking the average values from the curves, the average parallax 7 was computed as outlined in a previous paragraph. The results are given in column 2 of Table 1, and may be compared with the results published by Campbell in L. O. B., 6, 132, 1911, and repeated in column 4 of this table. Columns 3 and 5 give the number of stars used to derive the values in columns 2 and 4, respectively. It is likely that the mean magnitude of the larger group of stars of the same class is the fainter, but the difference will be small. Campbell’s results were derived from a comparison of the tau components with the radical velocities freed from the sun’s motion. The values just determined were derived by comparing total observed radial velocity and total proper motion. Since the two methods give the same results as nearly as could be expected from so few data, no advantage in point of accuracy can be claimed for either. The use of total motions has the advantage of being less laborious.</p>
+<p>TABLE 1.</p>
+<p>Avenace Compuren PApariaxes,</p>
+<p>Parallaxes from Total Parallaxes from Tau Com-</p>
+<p>Class. Motions. ponents (Campbell).</p>
+<p>r: No. Stars. ¥. No. Stars, HBS. eye aee o”.005 195 o”*.006 312 ese taiwan die 13 430 1s 262 aes! Seiad ftaraiat gat 37 168 35 Tao eerie ree a5 155 a2 118 Beton suacees 15 405 15 346 Peeps ill Es u 78 II 72</p>
+<p>If now the observed relative parallaxes were at hand for all the stars in either of these groups, the difference between the mean observed and computed parallax would give the mean parallax of the comparison stars. While we do not have the parallaxes of all these stars, there are a sufficient number to permit the computation of a preliminary value of the correction which must be applied to reduce mean relative parallax to absolute. In the following discussion the data were confined to stars of magnitude 5.0 and brighter, Stars fainter than 5.0 have been selected for parallax observation almost entirely on the basis of proper motion, and stars of large total motion have been observed to the exclusion of others. But the most serious defect of the data for faint stars lies in the fact that the motions of the faint parallax stars are directed too nearly across the line of sight. The data which were used are free from this difficulty,</p>
+<p>FEOC. AMER. PHIL, S0C., VOL. LX, GG, MARCH 18, 1922, There are several observatories whose parallax determinations depend on comparison stars of about the same magnitude as those used at Allegheny. The mean value of the parallax found by these observatories was used in the following discussion. The excellent work of the Mt. Wilson Observatory was not used because the comparison stars in that series are much fainter. The stars for which the radial velocity, proper motion and parallax have all been observed were grouped according to spectral class. The mean radial velocity and proper motion was found for each class. This was not done by plotting curves as in the case of the stars discussed in the first part of the paper, but the simple arithmetic mean was used. Since the data are fairly well represented by probability curves, formula (a) may be used to derive the mean parallax. Table 2 gives the mean observed (relative) parallax by classes in the second column. The third column contains the mean values computed by formule (a), and column four shows the differences O—C. Column five shows the same differences on the basis of a correction of o”.o10 to be applied to the observed relative parallaxes in order to reduce to absolute. The results for Class F, indicating a larger correction are not entirely above suspicion and were not used in obtaining the mean correction.</p>
+<p>TABLE 2,</p>
+<p>Oncenven axp Comrutep MEAN PARALLAXES.</p>
+<p>Observed Computed oc Number</p>
+<p>Class. Meany. Mean =. O-c. +o" .ore, Share. BRBy. cee ees —o".0o6 bo" o05 —o'OrL —o" oor 18 Ba-A.. a i ao SI = 12 a a 40 Pieiewew aaa 49 67 — 78 = 4 58 Se eres 32 44 - Zz = 2 45 Recents cites go 38 os a + a Bs a ee + O01 + o.o21 ; — 0.009 + 0.001 Ir</p>
+<p>To many, a correction to reduce from relative to absolute parallaxes of the size of ten thousandths of a second will seem too large. But we cannot avoid the conclusion that a correction of this order must be applied to stars of Class B. Moreover, if the size of the correction were influenced by instrumental causes it would seem that Class M should indicate a correction considerably smaller. This is not the case, yet the number of stars is too small to permit a definite conclusion, The larger correction is supported by the number of very small and negative parallaxes that have been found. This fact was checked by applying various corrections to the observed parallaxes and computing the cross velocities by means of the proper motions, Making the greatest permissible allowance for probable error in the parallax determinations and in the proper motions, and for the possible range of the distances of the comparison stars, the smallest value of the correction that would make the cross motions comparable with the radial velocities was found to be o”.c09.</p>
+<p>About one half of the comparison stars used in determining the parallaxes discussed in this paper are of visual magnitude 9.7 or brighter on the Harvard scale. The number in each magnitude class was found by counting representative fields. Taking account of the number of stars in each magnitude class, the mean proper motion of the group was derived from the values given in Groningen Publications No. 30, page 99. Using this value, about 07.030, and the most probable value of the mean radial velocity, 14.5 km., the mean parallax of the group becomes o”.007.</p>
+<p>It should be borne in mind that these data refer to the fields of the brighter stars, and that the fainter stars have been compared with fainter fields on the average. In a definitive treatment of the subject it would be necessary to take account of the magnitude of the comparison stars in each field in applying the correction to reduce from relative to absolute parallax. It will also be borne in mind that a larger number of data, insuring greater freedom from accidental and systematic error, may modify these results to some extent. Yet it is quite unlikely that a correction of less than 0.007 will be found for the fields in which the comparison stars are all brighter than 9.5 visual.</p>
+<p>It is perhaps not fully recognized that the value generally suggested for this correction to reduce relative to absolute parallaxes (i.e., a correction of 0'.003 to o”o0s) corresponds with a mean yelocity of the comparison stars sixty per cent., or more, greater than that of the stars whose velocities we know. This value of the mean velocity results from the comparison of the mean proper motion, as given by Kapteyn, and the assumed parallax, o'’.003-3. There is no reason to suppose that the mean velocity of the faint stars is any greater than that of the brighter ones, although one might get that impression from an examination of the velocities which have been determined to date. This arises from the fact that the faint stars which have been observed for radial velocities have been chosen largely because of their large proper motion and they.are mainly objects of great total velocity, Our direct knowledge of the velocity of the average faint star is practically nil.</p>
+<p>The mean distance of the faint stars can be inferred from statistical discussions of the brighter stars, as has just been done, or computed more surely by means of radial velocities after representative objects have been observed. Yet there is no means of being sure of the exact parallax of the stars as faint as the ninth magnitude without actually comparing a considerable number of them with stars a good deal fainter, by trigonometric methods. The complete observation of all the so-called interesting objects on our programs will leave us about where we are now as far as the average faint star is concerned. On the other hand, an observatory devoting its parallax sessions to the subject could in a few ‘years find the parallaxes of those objects of unusual interest, the representative star of each of the magnitude groups 6.5 to 9.5; that is, their parallax relative to stars of the 13th magnitude.</p>
+<p>ConcCLUSIONS,</p>
+<p>A simple method of computing mean parallaxes from observed radial velocities and total proper motions is outlined, and results derived by this method are compared with those obtained by means of the tau component.</p>
+<p>Observed and computed parallaxes of stars brighter than 5.1 yisual are compared in order to find the mean parallax of the comparison stars. This value is seen to be o”.o10, Other considerations leading to a value of 0” .007 to o”.009 are discussed.</p>
+<p><em>Scan pages 549–555 of the <a href="https://archive.org/details/in.gov.ignca.31558">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="entelodonts-from-the-big-badlands-of-south-dakota-in-the.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. ENTELODONTS FROM THE BIG BADLANDS OF SOUTH DAKOTA IN THE GEOLOGICAL MUSEUM OF">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. ENTELODONTS FROM THE BIG BADLANDS OF SOUTH DAKOTA IN THE GEOLOGICAL MUSEUM OF
+</div>
+</div>
+</a>
+<a href="the-nature-and-origin-of-the-fishes-of-the-pacific-slope-of.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. THE NATURE AND ORIGIN OF THE FISHES OF THE PACIFIC SLOPE OF ECUADOR, PERU AND CHILI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. THE NATURE AND ORIGIN OF THE FISHES OF THE PACIFIC SLOPE OF ECUADOR, PERU AND CHILI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

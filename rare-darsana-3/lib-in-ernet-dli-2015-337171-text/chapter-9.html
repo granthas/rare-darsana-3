@@ -1,0 +1,653 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-337171-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. বৈশেষিক দর্শন - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. বৈশেষিক দর্শন
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bharatiya Darshan Shastrer Sankshipta Parichay (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+দর্শনপরিচয় / ভারতীয় দর্শন-শাস্ত্রের সংক্ষিপ্ত পরিচয় ও তদ্বিরুত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+অধ্যক্ষ, গোঁরীসেন গ্রন্থমন্দির
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+নিবেদন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+উপক্রমণিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বৈদিক দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. সাংখ্যাদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. পাতঞ্জলদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ন্যায়দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. বৈশেষিক দর্শন
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. বৈশেষিক দর্শন
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 বৈশেষিক দর্শন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. মীমাংসাদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বেদান্তদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. শঙ্করদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. রামানুজদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. পূর্ণপ্রজ্ঞদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. জীগোবিন্দভাষ্য
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. শৈবদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. নকুলীশপাশুপতদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. প্রত্যভিজ্ঞাদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. রসেশ্বরদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. পাণিনিদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. তথাকথিত বেদমার্গ-বিরোধী দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. লোকায়ত বা চাৰ্ব্বাক দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. আৰ্হত বা জৈন দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. বৌদ্ধ দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. মানবত দর্শন বা ভারতীয় ভাব দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+অনুক্রমণিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+শুদ্ধিপত্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 বৈশেষিক দর্শন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: বৈশেষিক দর্শন<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 বৈশেষিক দর্শন<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>বৈশেষিক দৰ্শন</p>
+<p>মন্থ উপদেশ দিয়াছেন.--</p>
+<p>“প্রশাসিতারং সর্বেষামনীয়াং সমনোরপি।</p>
+<p>রুক্মাতং স্বপ্নধীগম্যং বিত্তাত্বং পুরুষংপরম ॥”</p>
+<p>-মরুসংছিতা-১২।১২২ -- যিনি আরন্ধ ন্তম্ভ ( ভাটা-stalk ) পর্যান্ত সকল পদার্থের শাসনকর্তা, যিনি অণু অপেক্ষাও অণু ( অর্থাৎ, নিরাকার হক্ষ পদার্থ ), যিনি স্তবর্ণের আভার হায় ( অর্থাৎ জ্যোতি:-স্বরণ, বিজ্ঞান প্রকাশমাত্র ), যিনি স্বপ্ন- ধীগম্য (অর্থাৎ চক্ষরাদি ইন্দ্রিয় গ্রাহ্মনন, কেবল মন ছারা দর্শনীয়). এমন যে শ্রেষ্ঠ-পুরুষ ঈশ্বর তাঁহাকে অবগত হও।” কেমন করিয়া এই পরম পুরুষকে অবগত হওয়া যায় ? স্রুতি বলিতেছেন,—</p>
+<p>“ন চক্ষধা গৃহুতে নাপি বাচা</p>
+<p>নালৈক্ষেবৈত্বপদা কন্মনা বা।</p>
+<p>জ্ঞান প্রসাদেন বিশুদ্ধ সন্ত:</p>
+<p>ন্ততন্ত্ৰ তং পশ্বতে নিষ্কলং ধাৰ্যমানা: ॥"<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">1</a></sup></p>
+<p>দর্শনপ্রিচয</p>
+<p>“সম-অনোরপি”, অর্থাৎ অণু অপেক্ষাও অণু এই নিরাকার স্ক্ম-অণু ‘পুরুষ বিশেষকে’ অবগত হইতে হইলে—দর্শন লাভ করিতে হুইলে যে তত্ত্বজ্ঞান আবস্থক বৈশেষিক দর্শনকার সেই বিশেষ-জ্ঞানই উপদেশ করিয়াছেন।</p>
+<p>বৈশেষিকদর্শনের প্রবর্ত্তক কশ্তপবংশীয় ‘পরম-বিপ্র’ মহর্ষি উলুক, এবং তাঁহার রচিত দর্শনশাস্ত্রের নাম ‘উলুক্য দর্শন’। প্রবাদ আছে মাত্র তণ্ডলকণা ভক্ষণ করিয়া দেবাদিদেব মহাদেবের আরাধনায় সিদ্ধি লাভ করিয়া তাঁহারই আজ্ঞান্মসারে মহর্ষি এই দর্শন থানি লিথিয়া গিয়াছেন এবং এই জন্সই তাঁহার অপর নাম ‘কণাদ’ এবং তাঁহার প্রবর্ত্তি দর্শনের অন্ত এক নাম কণাদ-দর্শন। বৈশেষিকদর্শন ‘শান্ত শিক্ষাকরে সোপান-স্বরূপ’ বলিতে, পারা যায় : ইহাতে ঈশ্বরতত্ব, জীবতত্ব, জগতের উৎপত্তি কথন বা জীবের সহিত্র জগতের সম্বন্ধ বিচার প্রভতি দর্শনের জটিলতম বিচার- গুলির অবতারণা বা সিদ্ধান্ত নাই, আছে উক্ত তত্তগুলি সম্যকরণে যাহাতে ব্রিতে পারা যায়—প্রথম শিক্ষার্থীর মন দর্শনের উক্ত কঠিনতম প্রদ্র গ্রনির মীমাংসা-কল্পে যাহাতে ক্রমশ: প্রস্তুত হইতে পারে প্রধানত: এবংবিধ জড়-বিজ্ঞানের প্রকৃষ্ট পরিচয়, তথা পদার্থ-নিচয়ের ক্ষুদ্রতম অবয়ব পরমাণুর তন্ত্র-নির্ণয়। এই প্রধানতম উদ্দেশ্রের সন্ধান না পাইয়া বা না লইয়া বৈশেষিক দর্শনের পরবর্ত্তী ব্যাথ্যাকারগণ, "বৈশেষিকগণ", দর্শন শাস্ত্র প্রতিপান্থ উক্ত জটিলতম বিষয় গুলির বিচার বা মীমাংসা করিতে গিয়া অক্সান্স দর্শন ও আঁতি-বিরুদ্ধ কণাদ-দর্শনের নানা মত স্থাপন করিয়াছেন এবং এই প্রবচন রচয়িতাদিগের মতই পরবর্ত্তী বেদাস্তদর্শনে খন্তিত হইয়াছে। কণাদ প্রণীত বৈশেষিকদর্শন-হত্তের মূল গ্রন্থে মহর্ষি লিথিয়াছেন----</p>
+<p>বৈশেষিক দর্শন</p>
+<p>“অথাতো ধৰ্মাং ব্যাথ্যাস্থাম:।”</p>
+<p>“যতোভাদয় নি:শ্রেয়সসিদ্ধি স ধর্ম:।” --- ২য় স্তত্র।</p>
+<p>“তৰচনাদায়ায়ত্ম প্রামাণ্যম।”</p>
+<p>- ৩র হত।</p>
+<p>“ধর্ম বিশেষ প্রহতাদ দ্রব্য-গুণ-কর্ম্ম-সামান্স-বিশেষ-</p>
+<p>সমবায়ানাং পদার্থানাং সাধন্ম-বৈধন্ম্যান্ডাং</p>
+<p>তত্বজ্ঞানাৎ নিঃশ্রেয়সম।”</p>
+<p>--- ৪থ সতা। ---অথ ( শিস্তগণ জিজ্ঞাস্ত হইয়া সমবেত হওয়ায় ) অতঃ ( তাহাদের মঙ্গল হেত, তাহাদের ধর্ম বিষয়ে মতিগতি বিধান মানসে) গুরু কণাদ মনি বলিতেছেন, আমি ধর্ম (জ্ঞান ও কর্ম) ব্যাথ্যা করিব (তোমরা মনোযোগ দিয়া প্রবণ কর) । ১। যাহাতে অভ্যুদয় অর্থাৎ ইহকালে ও পরকালে স্বথ লাভ হয় এবং যদ্ধারা নিংশ্রেয়স অর্থাৎ চংখের একান্ত-নিবন্ধি হেতৃ মোক্ষ লাভ করা যায় তাহাই ধর্ম। ২। ধর্ম্মের উক্ত উভয়বিধ রূপ— জ্ঞান ও কর্ম্ম, বেদোক্ত ঈশ্বরবাক্য, স্নতরাং তাহাই প্রামাণ্য । ৩। বেদোক্ত ধর্ম-বিশেষের অন্নষ্ঠান হইতে দ্রব্য, গুণ, কর্ম, সামান্স, বিশেষ ও সমবায় এই ষড়বিধ ভাব-পদার্থের ( of these six categories ) সাধন্দ ও বৈধৰ্মজ্ঞান জনিত (their similarities &amp; dis-similarities) তত্বজ্ঞান উদ্য হইলে এবং তাহার বিকাশে নি:শ্রেয়ন বা চাথের একান্ত নিরন্তি-হেতৃ জীব মুক্তি লাভ করিতে পারে; জীবের আত্ম-পরিচয় হয় ও জীব জগৎ-কারণ পরমেশ্বরকে অবগত হইতে পারে, দর্শন লাভ করিতে পারে—ব্রন্ধজানের অধিকারী হয়। ৪। ু পূর্ব্বেই উল্লিখিত হইয়াছে, তথা-কথিত "বৈশেষিকগণ" কিন্তু এই<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">2</a></sup></p>
+<p>লশনপরিচয নানা মত স্থাপন করিয়াছেন এবং উক্ত ব্যাখ্যাগুলি পরবর্ত্তী দার্শনি পণ্ডিতগণ বৈশেষিক-স্তুকার কণাদের মত বলিয়া ধরিয়া লইয়া মহর্ষি: অহেতুক বিজ্ঞপ করিতেও ছাড়েন নাই। যথা,</p>
+<p>“ধৰ্মং ব্যাখ্যাত কামস্থ ষটপলাৰ্থাপবৰ্ণনম।</p>
+<p>সাগরং গন্তুকামশু হিমবলগমনোপমম ॥” ----ধর্ম্মব্যাখ্যা করিতে ইচ্ছুক ব্যক্তির ষটপদার্থ বর্ণন, সাগর গমনেচ্ছু ব্যক্তির হিমালয় গমনের স্তায় উপহাসাস্পদ। আমরা দেথিয়াছি – মহর্ষি কণাদই “অথাতো ধৰ্মং ব্যাখ্যাস্থামঃ” প্ৰথম হুত্ৰে এইরূপ প্ৰতিজ্ঞা করিয়া যট পদার্থের বর্ণনা করিয়াছেন। কিন্তু এই পরস্পর বিবদমান দর্শনশাস্ত্রের বিভিন্ন প্রস্থান অন্সেরণকারী পণ্ডিত-মণ্ডলী যদি একটু ধীর ভাবে বিবেচনা ক্বরিতেন তাহা হইলে কবি পুষ্পাদন্তের উক্তির তাৎপর্য্য হাদয়ক করিয়া বাগ বিতণ্ডার রথা আড়ম্বরের মধ্য হইতে অক্লেশে অব্যাহতি লাভ করিতে পারিতেন। পুষ্পদন্ত বলিতেছেন---</p>
+<p>“রুচীনাং বৈচিত্র্যাদু জুরুটিলনানপথজুষাং ।</p>
+<p>নুণামেকো গম্যস্থমলি পয়সামর্ণব ইব ॥” ---হে ভগবন জল যে পথেই যাউক না কেন পরিশেষে তাহা সমুদ্রেই যাইয়া পড়ে, সেইরপ রুচির বৈচিত্রা-ছেতু সরল বা কুটিল পথগামী মাছৰ অর্থাৎ, ক্লচির তারতন্য অহুযায়ী মাহুষ সত্যের যে প্রস্থান-বিশেষই অফুসরণ করুক না কেন, সকলেরই পক্ষে তৃমিই একমাত্র গম্য অর্থাণ স্কলের যোক্ষই একমাত্র লক্ষ্য---ব্রন্ধজ্ঞান লাভ করা স্কলেরই একার ঈষ্ণিত বস্তু। তাহাই যদি, তবে বিবাদ বা মতাস্তরের সার্থকত কোথায় !</p>
+<p>বৈশেষিকদর্শন</p>
+<p>বৈশেষিকদর্শন দশটি অধ্যায়ে বিভক্ত এবং প্রত্যেক অধ্যায়ে চুইটি করিয়া পরিচ্ছেদ আছে, ইহাদিগকে “আহ্রিক” বলে। সমগ্র দর্শনে ৩৭০টি হত্র আছে। লঙ্কেশ্বর রাবণ এই বৈশেষিকদর্শনের একজন প্রাচীন ভান্সকার। প্রশন্তপাদ আচার্য্যের ‘পদার্থ ধন্দ্র সংগ্রহ’ বৈশেষিক- দর্শন বিষয়ে একখানি প্রামাণিক বৃত্তি। উদয়নাচার্য্যে ‘কিরণাবলী- প্রকাশ' ও 'লীলাবতী-প্রকাশ' এবং মথুরানাথ তর্কবাগীশের 'কিরণাবলী- রহস্স'—ও 'লীলাবতী-রহস্স' ও পঞ্চানন তর্করডের 'পরিষ্কার' নামক ব্যাখ্যা বৈশেষিকের কয়েকথানি উপাদেয় গ্রন্থ। উপরস্ক শঙ্করমিশ্রকুত ‘বৈশেষিক-মত্রোপস্থার’, জয়নারায়ণ তর্কপঞ্চানন প্রণীত ‘কণাদিম্ত্র- বিবৃতি', বিজ্ঞানভিক্ষুর অধুনা-চুম্রাণ্য 'বৈশেষিক-বার্ত্তিক' প্রভৃতি বৈশেষিকদর্শনের গ্রন্থ-সমূহ বিশেষ ভাবে উল্লেখ-যোগ্য।</p>
+<p>প্ৰবেই উক্ত হইয়াছে, মহৰ্ষি কণাদ ষটুপদাৰ্থবাদী। কণাদ বৰ্ণিত এই ছয় পদার্থের সহিত গ্রীকুদর্শনের 'categories of objects'-এর বিশেষ সাদৃশ্য বর্ত্তমান। ছয়টি পদার্থের বিবৃতি অতীব সংক্ষেপে প্রদন্ত হইল। (क) अथम भन्ध-जया। जया (substance) नय अकांत्र, यथा--</p>
+<p>&gt;। কিতি-Solid, তগুই Earth নহে-attributive quality, smell-15</p>
+<p>२। अ9-Liquid, अहरे Water नर -- attributive quality, taste--- जम।</p>
+<p>Com-Energy, Light or Heat ace-attributive quality, Illumination-TPI</p>
+<p>बाय-Gas, air नाइ-attributive quality neither hot or cold to the touch-min 1</p>
+<p>দর্শনপরিচয 100</p>
+<p>। আকাশ বা ব্যোম-Heaven, ওধুই Ether</p>
+<p>নায় attributive quality, sound-*</p>
+<p>শুর্ Time নহে ওর্ Time নহে উভয়ই আকাশের গুণ *৭। দিক—Space φtσ−Period.</p>
+<p>৮। আত্ম-Soul, proved by the "I" idea-বিভ।</p>
+<p>৯। মন, mind, internal organ of soul.--আত্মা।</p>
+<p>ইহাদের মধ্যে প্রথম চারিটি দ্রব্য যথা কিতি, অপ. তেজ ও ব (মরুৎ) নিত্য ও অনিত্য ভেদে হুই প্রকার—পরমাণু রূপে নিত্য এ পরমাণর সজ্যাতজনিত শরীর, ইন্দ্রিয় ও বিষয়রূপে অনিতা। বৈশেষিং মতে এই চতুর্বিধ পরমাণু ও আকাশ প্রভৃতি পঞ্চদ্রব্য ( আকাশ, কাল দিক, আত্মাও মন) নিত্য। একটা কথা এখানে বলিয়া রাখা বিশে প্রয়োজন বলিয়া বোধ করি। বৈশেষিকদর্শনে “নিত্য” শব্দ বিশেষ অর্থে ব্যবহাত হইয়াছে; নিত্য দ্রব্য তাহাই, দুষ্টত: যাহার উৎশাওঁ ধ্বংস প্রতীয়মান হয় না-এই উভয় লক্ষণ যে দ্রব্যসমূহে থাটে না শ্রুতিতে কীর্ত্তিত ‘অনাদি বা অনস্ক’ অর্থে ‘নিত্য’ শব্দ বৈশেষিককা ব্যবহার করেন নাই। বৈশেষিক বলেন, আত্থা জ্ঞানের আশ্রয়, ইহা<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">3</a></sup></p>
+<p>বৈশেষিকদর্শন মানস-প্রত্যক্ষ হয়---আত্মা বিভূ, কিন্ধু শরীর-ভেদে ভিন্ন ভিন্ন। তাই শ্রীমৎ শঙ্করাচার্য্য বলিতেছেন—</p>
+<p>“দ্রব্যাস্কর্গত এবাত্মা ভিরো জীবপরতত: ।</p>
+<p>(मदा मन्द्रशाखिर्याक्षा कार्वाचलामाहचाद : ॥"</p>
+<p>--- সর্ব্ব-সিদ্ধান্ত-সংগ্রহ, বৈশেষিক পক্ষ, ৩১ সত্ত। -- দ্রবা অন্তর্গত এই যে আত্মা ইহা বিভিন্ন প্রকার, জীবস্বরূপ ও শিবস্বরূপ ( in the form of individual soul &amp; supreme soul ) I CHANI. মারুষ ও মন্তয়েতর জীব (lower animals) ইহারা জীবাত্মা (individual soul), এবং পরমেশ্বর জীবাত্মা হটতে পথক-- শুদ্ধাত্ম, শিবস্বরূপ (supreme soul)। কৃণাদ মতে 'মন অন্থ' (internal organ of the soul ), ইহা আত্মা ও স্থ-চু:থাদির প্রত্যক্ষের কারণ- 8691 quality) আত্রার করিয়া প্রত্যেক দ্রব্যই অবস্থিত। গুণ চব্বিশ</p>
+<p>প্রকার, যথা---</p>
+<p>ज्ञ-Colour, Form etc., जन-Taste or Savour ; गक-</p>
+<p>Smell or Odour : mf-Touch or Tangibility ; nent-</p>
+<p>Number : 913119-Extension or Dimension, having</p>
+<p>Length, Height, Breadth-expanse, Space ; गरदांग-</p>
+<p>Conjunction : 199 -Severalty : fauty-Dividedness or Disjunction ; May-Priority ; MARY-WICH MCR.</p>
+<p>Posteriority ; of Intellectious ; v-Pleasure;</p>
+<p>5:4-Pain; Em-Desire; (44-Aversion; 444-</p>
+<p>দৰ্শনপ্ৰিচয</p>
+<p>Effort or Volition : My-Sound ; Weight,</p>
+<p>Heaviness, Density ; IN-Fluidity ; (N-Viscidity,</p>
+<p>Vicousity or Affection ; 7:313-Impresed Intimate</p>
+<p>Influence : wire at the water Merits &amp; Demerits. (গ) ততীয় পদার্থ কর্ম। কর্মা (action) পাঁচ প্রকার, যথা---</p>
+<p>Berman-Oct (man-Movements upwards, Negative Force : অবকেপণ-নিয়ে কেপণ, Movement Downwards. Positive Force; MIANA-Contraction; MIAN- Expansion or Dilation : 117-Locomotion or General Motion ). . এই পাঁচ প্রকার কর্মা ব্যতিরেকে অপর যাহা কিছু কর্ম্ম তৎসমূদয়ই গমনের অন্তর্গত। (ম) চতথ পদার্থ সামান্ত। সামান্ত-Generality as denoted by existence, as sain Community and utals states and a জাতি : সামান্স চুই প্রকার, যথা--- অপরা---অৱ-দেশ ব্যাপী, বথা----মন্দ্রম্ব বা গোর জাতি প্রভতি (Species). (৫) পঞ্চম পদার্থ বিশেষ। বিশেষ অর্থে আত্মা, মন, কাল, স্থান, জনতের অবয়বী পদার্থ ও পরমাণু বুঝায় অর্থাৎ যে পদার্থ-ধন্দ্র ছারা পরমাণু পরস্পরের পার্শকা দিছ হয় (generality as denoted by substantiality &amp; comparatively more comprehensive and of a higher order of an orticularity of</p>
+<p>বাশষিকদর্শন</p>
+<p>যাইতে পারে।) বিশেষ-পদার্থ কেবলমাত্র পরমাণু সম্বন্ধে ব্যবহৃত</p>
+<p>হয়। জগতের সমন্ত অবয়বী-পদার্থ নিজ নিজ অবয়ব-ভেদে পৃথক</p>
+<p>বলিয়া বোধ হয়, যেমন ষট এবং পট উভয়ের মধ্যে আকার-ভেদ আছে</p>
+<p>বলিয়াই আমরা উহাদের পার্ধর্ক্য-বোধ ধারণা করিতে পারি। বৈশেষিক</p>
+<p>মতে পরমাণুরও প্রকার-ভেদ আছে, তবে তাহারা নিরবরব বলিয়া</p>
+<p>তাহাদের প্রকার-ভেদের কোন রল নিদর্শন আমরা পাই না। যে</p>
+<p>হুল্ল, অতীন্দ্রিয় পদার্থ পরমাণুদিগের প্রকার-ভেদ সংঘটিত করে</p>
+<p>(are understood as forming particularities) महर्षि</p>
+<p>কণাদ তাহাকেই "বিশেষ" আখ্যা দিয়াচেন। পাশ্চাত্য বিজ্ঞানে</p>
+<p>ইহাকে 'Sub-atomic energy' বলা যাইতে পারে। (চ) ষষ্ঠ পদার্থ সমবায়। সমবায় বা নিত্য-সম্বন্ধ, 'intimate relation or syntactical connection' বুঝায়, কিমা এক কথায়</p>
+<p>'coherence' বলা যাইতে পারে। অবয়বীর স্হিত অবয়বের,</p>
+<p>জাতির সহিত ব্যক্তিন, গুণের সহিত গুণীর, ক্রিয়ার সহিত দ্রব্যের</p>
+<p>এবং কিশ্বের সহিত নিত্য পরমাণুর যে সম্বন্ধ, তাহার নাম সমবায়---</p>
+<p>বস্তু ও সূতার যে সম্বন্ধ, তাহাই সমবার। উক্ত এই ষড-বিধ পদার্থ ব্যতিরেকে প্রশন্তপানাচার্য্য স্বরচিত “পদার্থ- ধর্ম-সংগ্রহ" গ্রন্থে "অভাবসপ্তমানাম"- এইরপ ভাবে অভাব-পদার্থের অবতারণা করিয়া অভাব (Non-existence) নামে অপর একটি সপ্তম-পদার্থের উল্লেখ করিয়াছেন। ব্রভাচার্য্যও সপ্ত-পদার্থবাদী, তিনি করাদের প্রতি কিঞ্ছিৎ কটাক করিয়া, "অভাবন্চ বক্তব্যঃ", এইরূপ বাক- চাতৃৰ্য্যে কণাদের মুখ হইতে অভাৰের কথা বাহির করিয়া লইয়াছেন</p>
+<p>Constraint and south of এবং অনেকে এই কারপেই কণাদকে সপ্ত-পদার্থবানী বলিয়া মন্ত প্রকাশ</p>
+<p>দর্শনপরিচয় করিয়াছেন। কিন্তু, সাংখ্য ও মীমাংসাদি দর্শনশান্ত্রে অভাবের বিষয় উল্লেণ থাকা সন্ত্বেও এই সকল দর্শনে কেহই অভাবকে পদার্থরূপে বর্ণনা করেন নাই। বস্তুত:, অভাব বা অস্ৎ একটি স্বতন্ত্র পদার্থ নহে---কেন, পরে উক্ত হইতেছে। অভাব চুই প্রকীর, যথা---</p>
+<p>১। সংসর্গাভাব বা সম্বন্ধের অভাব।</p>
+<p>২। অন্তোন্সাভাব বা ভেদ, যথা ঘটে পটের যে অন্তাব---এ অন্তাব “একরপে সৎ অপররূপে অসৎ।”</p>
+<p>আবার, সংসগাভাব ত্রিবিধ যথা-(ক) প্রাগ্ ভাব, (খ) ধ্বংসাভাব, (গ) অত্যস্তাভাব। (ক) পূৰ্ব্বে যাহা ছিল না, এখন আছে, তাহাই প্ৰাগ্ ভাব, যথা -- স্ত্ৰে</p>
+<p>বস্নাভাব। বস্ত্রকে 'প্রাগ সং' বস্তু বলে। (খ) পূর্ব্বে যাহা ছিল, এখন নাই, তাহাই ধ্বংসাভ ব-বিনষ্ট বস্তুকে</p>
+<p>'সদসৎ' বলে। (গ) পূর্ব্বে যাহা ছিল না এবং আর কথনও হটবে না, তাহার নাম</p>
+<p>অত্যস্তাভাব, যথা-জড়ে চেতনের অভাব বা ‘অসং’-এ ‘সং’-এর</p>
+<p>অভাব।</p>
+<p>অভাব কি? তাহার স্বরণই বা কি? অভাব 'পদার্থ' কি না? এ সকল বিষয়ের মীমাংগাচার্য্যভট্ট বেশ পরিষ্কার উত্তর দিয়াছেন, তিনি বলিয়াছেন---</p>
+<p>“ভাবান্তরমভাথে হি কয়াচিত ব্যপেক্ষরা।” ---কোনরণ বৈলক্ষণ্যের অভিপ্রায়ে এক ভাবপদার্থ অপর ভাবপদার্থের ( ষটু-পদার্থের ) অভাব-রূপে ব্যবহৃত হয়। কাজেই, অভাব লইয়া এত ‘কাটাকাটি মারামারি’ করিবার কোন আবস্তকতাই নাই ; কারণ, অভাব</p>
+<p>বৈশেষিকদর্শন বলিয়া কোন স্বতন্ত্র-পদার্থ নাই। একটি উদাহরণ লইলে বিষয়টি বেশ পরিষ্কার চটয়া যাইবে---'বেলীতে ঘট আছে' এই বাকো অভাবের কোন কথাই উঠে না। ধরিয়া রওয়া যাউক, ঘটটি স্থানান্তরিত করা হইল-কাজেই তথন বলিতে হইবে ‘বেদীতে ঘট নাই’ বা ‘বেদীতে ঘটাভাব আছে'। কাজেই 'বট আছে' একথা ব্যবহার হয় তখন, যথন 'ঘট বেদাতে থাকে' এবং যথন 'বেদীই কেবলমাত্র থাকে' তথনই ঘটাভাবের ব্যবহার হয়--অর্থাৎ, ‘ঘটের অভাব বেদীর কেবল অবস্থা’ ভিন্ন আর কিছই নহে। অভএব অভাৰ বে একটি পদার্থ তাহাতে অবশ্ব কোনই সন্দেহ নাই, তবে ইহা অতিবিক্ত কোন পদার্থ নহে : বন্ধত:. এক প্রকার ভাব- পদার্থ ই অন্য প্রকার ভাব-পদার্থের অভাব-রূপে সর্বদো ব্যবহৃত হয়।</p>
+<p>কণাদের পরমাণুবাদ। ' মহর্ষি কণাদ বলিতেছেন, পরমাণু সৎ, নিত্য, অন্থমেয়, অবিভাজ্য ও অকারণ। অকারণ এইজন্তু, যে পরমাণুই ঘট বা পট ইত্যাদির কারণ, ঘট বা পট পরমাণুর কারণ নহে। যদি আমরা ঘট প্রভৃতি অবয়ব-বিশিষ্ট স্রব্যের অবয়ব বিভাগ করিতে আরম্ভ করি, তাহা হইলে আমরা ক্রমণ: হল্প হুইতে হল্পতর, হল্পতর হুইতে হল্পতম অবয়বে উপনীত হইতে হইতে শেষে এমন অবয়বে আসিয়া পৌচিব, যাহা আর বিভাগ করা যায় না-যাহার বিভাগই হইতে পারে না ; যাহা অবিভাজ্য বা অভেন্ত, পরম হুল্ল পদার্থ, "পরমবিপ্র" কণাদ তাহাকেই "পরমাণু" আখ্যা দিয়াছেন। পরমাণু অতীব্রিয়, তাই তাহা অনুমেয় অর্থাৎ অনুমান সাপেক্ষ। পরমাণুর উৎপত্তি নাই বিনাশ ও নাই, এই অর্থে পরমাণু নিত্য। পরমাণু তাব-পদার্থের অন্তর্গত, এই অন্ত ইহা সৎ। তৃইটি</p>
+<p>) ইহাই আচীনতম পরমাপ্রাল- The first Atomic Theory ever propounded.</p>
+<p>দর্শনপরিচয পরমাণুর সংযোগে দ্ব্যণক ও করেকটি দ্ব্যণকের সংযোগে ত্রসবেণ উৎপন্ন হয় এবং এইরপে ক্রমে ক্রমে মহাবয়ব-দ্রব্য উৎপন্ন হয়। † পাশ্চাত্য বিজ্ঞানোক্ত 'molecule', ন্থাণুক হইতে মহাবয়ৰ সমন্ত অবয়ৰ বিশিষ্ট পদাৰ্থের সাধারণ নাম। অভাস্কার্যের পদার্থের নাম 'body', কণাদোক্ত धागक शाफडा विखालित ( negative 'electron' &amp; positive 'Proton.') এবং তাঁহার বিবৃত ত্রসরেণুকে উক্ত বিজ্ঞানে বিবৃত 'atom' বলা যাইতে পাবে। ‡</p>
+<p>+ "The cardinal principle of Kanada is that all material substances are aggregates of atoms. The atoms are simple &amp; eternal, the aggregates or compounds only are perishable by disintegration ... The first compound is of four atoms : the next consists of three double atoms &amp; so on. In this way two earthly atoms acting under an uuseen law, 'actista', constitute a double atom of earth : three binary atoms constitute a tertiary atom ; four tertiary atoms make a quarternary atom; so on to gross, grosser, and grossest masses of earth. In this manner the great earth is produced, the great water is thus produced from aqueous atoms, great light for luminous atoms, and great air from aerial atoms."-R. C. Dutt in 'Early Hindu Civilisation'</p>
+<p>t "Six drops of water containing several 1000 millions &amp; millions &amp; millions of atoms. Each atom is about 1/100th of an inch in diameter. Here we marvel at the minute delicacy of the workmanship. But this is not the limit, within the atom are the much smaller electrons pursuing elliptic orbits, like planets round the Sun, in a space which relatively to the size is no less roomy than the solar system. The electrons are the lightest thing known weighing 1/1840 of the lightest atom. It is simply a charge of</p>
+<p>- Martin Martin - 18 - 1985 - 1995 - 1995 - 1995</p>
+<p>বৈশেষিকদর্শন</p>
+<p>169</p>
+<p>পরমাণুর আরও একট বিশিষ্ট-পরিচয় লওয়া যাউক। মহযি কণাদ বলিতেছেন, রূপ ও মহত্ব বহির্দ্র ব্য ও তদগত ক্রিয়া গুণাদির প্রত্যক্ষের কারণ, পরমাণুর রূপও নাই মহত্বও নাই, সেইজন্স পরমাণু অপ্রত্যক্ষ। আবার মহত্বও গুণগত নহে, দ্রব্যগঁত, তাই সাধারণ ঘট এবং পটাদি দ্রবা পরমাণুর স্বরূপ নয়, ইহারা পরমাণুপুঞ্জের সমষ্টিবদ্ধ দ্রব্যাস্তর এবং এই দেবান্ধেরের নাম অবয়বী অর্থাৎ ইহাদের অবয়ব আছে। যে জাতীয় পরমাণু অবয়বীর আরম্ভক বা জনক, অবয়বীও সেই জাতীয় হটবে, পরমাণুপুঞ্জও এই জন্ম অতিরিক্ত অবয়বী। রূপ ইন্দ্রিয় গ্রাহ্য বিষয়. negative electricity wanding about alone. An atom consists of a nuclers which is usually surrounded by a girdle of electrons. It is often compared to a miniature solar system &amp; the com-parson gives a proper idea of the emptiness of an atom. The nucleus is compared to the Sun and the electrons to the planet. Each kind of atom, each chemical element has a different quorum of planet electrons-when we meet with an atom incompletely dressed and lost one or two electrons from its system we call it an 'ion.'-So far as the constitution of the atom is concerned it may be recaled that the real atom contains something which it has not entered into the minds of men to conceive. This "Something" is spread out in a manner by no means comparable to an electron describing an orbit. If the atom is excited into successively higher and higher quautum (quantum of action) states this "Something" begins to draw itself more and more together until It begins sketchily to outline an orbit and even imitates a condensation running round. And when the quantum number reaches infinity and the atom bursts, a genuine classical electron flies out and crystallises like a genii emerging from a bottle."</p>
+<p>-Sir A, S. Eddington in "Stars &amp; Atoms."</p>
+<p>দৰ্শনপ্ৰিচয 1. Jahr পরমাণুর রূপ নাই----প্রচর পরিমাণে পরমাণু মিলিত হইলেও উহা দৃষ্টি- গোচর হয় না। এস্তত:, পরমাণু অতীন্দ্রিয়, আর এই জন্সই পরমাণু ছারা সমারদ্ধ অবয়থী অঙ্গীকৃত হইয়াছে- প্রমাণ, ‘একঃ স্থুলো মহান ঘটঃ’, এই প্রত্যক অন্নভূতী। কণাদের মতে, অদৃষ্ঠ কারণ-বিশেষদারা পরমাণু সমন্দ্রের সংযোগে হইয়া বিশ্বসংসারের উৎপত্তি হইয়াছে।</p>
+<p>কিঞ্চিৎ অপ্রাসন্ধিক হইলেও এইখানে বলিয়া রাখা ভাল যে বৌদ্ধ দার্শনিকেরা কিন্তু অদুশ্র পরমাণুপুঞ্জ হইতে দুশ্র পরমাণুপুঞ্জের উৎপত্তি স্বীকার করিয়াছেন এবং তাঁহারা পরমাণু লইয়া বিশেষ ও বিশদ-ভাবে সমালোচনা করিয়াছেন : বাহুল্য-ভয়ে এন্থলে সে সকল বিষয়ের অবতারণা করা চটল না।</p>
+<p>শহৰ্ষি কণাদ এই পদাৰ্থতম্ব বিষয়ে জ্ঞান ব্যতিরেকেও মুক্তির জলা 🚑 আন্থার শ্রবণ মনন ও নিদিধাাসন আবশ্রক শ্রুতিউক্ত এই বিধি নিবয়ে বারংবার উপদেশ দিয়াছেন। তাঁহার প্রবর্ত্তিত বৈশেষিকদর্শনের কোন ম্বানেই তিনি বেদ-বিরুদ্ধ কোন কিছুরই অবতারণা করেন নাই। অধিকন্ত গ্রন্থারন্তে—১ম অধ্যায়ের ১ন আহ্রিকে, যে তৃতীয় স্ত্রের উল্লেখ করিয়া ‘বেদই ধর্মসন্বদ্ধে মুথ্য প্রমাণ’ ব্যাথ্যা করিয়াছেন, গ্রন্থ পরিসমাঞ্চিতেও সেই একই স্তত্রের উল্লেখ করিয়া উক্ত বিষয়ের গুরুত্ব ও শ্রেষ্ঠত্ব প্রতিপাদন করিয়াছেন, যথা—</p>
+<p>“তৎবচনাৎ আমায়স্ত ( বেদস্ত ) প্রমাণম ইতি।”</p>
+<p>----বৈশেষিক, ১০ম অ: ২য় আ:, ৯ম বা শেষ হতা।</p>
+<p>কণাদ্ব আরও বলিয়াছেন মনন অন্তমানের হারা সাধিত হয়, অন্তমান ব্যাপ্তিজ্ঞান না হইলে হইতে পারে না, আবার পদার্থজ্ঞান না জল্মিলে ব্যাথিজ্ঞান হয় না; কাজেই মহৰ্ষি বলিলেন, পরস্পরা-সম্বন্ধে পদার্থগুলির</p>
+<p>বৈশেষিকদর্শন বিশেষ-জ্ঞানই আত্ম-পরিচয়ের হেতু, তথা, মুক্তির উপায়। উপরস্ক আত্মা ও অনাত্মা উভয়বিধ পদার্থের জ্ঞান হইলে অনাত্মা-পদার্থ ত্যাগ করিয়া জীব আত্ম দাক্ষাৎকার লাভ করে, মোক্ষের অধিকারী হয়-ব্রন্ধজ্ঞান লাভ করিতে সক্ষম হয়। মহাভারতের মধ্যে রুফ্টেরপায়ন মহর্ষি বেদব্যাসন্ত এই গৃঢ়-রহন্সের ইঙ্গিত দিয়া তাই বলিয়াছেন—</p>
+<p>“একত্ববৃত্তি মনসোরিস্রিয়াণাঞ্চ সর্ববশ:।</p>
+<p>আন্থানোবাপিনস্তাত জ্ঞানমেতদম্ভম্ম ॥” --বৎস, বুদ্ধি, মন ও ইন্দ্রিয় সমূহকে বাহ্য-বৃত্তি হইতে নিবৃত্ত করিয়া সর্বব্যাপী পরমাত্মাতে লীন করাকেই সর্ব্বোৎক্ত জ্ঞান বলিয়া জানিও। মহর্ষি কণাদ এই বিশেষ-জ্ঞান লাভের উপায় বক্ষণ একটি প্রহুষ্ট পছারই তাঁহার বৈশেষিকদর্শনে নির্দ্ধেশ দিয়াছেন।</p>
+<p>'ওঁ হরি: ওঁ।</p>
+<p>তৈত্তিরীয় সংহিতার প্রথম কাণ্ডে প্রথম প্রপাঠকের প্রথম অণুবাকে উক্ত হইয়াছে—</p>
+<p>“বেদাস্কাবৎ কাঞ্জয়াত্মক: ।</p>
+<p>তত্র পূর্বান্মন কাণ্ডে নিত্যনৈমিত্তিক</p>
+<p>কাম্য নিষিদ্ধরূপং চতুর্ব্বিধং কর্ম্ম প্রতিপান্তম ॥</p>
+<p>অত উত্তবকাণ্ড আরম্বা:।</p>
+<p>আত্যাত্মিক পুরুষার্থসিদ্ধিশ্চ দ্বিবিধা।</p>
+<p>সভোমুক্তি ক্রমমুক্তিচেতি।</p>
+<p>অন্মাতন্তরকাণ্ডে ব্রক্ষোপদেশো</p>
+<p>ব্রক্ষোপান্তিক্ষেত্রভয়ং প্রতিপান্ততে॥”</p>
+<p>-সমগ্র বেদ হইকাণ্ডে বিভক্ত। তন্মধ্যে পূর্ব্ধকাণ্ডে, ১ম-নিত্য, ২ম – নৈমিত্তিক, এয় – কামা, ‘ ৪র্থ – নিষিদ্ধ, এই চারিপ্রকার কর্ম্মের বিষয় বর্ণিত হইয়াছে—এ সকলগুলিই প্রবৃত্তিলক্ষণাক্রান্ত ধর্ম। পর্ব্বকাণ্ড শেষ করিয়া উত্তরকাও পাঠ আরম্ভ করা কর্ত্তব্য। সন্থ মুক্তি ও ক্রমমুক্তি এই চইরপে আত্যান্তিক পুরুষার্থ-দিদ্ধি বা অপবর্গ বা মুক্তি হুই প্রকার; বেদের উত্তরকাণ্ডে এইজন্স ব্রহ্মবিষয়ক উপদেশ এবং ব্রহ্মোপাসনা এই তৃইটি বিষয় প্রতিপন্ন করা হইয়াছে—এ তৃইটিই নিযুত্তিলক্ষণাক্রাস্ত ধর্ম। বেদের প্রথম ভাগ, উক্ত পূর্বকাণ্ড বা কন্মকাণ্ড আশ্র করিয়া যে মীমাংসাদর্শন প্রবর্ষিত তাহা পূর্ব্বমীমাংসা নামে খ্যাত, এবং বেদের</p>
+<p><em>Scan pages 70–85 of the <a href="https://archive.org/details/in.ernet.dli.2015.337171">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p70-1">
+<p>--চক্ষ: দ্বারা, কি বাক্য দ্বারা, কি অপরাপর ইন্দ্রিয় দ্বারা, কি তপস্তা কিশা যজাদি কর্শ্ব ছার। তাঁহাকে প্রাপ্ত হওয়া যার না। কেবল মাত্র বিশুদ্ধ-ভাব ব্যক্তিগণ জ্ঞান-প্রসাদে ধ্যান-নিরত হইয়া স্তুতি করিলে সেই নিঙ্গৰ পরম-পুরুষকে দেখিতে পান।&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>মূল সরল-তন্বের বিভিন্ন অর্থ করিয়া ও কণাদ-হত্তের স্থানে স্থানে স্বরচিত কল্পিত-ব্যাথ্যার অবতারণা করিয়া অপরাপর দর্শনশাস্ত্র ও স্রুন্তি-বিরুদ্ধ&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>পাশ্চাত্য বিজ্ঞান উপস্থিত 'Time &amp; Space'-এ সীমাবদ্ধ ! Attributiv quality of Time-arrieved at by means of the idea ( quick or slow motion-Attributive quality of fre-Space, indicate by the idea of east &amp; west.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. ন্যায়দর্শন">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. ন্যায়দর্শন
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. মীমাংসাদর্শন">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. মীমাংসাদর্শন
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg262-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. हिन्दुत्वकी परिभाषा - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. हिन्दुत्वकी परिभाषा
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1926 -Hindutava (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. हिन्दू नाममें क्या है
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. हिन्दू नामकी उत्पत्ति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. हिन्दुस्थान और म्लेच्छस्थान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. हिन्दवानेकी ढाल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. हिन्दुत्वके तीन लक्षण
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. हिन्दुत्वकी परिभाषा
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. हिन्दुत्वकी परिभाषा
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 हिन्दुत्वकी परिभाषा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. परिभाषाकी जांच
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिन्दूजातिकी शक्ति
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 हिन्दुत्वकी परिभाषा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: हिन्दुत्वकी परिभाषा<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 हिन्दुत्वकी परिभाषा<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>हिन्दुत्वकी परिभाषा “हिन्दुत्व” और “हिन्दू-धर्म” ये दोनों शब्द “हिन्दू” शब्दसे निकले हुए हैं, इसलिये उनका अर्थ समय हिन्दू-जातिसे सम्बन्ध रवनेवाला होता है। हिन्दू-धर्मको जिस किसी परिमाणमें हमारी जातिका कोई भी अंग छूट जाय अथवा उसे अपने · धार्मिक संस्कारोंको छिपा रखना पड़े वह परिभाषा किसी काम- की न होगी। हिन्दू-धर्म वह धर्म है जो सब हिन्दुओंका सामान्य धर्म है। यह सामान्य हिन्दू-धर्म क्या हे यह जाननेके लिये हमें यह जानना होगा कि हम हिन्दू कहते किसको हैं - हिन्दू-शब्दकी परिभाषा क्या है। परंतु इस बातको भूलेकर कि हिन्दू कौन है यह जाननेका मुक्त मनले प्रयेख किये बिना हिन्दू-धर्मकी परिभाषा नहीं हो सकती, बहुतसे लोग हिन्दू धर्मकी ही पहले व्याख्या करने लग जाते हैं और हिन्दू-धर्मके कोई ऐसे लक्षण नहीं पाते जिनमें अतिव्यासिका दोप न हो और जिनमें सब हिन्दू- समाजोंका समावेश हो जाय। परिणाम यह होता है कि उन्हें ऐसे सर्व सामान्य लक्षण नहीं मिलते और लाचार होकर वे इस नतीज़िंपर) पहुंचते हैं कि अमुक जातियां हिन्दू ही नहीं हैं ! “हिन्दू ही नहीं हैं” इसलिये नहीं कि जिन लक्षणोंकी कसौटी- १०ह</p>
+<p>हिन्दुत्व पर इन्हें कसनेका प्रयत्न किया जाता है उनमें कोई अव्याप्ति दोष हो, बल्कि इसलिये कि ये जातियां उन बातोंको धर्म ही नहीं मानतीं जिनपर ये छोग अपने मनसे ही हिन्दू-धर्मकी छाप छगाना चाहते हैं ! ‘‘हिन्दू कौन है ?’’ इस प्रश्नका उत्तर देनेकी यह सचमूच ही उलटी रीति है और इससे सिख, जैन, देवसमाजी, यहांतक कि देशाभिमानी और प्रगतिशील आर्य-समाजियोंको भी मनःक्षोभ होता है। हिन्दू कौन है ? – वही जो हिन्दू-धर्म मानता है। बहुत ठीक। पर हिन्दु-धर्म क्या है? वे तत्व और नियम जिन्हें हिन्दू मानते हैं ! परन्तु इस तरह इस प्रश्नको हल करना तो एक चक्कर- के पीछे चकर लगाना है। इससे कोई निर्णय नहीं हो सकता। इस तरह भटके हुए बहुतसे लोग लौटकर आके कहते हैं, “हिन्दू तो कोई है ही नहीं?’! जिस अंगरेजने ‘हिन्दूइज्म’ शब्द गढ़ा वैसी ही बुद्धि रखनेवाला कोई अंगरेज यदि “इंग्लिशिज्य” शब्द गढे और अंगरेज-जातिके अन्दर उस ‘‘इण्ळिशिज्म (आंळ-धर्मके)” शब्दाधारपर अंगरेजोंके सर्वसामान्य धर्मसिद्धान्तोंकी जांच करने निकले और त्रिमूतिंके तत्वसे लेकर उपयुक्तताके तत्वज्ञानतक और ज्यू छोगोंसे जैकोविन छोगोंतक अनेक मतों और पंथोंको देख घबरा जाय और निराश होकर यह कहे कि, “न! अंगरेज तो कोई इस पृथ्वी-तलपर हैं हो नहीं”! ऐसा कहनेवाला अंगरेज जितना हास्यास्पद् होगा उतना ही हास्यास्पद् वह हिन्दू भो है जो कहता है कि, “हिन्दू तो कोई मनुष्य-समाज ही</p>
+<p>हिन्दुत्वको परिभाषा</p>
+<p>200 नहीं है !" इस चकरमें भटकनेवालोंकी कैसी फजीहत होती है और “हिन्दुत्व” और “हिन्दू-धर्म” इन दोनोंका भेद ध्यानमें न रखनेसे कैसी गड़बड़ मचती है यह जिस किसीको देखना हो वह प्रकाशन-पराकम करनेवाली नटेशन कंपनीकी “हिन्दुइजमके लक्षण" नामक अंगरेजो पुस्तक एक बार देख ले।</p>
+<p>हिन्दू-धर्मका अर्थ है हिन्दुओंका धर्म; और हिन्दू-शब्द “सिन्धु” से निकला हुआ होनेके कारण उसका मूल अधे उन लोंगोसे है जो सिन्धु नदीसे सिन्धु-सागर पर्यन्तके देशमें बसते हैं और इसलिये हिन्दू-धर्मका उसी धर्म या उन्हीं धर्मों से मतलब है जो इस देश और इस जातिके सहजात धर्म हैं। रादि इन भिन्न- भिन्न धर्मसिद्धा तों और आचारोंके आधारमूत कोई समन्वय हम न देख सकें तो हमें यह कहना होगा कि हिन्दू-धर्म कोई सामान्य धर्म नहीं है, बल्कि यह कई ऐसे धर्म-सम्प्रदायोंका समूह है जो संवदाय परस्परसे भिन्न अथवा परस्परके विरोधी भी हैं। पर सामान्य हिन्द्र धर्मकी पहचान करनेमें असमय होकर कोई किसी भी हालतमें यह नहीं कह सकता कि हिन्दू तो कोई राष्ट्र या मानव समाज ही नहीं है, न कोई किसी हिन्दू-संप्र- दायको यह कहकर चोट पहुंचा सकता है कि अमुक संप्रदाय हिन्दू ही नहीं है।</p>
+<p>इस प्रबन्धकी मर्यादा हमें विस्तारसे हिन्दू-धर्मके लक्षणोंकी चर्चा करनेका अवसर नहीं देती। हम ऊपर यह कह चुके हैं कि शहिन्द्र-धर्म क्या हे ?” इसकी जांच तो तब आरम्भ हो सकती</p>
+<p>हिन्दुत्व है जब हिन्दुत्वके लक्षण निश्चित करके यह सम्यक् रूपसे जाना जाय कि "हिन्दू कौन है ?" और यहां हमें हिन्दुत्वके उन् लक्षणों- को देखना है जिनसे हम यह जान सकें कि हिन्दू कोन है;अर्थात हिन्दू-धर्मके लक्षणोंकी चर्चा इस प्रबंधकी मर्यादाके बाहरका विषय है। यहां उसका उतने ही अंशमें विचार करना होगा जितने अंशमें प्रस्तुत प्रतिपाद्य विषयके साथ उसका संबंध है। हिन्दू-धर्म किसी एक धर्म-सम्प्रदायका नाम नहीं प्रत्युत उन सब संप्र- दायोंका समष्टिरूप नाम है जो संप्रदाय अपनेको हिन्दू मानते हैं। परन्तु साधारणतः "हिन्दू-धर्म" इन शब्दोंका प्रयोग उस धर्म-संप्रदायके लिये किया जाता है जिसे हिन्दुओंमेंसे अधि- कांश लोग मानते हैं। यह स्वाभाविक है कि किसी धर्म-संग्रदाय, देश या जातिका नाम उस धर्म, देश या जातिके किसी ऐसे विशिष्ट खरूपपर रखा जाय जिस खरूपको अधिकांश लोग मानते हैं। (नित्यके व्यवहारमें इससे बड़ा सुभीता भी होता है। परन्त इस प्रकारसे कोई नाम सुभीतेका होनेपर भी यदि उससे भ्रम फैलता हो, हानि होती हो तो केवल सुभीतेके ख्याल- से अपनी न्यायान्याय-विवेक-बुद्धिको अन्ध न होने देना चाहिये 🖡 हिन्दुओंमें अधिकांश लोग ‘‘श्रु तिस्मृतिपुराणोक्त धर्म” अधवा “सनातनधर्म” नामसे जो पुकारा जाता है उस धर्मके मानने- वाले हैं। इस धर्मको यदि “वैदिकधर्म” कहें तो इसमें भी कोई आपत्ति नहीं हो सकती । परन्तु, इस बहुजन-समाजके अतिरिक्त ऐसे भी कुछ हिन्दू हैं जो कुछ पुराणोंको सर्वथा या अंशतः नहीं</p>
+<p>हिन्दुत्वकी परिभाषा मानीते, कुछ ऐसे हैं जो कुछ स्मृतियोंको नहीं मानते और कुछ रोसे हैं जो श्र तियोंतकको नहीं मानते । परन्तु यदि आप बहुजन- समाजके धर्मको ही हिन्दू-धर्म मानते और उसका नाम “कट्टर हिन्दू-धर्म" रखते हैं तो जो अन्य सद्भिन्न धर्म-संप्रदाय हैं उन्हें इस तरह अपना हिन्दुत्वके दायरेसे अन्यायपूर्वक बाहर किया जाना और बहुजन-समाजका हिन्दुत्वका इंजारा ले लेना कभी अच्छा नहीं लगता और यह ठीक भी है। अल्प-संख्यक संप्रदायों 🔶 का भी कुछ नाम होना चाहिये। पर जब आप कट्टर सनातन- धर्मको हो हिन्दू-धर्म मानेंगे तो इसका यह मतलब होगा कि जो कट्टर सनातनधर्म नहीं है वह हिन्दू-धर्म नहीं है। और इसके बाद फिर यह भी हुआ कि सनातनधर्मसे भिन्न संप्रदायवाले हिन्दू ही नहीं हैं! परन्तु यह निर्णय उन लोगोंको भी असहा माळूम होता है जो इस वादके पूर्व पक्षकों मानकर उस निग्रह- कोटिमें पहुंचते हैं जहां वे उहरना नहीं चाहते, पर जहांसे निक- लना भी नहीं जानते ! इस तरहसे हमारे लाखों सिख, जैन, लिंगायत और आर्यसमाजी भाई, यदि उनसे कहा जाय कि अब आप लोग हिन्दू नहीं रहे तो इसे अपना अपमान समभेंगे और इससे उन्हें बड़ा कोध होगा। परन्तु इसके साथ ही इन्हीं लोगोंमें कुछ ऐसे भी लोग हैं जो यह मान बैठे हैं कि हिन्दू होना- अपने बापदादोंकी जातिमें बने रहना यही है कि जिन अन्ध- चिश्वासकी बातोंको हम नहीं मानते उन्हें मानें अथवा अपनी जातिसे अलग हो जायँ । १२०</p>
+<p>हिन्दुत्व</p>
+<p>इस प्रकार वैमनस्य उत्पन्न होनेका कारण अधिकांशमें यही है कि बहुजन-समाजके धर्मको ही हिन्दू-धर्म कहनेमें भूल हुई है। या तो इस शब्दका अनुचित अर्थ करके हिन्दुओंके सब संग्रदा- योंको ही हिन्दू-धर्म कहना चाहिये, या ऐसा न कर सके तो इस शब्दका व्यवहार ही बन्द कर देना चाहिये। बहुजन-हिन्दू-समा. जके धर्मका परंपरासे चला आया हुआ जो ‘स्तनातनधर्म’’ या “श्रुतिस्मृतिपुराणोक्त धर्म” अथवा “बैद्क धर्म” नाम है वह बहुत ठीक है; बाकी जो अन्य संप्रदाय हैं चे अपने नामसे प्रसिद हैं हो, जैसे सिख-धर्म, आर्य-धर्म, जैन-धर्म, बौद्ध-धर्म इत्यादि। जब इन सब धर्मांका अन्तर्भाव एक ही नाममें करनेकी आवश्य- कता होती है तभो उन सबको एक साथ उनके सर्वसामान्य नाम “हिन्दू-धर्म” से अभिहित करना समुचित होता है। ऐ ना करनेसे अर्थ भी स्पष्ट होता है, छोटेसे नाममें अभिप्राय भी पूरा व्यक्त हो जाता है और कोई संदग्धिता भी नहीं रह जातो । इससे अख्पसंख्यक छोगोंके मनका सन्देह और बहुसंख्यक छोगोंके चित्तका असन्तोष दोनोंका ही निवारण हो जाता है और वह अवसर मिलता है जब हम सब हिन्द्र एक प्राण होकर, एक जाति और एक संस्कृतिकी पुराण-पवित्र वैभवसंपन्न विजयवै- जयन्तीके नीचे बन्धु-बन्धुके नाते एक होकर रहते हैं ।</p>
+<p>अखिल मानव-जातिकी बात छोड़ दें और केवल हिन्दुओंका ही विचार करें तौभी यह स्पष्ट है कि हिन्दू-जातिमेंसे किसी भी समाज के धार्मिक विचारों और संस्कारोंके सबसे प्राचीन प्रन्थ वेद हैं।</p>
+<p>हिन्दुत्वकी परिभाषा</p>
+<p>१११ सप्त सिन्धुओंका वैदिक राष्ट्र अनेक उपजातियों और श्रेणियोंमें बँटा हुआ था। उस समय बहुजन-समाजका जो धर्म था, हम उसे सुभोतेके ख्पालसे वैदिक धर्म कहते हैं, परन्तु उस समय भी सप्तसिन्धुओंमें ही एक ऐसा अव्य-संख्यक समाज था जो वैदिक धर्म नहीं मानता था। पण्णी, दास, वात्य तथा और भी अनेक समाज ऐसे थे जो अनेक बार वैदिक धर्मको माननेसे इन्कार करते थे और कोई कोई तो चैदिक धर्मके माननेवाले कभी थे ही नहीं। तथापि उन्हें यह चैतन्य था कि जाति और राष्ट्रके बन्धनसे हम खब एक हैं। वैदिक धर्म नामसे पंकारा जानेवाला एक धर्म-संप्रदाय उस समय था। परन्त वैदिक धर्म और “सिन्धु-धर्म” दोनों चोजें एक नहीं थीं, कारण यदि “सिन्ध-धर्म” इस नामकी सृष्टि उस समय की जाती तो उस नाममें स्वभावतः हो केवल वैदिक धर्म नहीं, प्रत्युत उन सब धर्मांका अन्तर्भाव होता जो संत्रसिन्धु-प्रदेशमें उस समय विद्यमान थे। इष्टका समावेश और अनिष्टका त्याग करनेकी रीतिसे सिन्धुओंकी जाति बढ्ती-बढुती विशाल हिन्दू-जाति हुई और</p>
+<p>स्थान-सिन्धुस्थान-बढ्ता-बढता हिन्दुओंका सिन्धओंका स्थान-हिन्दुस्थान बन्गया। इस जातिके वैदिक तथा अवैदिक मतांके प्रवर्तकोंने अनेक अनुभव प्राप्त करके अनेक तत्वोंका आविष्कार करके और अनेक वस्तुओंका ज्ञान संपादन करके निस्ततमसे) उच्चतमतक, अणुसे आत्मातक, परमाणुसे पर- ब्रह्मतक संपूर्ण चराचर छुष्टिकी तत्कालसंभव चिकित्सा और</p>
+<p>हिन्दुत्व ११२ परीक्षा करके विचार-सृष्टिके गुहातम रहस्योंका पता लगाकर और परमानंदके उच्चतम नभोमंडलमें विहार करके एक ऐसा समी. करण ढूंढ़ निकाला जिससे सत्यकी खोजमें प्रवृत्त प्रत्येक सत्या. न्वेषीके वित्तका समाधान होता है-चाहे कोई एकेश्वरवादी हो, हैत विश्वासी या अनीश्वरवादी हो। उस समीकरणका ध्येय सत्य है और उसका साधन आत्मानुभचे । वह समीकरण केवल वैदिक नहीं है, केवल अवैदिक भी नहीं है। वह दोनोंका मेल है। वह प्रत्यक्ष धर्मका अनुभव-सिद्ध शास्त्र है और वही हिन्दू- धर्म है। वैदिक, सनातनी, जैन, बोद्ध, सिख-इन सब मतमता न्तरोंका एकीकरण करके जो निर्णायक सत्य तत्व निकलते हैं उन्हीं सत्य तत्वोंका सत्यत्व ही “हिन्दू-धर्म” है। जो जो धर्म- सिद्धान्त और धर्म-संप्रदाय “सप्तसिन्धु” नामसे विख्यात भूमिमें तथा भावी विराट सिन्धुस्थान या हिन्दुस्थानमें उत्पन्न हुए उन सबका अन्तर्भाव हिन्दूधर्मके अन्दर होता है और वे सब हिन्दू-धर्मके प्राणभूत अङ्ग हैं।</p>
+<p>इस प्रकार “वैद्कि धर्म” या “सनातनधर्म” हिन्दू-धर्मके अन्तर्गत अन्य संप्रदायोंके समान एक संप्रदायमात्र है, फिर उस संप्रदायको माननेवालोंकी संख्या चाहे कितनी ही बड़ो हो। हिन्दू-धर्म-विषयक स्वर्गवासी लोकमान्य पण्डित बाल गंगाधर तिलककी जो</p>
+<p>प्रामाण्य बुद्धिर्वेदेषु साधानानामनेकता ।</p>
+<p>ं उपास्यानामनियम एतद्धर्मस्य लक्षणम् ॥</p>
+<p>हिन्दुत्वकी परिभाषा</p>
+<p>११३ यह व्याख्या है वह इसी "सनातन" हिन्दूधर्मकी है।</p>
+<p>“चিत्र- मय जगत्” में एक ऐसा विद्वत्तापूर्ण लेख लिखकर कि जिसपर उनके प्रचंड पाण्डित्य और प्रगाढ़ ज्ञानकी छाप लगी हुई हे. उन्होंने इस ‘‘नास्ति” पक्षकी व्याख्याको “अस्ति” पक्षमें ह्यान्तरित करनेका प्रयत्न किया था और उसमें उन्होंने यह बता विया था कि हमारी यह व्याख्या इस समय जिसे साधारणतः हिन्दू वर्म मानते हैं उसीके विषयमें है-हिन्दुत्वके विषयमें नहीं। यही नहीं, बहिक उसी लेखमें उन्होंने यह भी कह दिया था कि इस व्याख्यामें आर्यसमाजियोंका अन्तर्भाव नहीं किया जा सकता, यद्यवि राष्ट्रीय और जातीय द्वष्टिसे आर्यसमाजी भी हिन्दू ही हैं। लोकमान्यकी यह व्याख्या अपने मर्यादित अर्थमें उत्तम है, पर यह व्यापक हिन्दूधर्मकी वास्तविक व्याख्या नहीं हो सकती-हिन्दुत्वकी तो है ही नहीं। वह केवल ‘‘श्रु तिस्मृति पराणोक्त" लक्षणोंसे युक्त जो "सनातनधर्म" है उसीकी व्याख्या है, और यह धर्म-संप्रदाय अन्य सब संप्रदायोंकी अपेक्षा अधिक लोकमान्य होनेके कारण इसीको लोग “हिन्द- धर्म" कहते हैं। परन्तु तत्वतः यह ठीक नहीं है।</p>
+<p>इस प्रकार व्युत्पत्ति और प्रत्यक्ष व्यवहारकी द्रष्टिसे और केवल सांप्रदायिक बातोंमें ही, "हिन्दू-धर्म" हिन्दुओंका धर्म होनेसे (और धर्म शब्दका अर्थ केवल संप्रदाय हो न होनेसे ) हिन्दू-धर्ममें उन सब विशेषताओंका समावेश होता है जो प्रत्येक हिन्दूमें पायी जाती हैं। हम पहले यह देख चुके कि हिन्दू होनेका सबसे मह-</p>
+<p>हिन्दुत्व શ્રેષ્ઠ त्वका लक्षण यह है कि यह भूमि जो सिन्धु-नदीसे सिन्धु-सागर- पर्यन्त फैली हुई है वह उसकी मातृभूमि और पितृभूमि हो --- उसके ऋषियों और पूर्वपुरुषोंकी भूमि हो । जिन सब धर्म-संप्रदा- योंको हम वैदिक अथवा अवैदिक “हिन्दू-धर्म” कहते हैं वे सब धर्म संप्रदाय और उनके प्रवर्त्तक तथा उनके द्वारा “सत्तत्व” के दृष्टन करनेवाले डनके सब अनुयायी इसी भूमाताकी सन्तान हैं। हिन्दू-धर्मके सब देखों और संप्रदायोंके लिये ‘सिन्धुस्थान’की भूमि दिव्यभूमि है। इसी भूमिमें उन्होंने ईश्वरीय ज्ञान लाभ किया, इसी भूमिके मानवी मनमें वे सब पंथ और संप्रदाय उदित हुए। जिस प्रकार स्वयं पतितपावनी गंगानदी यद्यपि साक्षात् विष्णु-भगवान्के</p>
+<p>पद्-कमलोंसे निस्सरित होती है, तौभी कट्टरसे कट्टर कमठ हिन्दू भी सामान्य विचारमें उसे हिमालयकी ही कन्या मानता है उसी प्रकार यह भूमि जिसके तत्वज्ञानके धार्मिक रूपमें उसे हम “हिन्दू-धर्म” कहते हैं, वह उस तत्वज्ञानकी मातृभू और पितृभू है। हिन्दुत्व- का दूसरा महत्वपूर्ण लक्षण यह है कि हिन्दू अपने हिन्दू माता- पिताका ही वंशज होता है, प्राचीन सिन्धुओं और उनसे निकली हुई हिन्दू-जातिका रक्त अपने अन्दर होनेका दावा करता है । हिन्दू-धर्मके भिन्न-भिन्न धर्म-संप्रदायोंपर भी यह लक्षण पूरे तौर- पर घटता है। कारण, ये सब पंथ और संप्रवाय हिन्दू-ऋषियों और तत्वद्रष्टाओंने ही प्रस्थापित और आविष्कृत किये हैं। और इसलिये ये सब पंथ और संप्रदाय सप्त-सिन्धुओंके तत्व-ज्ञान-तरु-</p>
+<p>हिन्दुत्वकी परिभाषा</p>
+<p>884, ही पछ फूल हैं। हिन्दू-धर्म हिन्दुओंकी नैसर्गिक परिस्थित तेर विचारप्रणालीका ही विकास नहीं बल्कि हिन्दू-संस्कृतिका गी विकास है। वैदिक कालमें या बौद्ध, जैन आदि संप्रदा- गोंके उद्यकालमें अथवा उससे भी आधुनिक चैतन्य, चकघर, ासव, नानक, दयानन्द अथवा राजा राममोहनरायके समयमें जब-जब जो-जो हिन्दू-धर्ममें विचार-कांति हुई,उस प्रत्येक कांति के समय ज्ञात हुई परमोच आनन्दकी अनुभूति जिस भाषा और जिन लाक्षणिक शब्दोंद्वारा अभिवयक्त हुई, वह भाषा और वे शब्द, उनकी कथा और उनका तत्वज्ञान, उनके द्वारा विवादित और खोकत सिद्धान्त, इन सबपर हिन्दू-संस्कृतिकी ऐसी वज्र- प्राय छाप लगी हुई है कि वह कभी मिट नहीं सकती। हिन्दू- धर्मके सब संप्रदाय हिन्दू-संस्कृतिके ही वायुमण्डलमें जनमे हुए हैं और उसीमें उन की जीवन-रक्षा और वृद्धि हुई है; उसी प्रकार प्रत्येक हिन्दूका धर्म उसकी जन्मभूमिसे इतना अभिन्न प्राण है कि यह भूमि प्रत्येक हिन्दूके लिये केवल पितृभूमि ही नहीं प्रत्युत पुण्यभूमि भी है।</p>
+<p>हां, यह भारतभूमि, यह सिन्धुस्थान, यह हमारा देश सिन्धुसे सिन्धुतक जो फैला हुआ है, हमारी पुण्यभूमि ही है, कारण इसी भूमिमें हमारे घर्मप्रवर्त्तक उत्पन्न हुए, इसी भूमिमें वे ऋषि उत्पन्न हुए जिन्हें चेदमंत्रोंके दर्शन हुए। उन वैदिक ऋष्योंसे लेकर दयानन्दतक, जिनसे महावीरतक, बुद्धसे नागसेनतक, नानकले गोविन्दतक, बंदासे वसवतक; चन्द्र- 285-</p>
+<p>हिन्दुत्व धरसे चैतन्यतक, रामदाससे राममोहनतक हमारे सबगुर और महापुरुष इसी भूमिमें पैदा हुए और इसी भूमिमें पछे और फले फूले। इस भूमिकी रजके प्रत्येक कणसे उनके पदस्पर्शकी ध्वनि प्रतिध्वनित होती है। इस भूमिकी सब नदियां पवित्र हैं और उनसे इसकी वनश्री पावन हुई है; कारण, मानवी जीवन, आत्मा और परमात्मा, ब्रह्म और माया-इन गृढतम प्रश्नोंका परम विचार हमारे परम पूज्य ऋषियों और आचार्यांने इन्हें नदियोंके शीतल चन्द्रप्रकाशसे रम्य तटपर अथवा तरुलताओंके कुझमें बैठकर हो किया था। इस भूमिके प्रत्येक गिरि और कन्दरामें कपिल और वियास, बुद्ध और शङ्कराचार्य, शंकर और रामदासकी स्मृति-समीर बह रही है। कहीं भगीरथने राज्य किया है, कहीं कुरुक्षेत्र विद्यमान है। कहीं रामचन्द्रके वनवासका प्रथम प्रस्थान है, कहीं जानकीके सुवर्णमृग- दर्शनका स्थान है। इस यमुनातीरपर खड़े गोपाल रूण्णने अपनी विश्वविमोहिनी मधुर मुरली बजायी और वहां गोकुलके गोए उसकी ध्वनिपर आनन्दोन्मत्त होकर नत्य करने लगे। यह बोधिवृक्ष खड़ा है, वहां वह तपोचन है। यहां महावीरने निर्वाण लाभ किया । वहां गुरु नानककी संगत “गगन थाल रविचं दीपक बने” वाली आरती गा रही है। उस राजा गोपीचंद्रे राजपाटपर लात मारकर यहीं योगीका वेश ढिया और भिक्षा- पात्र हाथमें छे भगिनीके द्वारपर "मैया, भिक्षा दे" की पुका की। यहां बन्दा बहादुरके पुत्रको बोटी बोटी काटकर उसने</p>
+<p>हिन्दुत्वकी परिभाषा</p>
+<p>११७ बापके सामने उसका वध किया गया और मृतप्राय पिताने भी हिन्दूधर्मको नहीं छोड़ा, इसलिये उसके मुखमें उसके वीर तनयका रक्ताक्त हृदय करूरतासे ठूंसा गया। यहांके प्रत्येक स्थान और पाषाणमें किसी न किसी हुतात्माकी पुण्यकथा संचित हुई है। हे जननी जन्मभूमि! तेरो प्रत्येक रजःकणिका यज्ञभूमि हो गयी है । 'जहां रूण्णसार मिलता है', वहीं नहीं, काश्मीरसे कन्याकु गारीतक समय भारतभूमि यज्ञभूमि है, जो ज्ञानयज्ञ अथवा आत्मयज्ञसे पतितपावनी हुई है। इसलिये यह भारतभूमि, यह सिन्धुस्थान प्रत्येक हिन्दूके लिये पितृभू है और पुण्यभू भी।</p>
+<p>इसलिये ऐसे मुसलमान और कित्तान जो जबर्दस्ती धर्मच्युत करके परधर्ममें मिलाये गये और इललिये अन्य हिन्दुओंके साध जिनकी यही मातृपितृभूमि है, हिन्दू-संस्कृतिके अधिक भागको , जो अब भी मानते हैं-जिनकी भाषा, व्यवहार-शास्त्र, रीति- रस्म, लोकिक मनःसंस्कृार और इतिहास अनेकांशमें अन्य हिन्दुओंके ही समान हैं-ऐसे मुसल्मान और किस्तान-“पुण्यभू” को उपयुंक्त लक्षणमीमांसाके कारण कदापि हिन्दू नहीं माने जा सकते । कारण अन्य हिन्दुओंके समान उनके लिये भी हिन्दुस्थान पितृभूमि है पर पुण्यभूमि नहीं है। उनकी पुण्यभू यहां ने बहुत दूर अरबमें या फिलस्तीनमें है। उनके पुराण और अवतार, उनकी कथाएं और उनके धर्मवीर इस भूमिके जने नहीं है) और इसलिये उनके नामों और उनकी आकांक्षाओंमें</p>
+<p>हिन्दुत्व परायापनकी गन्ध आती है। उनकी निष्ठा वंटी हुई है। उनमें कुछ लोग जैसा कि कहा करते हैं वैसी ही यदि उनकी निष्ठा ह तो कोई चारा भी नहीं है-उन्हें अपनी पुपयभूमि अपनो पितृ भूमिसे 'गरीयसी' मानना ही होगा और उसीकी अधिक भावन ओ भक्ति करनी होगी। यह बिलकुल स्वाभाविक है। हम इस लिये उन्हें बुरा नहीं कहते, न इसपर अश्रूपात ही करते हैं। ह जो बात है उसीको सामने रख रहे हैं। हिन्दुत्वके लक्षण क्या यह निश्चित करनेका यहांतक प्रयत्न किया। उससे यह मालू हुआ कि बोहरा और ऐसे ही अन्य मुसलमान या किस्तानों हिन्दुत के और सब लक्षण हैं पर एक लक्षण नहीं है-कि हिन्दुस्थानको अपनी पुण्यभू नहीं मानते ।</p>
+<p>यहां यह प्रश्न नहीं है कि कौन धर्म अच्छा है और किस धमको मानना चाहिये और न यहां परमात्मा,आत्मा और जीव. त्माके संबंधमें हो कोई नया सिद्धान्त प्रतिपादित करना है कोरण, हमारा अन्तःकरणवृत्तिसे ही यह प्रामाणिक विश्वाह है कि हिन्दू तत्वज्ञान – हम किसो संप्रगय विशेषकी बात नई कहते-हिन्दू तत्वज्ञान-उस पराकाष्ठावते पहुंचा हुआ है हि मानवी कल्पनाशक्तिमें अब कोई ऐसी बात नहीं रह गयी है बि उससे अज्ञे यके संबंधमें तो क्या, अज्ञातके संबंधमें भी कोई न कल्पना निकल सके अथवा ''तत्" और ''त्वम्'' की कोई न मीमांसा हो सके। आप कौन हैं ? एकेश्वरवादी, जगदीश्वरवादी निरीश्वरवादी, नास्तिक्पवादी; कौन हैं ? जो कोई हों, यह</p>
+<p>हिन्दुत्वको परिभाषा</p>
+<p>१११ आपके लिये पूरा अवलर और अवकाश है, जिसमें हे आत्मन् ! सब मन्दिरोंके इस मन्दिरमें आकर जो किसी वैयक्तिक नींवपर नहीं बल्कि अटल, अचल, व्यापक सत्यकी नींवपर उठा हुआ है, तुम चाहे जितने ऊंचे उडकर ऊंचेसे ऊंचे और परमसुखधामकों प्राप्त कर सकते हो । कहां अपनी छोटीसी सुराही लेकर जलके छिये कुओंकी तलाशमें भटक रहे हो, जब खड़े हो स्फटिकसे खच्छ सछिलकी स्रोतखती पतितपावनी महानदी गङ्गाके तटपर ! क्या तुम्हारी नसोंमें प्रवाहित होनेवाळा हमारे तुम्हारे पूर्वजीका रक्त तुम्हें उन प्रिय दूश्यों और प्रेमबंधनोंका स्मरण नहीं कराता, जिन्हें काटकर जबर्द्स्ती खड़की धारपर तुम हमसे अलग किये गये ? आओ भाई, अपने भाई-बहनोंमें लौट आओ, देखो, अपने बिछुड़े हुए भाईका खागत करनेके लिये अपने हृदयका कपाट खोलकर ये अपनी आलिङ्गनोत्सुक बाहें फौलाये हुए हैं। कहां तुम्हें उपा- सना करनेकी इतनी स्वाधीनता मिलेगी जिननी इस पुण्यभूमिमें, जहां महाकालके मन्दिरकी सीढ़ियोंपर खड़ा होकर चार्चाक भी नास्तिक-दर्शनका उपदेश दे सकता है ? कहां इससे अधिक समाज-संघटनको स्वाधीनता पाओगे जितनी इस हिन्दू-समाजमें, जहां विहारके पारलीपुत्रसे काशीके पण्डितोंतक, सन्थालोंसे राजपूतानेके राजावसादोंतक, सबके अपने अपने विशिष्ट समाज हैं-सब अपने अपने विशिष्ट समाज बना सकते और संघटित कर सकते हैं। सच है-</p>
+<p>यदेहास्ति न सर्वत्र यन्नेहास्ति न कुत्र चित्।</p>
+<p>1 200</p>
+<p>हिन्द्रत्व 230 यहां जो है वह सब जगह नहीं मिलेगा; यहां जो नहीं है वह कहीं भी न मिलेगा। संसारमें जो कुछ है, वह यहां मौजूद है। तुम जो जाति, रक्त, संस्कृति और राष्ट्रीयताके बन्धनोंसे हिन्दू ही हो और जिसे हिंसाके हाथने ही अपने पितृ गृहसे जबईस्ती खींच लिया, तुम्हें यही करना है कि अपनी अनन्य भक्ति अपनो इस माताको अर्पण करो और इसे केवळ पितृ-भू नहीं, पुण्यभूमि मानकर पूजो और इस तरह फिरसे हिन्दूसंघमें आ जाओ। हिन्दू जाति अत्यन्त प्रसन्न चित्तसे तुम्हारा स्वागत करेगी।</p>
+<p>वोहरा, खोजा, मेमन तथा अन्य मुसलमानों और ऐसे ही किस्तानोंके लिये यही रास्ता खुला है और यह केवल उनकी मर्जीवर है कि वे इसे ख़ीकार करें या न करें। परन्तु जबतक वे इस मार्गपर नहीं है तबतक हम उन्हें हिन्दू नहीं कह सकते। यहां यह बात ध्यानमें रखनी चाहिये कि हम हिन्दुत्वके लक्षणों- की जांच कर रहे हैं और इसलिये किसी पक्ष या पूर्वग्रहके अनु- कूल अर्थ निकालनेके लिये विवेच्य विषयके विवेचनमें खींच-तान करना केवल अन्याय होगा।</p>
+<p>तात्पर्य, हिन्दू वही है जो सिन्धु नदीसे सिन्धु-समुद्र पर्यंत विस्तृत इस देशको अपनो पितृ-भू मानता है; जो रक्त-संबंधसे उस जातिका वंशधर है जिसका प्रथम उद्गम वैदिक सप्त-सिन्धु- ओंमें हुआ और जो पीछे बराबर आगे बढती अन्तर्भूतको पचाती और उसे महनीय रूप देती हिन्दू-जातिके नामसे विख्यात हुई; जो उत्तराधिकार सम्बन्धसे उसी जातिकी उस संस्कृतिको</p>
+<p>हिन्दुत्वकी परिभाषा</p>
+<p>1828 अपनी संस्कृति मानता है जो संस्कृति संस्कृत भाषामें संचित और जातिके इतिहास, साहित्य, कला, धमशास्त्र, व्यवहारशास्त्र, रीति-नीति, विधि-संस्कार, पर्व और त्योहार-इनके द्वारा अभि- व्यक्त हुई है; और जो इन सब बातोंके साथ इस देशको अपनी पुण्य-भू, अपने अवतारों और ऋषियोंको, अपने महापुरुषों और आचार्यों की निवास-भूमि तथा सदाचार और तीर्थयात्राकी भूमि मानता है। हिन्दुत्वके ये लक्षण है-एक राष्ट्र, एक जाति, और एक संस्कृति । इन सब लक्षणोंका अन्तर्भाव करके संक्षेपमें यों कहा जा सकता है कि हिन्दू वह है जो सिन्धुस्थानको केवल पितृभू नहीं, पुण्य-भू भी मानता है। हिन्दुत्वके प्रथम दो लक्षण- राष्ट्र और जाति-"पितृ-भू" शब्दमें आ जाते हैं, और तीसरा लक्षण-एक संस्कृति-“पुण्य-भू” शब्दसे मुख्यतः प्रकट होता है, क्योंकि संस्कृतिमें सब संस्कार आ जाते हैं और संस्कृति ही किसी भूमिको पुण्य-भूमि बनाती है। यह परिभाषा और भी संक्षिप्त निम्नलिखित अनुष्टुपमें की जा सकती है ---</p>
+<p>आसिन्धु सिन्धुपर्यत्ता यस्य भारतभूमिकां।</p>
+<p>पितृ-भूः पुण्य-भूश्चे व स वै हिन्दुरितिस्मृतः ॥</p>
+<p>अवतक हिन्दुत्वका जो स्थूल विवेचन किया गया उससे “हिन्दुत्व” के मुख्य लक्षणोंका बोध करानेवाली एक काम चलाने लायक परिभाषा तैयार हो गयी। अब यह सर्वसामान्य परिमाषा किस प्रकार सर्वत्र घटती है यह देखना बाकी है। यह काम कुछ खास उदाहरण लेकर और जिन उदाहरणोंके कारण यह परिभाषा करनेकी आवश्यकता पडो ऐसे ही उदाहरण लेकर किया जा सकता है। इस परिभाषाको निश्चित करते हुए, हमने इस बातकी सावधानी रखी है कि इसमें अतिव्याप्तिका दोष न आने पांचे। अब कुछ खास उदाहरण लेकर उनपर इस परि- भाषाको हम यथार्थमें घटा सके तो यह निश्चय हो जायगा कि इसमें जैसे अति-व्याप्तिका दोष नहीं है, वैसे ही अव्याप्तिका भी दोष नहीं है।</p>
+<p>हिन्दुओंमें जो दैशिक विभाग हुए हैं वे इस परिभाषासे पूण सुसंगत हैं, यह उन विभागोंको देखनेके साथ ही प्रतात हो जायगा। हमारी परिभाषाका मूलतत्व "आसिन्धु सिन्धु- पर्यन्ता” भूभि है। हमलोगोंमेंसे बहुतसे लोग सिन्धु नदीके उस पारकी भूमिमें वास करते हैं। तथापि जब किसी नदीके तटका</p>
+<p><em>Scan pages 121–138 of the <a href="https://archive.org/details/wg262">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. हिन्दुत्वके तीन लक्षण">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. हिन्दुत्वके तीन लक्षण
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. परिभाषाकी जांच">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. परिभाषाकी जांच
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,923 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-bange-samskrita-carca-text/chapter.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>বঙ্গে সংস্কৃত-চচ্চা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+বঙ্গে সংস্কৃত-চচ্চা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">বঙ্গে সংস্কৃত চর্চা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+বঙ্গে সংস্কৃত-চচ্চা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+বঙ্গে সংস্কৃত-চচ্চা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+বঙ্গে সংস্কৃত-চচ্চা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বঙ্গে সংস্কৃত চর্চা–- ২য় প্রস্তাব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. বঙ্গে সংস্কৃত চর্চা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. যৌবনবিবাহ ও ত্রাক্মসমাজ। (৩)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বঙ্গে সংস্কৃত-চর্চ্চা। (৫ম)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. বঙ্গে সংস্কৃত চচ্চা (৬ষ্ঠ প্রস্তাব)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বঙ্গে সংস্কৃত চচ্চা। ( ৭ম)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বঙ্গে সংস্কৃত চর্চ্চ। (৮ম)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. বঙ্গে সংস্কৃত চচ্চা। (নবম প্রস্তাব)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. পালরাজগণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বঙ্গে সংস্কৃত চর্চ্চা। ( ১০ম প্রন্থাব)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. বঙ্গে সংস্কৃত চর্চ্চা (১১শ প্রস্তাব)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. কি ছিল, কি আছে, কি চাই
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. বন্দে সংস্কৃত চর্চ্চা। (দ্বাদশ প্রস্তাব)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. বঙ্গে সংস্কৃত চর্চা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. বঙ্গদেশীয় দার্শনিকগণ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+বঙ্গে সংস্কৃত-চচ্চা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">বঙ্গে সংস্কৃত-চচ্চা<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">বঙ্গে সংস্কৃত-চচ্চা<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>বঙ্গে সংস্কৃত-চচ্চ আজি কাল ভারতের সর্বঅই সংস্কৃত-</p>
+<p>ইতিহাস, জাতীয় আচার বাবিহার - পাঁট-</p>
+<p>রপে প্রতিফলিত হয়, হইা সকলেই সাহিতা ও সংস্কৃত ভাষার সমাদর দিন২</p>
+<p>স্বীকার করিরা থাকেন। ইউরোপীয় পণ্ডিত- বুদ্ধি পাইতেছে। এতদিন পগ্নান্ত সম্পূর্ণ-</p>
+<p>গণের মৃত সঞ্জীবনী বিদ্যা প্রভাবে সংস্কৃত রূপে অনাদত থাকিয়া সংস্কৃত পুনরায়</p>
+<p>সাহিত্য পুনর্জীবিত হইয়ুাছে এবং হই• আমাদের দেশে আঁদৃত হইতেছে দেখিয়া</p>
+<p>ভেছে। স্থানে স্থানে জ্ঞানযোগ, কর্মযোগ, ৾ স্বদেশহিতৈষী ব্যক্তি মাত্রেই অনমুভূতপূর্ক</p>
+<p>ভক্তিযোগ প্রভৃতি হুরুহ বিষয়ে আলোচনা আনন্দ অমুভব করিতেছেন, তাহাতে আর</p>
+<p>হইতেছে। ধশ্বপিপাস্থ ব্যক্তিগন</p>
+<p>ন্ব তি বিচিত্র কি ? আমাদের রত্ন প্রসাবিনী জন্ম- ভূমির অন্তনিহিত রত্নরাশি ক্রমে২ আমাদের</p>
+<p>মনোযোগ সহকারে ভাহা ভনিতেছেন। দৃষ্টিগোচর হইরা আদৃত হইতেছে। আমে-</p>
+<p>ভারতের যোগী সন্ন্যাসীদিগের প্রতি লোকের রিকা ও ইউরোপের মনিষীগণও ভারতের</p>
+<p>ভক্তিশ্রদ্ধা বুদ্ধি পাইতেছে। সংস্কৃত-অন- ভুত্তপূর্ব গৌরবের কথা স্ব২ দেশে মুক্তকণ্ঠে</p>
+<p>ভিজ্ঞ ব্যক্তিগণও হুরুহ ও ছব্বোধ্য গ্রন্থ ছংসা- প্রচার করিয়া রতার্থনা হইডেছেন।</p>
+<p>হসে ভর করিয়া মুদ্রিত করত বিলক্ষণ চিরতমসাচ্ছন নিজ্জীব ও নিন্সন্দ ভারত-</p>
+<p>লাভবান হইভেছে। ভানে স্থানে সনাতন সন্তানগণের জ্ঞান চক্ষু ক্রমে২ উন্মীলিত</p>
+<p>হিন্দুধর্মের জয়রোল উথিত হইয়া নিদ্রিত</p>
+<p>ও মোহমুগ্ধ হিন্দু সন্থানদিগাকে জাগরিত ও হটতেরে । ভারতের</p>
+<p>অভীত</p>
+<p>জানেব অক্ষ ভাণ্ডার, ইউরোপীয় পণ্ডিতগণের</p>
+<p>প্রবন্ধ করিতেছে। দৈনিক, সাপ্তাতিক ও</p>
+<p>মাসিঁক পত্রিকায় হিন্দুধর্ম ও সংস্কৃত সাগিত্য অবিচলিত যুব্ধ অধ্যবসায়ে আমাদের সন্থ উপস্থাপিত রহিয়াছে। আমেরিকা</p>
+<p>প্রভৃতি সম্বন্ধে নানাবিধ জ্ঞানগর্ভ প্রথন্ধ ও ইউরোপ হইতে সাত সমূদ্র পার হইয়া</p>
+<p>প্রচারিত হইয়া দেশীয় লোক দিগের মধ্যে ভারতের যোগদশনাদির নিগুঢ় তব্ব অব-</p>
+<p>भःग्राण-हर्फात विनका श्रविषय क्षेत्रींग करि- গতির জন্ত ও চিরমোহনিদ্রায় নিদ্রিত</p>
+<p>তেছে। লোকের জ্ঞানপিপাস। উত্তরোত্তর ভারতবাসীর উদ্বোধনার্থ পাশ্চত্য বিদ্বান</p>
+<p>বর্দ্ধিত হইতেছে। সর্ব্ব সম্প্রদায়ের মধ্যেই ও বিদ্যীগণ উপস্থিত হইয়া ভারতের পূর্ব-</p>
+<p>ধর্ম-বিষয়ে সবিশেষ আন্দোলন চলিতৈছে। তন অপূর্ব কীর্ত্তিকলাপ দ্বারে২ বিঘোষিত</p>
+<p>ভারতের লুপ্ত-গ্রায় সাহিত্যের অক্ষয় ভা- কর্রিতেছেন। ভারতবাসি ! তুমি কি তোমার</p>
+<p>ণ্ডারে সকলেরই সোৎস্থক দৃষ্টি পড়িয়াছে। অভীত গোরৰ স্বরণ করিয়া বর্ত্তদান হরবস্থা</p>
+<p>এখন আর সংস্কৃতের চর্চাবর্ষীয়ান শাস্ত্র-<sup id="fnref:p1-1"><a class="footnote-ref" href="#fn:p1-1">1</a></sup> সংস্কৃত সাহিত্য পণ্ডিতগণের যন্ন-পরিরক্ষিত</p>
+<p>বিষয় সম্বৰ্কে ছই চারিটা কথা সংক্ষেপে को हे महे. জীর্ণ হস্ত লিখিত পুত্ত কাবলীর মধ্যে</p>
+<p>বলিতে অদ্য সশঙ্গচিত্তে লেখনী ধারণ করি- বেরেল সীমাবদ্ধ নহে। ইউরোপীয়নিগের</p>
+<p>রাছি। ইহাতে যে যে ভ্রম প্রমাদ পরিলক্ষিত অবর্ত্তিত শিক্ষা-প্রণালী ও পরীক্ষা-প্রণালী,</p>
+<p>হইবে, পাঠকবর্গ নিজগুণে তাহা মার্জনা পরিবর্ত্তন-বিরোধী ভারতের জ্ঞান ভাণ্ডারের</p>
+<p>क कि र त न । চিরস্তন পরিরক্ষক পণ্ডিতমণ্ডলীর চির-</p>
+<p>কি শুভক্ষণেই ভুবনবিথ্যাত নানা- উপেকিত ও অনাদৃত টোলমধ্যেও প্রবে-</p>
+<p>ভাষাবিৎ পণ্ডিত সাক উইলিয়াম জোন্স</p>
+<p>১৭৮৩ খ্রীষ্টান্দের অক্টোবর মাদ্রে কলিকাভার শাধিকার লাভ করিয়া মহৎ পরিবর্ত্তন উপ-</p>
+<p>স্থুপ্রিমকোটের একজন অধস্তন বিচারপতি দিত করিয়াছে; টোলের চিরপ্রচলিত</p>
+<p>নিযুক্ত হইয়া আসিয়াছিলেন। তিনি বঙ্গ- .প্রধাকে দুরীভূত করিতেছে। যে সমাজে</p>
+<p>দেশে পদার্পন করিয়াই হিন্দুদিগের ব্যবস্থা- ধৰ্মপ্ৰচাৰ প্ৰশা কথনও প্ৰচলিত ছিল না,</p>
+<p>প্রণালীতে সবিশেষ রূপে ব্যৎপন হইতে সেই সমাজের ধুরস্করগণ ভানে স্থানে যাইয়া</p>
+<p>অভিলায়ী হইয়া সংস্কৃত ভাষা শিক্ষা করিতে হিন্দুধর্ম্মের শ্রেষ্ঠতা প্রতিপাদনার্থ ধর্ম</p>
+<p>উদ্যোগী হইলেন। তাঁহার ঐকাস্তিক যত্ন প্রচার আরম্ভ করিয়াছেন এবং লোকের</p>
+<p>अ उत्ताराही २१४४ औरेरकत २०१ कान्य्याती ধর্মমতের ভিত্তি দৃট্রীভূত করিতেছেন।</p>
+<p>আসিয়ার ও ভারতীয় দাহিত্য, পুরাতত্ত্ব, তাঁহারা সংস্কৃত সাহিত্যের অক্ষয় ভাণ্ডারের.</p>
+<p>ভাষাতত্ব ও ইতিহাসাদির সবিশেষ আলো- হার সর্বসাধারণের নিকট উদ্যাটিত করিয়া</p>
+<p>চনা ও গবেষণাপূর্ণ প্রবন্ধাদি জনসমাজে আমাদের চিরকতজ্ঞতাভাজন হইতেছেন।</p>
+<p>প্রচারার্থ স্থ প্রসিন্ধ “এসিয়াটিক সোসাইটা” বে সংস্কৃত সাহিত্যকে মহামহোপাধ্যায়</p>
+<p>সংস্থাপিত হয়। কোম্পানির কলিকাতা- রাজা রামমোহন রায়ও এক সময়ে "কাল-।</p>
+<p>বাদী প্রায় সমস্ত প্রধান২ কর্মচারী ইহার निक विमा!" (imaginary learning)</p>
+<p>সভাশ্রেণী ভুক্ত হইলেন। ১৮২৯ এটিাব্দে বলিতে সঙ্কুচিত হন নাই, অদ্য সম্প্রদায় ও</p>
+<p>মহানগরী লণ্ডনে কলিকাতার সভার যাব- জাতি নির্বিশেষে সেই সংস্কৃতের সর্বাত্র.</p>
+<p>তীয় উদ্দেশ্র গ্রহণ করিয়া মহামতি পণ্ডিত- সমাদর হইতেছে, কল্পতক হিন্দুধর্ম জগতের</p>
+<p>বর কোলব্রুক সাহেবের প্রেয়জ্ব “রয়েল শ্ৰেষ্ঠতম ৰলিয়া প্ৰথ্যাপিত হইডেছে, –</p>
+<p>এসিয়াটীক সোসাইটী” সংস্থাপিত হয়। এ আনন্দ রাখি কোথায় ? ইউরোপীয়</p>
+<p>তদনস্তর বোম্বাই নগরীতে, সিংহলে. পণ্ডিতগণের মৃত সঞ্জীবনী বিদ্যা প্রভাবে</p>
+<p>আনেরিকায়, জাঁপানে, জার্মেনি, এবং সংস্কৃত কিরপে পুনরুজ্জীবিত হইয়া এক্ষণে</p>
+<p>ফ্রান্সেও আসিয়ার এবং ভারতের সাহিত্য, সর্বাত্র-সমানত হইতেছে, কি উপায়ে তাহার</p>
+<p>বিজ্ঞান, ইতিহাসাদির পর্য্যালোচনার ফল বহুল প্রচার আরস্ত হইয়াছে, পঞ্চাশংবৎসর</p>
+<p>লোকসমাজে প্রকাশার্থ ‘আসিয়াটক পুর্ব্বে সংস্কৃত সাহিত্য কিরুপ তুমুল ঝটিকায়</p>
+<p>দোসাইটা' সংস্থাপিত হইয়া আমাদের নিক্লিপ্ত হইয়া বিলুপ্ত প্রায় হওয়ার উপক্রম</p>
+<p>লুপ্তরত্বের উদ্ধার সাধন করড চিরক্বতজ্ঞতা- হইরাছিল, এবং কি উপায়ে ঈখর-রুপার</p>
+<p>ভালন হইয়াছে। ভারত, সমকে যাহা তাহার পুনক্ষার বিহিত হইল-এই সকল</p>
+<p>১৭৭৯ এটাকো সংস্কৃত ভাষার একথান বাকে- কিছু জানিতে সক্ষম হইয়াছি ও হইতেছি,</p>
+<p>রণ অদেশীয় ভাতৃ বন্দের সংস্কৃতে বাৎপত্তি ও (महे मकनरे थांग वहे मकन मजात थमा-</p>
+<p>অহুবাগ বর্দনার্থ প্রচার করেন। তিনি দাৎ। অতএব সর্বান্তকরণে</p>
+<p>তাঁহাদেব</p>
+<p>ভগবদ্গীতা ও হিতোপদেশ এবং মহাভার- প্রতি জ্ঞামাদের রুভজ্ঞতা প্রদর্শন করা</p>
+<p>তের কোন কোন অংশ ইংরেজীতে অফুবাদ উচিত। নত্রা অকৃতজ্ঞতা</p>
+<p>মহাপাপে</p>
+<p>করিয়া প্রকাশ করেন। “এসিয়াটিক রিসার্চ্চ” ভারতবাসী চির কলস্কিত থাকিবে। সমুদন্ন মহোপকারিনী সভার জনুনী কলি-</p>
+<p>পত্রিকায় এদেশীয় পণ্ডিতদিগের অবোধা কাতার ভ্ৰনবিধ্যাত সভা। সাৰ উইলি-</p>
+<p>কতিপয় প্রস্তর লিপি ও তামশাসন সর্বা য়ান জোন্স ইহার প্রাণ প্রতিষ্ঠা করেন।</p>
+<p>প্রথম প্রচনর করেন। যে দেশের প্রেব্ত</p>
+<p>ইতিহাসের বিশেষ অসম্ভাব, সে দেৱশ তাম তিনি যে কেবল এই সভা বংস্থাপন করি-</p>
+<p>শাসনাদি ঐতিহাসিক সত্য নির্দ্ধারণের য়াই নিরন্ত ছিলেন, তাহা নহে। তিনি মন্থ- সংহিতা, গীতগোবিন্দ ও অভিজ্ঞান শকুস্তল</p>
+<p>একমাত্র উপায়, সঁলেহ নাই। ইনিই এই</p>
+<p>পন্থা উদ্বাবিত করেন। নাটক ইংরেজী ভাঁরায় অন্তবাদ করিয়া ইউ- রোপীর পণ্ডিতমগুলীর মধ্যে সংস্কৃত সাহি-</p>
+<p>কোলক্রক সংস্কৃত ভাষায় ও সাহিতে</p>
+<p>প্রগাঢ় পণ্ডিত চিলেন। তিনি কলিকাতা তেয়ে অমৃশ্য ভাওারের মার্গ্য সর্রাপন প্রচারিত করেন। এসিয়াটক সোসাইটা</p>
+<p>সদর দেওয়ানী আধদালতের একজন বিচার-</p>
+<p>পতি ছিলেন। তিনি অমরকোর, দায়ভাগ, ক ই কল্পক শিত স্থগভীর গবেষণাপূর্ণ “এসি-</p>
+<p>নিতাক্ষরার দায়াধিকাব, তর্কপঞ্চানন কর্তৃক য়টিক রিগার্চ্চ’’ নামক অমূল্য পত্রিকার ২৯টা</p>
+<p>সঙ্গলিত ‘ৰিবাদত দাৰ্থব’’ নামক স্থ্ৰিগ্যাত खाबक अहात करतन। ১१२४ औरेए.स.</p>
+<p>वावष्टा शब घरूवान करतना उनाने खन भूत- ২৭শে এপ্রিশ এই; পণ্ডি চপ্রবর কালগ্রাদে</p>
+<p>র্ণর জেনারেল ওরারেন হেষ্টিংস সাছের পতিত হন। মৃত্যুর অব্যবহিত পূর্দ্ব পর্যান্ত</p>
+<p>'বিবাদার্ণবেতু' নামক সংস্কৃত গ্রান্থের পা- তিনি স্বপ্রতিষ্ঠিত এদিয়াটিক সোগাইটার</p>
+<p>রস্য অন্যাদ হইতে হলচেড্সাহেব দ্বারায় সভাপতি ছিলেন। তিনি ভারতের যে</p>
+<p>"Code of Jentoo Laws"নামক অন্তুত অমৃ- কতদুর উপকার করিয়া গিয়াছেন, তাহা</p>
+<p>বাদ প্রকাশিত করেন। তিন নকলে আসন লিখিয়া শেষ করা যায় না। তাঁহার নৃত্যু</p>
+<p>খান্ত হইয়া এই অন্ত বাধতা গ্রন্থ অন্তশারে সকে সকে পাশ্চাত্য পণ্ডিতদিগের মধ্যে</p>
+<p>বিচারালয়ে অনেক সময় বিচার কাহ্য সম্পা- সংস্কতের চর্চা বিলুপ্ত হইল না। কলি- কাতায় অনেক কৃত্বিদ্য সাহেব তাঁহার</p>
+<p>দান হইত। কোলব্রুক জ্বিচলিত উৎ- পথ অহুসরণ করিরা চলিতে লাগিলেন।</p>
+<p>সাহ ও যত্নে পূর্কোক্ত গ্রন্থ সকল অন্তবাদ তন্মধ্যে সার চাল দ উইল কিন্স, হেনরি টমাস</p>
+<p>করিয়া হিন্দু খ্যবস্থা শাস্ত্রের এই অভূতপূর্দ্ব</p>
+<p>অবসাননার নির্বাকরণ করেন। তিনি ১৮০৬ কোণক্র কই সংস্কৃত সাহিত্যাত্রাগের জন্ত</p>
+<p>হইডে ১৮১৫ প্রীষ্টাব্দ পর্যান্ত এসিয়াটিক স্বিশেষ প্রসিদ্ধি লাভ করিয়া গিয়াছেন।</p>
+<p>ডাক্তার উইল কিন্সু ইংরেহ্নদিগের মধ্যে</p>
+<p>সোসাইটীর সভাপতি ছিলেন। বেদের</p>
+<p>অবিদ ও নশার্থ ইউরোপীয় পরিতগণের সর্ব এখন সংখতে ব্যুৎপত্তি লাভ করিয়া</p>
+<p>ইংরেলী অনুবাদ সহিত বাল্মীকির মহা- মধ্যে তিনিই সর্ব-প্রথম প্রচার করেন।</p>
+<p>কাব্য রামায়ণ, জীরামপুরের স্থবিখ্যাত জীট হিন্দুদিগের আচার ব্যবহার,</p>
+<p>সংস্ত ও প্রাকত ভাষা, হিন্দু ষড়দর্শন ও জ্যোতিষ</p>
+<p>মিসনারিদিগের তরাবধানে, মাসিক দেড</p>
+<p>শত টাকা ব্যয়ে, তত্ততা ব্যাপ্টিষ্ট মিসনৰত্ত্ৰ অব্য গঁতীর গবেষণা-পূর্ণ স্থদীর্ঘ প্রবন্ধ</p>
+<p>মুদ্রিত করিতে আগস্ত করেন। মাত্র তিন লিখিরা ইউরোপে ডিনিই দর্ব্ব প্রথমে ভার-</p>
+<p>ভাগ পুস্তক মুদ্রিত হইলে উহা স্থগিত করা তের অতীত গৌরৰ ও মাহান্ম্য প্রচারিত</p>
+<p>হয়। ইতি মধ্যে গৰীমেন্টের যত্নে ও ব্যয়ে করেন। তিনি ইংরেজীতে</p>
+<p>ভক্ষানি</p>
+<p>মহাভারত, রাম্বতরঙ্গিণী, নৈষ্যচরিত এবং সংস্কৃত ব্যাকরণও মুদ্রিত করেন। ১৮৩৭</p>
+<p>স্থাত মুদ্রিত ছইতে আরম্ভ হইল। কিন্তু গ্রীষ্টাব্দে তিনি মানবলীলা সন্থরণ করেন।</p>
+<p>গবর্ণর জেনারেশ লড উইলিয়ম বেণ্টিকের তাঁহার সমস্ত প্রবন্ধ ও পুস্তক এত স্থুকি ও গভীর গবেণমা পূর্ণ যে, এক্ষণ পর্যান্তও</p>
+<p>শাসন সময়ের শেষ ভাগে তিনি ডাফ,</p>
+<p>মেকলে প্রভুক্তি মহামতিগণের উদ্যোগে ও প্রামাণিক বলিয়া তাঁহার কথা গণ্য হইয়া</p>
+<p>পরামর্শে দেশ মধ্যে ইংরেজী শিক্ষার বতল আসিতেচে।</p>
+<p>প্রচার বিধানা€ ডাইরেকটর মহোদরদিগ- •১৮১০ গ্রীষ্টাব্দে পণ্ডিতবর হোরেস্ হেমেন</p>
+<p>কর্ত্তক নিয়োজিত সমুদয় টাকা প্রযোগ উইলসন মহাকবি কালিদাসের</p>
+<p>অপূর্ব্ব</p>
+<p>করিতে ১৮৩৫ জীষ্টাব্দে একখানি ব্যবস্থা বিধি- গীতিকাব্য ‘মেষদুতের’ অমুবাদ প্রকাশিত</p>
+<p>বদ্ধ করেন। পুর্ব্বোক্ত সংস্কৃত গ্রন্থ চঞ্চুষ্টয়ের করিয়া স্বকীয় পাণ্ডিত্যের পরিচয় প্রদান</p>
+<p>প্রকাশিত থণ্ড গুলি নিতান্ত অকর্মণ্য করেন। তিনি সংস্তে, অতি</p>
+<p>প্রগাচ</p>
+<p>সামাত্ত কাগজের মত ওজন করিয়া বিক্রয় পণ্ডিত ছিলেন। সংস্কৃত ইংরেজী অভি-</p>
+<p>করিতে আদেশ প্রচারিত হইল। সংস্কৃত ঁধান, বিফুপুরাণ ও ৠথেদের</p>
+<p>অমুবাদ</p>
+<p>সাহিত্যের এই আকস্মিক বিপৎপাতের তাঁহার পাণ্ডিভ্যের জলন্ত সাক্ষ্য</p>
+<p>প্রদান</p>
+<p>এসিয়াটিক সোসাইটা গবর্ণমেণ্ট</p>
+<p>সময় করিতেছে। তিনি ১৮২৪ খ্রীষ্টাদে কলিকাতা</p>
+<p>হইতে মুদ্রিত থণ্ড গুলি আনাইয়া উহা সংস্কৃত কালেজ সংস্থাপনের একস্পন প্রধান-</p>
+<p>সমাপ্ত করিতে বন্ধপরিকর হন। পুত্তক তম উদ্যোক্তা ছিলেন। সংস্কৃত পুরাণ,</p>
+<p>মুদ্রাকনের গুরুতর ব্যয়ভার বহনার্থ ভারত- নাটক, ইতিহাস, ইংক্রধর্ম ও ধশ্মসম্প্রদায়,</p>
+<p>বর্বের ও ইউরোপের স্থানে স্থানে দেশীর ও হিন্দু জ্বাতির আচার ব্যবহার প্রভৃতি</p>
+<p>ইউরোপীয় সংস্তৃত ও প্রাচ্য সাহিত্যাত্বাগী সম্বন্ধে অনেকানেক সারগর্ড প্রবন্ধ প্রচারিত</p>
+<p>ব্যক্তি ও সভার নিকট সাহায্য প্রার্থনা করা করিয়া সাহিত্য জগতে স্বকীয় নাম চির-</p>
+<p>ডিরের্ক্টর মহোদরদিগের</p>
+<p>তয়া ইংলতে শ্বরণীয় করিয়া লিয়াছেন। যত কাল সং-</p>
+<p>নিকট সাহায্যার্থ এক আবেদন পত্র প্রেরিত স্কৃত সাহিত্য বিদ্যমান থাকিবে, ততকাল</p>
+<p>হয়। দেশীয় ও বিদেশীয় সকল স্থান ও উইল কিন্স ভোষ্ণ, কোলব্রুক ও উইলসন,</p>
+<p>ব্যক্তি হইতেই প্রার্থনার অহুরাণ স্কাহায্য সহাদর সাহিত্যাহুরাণী ব্যক্তিদিগের প্রীতি</p>
+<p>প্রাপ্ত হইরা এসিরাটিক সোসাইটা উক্ত ও কৃতজ্ঞতা পাইবেন।</p>
+<p>গ্রন্থ গি প্রচার আরম্ভ করেন। মহাভার-</p>
+<p>&gt;&gt;•c अहारम अगियांछिक (मामारेण), তের ১৪০০ পৃষ্ঠা, পূর্ব্ব নৈষধচরিতের ২০০,</p>
+<p>শ্রীযুক্ত রাজেক লাল মিত্র মহোদর ছাল্যো- স্থশতের অর্দ্ধেক এবং রাজতরঙ্গিণীর ২০০</p>
+<p>গ্যোপনিষদের ইংরেজী অনুবাদ্য৮ ৫৪ খ্রিষ্টাশে পৃষ্ঠা মাত্র গবর্ণমেন্টের ব্যয়ে ও ভত্তাবধানে</p>
+<p>প্রকাশ করেন। ইহার ভূমিকাভাগে ডিনি মুদ্রিত হইয়াছিল। চারি বৎসরে এসিয়া-</p>
+<p>খীর পাণ্ডিত্য সবিশেষ রূপে প্রদর্শন করিয়া- টিক সোগাইটা বহু সহস্র মুদা বায়ে</p>
+<p>ছেন। দশগানার ইংরেজী অন্মবাদ ডাক্তর পুর্বোক্ত গ্রন্থ চতুষ্ঠয়ের সুদ্রাঙ্কন সমাপন</p>
+<p>রোমার মহোদয় ইতি পুর্কোই</p>
+<p>(2205) করেন। • ডিরেক্টর শহামত্তিগণ সোসাই-</p>
+<p>গ্রীষ্টাব্বে) প্রকাশিত করিয়াছিলেন। কলি- টীর প্রার্থনাম্নসারে ১৮৩৮ এটিাবে সংক্ষত</p>
+<p>কাতায় ইতিপূৰ্ব্বে পূৰ্ব্বোক্ত</p>
+<p>উপনিষ- ও অন্তান্ত প্রাচ্য সাহিত্য মুদ্রাঙ্কনার্থ বার্দ্বিক</p>
+<p>দের অধিকাংশের মুলমান্ত্র প্রকাশিত হইয়া- পাঁচশত টাকা দিতে গবর্ণর জেনারেলকে</p>
+<p>ছিল। শান্ধরভাষ্য সহ উক্ত উপনিষদগুলি আনেশ করেন। ১৮৪৬ এটিাসে ডাক্তর</p>
+<p>ডাক্তর রোয়ার সাহেবের যত্নেই প্রথম হারবিলন 'কাব্য সংগ্রহ' নাম দিয়া ক্ষুদ্রহ</p>
+<p>প্রকাশিত হ'য়। ইহার অনেক পর জীযুক্ত কতকগুলি সংস্কৃত পুত্তক প্রক্রাশিত করেন।</p>
+<p>পণ্ডিত জীবানন্দ বিদ্যাসাগর মহাশয় উহা- মহাভারতের সঙ্গেং হরিবংশও মুদ্রিত হয়।</p>
+<p>দিগকে এসিয়াটিক সোসাইটার মুদ্রিত পুস্তক</p>
+<p>১৮৪৭ খ্রীষ্ঠাব্দে লিড লে সাহেবের পরা-</p>
+<p>দৃষ্টে প্রকাশিত করেন। ঈশ, কেন, কঠ, মর্শান্থদারে (বিবিওথিকা ইণ্ডিকা) ভারতীয়</p>
+<p>প্ৰেল্ল, মুগুক ও মাণ্ডুৰ্চা উপনিষদ শ্ৰীযুক্ত বাবু গ্রন্থাৰুলী নাম দিয়া এসিয়াটিক সোসাইটা</p>
+<p>ভূবনচন্দ্র বসাকও মুদ্রিত করিয়াছেন। অতুবাদ সূহ সংস্কৃত পুত্তক মাসেং খণ্ডশা</p>
+<p>ইত্তিপূর্ব্বে পণ্ডিত প্রবর প্রেমচন্দ্র তর্ক- প্রকাশ করিয়া গবর্ণমেন্টের প্রদন্ত টাকার</p>
+<p>বাগীশ মহাশন পূর্ববেষধ স্বকুত পাঁণ্ডিত্য</p>
+<p>পূর্ণ টীকা সহ এসিয়াটীক সোসাইটীর প্রাৰজ সদ্বাবহার করিতে আরম্ভ করেন। পণ্ডি- তবর রোয়ার সাহেব সামুবাদ ৪খণ্ড ঋথেদ</p>
+<p>ও ব্যয়ে মুদ্রিত করেন। মহামতি রোয়ার</p>
+<p>১৮৫১ গ্রীষ্টাব্দে নারায়ণের টীকা সহ অবশিষ্ট সংহিতা সায়নাচাৰ্য্যকৃত ভাষ্য- সহ প্ৰকা</p>
+<p>একাদশ সর্গ প্রকাশ করেন। ১৮৫• গ্রিষ্টাব্দে পিত করেন। পণ্ডিতশ্রেষ্ঠ ভট্ট মক্ষমুলার ইংলণ্ডে ভারতীয় গবর্ণমেন্টের ব্যয়ে সভাষ্য</p>
+<p>ডাক্তার রোয়ার প্রসিদ্ধ আলঙ্কারিক বিশ্ব-</p>
+<p>নাথ কৰিয়াজ প্ৰণীত সাহিত্য-দৰ্পণ প্ৰকাশ শ্বংখদ মুদ্রিত করিতেছেন শুনিয়া তিনি</p>
+<p>করেন। ১৮২৮ এটিকে সাধারণ । শিক্ষা তাহা হইতে ক্ষাস্ত হন। ১৮৪৯ খ্রীষ্টাব্দে</p>
+<p>সমিতির অধ্যকগণের তর্বাবধানে মুদ্রিত পণ্ডিতবর রোয়ার সাহেব শঙ্করাচার্য্যকৃত</p>
+<p>সাহিত্য-দর্পণ নিঃশেষিতরপে বিক্রীও হইরা- ভাষ্য ও আনন্দগিরির টীক সহ ক্লথেদীর</p>
+<p>ছিল। এই জন্মই এই নৃতন সংক্ষরণের क्षेडात्रम् . উপনিষদ, रक्ष्र्त्सगीम तृश्मात्रगाव-</p>
+<p>প্রব্যেজন হয়। ১৮৬৫ এটিাসে বেনা- টি ভরিরীয়-ঈশ-কঠ-খেতাখতরোপনিষদ, সাম-</p>
+<p>রস্ কালেজের অধ্যক হুপণ্ডিত ডাজর (रही ग्रावन-कारमारगानिवम्, धवः अवस्तु</p>
+<p>বেলেন্টাইন্ সাহিত্যদর্পণের ইংরাজী অন্থ- বেনীয় প্রস্পুত্তক-মাঞ্ক্যোপনিবদ্-এই</p>
+<p>বাদ আরম্ভ করেন। তাঁহার- মৃত্যুর পর একাদশ-ধানি বল্পপ্রতিপাদক -উপনি- ৰদ্ অকাশ করেন। অন্ধাম্পদ পৃঞ্জিতবর</p>
+<p>ৰাৰু প্ৰমণাদাস মিত্ৰ উহা সমাপ্ত করেন। • রোয়ার সাঙ্গের ১৮৫• গ্রীষ্টাব্দে স্থ প্রসিদ্ধ</p>
+<p>য়াছেন। ঈশ্বর তাঁহাকে দীর্ঘজীবী করিয়া নৈয়ায়িক বিশ্বনাথ ভারপঞ্চানন কৃত</p>
+<p>আমাদের হগঁত দেশের মুপ উজ্জল করন। ভাষা পরিচ্ছেদ ও সিদ্ধান্ত মুক্তাবলী, ইং-</p>
+<p>পণ্ডিত রামময় তর্কঃত্ব মহাশয় নারায়- রে জী অম্বাদ সহ মুদ্রিত করেন। মুকা-</p>
+<p>ণের রুতটীকা সহ ২৯খান ক্ষুদ্র কুদ্র আমথ~ বলীর স্থানের স্থানের মাত্র অঁমুবাদ করা</p>
+<p>র্ববেদীয় উপনিষদ (১৮৭২), শঙ্কারাচার্য্যের হর। তিনি ইতিপূর্ব্বে বেদান্তসারের অন্থবাদ</p>
+<p>টীকা সহ নুসিংহতাগনীয়োপনিষদ প্রকা-</p>
+<p>শিত করিরা মানবলীলা সম্বরণ করেঁন। প্রকাশ করেন। ১৮৪৯ খ্রীষ্টাব্দে চানকাশিষ্য কামলকীক্ষত</p>
+<p>পণ্ডিত বিশ্বনাপ শাস্ত্রী হলাযুধের টীকা নীতিসার পণ্ডিতপ্রবর শীযুক্ত ডাক্তার•</p>
+<p>সহ পিঙ্গলাচাৰ্য্যক্লত স্থ প্ৰসিদ্ধ বৈদিক চলঃ রাজেব্রুলাল মিত্র মহাশয় উপাধ্যার-নির-</p>
+<p>স্ত্র (১৮৭১) প্রাকাশ করেন।</p>
+<p>প্রসিদ্ধ পেক্ষ নামী টীকা সহ মুদ্রিত করিতে আরস্ত</p>
+<p>পণ্ডিত প্রেমচক্ত তর্কবাগীশ মহাশর দণ্ডী- করেন। দীর্ঘকাল পরে বিগত বৎসর ৫৭৩ে</p>
+<p>কৃত কাব্যাদর্শ নামক অলঙ্কার গ্রন্থ (১৮৬১) উহা সনাপ্ত হইরাছে। ১৮৫৩ এটিেনে উক্ত</p>
+<p>মুদ্রিত করেন। পূর্ববিষধের তায় ইহা- মহাত্মা ভক্তিনার্গেপেদেশক চৈতত্তচল্রোদর</p>
+<p>তেও তিনি সংকত টীকা সংযোজিত করেন। নাটক প্রকাশিত করেন। ১৮৫৫ গ্রীষ্ঠাব্দে</p>
+<p>পণ্ডিত্বর আননচন্দ্র</p>
+<p>বেদাস্তবাগীশ তাঁহা কর্ত্রক শুক্লযজুর্ব্বেদীয় তৈতিরীয়</p>
+<p>মতোদর সামবেদীয়</p>
+<p>ত'ণ্ডামহাব্রাক্ষণ ব্রাহ্মণ এবং :৮৬৪ এী টান্দে তৈ ভিরীয় আর-</p>
+<p>(১৮৬৯), গর্পনারায়ণকত টীকা সহ আগ- ণাক মুদ্রিত হইতে আরম্ভ হয়।</p>
+<p>(ननीत व्याचनांबन गुरुष्ट्र (১৮৬०), अधि- ১৮৭ এটালৈ পণ্ডিতবর হরচন্দ্র বিদ্যা</p>
+<p>সাগী হত ভাষা সহ সামবেদীর লাট্টায়ন ভূষণ, ও বিশ্বনাথ শাত্রী বিশেষরের টাকা</p>
+<p>খ্রেত্র (১৮৭০) প্রকাশ করেন। সহ গোপালতাপনীয়োপনিষদ্</p>
+<p>মুদ্রিত</p>
+<p>পণ্ডিত রামনারায়ণ বিদ্যারত মহাশয় ক্রিরা, অধর্কবেদীয় গোপথ রাহ্মণ ও</p>
+<p>গৰ্গনাবায়ণেৰ টীকা সমেত ঋগ্বেদীয় আখ- অধিপুরাণের মুদ্রাঙ্গণ আবস্ত করত কাল-</p>
+<p>ণায়ন খৌতস্ত্র (১৯৬৪), শঙ্করভাষ্য ও কবলে নিপ্তিত হন। পণ্ডিত প্রবর শ্রীযুক্ত</p>
+<p>গোবিন্দানন্দের টীকা সহ মগ্রি বাদরায়ণ ডাক্তার রাজেন্দ্রলাল মিত্র মহোদয় উক</p>
+<p>প্রণীত ব্রহ্মস্থ (১৮৫৩) প্রকাশিত করেন। গ্রন্থবন্ধের মুদ্রাঙ্গন পরিসমাপ্ত করেন। তিনি</p>
+<p>পণ্ডিতবর জয়নারায়ণ তর্কপঞ্চানন ললিতবিস্তর নামক •বুদ্ধজীবনী, ঋথেদীয়</p>
+<p>মহাশয় শঙ্কর মিশ্রের ও নিজের টীকা সহ धे इत्रय डांका ( &gt;&gt;११ ), जि जायावज्र ही का</p>
+<p>বৈশেষিক দর্শন (১৮৬০), বাৎসায়ন गर यक्त्रीय देक दिवीय अटिगाथा (১৮৫৪)</p>
+<p>ভাষ্য সহ ক্রায়দর্শন (১৮৬৪) ও আনন্দ্রিরি ভোজরাজ প্রণীত টাঁকা ও ইংরেজী অমুবাদ-</p>
+<p>কৃত শিশ্বরদিগ বিজয় নামক শঙ্করাচার্যোর সহ মহামহোপধ্যায় মহর্ষি পতপ্রলিহুত</p>
+<p>জীবনী প্রকাশিত করেন। তিনি মাধবা- (यागम् व (১৮৮०), वायुभूवान (১৮१२), अका-</p>
+<p>চাহ্য এণীত স্থাসিদ্ধ সক্ষদর্শন সংগ্রহের শির্চ করিয়াছেন। এতন্তির ভিনি সোসাই-</p>
+<p>সারাংশও বাঙ্গালা ভাষায় প্রকাশ করেন ।</p>
+<p>পণ্ডিতবর ত্রুতচক্র শিরোমণি হেন্স্জি- চীর পত্রিকার অনেক সারগর্ড প্রথম লিখি- ক্নত অতি বিস্তীৰ্ণ চন্তুৰ্ব্বৰ্গ চিম্তামণি নামক</p>
+<p>শিত হই রাছিল। সাম শ্রমী মহোদর যালা- স্থ প্রসিদ্ধ স্মৃতিগ্রন্থ ১৮৭১ ব্রীষ্টাব্দে প্রকাশ</p>
+<p>চার্য্যবৃত নিরুক্ত ও ( ১৮৮০ ) টাকার সহিত করিতে আরস্ত করেন। তাঁহার পরলোক</p>
+<p>প্রকাশ করিতেছেন।</p>
+<p>পণ্ডিত প্রবর জীযুক্ত মহেশচন্দ্র স্থায়রত্ব প্রাপ্তির পর পণ্ডিত শীযুক্ত যোগেশ্বর ভট্টা- চাৰ্য্য ও ত্ৰীযুক্ত কামাথা নাগ তৰ্কবাগ্ৰীশ</p>
+<p>মহোদয় তৈত্তিরীয় ( রুষ্ণযন্ত্র: ) সংহিতা; মহাশয় তাহা প্রকাশিত করিতেছেন।</p>
+<p>পণ্ডিত রামনারায়ণ বিদ্যারত্ব মহাশয়ের এপর্য্যস্ত প্রায় ৪৮১০ পৃষ্ঠায় অন্ধেক গ্রন্থ</p>
+<p>মৃত্যুর পর হইতে প্রকাশিত করিয়া আসে- প্রথাশিত হইয়াছে। নিগত বংসর (১৮৮৫).</p>
+<p>তেছেন। ১৮৫৪ গ্রীষ্ঠাব্দে ডাব্চার ব্যায়ার</p>
+<p>কৰ্ত্বক ইহা এক্কাশিত হুইতে আরস্ত হয়। হটতে শেষোক্ত মহাত্মা নবদ্বীপের পণ্ডিত-</p>
+<p>ন্তায়রত্ব মহাশয় ১৮৬০ খ্রীষ্টাব্দ হইতে শবর- শিরোমণি গঙ্গেশ উপাধ্যার প্রণীত 'চিন্তা-</p>
+<p>স্বানীকৃত ভাষাসহ মীনাংসা দর্শন প্রকাশ মণি' নামক স্থবিখ্যাত ভায়দর্শন, মথুবানাথ তর্কবাগীশ মহোদয়ের ব্যাথ্যা সহ প্রকাশিত</p>
+<p>করিয়া আসিতেছেন। করিতে আরম্ভ করিয়াছেন।</p>
+<p>পণ্ডিতবর শ্রীযুক্ত চন্দ্রকাস্ত তর্কালকার</p>
+<p>বহুভাষাৰিৎ</p>
+<p>পণ্ডিতবর রুঞ্চমোছন</p>
+<p>মতোদয় সামবেদীয় গোভিল গৃহুহঁত বন্দোপাধ্যার মহোদর মার্কণ্ডের পুরাণ</p>
+<p>(১৮৭১) অরুত টীকা সহ পরিসমাই ( ১৮৫৫), নারদ পঞ্চরাত্র ( ১৮৬১) শাঙ্কর-</p>
+<p>করিয়া, মাধবাচার্য্যের স্থবিন্তীর্ণ টীকাসহ ভাষ্যসহ বেদাস্ব স্তুত্রর ইংরেজী অনুবাদ</p>
+<p>পরাশরস্থৃতি (১৮৮০) ও মাধবাচার্য্যক্তত * (১৮৭০) প্রকাশ করেন। শেষোক্ত পুত্ত-</p>
+<p>কালমাধব ( ১৮৮৫ ) প্রকাশ করিতেছেন। কের এক খণ্ড মাত্র-প্রকাশিত হয়। ইনি</p>
+<p>शण्डित्र औयुक केचतठल विम्रामा- ঋগ বেদের প্রথম অষ্টকের প্রথম ও দিলীয়</p>
+<p>গর মতোদর মাধবাচার্যাকত দর্বদর্শন সংগ্রহ অধ্যায়ের, রঘুঁবংশের প্রথম আট সর্গের এবং</p>
+<p>১৮৫০ খ্রীষ্টাব্দে প্রকাশ করিতে আরম্ভ ভটিকাবোর প্রথম পাঁচসর্গের ইংরেজী</p>
+<p>করেনা - অন্যুবাদ ও বিশ্ববিদ্যাল্ভয়র</p>
+<p>ছাত্রনিগের</p>
+<p>শ্রীযুক্ত পণ্ডিত দীননাথ বিদ্যারত চণ্ডে- পাঠদৌকর্যার্থ প্রকাশ করেন। তাঁহার</p>
+<p>খর কুত বিবাদরত্রাকর নামক মৃতি গ্রন্থ প্রণীত ‘হিন্দুষড়দর্শন’ তাঁহোর বিদ্যাবতার</p>
+<p>(১৮৮৫), তীযুক্ত পণ্ডিত হাণীকেশ শাস্ত্রী अकृष्ठे अभाग अमान कतिरट्टा ।</p>
+<p>तृत्रतात्रको त्रभूतान, अतः भीषु क वाबू नीनमनि শ্ৰীযুক্ত পণ্ডিত বালশান্ত্রী স্থ প্রনিদ্ধ পণ্ডিত-</p>
+<p>মুখোপাধ্যার মহাশর কুর্ম্বপুরাণ প্রকাশ ৰর বাচস্পতি মিশ্রের প্রণীত ‘ভামতী’</p>
+<p>করিতে আবস্ত করিয়াছেন্। নামঁক বেদান্ডদর্শনের</p>
+<p>শঙ্করাচার্য্যকুত</p>
+<p>পূর্ব্বোল্লিথিত সকলেই অতি স্থপণ্ডিত ভাষ্যের টীক্ষা (১৮৭৫) প্রাকাশ করিয়াছেন।</p>
+<p>ও বিদ্যাহুরাগী ছিলেন ও আছেন। ইগরা ৰেদজ্ঞ পণ্ডিত শ্ৰীযুক্ত সত্যব্ৰত সামশ্ৰমী</p>
+<p>সকলেই সংস্কৃত ভাষার প্রগায় ব্যুৎপত্তি মহোদয় সটাক সামবেদ (১৮৭১) প্রকাশিত</p>
+<p>ও পারদর্শি চা প্রদর্শন করিয়া বঁশখী হইরা- করিয়াতেলে ইতিপূর্ব্বে ইউরোপে সাম-</p>
+<p>ছেন। বিশেষত বঙ্গয়াতার স্থসন্তানগণ (वन मरहिंडा ১৮६२ . 9 5४१৮ और्रेटन अका-</p>
+<p>অদম্য উৎসাহ ও মবিচলিত অধ্যবসায়</p>
+<p>প্রণীত হুহৎ সংহিতা (১৮৬৪) স্থলীর্ষ সহকারে কার্য্য করিয়া আমাদের ভক্তি,</p>
+<p>ভূমিকা সহ প্রকাশ করিয়াছেন। ছর্গা- প্রীতি ও শ্রদাভাজন হইরাছেন।</p>
+<p>ৰাহারা</p>
+<p>সিংহের ভাষ্যসহ সক্ষর্মণাচার্য্য প্রণীত এখনও কার্য্য করিডেছেন, ঈশ্বর তাঁহাদি-</p>
+<p>কলাপ ব্যাকরণ ১৮৭৪ খ্রিষ্টাব্দ ছইত্তে গকে দীর্ঘলীবী করিয়া ভারতের অক্ষয়তাতা-</p>
+<p>আন্ত্র্য্য এলগিং প্রকাশ করিতেছেন। • রের মার উদ্ঘাটিত করিতে থাকুন।</p>
+<p>ডার্কর অলি বিষ্ণুকৃতি (১৮৮০), নারদক্তি</p>
+<p>পণ্ডিত- ঁ ইউরোপীর ভারতহিতৈয়ী বর্গের মধ্যে ক্তিপয় মহাস্থার নাম ইতি</p>
+<p>(১৮৮৫), ও মহুটাকা সংগ্রহ (১৮৮৫), প্রকাশ পুর্ব্বেই•উলিখিত হইয়াছে। ১৮৬: খ্রীষ্টাব্দে</p>
+<p>কুরিতেছেন। আচাধ্য গার্ব্ব রুষ্ণযন্ত্র্ব্বিদীয়</p>
+<p>আপত্তম শ্রৌ রুহুত্র (১৮৮১), এবং জে কোরি সাহিত্যদর্পণের প্রথমাংশের 🔊</p>
+<p>কপিল</p>
+<p>সাহেব জৈন মহাপুরুষদিগের 'পরিশিষ্টপব্ব' প্রেরু (১৮৬২) অম্বাদক ডাব্রুর বেলেণ্টা-</p>
+<p>नामक जीवनी (১৮৮৩), ও সাংখ্যায়ন শ্রোত- ইন বপ্লেখরের ভাষ্য সহ শাঙিলা মুনি-প্র-</p>
+<p>হত প্রকাশ করিয়াছেন। এ পর্য্যস্ত এসি- গীত ভক্তিস্থত্র প্রকাশিত করেন।—১৮৭৮ গ্রীষ্টাব্দে অধ্যাপক কাউরেন্স তাঁহার অমুবাদ</p>
+<p>য়াটীক সোসাইটা কর্তৃক শত থোনা পুত্তক</p>
+<p>প্রায় ৫০০ খণ্ডে প্রকাশিত হইয়াছে ও প্রকাশ করিয়াছেন। তিনি সাহ্যাদ উদয়:</p>
+<p>হইতেছে। ১৮৬৮ খ্রীষ্টাব্দ হইতে উক্ত নাচাৰ্য্যকৃত স্থ্পসিদ্ধ কুন্নুমাঞ্চলি নামক</p>
+<p>সমিতি সংস্কৃত পুত্তক প্রকাশার্থ বার্শ্বিক ম্যায়দর্শনও প্রকাশ করিয়াছেন।</p>
+<p>ইনি</p>
+<p>চারি হাজার টাকা গবর্ণমেন্ট হইতে পাইয়া কলিকাতা সংস্কৃত কলেজের প্রধান অধ্যক্ষ</p>
+<p>আদিতেছেন। সভার পুস্তকাগারে প্রায় থাকার সময়ে ভারতীয় দর্শন শাস্ত্র অধ্যয়ন</p>
+<p>ছয় হাজার (৫৮৮৫) হস্তলিথিত সংস্কৃত করিছে জারস্ত করেন। বিগত বৎসর</p>
+<p>পুস্তক সংগৃহীত হইয়াছে। সংস্কৃত পুস্তক সর্বদর্শন সংগ্রহের অনুবাদ প্রকাশ করিয়া-</p>
+<p>সংরক্ষণার্থ সভা ১৮০৭ এটাব্দ হইতে সবি-</p>
+<p>তিনি শঙ্করানন্দের ভাষ্যসহ ছেন।</p>
+<p>শেষ যন্ত্র করিয়াছেন ও করিতেছেন। ভার- কৌষিত্রী ব্রাহ্মণোপনিষদ্ ( ১৮৬১ ), রাম-</p>
+<p>তের ভিন্ন২ প্রদেশে যে যে সংস্কৃত হস্তলিধিত তীর্ধের ভাষ্যসহ সৈত্রী উপনিষদ্ (১৮৬২)</p>
+<p>পুত্তক প্রাপ্ত হইরা যায়, তাহা একেবারে ইংরেজী অন্থুবাদ সহিত প্রকাশ করিয়াছেন।</p>
+<p>বোপ না হয়, তজ্জ উক্ত সনে সভা গৰা- -- ভারুর হল সাহেব সাংখ্য প্রচন ভাষ্য</p>
+<p>মেণ্টের নিকট বার্ষিক পাঁচ ছয় হাজার (১৮৫৪), বিজ্ঞান ভিক্ষু প্রণীত সাংখ্যসার</p>
+<p>টাকা সাহায্য প্রার্থনা করেন। इত্তলিখিত (১৮৬৫), রঙ্গনাথের টীকা সহিত হুখ্যসিদ্ধান্ত</p>
+<p>সংস্কৃত পুস্তকের নাম ও বিষয়ের তালিকা (:৮৫৪), ধ্বনিকের টীকা সহ ধনঞ্জের প্রণীত</p>
+<p>করণে প্রাথিত সাহায্য ব্যয় করিবার জন্ত দশরণ নামক অলমার গ্রন্থ (১৮৬২), শিব-</p>
+<p>প্ৰস্তাব করেন।. তদানীস্তন বোর্ড অব রাম ত্রিপাঠীর টীকা সহ স্থবন্ধ গুণীত</p>
+<p>কন্ট্রোল এই স্থসঙ্গত প্রার্থনা অধ্যাহ বাসবদতা (:৮৫৫) প্রকাশ করিয়াছেন।</p>
+<p>করিয়া পাঠান। ১৮০৭ এটোকে সভার সাংখ্যসার ও বাসবদন্তার ভূমিকার তিনি খীয় পাণ্ডিভোর বিশক্ষণ পরিচয় প্রদান</p>
+<p>ন্থযোগ্য সম্পাদক পণ্ডিত্বের প্রিস্পেপস্টেইব</p>
+<p>সভার পুন্তকাগার-স্থিতা সংস্কৃত পুন্তকের করিয়াছেন। – ডাক্তার কারন্ প্রয়াহমিবির যে ভালিকা প্রকাশ করেন, তাগতে ট্রিনি</p>
+<p>পুস্তক পাওয়া গিয়াছে, তাহ রও সংক্ষিষ্ঠ</p>
+<p>বিবরণ প্রকাশ করিয়া ভারতের লুপ্তো- ·বারাণসী ও কলিকাতা সংস্কৃত কালেজের পুস্তকাবলীর নামের তালিকাও সংযোজিত</p>
+<p>ভারতবাসীর চিরক্নান্তজা ‘</p>
+<p>বার করত</p>
+<p>ভাজন হই রাছেন। ভারত গবর্ণমেন্ট রহ করিরা দেন। বর্ত্তমান সময়ে উক্ত পুস্তকা</p>
+<p>অর্থ ব্যয় করিয়া ২৫০৭ হন্তলিখিত মুল্যবান্ লঁয়ৰয়ে যে২ মহামূলা সংস্ত গ্ৰন্থ সুয়জে স্থ্রকিত হইতেছে, কালেজের কর্তৃপক্ষীয়-</p>
+<p>পুস্তক ক্রম পূর্বক এসিরাটীক সোসাইটার দিগের তাহা প্রকাশ করা একান্ত উচিত।</p>
+<p>তত্বাবধানে হাবিয়া দিয়াছেন'। ভারতের</p>
+<p>অন্তাক্ত প্রদেশ হইতেও তত্তৎপ্রদেশীয় গবর্ণ- নতুবা উক্ত.পৃস্তকালয় ষম ছারা সর্বসাধা-</p>
+<p>মেন্টের যত্নে অনেকানেক পুস্তকের তালিকা রণের কোনও উপকার সংগধিত হওয়ার</p>
+<p>প্রকাশিত হইরাছে ও হইতেছে। সন্তাবনা নাই ।</p>
+<p>আমরা এ পর্যান্ত এদিয়াটিক সোদাইটা</p>
+<p>১৮৬৮ গ্রীষ্টাব্দে লাহোরবাদী পণ্ডিত</p>
+<p>যে যে কার্য্যের অন্নুষ্ঠান করিয়া লুব্ত প্রায় রাধারুষ্ণের প্ররোচনার ও নাবস্থা-সচিব</p>
+<p>সংস্কৃত সাহিত্যের পুনরুদ্ধার করিয়াছেন, মহামতি হুইট্লি ষ্টোক্ সাহেবের পরামর্শে</p>
+<p>তাহাই বর্ণন করিয়াছি। অতঃপর অন্তায় ভারত গবর্ণমেণ্ট বাঙ্গলা.</p>
+<p>বোষাই ও</p>
+<p>বাক্তিগণ গবর্ণমেন্টের সাহাযা ভিন স্ব স্ব মান্দ্রাজ গবর্ণমেণ্টকে আদেশ করিলেন যে.</p>
+<p>যত্র, অধ্যবসায় ও অর্থ ব্যয় করিয়া বঙ্গদেশে তাঁহারা, স্ব স্ব অধিকারভুক্ত প্রদেশের পুস্ত-</p>
+<p>সংস্কৃত সাহিত্য প্রচারে কীদৃশ কুত্তকার্য্য কালয় সমূহে যে যে হস্ত লিখিত পুস্তুক</p>
+<p>হইয়াছেন, তাহা সংক্ষেপে বিষ্ত করিরা রক্ষিত হইতেছে, তাহার তালিকা করিয়া</p>
+<p>প্রস্তাবের উপসংহার করিব। সংস্কৃতে সর্কসাধারণ্যে প্রচারিত করিতে হত্রবান্ হন।</p>
+<p>অমরকোষ মেদিনী প্রভৃতি যে সকল অভি- মহামতি লর্ড লরেন্সের অনুজ্ঞামুরপ কার্য্য</p>
+<p>ধান আছে, সে সকলই সহজে স্মরণ রাপি- অচিরেই অনুষ্ঠিত হটতে আরস্ত হইল।</p>
+<p>বার জন্ত অন্তান্ত শান্দ্রের গ্রন্থের ন্যায় লোকা- খন্ধেশ্বর শ্রনাম্পদ পণ্ডিতবর শ্রীবুক্ত ডাক্তার</p>
+<p>কারে রত্রিত। কাশীনাথ বগাক নামক কলি- রাদেজনান মিত্রের প্রতি এই ওরুতর</p>
+<p>কাতা-বাধী একঙ্গন বিখ্যাত সংস্তুত্ত ও ভার অর্পণ করিলেন। ইহার জন্ত বার্ষিক তিন হাজার টাকা বাঙ্গলা গবর্ণমেণ্ট দিয়া</p>
+<p>পারস্ত ভাষায় বৃাৎপন্ন পণ্ডিত “শব্দার্থবা-</p>
+<p>ভিধান” নামে একথানি স্থবিস্তীর্ণ সংস্কৃত আসিতেছেন। রাজেত্র বাবু এ পর্যান্ত ২০খণ্ড</p>
+<p>ভাষার অভিধান শব্দের প্রকৃতি প্রত্যায়- পুস্তকে প্রায় তিন হাজার পুস্তকের সংক্ষিপ্ত</p>
+<p>ব্যুৎপত্তিগত অর্থাদি সহ অব্যারাদি ক্রমে বিবরণ 'প্রকাশ করিয়াছেন। তিনি এসি-</p>
+<p>আট ভাগে প্রণয়ন করেন। বাঙ্গালি- মাটিক সোসাইটীর পুস্তকাগারে যেযে সংস্কৃত</p>
+<p>কৰ্তৃক এই বোধ হয় সৰ্ব্ব প্ৰথম সংস্কৃত গদ্য ব্যাকরণ সম্বন্ধীয় গ্রন্থ আছে, তাহার সংক্ষিপ্ত</p>
+<p>অভিধান বিরচিত হয়। ইহার পাঁচভাগ ৰিবরণ প্রকাশ করিয়াছেন। বীকানীরের</p>
+<p>এসিয়াটিক সোসাইটীর পুস্তকাগারে সংর- মহায়াজের পুস্তকাগারের ১৭৯৪ থান হস্ত</p>
+<p>কিন্ত হইতেছে। কোন কোন অংশে ইহা লিখিত গ্রন্থাদির সংক্ষিপ্ত বিবরণ এবং<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">2</a></sup> লিত স্থবিখ্যাত শব্দকুরক্রম মপেক। শ্রেষ্ঠ</p>
+<p>(इन्। अिछउरत औयू क गिती भठत विमा- বলিয়া শ্রীযুক্ত ডাকার রাজেন্দ্রণাল মিত্র</p>
+<p>রক্তমহাশার মুগ্ধবোধ, কাদস্বরী, দশকুমার, * মহোদর স্বীয় অভিমত প্রকাশ করিয়া-</p>
+<p>চরিত টীকা সহ প্রকাশ করিয়াছেন। ছেন। শশকরজন আট ভাগে পরিসমাপ্ত.</p>
+<p>পণ্ডিত জগন্মোহন তর্কালঙ্কার চণ্ডকৌশিক</p>
+<p>নাটক, কল্কীপুরাণ প্রভৃতি কয়েক থামি করিষা উক্ত রাজা বাহাচর ইউরোপ ও ভারতবর্ষের প্রধান প্রধান সংস্তুত্ত পণ্ডিত-</p>
+<p>পুস্তর প্রকাশ করিয়াছেন। বর্গের মধ্যে উক্ত পুস্তক বিতরণ করিয়া</p>
+<p>পূর্ব্বে মূল মহাভারত সাধারণের নিকট ष्यक्र की दिं ७ भूना मक्ष कतिया शिया-</p>
+<p>সম্পূর্ণরপে অপরিক্তাত ছিল। সকলেই</p>
+<p>কবিবর কাশীরাম দাসের মহাভারত পাঠেই ছেন। সংস্কৃত অক্ষরে শব্দের ব্যুৎপত্তি প্রভৃতি বিষয়ের অভাবগুলি দুরীকরণ পূর্মক</p>
+<p>পরিতৃপ্ত থাকিত। বাবু কালী প্রসন্ন সিংহ শৰকীক্ৰম তৃতীয়বার মুদ্রিত হৈইতে আরম্ভ</p>
+<p>বাহাঁহুর কয়েকজন সংস্তজ্ঞ পণ্ডিতের হুইয়াছে।</p>
+<p>দাহায্যে মহাভারত বাঙ্গাল। ভাষায় অরু পণ্ডিত চূড়ামণি তারানাথ তর্কবাচম্পতি</p>
+<p>বাদ করিয়া প্রকাশ কবেন।</p>
+<p>তৎপর মহোদয় দ্বাবিংশতি থণ্ডে “বাচস্পত্য”</p>
+<p>একাদশ বংসর গত হইল শীযুক্ত বাবু নামক রুহদভিধান প্রকাশিত করিয়া স্বীয়</p>
+<p>প্রতাপচন্দ্র রায় মহাশয় দাতব্য ভারত অসামার পাণ্ডিতোর পরাকার্চা প্রদর্শন</p>
+<p>কার্য্যালর প্রতিষ্ঠিত করিয়া মহাভারতের করিয়াছেন। সংস্তে এই তিন খানিই</p>
+<p>বাঙ্গালা অন্থবাদ ১২ হাজার, ইংরেজী অন্থ- শ্বুরুৎ অভিধান। প্রথমোক্ত অভিধান</p>
+<p>বাদ তিন হাজার, বাঙ্গালা হরিবংশ তিন ‘ অমুদ্রিত ভাবেই আছে।</p>
+<p>হাজার, বাঙ্গালা রামায়ণ পাঁচে হাজার, মুল পণ্ডিত প্রবর তর্কবাচম্পতি মহাশয় স্বর্হুত</p>
+<p>তিন হাজার ও মূল মহাভারত চারি হাজার টাৰা সহ অনেকানেক সংস্কৃত গ্ৰস্থ প্ৰচার</p>
+<p>বিতরণ করিয়াছেন ও করিতেছেন। নীল- করিয়াছেন। তিনি সংস্কৃতে অসাধারণ</p>
+<p>কণ্ঠের টীকা সহ মহাভারত বর্দ্ধমান রাজ- বাৎপর ছিলেন। কয়েক থানি গ্রন্থ নিজেও</p>
+<p>বাড়ী হইতে ইউি পূৰ্ম্বে প্ৰকাশিত হইয়'- রচনা করিয়াছেন ; তন্মধ্যে সিদ্ধান্ত বিশু</p>
+<p>ছিল। এীযুক পণ্ডিত হেমচন্দ্র ভট্টাচার্য্য সার, তুলাদানাদি পদ্ধতি, গয়া আদ্ধাদি</p>
+<p>রামারুদ্বের টীকা সহ রামায়ণ</p>
+<p>সাহবাদ পদ্ধতি, শব্দার্থ রত্ন, বছবিবাহবাদ, গায়ত্রী</p>
+<p>প্রকাশিত করিয়াছেন। কবিবর শ্রীযুক্ত ব্যাথ্যা, বিধবা বিৰাহ বিচাৰ প্ৰধান।</p>
+<p>রাজরুষ্ণ রায় মহাশর রামায়ণের পদ্যাতু- 'তাঁহার ও তাঁহার পুত্র ত্রীযুক্ত পণ্ডিত জীবা-</p>
+<p>বাদ সমাপ্ত করিয়া মহাভারত পঁদ্যে অজ্বাদ নন্দ বিদ্যাসাগর মহাশয়ের প্রযন্তে অনেকা-</p>
+<p>করিতে আরম্ভ করিয়াছেন।, ভূকৈলাসের নেক পুস্তক মুদ্রিত হইয়াছে ও হইতেতে।</p>
+<p>রাজবাড়ী হইতে কুমার সত্যবাদি. ঘোষাল পণ্ঠিত জীবানন্দ এসিয়াটিক সোনাইটির প্রকা-</p>
+<p>বাঙ্গলা অন্মবাদ সহ যোগবাশিষ্ট রামারণ ও শিত অনেক গুলি পুরকই পুনর্যান্তত করি-</p>
+<p>শ্বৃতিশাস্ত্রগুলি প্রকাশিত</p>
+<p>করিভেছেন। ় সাছেল। আঁযুক্ত ভূবনচন্দ্র বসাকঁও কতক-</p>
+<p>জীবুক পণ্ডিত কালীবর ব্বেদান্তবাগীশ মহা- গুলি পুত্তক মৃত্তিত করিয়াছেন ও করিতে-</p>
+<p>শয় সাংখ্যদর্শন ও পাতঞ্জল দর্শন প্রকাশ করিয়া বাঙ্গালীকে হিন্দুদর্শন শিগাইতে যত্ন</p>
+<p>সঁকাত্র প্রচারিত হইতে আরম্ভ হই রাছে।</p>
+<p>শীযুক্ত রসিকমোহন চটো-</p>
+<p>সংক্ষত এখন টোলের কীটদন্ট জীৰ্ণ হস্ত করিয়াছেন। পান্যার মহাশর ফলিত জ্যোতির, তত্বনার</p>
+<p>লিখিত পুস্তকের মধ্যে কেবল আবুদ্ধ রহে ইক্রালাদি সংগ্রহ প্রভৃতি</p>
+<p>প্রকাশিত</p>
+<p>নাই। সকল কার্গ্যেই শুভাশ্তভ ফল একত করিয়া গরুড ও অগ্নি পুরাণ বাহির করি-</p>
+<p>অবস্থান করিতে দেখা যায়। স্রযোগ পাইয়া তেছেন। বটলতা হইতে ব্ৰত্মালা, বিরাট</p>
+<p>অনেক প্রতারক সংবাদ পত্রের স্তন্তে পুস্তক পর্ব, ভগস্বগীতা, তন্ত্রসার, রঘুনন্দন এণীত</p>
+<p>প্রকাশের বিজ্ঞাপন দিয়া বিলক্ষণরপে স্কুপ্রসিদ্ধ অষ্টাবিংশ্তিত্ব প্রভূতি প্রক</p>
+<p>সরলন্তদর ধর্মার্থী লোকদিগের অর্থশোষণ প্রকাশিত হইয়াছে। পণ্ডিত ভবানীচরণ</p>
+<p>করিয়া দশ টাকা উপীর্জন করিতেছে। বন্দ্যোপ্যাধ্যায় মহাশয় ইতিপূর্ব্বে মন্তুদংহিতা</p>
+<p>নিতান্ত অল্লীল ও কুরুচিপূর্ণ পুস্তক ৪ ও মন্তাত সংহিতাগুলি প্রকাশিত করিয়া</p>
+<p>অবাধে প্রকাশিত হইয়া জনসনাজে হপাহল যান। তৎপরে পণ্ডিত জীবানন্দ উহার</p>
+<p>সংগ্রিত</p>
+<p>করিতেছে।</p>
+<p>সংস্কতানভিজ্ঞ जिन नः क्रतन वाहित कतिया र छन ।</p>
+<p>ব্যক্তিগণও সামুবাদ ভুরাহ পুস্তক প্রকাশিত</p>
+<p>বাঙ্গলা পুস্তকের মধ্যে বিদ্যাসাগর</p>
+<p>করিয়া অথঁও যশ উভয়ই লাভ</p>
+<p>করি- মহাশয় প্রণীত সংস্কৃত সাহিত্য বিষয়ক</p>
+<p>তেছে। সংবাদপত্রের স্তম্ভে কেবলই নান। প্রস্তাব, বল্পিম বাবুর উত্তরচরিতের সমা-</p>
+<p>পুস্তক প্রকাশের বিজ্ঞাপন দেখিতে পাওয়া লোচনা ও রুক্ষ&gt;রিত, চন্দ্রনাথ</p>
+<p>যায়। এক জীমদ্ভগৰদগী ভাকত লোকেই</p>
+<p>বাবুর • অভিজ্ঞান শকুন্তলের সমালোচনা, প্রাফুর</p>
+<p>প্রকাশ করিয়াছে ও করিতেছে। হিন্দু ষাবুর বাল্লীকি ও তৎপাময়িক বৃত্তান্ত,</p>
+<p>রীতি, নীতি, আচোর, ব্যবহার, ধর্ম ও রাম্বাস বাবুর ঐতিহাসিক রহস্ত, অক্ষয</p>
+<p>সাহিত্য সৰ্বৱই আদৃত হইতেছে। নিৰ্দীৰ বাবুর ভারতবর্ষীয় উপাসক সম্প্রদায়,</p>
+<p>হিন্দুসনাজ পুনরায় সজীবতার একটু একটু রাজেন্দ্রনাথ দতের ভারতবর্ষীয় গ্রন্থাবলীর</p>
+<p>পরিচয় প্রদান করিতেছে। কোন কোন প্রথম থণ্ড, রজনী বাবু প্রণ্টত জয়দেবচরিত</p>
+<p>হিন্দুৰীর, সাহেবেরা সংস্কৃত সাহিত্য ও ও পাণিনি বিচার বিশেষ উলেথ যোগ্য।</p>
+<p>আর্য্যধর্ম্মের আলোচনা করিয়া যে হিন্দুধ- ৰাৰু গৌরগোবিন্দ রায় কেশব বাবু কৃত নব-</p>
+<p>শ্বের বর্ণনাতীত অনিষ্ট করিয়াছেন, স্থানে বিধান সংক্রান্ত পুস্তকাবলী সংস্কৃত লোকে</p>
+<p>স্থানে তাহা প্রতিপাদন করিয়া স্বীয় ধর্ম- অনুবাদিত করিয়া স্বীয় পাণ্ডিতা ও ধর্মা-</p>
+<p>নিষ্ঠার ও কৃতজ্ঞতার পরিচয় প্রদান করিতে হুরাগের প্রক্বন্ট পরিচয় প্রদান করিতেছেন।</p>
+<p>ক্রটি করিতেছেন না। ইউরোপীয় পণ্ডিত- রমেশ বারু বঙ্গান্হবাদ সহ ঋথেদ সংহিতা</p>
+<p>গণের প্রভাবেই যে সংস্কৃত সভ্যজগজে প্রকাশ করিতে জারন্ত করিয়া বঙ্গবাসী</p>
+<p>শবিশেষ আদৃত হইয়াছে, ভারতে এতদূর সাত্রেরই কৃতজ্ঞতা ভান্ধন হইয়াছেন।</p>
+<p>অচারিত হইয়াছে-ইিহারা তাহা একেবারে</p>
+<p>আমরা এ পর্যান্ত যাহা লিখিয়াছি.</p>
+<p>বিশ্বত হইয়া, গিয়াছেন।</p>
+<p>ইউরোপীর . ভাছাতে স্পষ্টই উপলদ্ধি হইবে যে, সংস্কৃত</p>
+<p>পণ্ডিতবর্গের যে ভ্রম গ্রমাদ ঘটে নাই, কি</p>
+<p>তাঁহারা একেবারে অভ্রাস্থ, তীঁহা বলিডেছি দাহিত্য কলিকাতা হইতে বহলরপে দেশের না। কিন্তু তাঁহাদের প্রতি কুতজ্ঞতার</p>
+<p>ড্নেরপরও প্রায় পঞ্চদশ সহস্র নানাবিধ পরিবর্ত্তে এরাণ তুচ্ছতাচ্চীল্য প্রদর্শন অস-</p>
+<p>হন্তলিণিত ও অমৃজিত পুস্তক বিদ্যমান ঙ্গত ৰলিয়া মনে করি। তাঁহাদেব গ্রস্থাদি</p>
+<p>আছে বলিয়া অনুমিত হয়। সংস্কৃত ভাষাও পাঠ করত তাঁহাদের অযৌজিকতা ও</p>
+<p>সাহিত্য জগতের শীর্ষজানীয়া, স্ব্বাপেক্ষা</p>
+<p>বর্ধীয়সী। ৠগ্রেদ সভ্যজগতের প্রাচী- ভ্রাপ্তি সূঢ়তর যুক্তিমারা থণ্ডন করিতে</p>
+<p>নতম ইতিহাস। ভারতের জ্ঞান ও বিদ্যা সমর্থ না হওয়া পর্যান্ত, এইরপ বুদ্ধাস্থৃষ্ঠি প্রদর্শনে কোনও স্থফল ফলিবার সস্তাবনা</p>
+<p>আরবদিগের দ্বারা ইউরোপ নীত হইয়া. নাই। কিন্তু মুখসকার বাঙ্গালী কপনও</p>
+<p>ইউরোপকে আচান ও সভাতালোকে উজ্জব যুক্তি ও তর্কের ধার ধারে না। সংস্ত</p>
+<p>করিয়াছে। যখন ইউরোপেও পৃথিবীর সাহিত্য বিস্তারের প্রধান অন্তরায়, মুদ্রিত</p>
+<p>অপরাপর অংশ অজ্ঞানান্ধকারে</p>
+<p>শমাচ্চর পুস্তকীগুলির অধিক মূল্য ! বর্ত্তনান কালে</p>
+<p>ছিল, তথন ভারত জ্ঞান ও</p>
+<p>সভাতার সংস্কৃত পুস্তকের মূল্য পূর্দ্বাপেকা কনি-</p>
+<p>পূর্ণ আলোকে আলোকিস ছিল। কালের রাছে বটে, কিন্তু এক্ষণ পর্যান্তও যথোপগুরু</p>
+<p>কুটিশ প্রভাবে ভারতের সৌভাগ্যরবি অস্ত- হলত মূলা হয় নাই। যাঁহারা অর্থোপ।</p>
+<p>মিত হইতে লাগিল। ভারতের হুদ্দিন জনের নিমিত্ত পুত্তক প্রকাশ করিতেছেন,</p>
+<p>ও হরবস্থার সময় সমাগত হইল। আবাধী- তাঁহাদের প্রকাশিত পুস্তক অযন্ত্রসম্পাদিত</p>
+<p>নতার সঙ্গে সঙ্গে ভারত বিদ্যা বুদ্ধি, জ্ঞান ও ভ্রম পরিপূর্ণ। বতদুর সতর্কতা ও যত্ন</p>
+<p>ও গরিমা সমস্ত হাবাইল। যৈ জাতির কবি, অবলম্বন করা উচিত, ততদ্ব যত্নের সহিত</p>
+<p>বাল্মীকি, ব্যাস, কালিদাস ও ভবভূতি; • যে সে ব্যক্তি দ্বারা পুস্তক সম্পাদনের গুরু-</p>
+<p>দার্শনিক, কপিল, গোতম, পতঞ্জলি, ও শঙ্ক- তর ভার সম্পন্ন হওয়া সম্ভবপর নহে।</p>
+<p>রাচার্য্য ;- জ্যোতির্বাদ, আর্য্যভট্ট, বরাহমি- কাজেই পাঁঠকবর্গ সংস্কৃত পুস্তক পড়িভে</p>
+<p>হির ও ব্রহ্ম গুপ্ত; চিকিৎসক, চরক ও স্রুশ্রু; বসিরা পদে পদে বিড়ম্বিত ও ধৈর্ঘ্যচুত হন।</p>
+<p>ধর্মশাস্ত্রকার মন্থু, নারদ, যাজ্ঞবর্কা ও রঘুন-</p>
+<p>ন্দন, সে আগ্যিকাতির বংশধরেরা আজ মুগ-</p>
+<p>যে জাতি পূর্বপুরুষদিগের কীর্ত্তিকলা- পের যথাযোগ্য আদর ও সন্মান করিতে</p>
+<p>সদ্দস, তাঁহাদের কীর্ত্তিকলাপ দুরে থাকুক,</p>
+<p>নাম পশ্য ও বিশ্বত হইয়াছে। মহামহো- জানে না, সে জাতির অভ্যুদয় স্থদুরপরাহত, পর্পদানতি ভিন্ন তাহার আর অন্ত গতি</p>
+<p>পাণ্যায় আর্যা মহর্ষিগণের নাম ও কীর্ত্তি- নাই। সংস্কৃতের মত মধুর ভাষা পৃথিবীতে</p>
+<p>কলাপ ভারতের গৃহে গৃহে সংকীর্ত্তিত</p>
+<p>হউক। ভগবান্ ভারতকে পূর্বগৌরবে নাই। এই জন্ত সংস্ত দেবভাষা বলিয়া</p>
+<p>মহিমান্বিত করিয়া ভারতের বর্ত্তমান চর- পরিকীর্ত্তিত হইয়া থাকে। 'সংস্কৃত সাহি- ত্যের তায় অনন্ত রত্ন পরিপূর্ণ সাহিত্য</p>
+<p>বন্থা দুরীক্নত করুন।</p>
+<p>টেকলোক্যনাথ ভট্টাচার্য্য। জগতে হল হ। এত অত্যাচার</p>
+<p>বঙ্গে সংস্কৃত-চচ্চা</p>
+<p>বঙ্গদেশের টোল সমূহে সংস্কৃতের কিরুপ ৃহইলাম।</p>
+<p>পাঠকবর্গ আগার শ্বষ্টুতা মার্জনা অন্থ্নীলন ২টতেছে, টোল সমূহে বৰ্ত্তমান</p>
+<p>করিবেন</p>
+<p>এই বিষয়ের ভার উপযুক্ত শিক্ষা প্রণালীর অবস্থা কিরপ ও তাহাতে</p>
+<p>লোকের হন্দে স্বস্তু দেখিলে স্বখী হইতাম সংস্কৃত চর্চার কতদুর সহায়তা করিতেছে,</p>
+<p>ইতি পূর্ব্বে নব্য-ভারতে៖ মাননীয় পণ্ডিত্বর শিক্ষা প্রণালী পরিবর্ত্তিত হইয়া সংস্কৃতের বর্ত্ত</p>
+<p>জীযুক্ত হরপ্রসাদ শাস্ত্রী মহাশয় টোলের লেখা</p>
+<p>পড়া শিক্ষা সম্বন্ধে একটা অনতিদীর্ঘ প্রবন্ধ মান হূরবন্ধা অপনোদিত হওয়া সন্তবপর কি না, টোলের ছাত্রমগুলী কোন্ কোন্</p>
+<p>লিথিয়াছিলেন। ভরসা করিয়াছিলাম, তিনি ধিষমের কি কি পুস্তরু সচরাচর পাঠ করিয়া</p>
+<p>পুনর্বার আমাদিগকে এই অনালোচিত ও থাকেন, এবং কি কি বিষয়ের সবিশেষ</p>
+<p>অনাদৃত বিষয় সম্পর্কে অনেক সারগর্ড কথা চর্চা হওরা প্রার্থনীয়, এই সকল বিষয়ে অদ্য</p>
+<p>লিধিয়া স্বকীয় পাণ্ডিতা ও গবেষণার পরি- সংক্ষেপে কয়েকটা কথা লিখিতে প্রবুত্ত<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">3</a></sup></p>
+<p><em>Scan pages 1–13 of the <a href="https://archive.org/details/bange_samskrita_carca">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p1-1">
+<p>অপনোদনে নিশ্চেষ্ট থাকিবে 💡</p>
+<p>বিদ টোলের পূজ্যপাদ পণ্ডিতগণের ও জাতীয় সাহিড্যে জাতীয় জীবন, জাতীয়</p>
+<p>তাঁহাদের শিষ্যমগুলীর মধ্যে আবন্ধ নাই;&#160;<a class="footnote-backref" href="#fnref:p1-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>রামা রাধাকান্ত দেব বাহাছর কর্তৃ পক্ষ- নেপালে বুদ্ধধন্ম সম্বদ্ধীয় যে যে সংস্কৃত&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>নব্যভাষত--- দিতীরখণ্ড, १৬ পৃষ্ঠা।&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. বঙ্গে সংস্কৃত চর্চা–- ২য় প্রস্তাব">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. বঙ্গে সংস্কৃত চর্চা–- ২য় প্রস্তাব
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

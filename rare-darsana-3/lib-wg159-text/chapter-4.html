@@ -1,0 +1,950 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg159-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. श्रीकृष्णभक्ति-रस-तत्त्व - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1935 Tatva Vichar Ishwar Tantra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रसंख्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. तत्त्वविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. नाममहिमातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भक्तभावतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भगवद्भजनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. साधनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. सुखदुःखतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शरणागतितत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्मतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-">Chapter 2: श्रीकृष्णभक्ति-रस-तत्त्व<a class="headerlink" href="#chapter-2-" title="Permanent link">&para;</a></h1>
+<h2 id="21-">2.1 श्रीकृष्णभक्ति-रस-तत्त्व<a class="headerlink" href="#21-" title="Permanent link">&para;</a></h2>
+<p>क्वीकृष्णसक्ति-रस-तत्त्व अंखालस्वितवामकण्डलघरं मन्दोन्नतस्रलतं</p>
+<p>किञ्चित्कुञ्चितकोमलाघरपुटं साचिप्रसारेक्षणम्। आलोलाङ्गुलिपल्लवैर्मुरलिकामापृरयन्तं</p>
+<p>मदा</p>
+<p>मूळे कल्पतरोस्त्रिमङ्गललितं ध्यायेज्ञगन्मोहनम् ॥</p>
+<p>( कृषि कर्णोत्पलस्य )</p>
+<p>जो कंधेतक लटकनेवाले मनोहर कुण्डल धारण किये हैं, जिनकी भूलता धनुपकी भाँति खिंची हुई हैं, जिनके अवरपछव अति कोमल, सुन्दर और किश्चित् कुश्चित हैं ( क्योंकि वे उनसे मुरली वजा रहे हैं), जिनके नेत्र वाँके और विशाल हैं और जो कल्पतर ( कदम्व ) के नीचे मनहरण त्रिमङ्गरूपसे खड़े आनन्दके साय चन्नल कोमल अँगुलियोंको वंशीपर फिराते हुए उसे वजा रहे हैं, ऐसे जगन्मोहन, मनमोहन, ज्यामसुन्दरका व्यान करना चाहिये।</p>
+<p>विषयारम्भसे पूर्व ळेखके शौर्षक 'श्रीकृष्णभक्ति-रस' का भावार्थ पाठकोंकी सेवामें रखना चाहता हूँ।</p>
+<p>श्री=ऐश्वर्यवाचक, श्रीमती राधिका।</p>
+<p>रुण्ण=(क) रूपिर्भूवाचकः राव्दो णश्च निर्वृतिवाचकः ।</p>
+<p>विष्णुक्तद्वावयोगाच कृष्णो भवति शाश्वतः॥</p>
+<p>(जहा० उद्योग० ७० । ५)</p>
+<p>श्रीक्रणभक्ति-रस-तत्त्व</p>
+<p>‘रूप्’ धातुका अर्थ सत्ता है और ‘ण’ निर्न्वति अर्थात् आनन्दका याचक है, दोनोंके योगसे 'कृप्ण' शब्द वनता है। अर्थात् जो सबे कालमें, सब समयमें और सर्व देशमें नित्य आनन्दरूप हो, वही कुष्ण है।</p>
+<p>( ख ) 'कृप्' शब्दका अर्थ आकर्पण भी होता है----</p>
+<p>कर्पति आत्मसात्करोति आनन्दत्वेन परिणमयति मनो भक्तानामिति कृष्णः।</p>
+<p>गौतमीयतन्त्रमें कहा गया हैं----</p>
+<p>(ग) रूपराय्द्र सत्तार्थो णश्चानन्दसरूपकः।</p>
+<p>सुखरूपो भवेदात्मा भावानन्द्मयस्ततः ॥</p>
+<p>'कृप्' शब्दका अर्थ सत्ता और 'ण' प्रत्ययका अर्थ आनन्द- खरूप । आत्मा सुखरूप और आनन्दमय है, इसलिये कृष्ण-शब्दका अर्घ आनन्दमय परव्रस है । व्रसाजी कहते हैं----</p>
+<p>( घ ) अहोभाग्यमहोभाग्यं नन्दगोपवजौकसाम् ।</p>
+<p>यन्मिर्धं परमानन्द्ं पूर्णं ब्रह्म सनातनम् ॥</p>
+<p>(श्रीमद्भा० १०।१४।३२)</p>
+<p>नन्द आदि व्रजनिवासी गोपोंके धन्य भाग्य हैं----महान् भाग्य हें, क्योंकि परमानन्दखरूप पूर्ण सनातन ब्रह्म खयं उनके खजन हें। भागवतमें अन्यत्र भी कहा है---</p>
+<p>(ङ) गृढं परं व्रह्म मनुप्यलिङ्गम् ।</p>
+<p>साक्षात् परव्रहा ही मनुजाकारमें गूढ़ होकर स्थित है।</p>
+<p>भक्ति=हर तरहसे ऐसे आनन्दखरूप परव्रहा श्रीकृष्णका अथवा श्री अर्थात् राधिकाजी सहित श्रीकृष्णका सेवन करना ।</p>
+<p>तत्त्वविचार</p>
+<p>रस=‘रसोचैसः’। ‘रसंहोवायं छन्ध्वानन्दी भवति।’</p>
+<p>(तैत्ति०२१७)</p>
+<p>श्रुति कहती है, भगवान् रसरूप अर्थात् प्रेमरूप ही हैं, उस प्रेम या रसको प्राप्त होकर जीव आनन्दी अर्थात् आनन्दमग्न होता है।</p>
+<p>वास्तवमें श्रीकृष्णमक्ति अत्यन्त ही मधुर और आनन्द- प्रदायिनी है। इस भक्तिसे ही भक्तभावन भगवान्के दर्शन होते हैं। जबतक उस जगन्मोहन मनमोहन झ्यामसुन्दरकी वाँकी झाँकी नेत्रोंके सामने नहीं आती, तवतक यह जीव चाहे कहीं भी भटक छे, उसे वास्तविक सुख नहीं मिळ सकता । पर एक वार जो उस छवीली छविको निहार छेता है, वह तन-मनकी सारी सुघि भूछकर उन्मत्त हो उठता है-</p>
+<p>सुनत न काहूकी कही, कहत न अपनी वात ।</p>
+<p>‘नारायण’ वा रूपमें मगन रहत दिन रात ॥</p>
+<p>धरत कहूँ पग, परत कहुँ, सुरत नहीं इक ठौर।</p>
+<p>‘नारायण’ प्रीतम बिना दीखत नहिं कछु और ॥</p>
+<p>छतन तरे ठाढ़ी कचहुँ, कवहूँ जमुनातीर।</p>
+<p>'नारायण' नैनन वसी सूरति स्यामसरीर ॥</p>
+<p>वास्तवमें प्रेमकी यह दशा वर्णनातीत है, यह ऐसा वाँका</p>
+<p>जाल है कि सांसारिक विषयरूप रसका प्रेमी भी यदि इसमें</p>
+<p>एक बार फँस जाता है तो वह भी सदाके लिये अपनेको खो देता</p>
+<p>है। पठान रसखानका हाळ सभी जानते हैं। रसखानजीको हुए</p>
+<p>करीव पौने चार सौ वर्ष हो गये, वे विपयी थे और वैषयिक रूप-</p>
+<p>पर ही आसक्त हो अपना जीवन विता रहे थे। एक वार किसी कृष्णरूप-</p>
+<p>रसिक भक्तकी कृपासे उनकी विषयान्वेषिणी आँखोंके सामने सहसा गोकुल्विहारी वनवारी मुरलीधारीकी मोहिनी छत्रि आ गयी । त्रस, फिर क्या था, उसी समय वे विषयको अलाकर सदाके लिये नटखट नटवरपर न्योछावर हो गये । उन्होंने पुकारकर कहा---- वा लकुटी अरु कामरियापै राज तिहूँ पुरको तजि डारों। आठहूँ सिद्धि नवौ निधिके सुख नंदकी गाय चराय विसारौं ॥ रसखान कहे, इन आँखिनसों व्रजके वन वाग तड़ाग निहारों। कोटिकह कलघौतके घाम करीलकी कुंजन ऊपर वारों ॥</p>
+<p>पूज्यपाद खामी श्रीमधुसूदन सरखतीजी परम विद्वान् और निराकारके पुजारी थे । आप अत्यन्त विरक्त त्यागी थे, संसारको अनित्य, नाज्ञवान् और जड़ माननेवाले थे। नामरूपको कल्पित मानते थे और कहते थे कि सचिदानन्द ब्रह्मके अतिरिक्त और कुछ भी नहीं है । एक समय आप दैववशात् वज गये और वहाँ उस नुकोले नयनवाले माखनप्रेमी मनचोरके रूपजालमें फँसते ही सब कुछ भूलकर पुकार उठे---</p>
+<p>ध्यानाभ्यासवशीकृतेन मनसा तन्निर्ग्रणं निष्क्रियं</p>
+<p>ज्योतिः किञ्चन योगिनो यदि परं पश्यन्ति पश्यन्तु ते।</p>
+<p>असाकं तु तद्व छोचनचमत्काराय भूयाचिरं</p>
+<p>कालिन्दीपुलिनेयु यत्किमपि तन्नीलं महो घावति ॥</p>
+<p>( श्रीमधुसुद्नस्य )</p>
+<p>सच है, उस नन्दनन्दन साकार ब्रह्मको देखकर निराकार व्रह्मकी किसे याद रहती है ?</p>
+<p>चाहे तू जोग कर, मृकुटी मध्य ध्यान घर,</p>
+<p>चाहे नामरूपमिण्या जानिकै निहारि ले।</p>
+<p>तन्वविचार</p>
+<p>निर्गुण निरक्षन निराकार ज्योति व्यापि रही</p>
+<p>ऐसो तत्त्वग्यान निज मनमें तृ धारि ले॥</p>
+<p>'नारायण' अपनेको आप ही चखान करि,</p>
+<p>सोते वह भिन्न नहीं, या विधि पुकारि छे।</p>
+<p>जोलों तोहि नंदको कुमार नाहि दप्रि परयो,</p>
+<p>तौलों त वैठि अले ब्रह्मकों विचारि ले॥</p>
+<p>विश्वमनमोहन वजवल्लभकी वाँकीझाँकी देखनेपर तो आसक्त होनेमें कहना ही क्या है। जगन्माता रुक्मिणी देवीने तो झ्यामसुन्दरके रूपगुणोंकी महिमा सुनकर ही अपनेको उनपर न्योद्यावर कर दिया था। ग्रुकदेवजी लिखते हैं---</p>
+<p>श्रत्वा गुणान् सुवनसुन्दर श्रण्वतां ते</p>
+<p>निविंच्य कर्णविवरेईरतोऽकृतापम ।</p>
+<p>रूपं दर्जा द्विासतामखिलार्थलाभ</p>
+<p>त्वय्यच्युताविशति चित्तमपत्रपं मे॥</p>
+<p>(श्रीमद्भा० १० । ५२ । ३७)</p>
+<p>हे अच्युत ! हे त्रिभुवनसुन्दर ! जो कानोंके द्वारा हृदयमें प्रवेशकर सुननेवालेंके समस्त अङ्गतापको शान्त कर देते हैं, आपके वे सव गुण, और जो नेत्र रखनेवाले लोगोंकी दृष्टिका परम सुख्य लाम या फल है उस आपके रूपकी प्रशंसा सुनकर मेरा चित्त आपपर ऐसा आसक्त हो गया है कि आज उसे लोक- रूज्जाका कोई भी वन्धन नहीं रोक सका !</p>
+<p>का त्वा मुकुन्द महती कुलशीलरूप-</p>
+<p>विद्यावयोद्रविणघासभिरात्मतुल्यम् ।</p>
+<p>घीरा पति कुल्बतीन वृणीतकन्या</p>
+<p>काले वृस्तिह नरलोकमनोऽभिरामस् ॥</p>
+<p>(श्रीमद्भा० १०।५२।३८)</p>
+<p>हे मुकुन्द ! कुल, शील, रूप, विद्या, अवस्था, द्रव्य, सम्पत्ति और प्रभावमें अपने तुल्य आप ही हैं। हे नरश्रेष्ठ ! आपमनुष्योंके मनको रमानेवाले हैं। हे पुरुषसिंह ! विवाहकाल उपस्थित होनेपर कौन वुख्वती, गुणवती और बुद्धिमती रमणी आपको अपना खामी वनानेकी अभिलापा न करेगी ?</p>
+<p>वृन्दाचनविहारी श्रीझ्यामसुन्दर गोपिकाओंके प्रेमकी पुञ्जीकृत म्तिं थे, यादवोंके समस्त सौभाग्यके म्तिंमान् खरूप थे, श्रुतियोंके सार ब्रह्मरूप गुप्त धनके भण्डार ये और निराकार शुद्ध ब्रह्म ही इयाम-साकाररूपमें आविर्मूत हुए थे । कहा है---</p>
+<p>पञ्चीभूत</p>
+<p>प्रेम गोपाङ्गनानां</p>
+<p>मूर्तीभूतं भागघेयं यट्नाम् ।</p>
+<p>पकीभूतं</p>
+<p>ग्रप्तवित्तं श्रतीनां</p>
+<p>इयामीभूतं ब्रह्म में सन्निघत्ताम् ॥</p>
+<p>(राधवचैतन्य श्रीचरणानाम्)</p>
+<p>अखिलभुवनपति भगवान् झ्यामसुन्दरको भक्ति लोग विविध भावसे करते हैं । भक्तिके अनेक भेद भी हैं । यहाँ उन्होंका संक्षिप्त वर्णन किया जाता है।</p>
+<p>श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम् ।</p>
+<p>अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम् ॥</p>
+<p>( श्रीमद्भा० ७। ५। २३)</p>
+<p>किसी-किसीके मतसे यह नवधा भक्ति 'मुख्या' और 'गौणी' भेदसे दो प्रकारकी होती है।</p>
+<p>(क)मुल्या माक्ति स्यामसुन्दरकी भक्ति केवल श्यामसुन्दरके प्रेमके लिये ही हो, उसमें अन्य कोई भी अभिलाषा न हो, जैसे भक्त</p>
+<p>तत्त्वचिचार प्रहादको थी। प्रहादजी भगवान्को होइकर और कुछ भी नहीं चाहते थे। जन्न प्रह्लादको वचानेके छिये भगवान्ने नृसिंहरूपमें प्रकट होकर हिरण्यकशिपुको मारा आर प्रहादसे वर मॉंगनेको कहा, तत्र प्रहादने कहा---</p>
+<p>मा मां प्रलोभयोत्पत्त्यासक्तं कामेपु तैर्वरैः।</p>
+<p>तत्सङ्गभीतो निर्विण्णो मुमुभुस्त्वामुपाश्रितः ॥</p>
+<p>(श्रीसन्दा० ७ । १० । २)</p>
+<p>हे प्रमो ! मैं तो जन्मसे ही (विषयोंमें) आसक्त हूँ, अव वरका लोभ दिखाकर आप मुझे न ल्लचाइये। चाहके डरसे डरकर ही तो मैंने निर्विण्ण होकर मुमुक्षुरूपमें आपका आश्रय लिया है।</p>
+<p>यस्त आशिप आशास्ते न सभृत्यः स वै वणिक्।</p>
+<p>(श्रीमद्भा० ७। १० १४)</p>
+<p>हे प्रमो ! जो आपसे वर चाहता है वह दास नहीं, वह तो व्यापारी है। क्या आप मेरी परीक्षा करते हैं ? इस भावसे की जानेवाली मक्तिको मुख्या कहते हैं।</p>
+<p>(ख) गौणी भाक्त-जिसमें झ्यामसुन्दरको सेवा किसी अन्य</p>
+<p>उदेस्पसे की जाती है अर्थात् जहाँ साध्य कोई लैंकिक या पार-</p>
+<p>लैकिक पदार्थ हो और उसको प्राप्तिके लिये भक्ति साधनरूपसे</p>
+<p>की जाती हो ।</p>
+<p>इस प्रकारको मक्तिके साधकोंमें रावण, हिरण्यकरिापु आदि</p>
+<p>अनेक असुरोंके उदाहरण दिये जा सकते हैं, जिन्होंने भोग-</p>
+<p>लाल्सासे प्रेरित होकर भगवान्से वल-वीर्य, धन-धान्य और आयु</p>
+<p>आदिके लिये वरदान माँगा था। इनके अतिरिक्त अन्य भी ऐसे</p>
+<p>श्रीकणाधकिन्द्रसन्तन्त अनेक भक्त हुए हैं जो भोगप्राप्ति या रोग-संकटादिकी निवृत्तिके लिये भगवान्को भजते थे । ध्रुव, गजराज आदि इसी श्रेणीमें हैं ।</p>
+<p>किसी-किसीके मतसे भक्तिके दो भेद हैं--- ‘वैधी’ और ‘रागात्मिका’ ।</p>
+<p>वैधी-जो शास्त्रके आज्ञानुसार विधिसहित की जाती है वह वैधी कहलाती है, इसके भी दो प्रकार हैं----</p>
+<p>(१) सकाम भाक्त-किसी भी कामनाको छेकर विधिपूर्वक की जानेवाली भक्ति । जैसे भक्त ध्रुवने आरम्भमें पद्मपलाशलोचन भगवान्की भक्ति राज्यकी इच्छासे की थी। पहले ध्रुवकी माताने ही उसे इस भक्तिकी शिक्षा दी थी, तदनन्तर महर्षि नारदजीने इन्हें भक्तिके साधन वतळाये थे। गौणी भक्ति और सकाम वैधी भक्ति वहुत अंशमें मिलती-जुलती-सी है, भेद इतना ही है कि 'गौणमक्ति' में विषयासक्ति इतनी प्रवल होती है कि साधनरूप भगवान्को पानेपर भी साध्यरूप विषयोंको ही उत्कण्ठा बनी रहती है, पर 'सकाम भक्ति' में साधनरूप भगवान्के दर्शन प्राप्त होते ही विषयेच्छाका विनाश होकर केवळ भगवान्में प्रेम हो जाता है। जैसे धवने कहा है----</p>
+<p>म्थानाभिलाषी तपसि स्थितोऽहं</p>
+<p>प्राप्तवान्देवमुनीन्द्रगुह्यम् ।</p>
+<p>त्वां</p>
+<p>काच विचिन्वन्नपि</p>
+<p>दिव्यरत्नं</p>
+<p>खामिन कतार्थोऽसि वरं नयाचे॥</p>
+<p>हे स्वामिन् ! मैंने तो राज्य पानेकी अभिलाषासे ही. आपके लिये तंप किया था, परन्तु मुझे तो अत्र उसकी ( आप सचिदा-</p>
+<p>तन्त्रविचार नन्दकी ) प्राप्ति हो गयी, जो देवता, मुनि और योगियोंको भी दुर्लभ है। काँच हूँ ढ़नेवालेको यदि दिव्य रत्न मिल जाय तो फिर वह काँचकी चाह क्यों करेगा ? अतएव हे नाथ ! अब मुझे कोई भी वर नहीं चाहिये । मैं तो आपके दर्शन से ही कृतार्थ हो गया ।</p>
+<p>(२) निष्काममक्ति-जो केवल कर्तव्ययुद्धिसे शास्त्रविधिके अनुसार की जाती हो-जैसे राजा अम्बरीप करते थे। दुर्वासा मुनिद्वारा प्रेरित प्रज्वलित प्रल्यकारी कृत्याको देखकर भी अम्बरीपजी न तो जरा भी विचलित हुए और न भगवान्से रक्षा करनेके लिये उन्होंने प्रार्थना ही की । अम्वरीपजीके सम्वन्धमें भगवान् खर्य कहते हैं---</p>
+<p>मत्सेवया प्रतीतं च सालोक्यादि्चतुप्टयम्।</p>
+<p>नेच्छन्ति सेवया पूर्णाः कुतोऽन्यत्कालविद्रतम् ॥</p>
+<p>( श्रीमद्धा० ९ । ४ । ६७ )</p>
+<p>ऐसे मेरे भक्त मेरी सेवामें ही तृप्त हैं; वे और कुछ भी नहीं</p>
+<p>चाहते, यहाँतक कि सेवासे मिलनेवाली सालोक्यादि चार प्रकारकी</p>
+<p>मक्तिभी उन्हें नहीं चाहिये । फिर अन्य नाशवान् पदार्थोकी तो</p>
+<p>बात ही क्या है ?</p>
+<p>रागात्मिका-नन्दनन्दनके प्रति अहैतुक अनुरागजनित</p>
+<p>भक्तिको रागात्मिका कहते हैं। इसके तीन भेद हैं----</p>
+<p>(१) रूप-गुणजन्य (२) सम्वन्वजन्य और (३) खाभाविक ।</p>
+<p>१--रूप-गुणजन्य-मुरलीमनोहरके रूप-गुणोंको सुन या</p>
+<p>देखकर श्यामसुन्दरमें जो अनुराग होता है, उसे रूप-गुणजन्य</p>
+<p>श्रीकणामक्ति-रस-तत्त्व अनुरागभक्ति कहते हैं---जैसे रुक्मिणीजीकी भक्ति थी ( इसका वर्णन जपर हो चुका है )। एक कविका कथन है----</p>
+<p>माधेपे मुकुट देखि, चंद्रिका-चटक देखि,</p>
+<p>छविकी लटक देखि रूपरस पीजिये।</p>
+<p>लोचन विसाल देखि, गरे गुंजमाल देखि,</p>
+<p>अधर रसाल देखि चित्त चाव कीजिये॥</p>
+<p>कंडल हलनि देखि, अलक वलनि देखि,</p>
+<p>पलक चलनि देखि सरवस दीजिये।</p>
+<p>पीतंवरकी छोर देखि, मुरलीकी घोर देखि</p>
+<p>साँचरेकी ओर देखि. देखिवोई कीजिये॥</p>
+<p>ऐसे रूपरसिक अनेक भक्त हुए हैं।</p>
+<p>२ सम्वन्धजन्य-श्रीकृष्ण हमारे पुत्र हैं, सखा हैं, आता हैं, खामी हैं इत्यादि सम्वन्वहेतुसे जो झ्यामसुन्दरमें अनुराग होता है । वजके गोप, नन्द, यशोदा, अर्जुन आदिका अनुराग इसी श्रेणीका था। जिस समय श्रीकृष्ण कालीदहमें कूद पड़े और कालियनाग उस चुकुमार दर्शनीय घनस्यामके साँवरे शरीरमें लिपट गया, उस समय गोपगणोंकी और नन्द-यशोदाकी वड़ी ही दयनीय दशा हो गयी। श्रीज़ुकदेवजी उनकी दशाका वर्णन करते हुए कहते हैं----</p>
+<p>नागभोगपरिवीतमदृष्ट्रचेष्ट-</p>
+<p>मालोक्य तरिप्रयसखाः पशुपा भृशार्ताः ।</p>
+<p>कृष्णेऽपितात्मसुहद्र्यंकलत्रकामा</p>
+<p>दुःखानुशोकभयमूढघियो</p>
+<p>निपेतुः ॥</p>
+<p>तन्वविचार</p>
+<p>कण्णसातरसपत्यमनप्रविष्टां</p>
+<p>ताः</p>
+<p>तुल्यव्यथाः समनुगृह्य शुचः स्रवन्त्यः।</p>
+<p>नास्ता वजप्रियकथाः कथयन्त्य आसन</p>
+<p>कण्णाननेऽपिंतदृशो सतकप्रतीकाः ॥</p>
+<p>क्रण्णप्राणानिविं शतो नन्दादीन् चीक्ष्य तं हदम् ।</p>
+<p>प्रत्यषेघत्स भगवत्रामः कृष्णानुभाववित ॥</p>
+<p>(श्रीमद्भा० १० । १६ । १०, २१, २२)</p>
+<p>गोपगणोंको सवसे वढकर प्रिय श्रीकृष्ण ही थे। उन्होंने अपना शरीर, अपने सगे-सम्बन्धी, अपने सब प्रयोजन, स्नी और अभिलापाएँ आदि सवको श्रीकृष्णार्पण कर दिया था। वे प्यारे श्रीकृष्णको उसके शरीरमें सर्पके लिपटे होनेके कारण निञ्चेष्ट देखकर अत्यन्त कातर हो गये एवं दुःख, पश्चात्ताप तथा भयसे संज्ञाशून्य होकर पृथिवीपर गिर पड़े । माता यशोदा प्रिय पुत्रको इस दशामें देखकर अत्यन्त कातर हो दीन खरसे विलाप करती हुई पुत्रके पास जानेको खयं कुण्डके अन्दर घुसने लगी; किन्तु गोपियोंने, जिनको यशोदाके समान ही व्यया थी,--- रोती हुई यशोदाको रोक लिया और श्रोकृष्णकी लीला-कथा कहती तथा ऑस् बहाती हुई मृतकके समान श्रीकृष्णकी ही ओर निहारने लगीं । श्रीकृष्ण ही जिनके प्राण हैं, वे नन्द आदि सब गोप शोक- से विह्वल हो जव कुण्डमें कूदनेको तैयार हो गये, तब श्रीकृष्णका प्रमाव जाननेवाले बलमद्रजीने उनको रोका ।</p>
+<p>र खामाविक-विना ही किसी हेतु या किसी खार्थके</p>
+<p>श्रीकणामक्ति-रस-तन्त्र रुन्दावनविहार्रामें अनुराग होना । ऐसा अनुराग कुछ व्रजवालाओं- का तथा श्रीमती राधिकाका था। त्रजवालाएँ कहती हैं----</p>
+<p>कोऊ कही कुलटा, कुलीन अकुलीन कही,</p>
+<p>कोऊ कहो रकिनी, करुंकिनी, कुनारी हों।</p>
+<p>कैसो नरलोक, वरलोक, लोक लोकनमें,</p>
+<p>लीनी में अलीक लोक-लीकनि ते न्यारी हों ॥</p>
+<p>तन जाह, धन जाह, देव गुरुजन जाह,</p>
+<p>जीव किन जाह, टेक टरत न टारी हों।</p>
+<p>वंदायनवारी गिरघारीकी मुकुटवारी,</p>
+<p>पीतपटवारी वाही मूरतिपै वारी हौं॥</p>
+<p>भक्तिक उपर्युक्त भेदोंके अतिरिक्त दो भेद और माने जाते हें- 'मदर्घ' और 'तदर्घ' ।</p>
+<p>भदर्भ भक्ति-जो अपने सुखके लिये की जाती है। यह सुग्व सांसारिक भोग-मुखसे टेकर परमानन्द मोक्ष-सुखतक माना गया है। गौणी और सकाम भक्ति इसीके अन्तर्गत आ जाती है- श्रीष्ट्राप्णका भजन तो अपनी विपन्न अवस्था दूर करनेके लिये किया जाता है, पर श्रीकृष्णमें अनुराग भी है—जैसे द्रौपदीका था। कोई श्रोकृण्णदर्शनार्थ उन्हें भजता है, क्योंकि श्रीकृष्णके दर्शनसे उसके नत्रोंको वड़ा सुख मिल्ता है। कहा है---</p>
+<p>नहि विसरत सखि स्यामकी सुरतियाँ।</p>
+<p>हँसन, दसन ध्रुति, दामिनिद्मकन</p>
+<p>चंद् वद्नसों मति मृदु बतियाँ ॥</p>
+<p>तत्त्वविचार</p>
+<p>कुँडल झलक लखि लगे न पलक, नक-</p>
+<p>वेसरकी हलन, चलन गजगतियाँ।</p>
+<p>'नारायण' जब निरखुँ लालकों</p>
+<p>सफल नयन सीतल है छतियाँ॥</p>
+<p>कोई मक्त श्रीकृष्णको अपने कल्याणके लिये भजते हैं। इस प्रकार निज सुखार्थ की जानेवाली सभी भक्ति 'मदर्थ' है।</p>
+<p>तदर्थ मकि-जिसमें अपने सुखकी चाह विल्कुल न हो, केवल प्रियतमके सुखकी चाह हो। ‘तत्सुखसुखित्वम्’---प्यारेके सखमें ही सुखी हो । प्यारेको होनेवाला जरा-सा क्वेश भी असब हो । ऐसे भक्तके हृदयमें अपने लिये लोक-परलोककी चिन्ता खप्त- में भी नहीं होती । वह प्रतिक्षण केवल यही चाहता है कि कैसे प्यारेकी इच्छा पूर्ण हो । अपना शरीर, मन, धन, प्राण आदिके मिट्टीमें मिलनेसे भी यदि प्यारेको कुछ भी आनन्द हो तो इसीमें उसे परमानन्द होता है---श्रीमती राधिका आदि गोपिकाओं तथा कुछ अन्य भक्तोंका यही भाव था । भक्त कहते हैं----</p>
+<p>कदम-क़ुंज हैहों कचै श्रीवृंदावन माँहिं।</p>
+<p>‘छछितकिसोरी’ छाड़िले विहरेंगे तिहि छाँहिं॥</p>
+<p>सुमनवाटिका विपिनमें ह्वेहों कव सें फूल।</p>
+<p>कोमळ कर दोड भावते घरिहें बीनि दुकूल ॥</p>
+<p>कब हों सेवाकुंजमें हैहों स्याम तमाल।</p>
+<p>छतिका कर गहि विरमिहैं छछित छड़ैती छाछ ॥</p>
+<p>मिलिहै कव अँग छार है श्रीवन वीथिन धूरि ।</p>
+<p>परिहै पद्पंकज जुगुल मेरे जीवनसूरि॥</p>
+<p>श्रीकणाभक्ति-रस-तत्त्व</p>
+<p>3બ્</p>
+<p>इनके अतिरिक्त एक मक्ति और है जिसको ग्रुद्धा, अहैतुकी, परा या उत्तमा भक्ति कहते हैं । यह भक्ति किसी भी हेतुको टेकर नहीं होती । इसीसे इसका खरूप भी अनिर्वचनीय है । पूज्यपाद श्रीरूपगोखामीजी इसी उत्तमा भक्तिका खरूप वतलाते हैं----</p>
+<p>अन्याभिलापिताशून्यं ज्ञानकर्माद्यनावृतम् ।</p>
+<p>आनुकूल्येन कृष्णानुशीलनं भक्तिरुत्तमा॥</p>
+<p>एक झ्यामसुन्दरके अतिरिक्त अन्य समस्त सांसारिक एवं पारलौकिक विपयोंकी अभिलाषासे शून्य होकर, ज्ञानकर्मादिसे अनावृत रह, श्रीकृष्णके अनुकूल उनकी सेवा करना उत्तमा भक्ति है । मतलव यह कि श्रीकृष्णको छोड़कर संसारके सारे भोगपदार्थ और मोक्षपर्यन्त सभी कुछ अन्य हैं; अथवा एक झ्यामसुन्दर ही अपने निज जन हैं, और सभी दूसरे हैं। 'तुम विनु, श्रीकृष्णदेव ! और कौन मेरो' इस भावसे श्रीकृष्णके सिवा अन्य किसीकी अभिलापा नहीं रक्खे, ज्ञान और कर्म आदिके लक्ष्यसे रहित या ज्ञान और कर्मके अभिमानसे रहित श्रीकृष्णके अनुकूल सेवाको ही एकमात्र परम ध्येय समझे । ऐसे भक्तोंको जो कुछ भी कर्तन्य आकर प्राप्त होते हैं, निस्सन्देह वे सभी उनके प्रमुकी इच्छानुसार होते हैं । इसलिये वे प्रत्येक व्यवहारको ही अनुकूल समझते हैं । प्रियतम प्रमुका निरन्तर स्मरण करते हुए ही वे सव व्यवहार करते हैं । वे आघे निमेषके लिये मी अपने प्यारेका विस्मरण नहीं होने देते।</p>
+<p>त्रिभुवनविभवहेतवेऽप्यकुण्ठ-</p>
+<p>स्मृतिरजितात्मखुरादिभिर्विमृग्यात् ।</p>
+<p>तत्त्वविचार</p>
+<p>चलति भगवत्पदारविन्दा-</p>
+<p>ल्वनिमिपार्धमपि यः स वैष्णवाग्रवः ॥</p>
+<p>( शीमदा० ११।२१५२)</p>
+<p>तीनों लोकके समस्त ऐश्वर्यके लिये भी उन देवदुर्लभ भगवचरणकमलोंको जो आधे निमेपके लिये भा नहीं त्याग सकते. वे ही श्रेष्ठ भगवद्रक्त हैं।</p>
+<p>श्रीकृष्णगतप्राण भक्तका कहना है--- तौक पहिरावो, पाँव वेड्री छै भरावो, गाढ़े</p>
+<p>वंधन वँधावी, औ खिंचावी काची खाल साँ। विप है पिछाचो, तापै मूठ भी चछाचो,</p>
+<p>मँझघारमं डुवावो, वाँघि पाथर कमाल साँ॥ विच्छ है विछावो, तापे मोहि है सुलावो, फेरि</p>
+<p>साग भी लगावो, वाँघ कापढ़ दुसाल साँ। गिरिते गिराचो, काले नागते उसावो, हा, हा,</p>
+<p>प्रीति ना छुड़ावो गिरघारी नन्दलाल साँ॥</p>
+<p>अहेतुको भक्तिमें केवल श्रीकृष्णके प्रति साभाविक ही एक अलैकिक आकर्पण रहता है। वह न रूपजन्य है, न गुणजन्य है, न सम्बन्धजन्य है, न ऐक्वर्यजन्य है और न मोक्षके लिये ही है; फिर क्यों है ? इसका भी कोई उत्तर नहीं है । इसीलिये वह ‘अनिर्वचनीय’ है। नारदसूत्रमें कहा है---</p>
+<p>गणरहितं कामनारहितं प्रतिझणवर्धमानमविच्छिन्नं सूक्ष्मतरमन्भवरूपम् ॥ ५४ ॥</p>
+<p>'यह प्रेम गुणरहित, कामनारहित. प्रतिक्षण वढनेवाला. अविच्छिन्नं, अत्यन्त सूक्स और अनुमवरूप है।'</p>
+<p>श्रीकणाभक्ति-रस-तत्त्व</p>
+<p>तत्प्राप्य तदेवावलोकयति, तदेव श्रणोति, तदेव भाषयति, तडेव चिन्तगति ॥ ५५</p>
+<p>‘इसको प्राप्त होकर मनुष्य केवल श्रीकृष्णको देखता है— कृष्णको ही सुनता है, कृष्ण ही चोलता है, और कृष्णका ही चिन्तन करता है।'</p>
+<p>जित देखों तित स्याममई है ! स्याम कुंज वन, जमुना स्यामा, स्याम गगन घनघटा छई है ॥ सव रंगनमं स्याम भरो है, लोग कहत यह वात नई है। हों वौरी, कै लोगन ही की स्याम पुतरिया बदल गई है॥ चंद्रसार रविसार स्याम है, मृगमद सार कामविजई है। नीलकंठको कंठ स्याम है, मनहुँ स्यामता वेल वई है॥ स्रुतिको अक्षर स्याम देखियत, दीपसिखा-पद स्यामतई है। नर-देवनकी कौन कथा है, अलख ब्रह्म छवि स्याममई है॥</p>
+<p>जवतक हृदयमें भोग या मोक्षकी स्पृहा रहती है, तबतक यथार्थ भक्ति नहीं प्राप्त होती । इस कथनसे कोई यह न समझें कि भगवान्से किसी प्रकारसे कुछ चाहना पाप या दोष है । मैं ऐसा नहीं कहता । भगवान् तो अपने सर्वख हैं, उनसे कुछ भी माँगना या चाहना दोपकी वात नहीं है; पर न चाहना सर्वोत्तम है। भगवान्से मोक्ष मॉंगनेवाले मक्त तो सर्वथा वन्दनीय हैं । परन्तु वात यह है कि----</p>
+<p>यदि भवति मुकुन्दे भक्तिरानन्दसान्द्रा</p>
+<p>विलुठति चरणाये मोक्षसाम्राज्यरूक्ष्मीः।</p>
+<p>जिस भक्तकी श्रीक्ष्यामसुन्दरके चरणोंमें परमानन्दरूपा भक्ति है, मोक्षसाम्राज्यश्री तो उसके चरणोंमें छोटती रहती है।* सहैतुकी भक्तिसे भी अहैतुकी भक्ति हो जाती है। गोसाईजी महाराजने कहा है---- जग जाचिभ कोड न, जाचिभ जौ, जिभँ जाचिभ जानकिजानहिरे। जेहि जाचत जाचकता जरि जाह, जो जारति जोर जहानहि रे॥ गति देखु विचारि विभीपनकी, अरु आनु हिए इनुमानहि रे। तुल्सी भजु दारिद दोप दवानल, संकट कोटि छपानहि रे॥</p>
+<p>अतएव किसी प्रकारकी भक्ति भी उपेक्षा तथा निन्दाके योग्य नहीं, प्रत्युत सभी वन्दनीय हैं । भक्ति उत्पन्न होनेका क्रम शासमें इस प्रकार वतलाया गया है----</p>
+<p>आदौ श्रद्धा ततः साधुसङ्गोऽथ भजनकिया।</p>
+<p>ततोऽनर्थनिवृत्तिः स्यात्ततो निष्टा रुचिस्ततः।</p>
+<p>अथासक्तिस्ततो भावस्ततः</p>
+<p>प्रेमाभ्यदञ्चति॥</p>
+<p>( श्रीरूपगोरमनितः )</p>
+<p>प्रथम श्रद्धा, फिर सत्संग, तदनन्तर भजन, भजनसे दोपोंकी निवृत्ति, पश्चात् निष्टा अर्थात् चित्त्की एकाग्रता-ध्यानादि, अनन्तर भगवान्के नामरूप-छीलामें रुचि. फिर प्रीति. तत्पश्चात् भाव और इसके अनन्तर प्रेमका उदय होता है । प्रेमी भक्तजनोंने</p>
+<p>विविध भेद वतलाये हैं और उसके भक्तिके</p>
+<p>अङ्ग-<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">1</a></sup></p>
+<p>श्रीकणाभक्ति-रूम-तच्य उपाङ्गरूपमें भाव, विभाव, अनुभाव, स्थायीभाव, सञ्चारीभाव, उद्दीपन, आलग्वन इत्यादि अनेक प्रकार हैं । विस्तारमयसे उन सबका स्पष्टीकरण नहीं किया जाता।</p>
+<p>साधनमक्ति करते-करते जवतक हृदयमें दिव्य प्रेमरसकी उत्पत्ति न हो तवतक वह साधन विशेष उच्च कोटिका नहीं समझा जाता । प्रेम-रस ही साधनभक्तिका फल है, क्योंकि प्रेमसे ही प्रियतमकी प्राप्ति होती है। कृष्णभक्तिरसभाचिता मतिः क्रीयतां यदि क्रुतोऽपि लभ्यते । तस्य मूल्यमपि लौल्यमेकलं जन्मकोटिसुकृतैर्न लभ्यते॥</p>
+<p>‘श्रीकृष्णभक्तिसे सनी हुई बुद्धि कहीं मिल जाय तो उसे तुरन्त खरीद ही लेना चाहिये। ऐसी मतिका मूल्य केवल श्रीनन्द- नन्दनके पानेकी तीव्र ठाल्सा ही है, इस लाल्साको छोड़कर करोड़ों जन्मोंके पुण्यसे भी वह नहों मिळ सकती ।'</p>
+<p>इस कृष्णप्रेम-रसकी अनुभूति हो जानेपर यह जीव संसारमें • वर्तता हुआ भी विषयरसमें आसक्त नहीं होता । वह श्रीकृष्ण- प्रेममें विमोर हुआ ही सब कुछ करता है।</p>
+<p>'नारायण' जाको हियो चिंध्यो स्याम हग बान ।</p>
+<p>जगके भावें जीवतो, है वह सृतक समान॥</p>
+<p>ऐसे भगवत्प्रसादप्राप्त कृष्णप्रेमी भक्तका विषयव्यवहार मी आसक्तिशून्य हुआ करता है। गीतामें कहा गया है----</p>
+<p>रागद्वेषचियुक्तैस्तु विषयानिन्द्रियैश्चरन् ।</p>
+<p>प्रसादमधिगच्छति॥</p>
+<p>आत्मवरुयैर्विधेयात्मा</p>
+<p>(गीता २। ६४)</p>
+<p>तत्त्वविचार</p>
+<p>अन्तःकरण वदामें किया हुआ पुरुष गग-देपरहिन, वहामें की हुई इन्द्रियोंद्वारा विषयोंको भोगता हुआ भी भगवल्कपारूप प्रसादको प्राप्त करता हैं।</p>
+<p>विपयोंका सेवन करते-करने जैसे उनमें मनुव्यक्त रति उपन्न हो जाती है—'ध्यायतो विपयान पुंसः सङ्गरतेष्ट्रपजायते' ( गाना २।६२) और उसे रसाखाद आने लगता है. जिसमे यह उन्हीमें अपने आपको खो देता है, वैसे ही भक्तिक पुजार्गको साधनभक्ति करने- करते जव उसमें रसाखाद आने लगता है. तब वह भी विषयरससे विलक्षण एक अननुभ्तपूर्व आनन्दका अनुभव करता है. और अन्तमें उसमें अपने आपको सर्वथा विर्ढान कर देना है । भक्तिरस ही साक्षात् प्रेम या भगवान्का स्वरूप है, इसके उद्यसे व्याम- सुन्दरमें अकेतव प्रेम हो जाता है।</p>
+<p>उपर्युक्त भक्तिरसको भक्तोंने पाँच भेदोंमें विभक्त किया है---- ज्ञान्त, दास्य, सख्य, वात्सल्य और माधुर्य। ये सभा रस विल्लाण और अद्भुत हैं। वास्तवमें किसी भी रसका वर्णन लेखनी या वाणी नहीं कर सकती । भगवत्क्रपासे भगवज्ञन उनका अनुभव ही करने हैं। मेरे-जैसे मनुष्यदारा ऐसे भक्तिरसके वर्णनका प्रयास तो वालक- के चन्द्रस्पर्शको चेष्टावत् हास्यास्पद् ही है; परन्तु यह प्रयन केवल चित्तविनोदार्थ ही है, अतएव पाठकगण इस घृष्टताको क्षमा करेंगे ।</p>
+<p>शान्तरस</p>
+<p>यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति।</p>
+<p>तस्याहं न प्रणक्यामि ख च मे न प्रणक्यति॥</p>
+<p>(गीताद्। ३०)</p>
+<p>श्रीकष्णभक्ति-रस-तत्त्व</p>
+<p>भगवान् श्रीकृष्ण कहते हैं---जो मुझको सर्वत्र देखता है, और सब जगत्को मुझमें देखता है, उसके लिये में कभी अदृश्य नहीं होना और यह भक्त मुझसे कभी अदृत्य नहीं होता । अर्थात् में सदा उस भक्तको देग्यता हूँ, और वह सदा मुझे देखता रहता है ।</p>
+<p>सायन करते-करते सायक अहंता-ममताको चिनए कर सर्वत्र वेत्वन्छ एक परमात्माको सत्ताका हो अनुभव करता है। उसकी सगन्त भौग-वासनाएँ भर्छाभांति शान्त हो जाती हैं । जब प्रवल वायुके कारण नदियोंमें भयद्वर तरक्षें उठने लगती हैं, तव उनके सरूपको अशान्त कहा जाता है। और जब वायुके न रहनेसे लहरें शिर हो जाती हैं. तब उनके खरूपको शान्त कहते हैं। वसे हा इस झान्तरसमें भागवासनारूप वायुके नाश हो जानेके कारण प्रमथनशील चडाल इन्द्रियोंकी दुर्दमनीय वृत्तियोंकी तरङ्गे निचृत्त होकर अज्ञान्त अन्तःकरण ज्ञान्त हो जाता है और वह केवल एक आनन्दकन्द वृन्दावनविहारीके शान्तखरूपमें मग्न रहता हैं। इसी स्थितिमें भक्त अनन्त, अचल, परम, नित्य, अविकारी, अविनाशी, शाखत, शान्तरसको प्राप्त होता है।गीतामें कहा है----</p>
+<p>सुखमात्यन्तिकं यत्तद् वुद्धियाहामतीन्द्रियम्।</p>
+<p>वेत्ति यत्र न चैवायं स्थितअलति तत्त्वतः॥</p>
+<p>यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।</p>
+<p>यसिन् स्थितो न दुःखेन गुरुणापि विचाल्यते ॥</p>
+<p>(गीता ६। २१-२२)</p>
+<p>‘इन्द्रियोंसे अतीत केवल शुद्ध हुई सूक्म बुद्धिदारा प्रहण करने योग्य जो अनन्त आनन्द है, उसको जिस अवस्थामें अनुमव</p>
+<p>तत्त्वविचार करता है और जिस अवस्थामें स्थित हुआ यह योगी मगवत्स्वरूपसे चलायमान नहीं होता, जिस शान्त परमानन्दरूप लामको प्राप्त होकर उससे अधिक दूसरा कुछ भी लाम नहीं मानता और शान्त आनन्दमें स्थित हुआ वड़े भारी दुःग्वसे भी कर्भा चलायमान नहीं होता ।’ वास्तवमें यही शान्तरस हैं । भक्तिशाखोंमें शान्तरसका खरूप इस प्रकार दिखाया है----</p>
+<p>वध्यमाणेर्चिमावाद्यैः शमिनां खाद्यतां गतः ।</p>
+<p>स्थायिशान्तरतिर्धीरैः शान्तमक्तिरसः स्मृतः ॥</p>
+<p>'आगे वर्णित होनेवाले विभावादिद्वारा शमतासम्पन्न भक्तोंके हृद्यमें जो स्थायी शान्तरसका आखादन होता है, उसे शान्तमक्ति-रस कहते हैं।' जिसमें और जिसके द्वारा प्रेम विभावित हो अर्थात् आखाद- रूपसे प्रकाशित हो, वह विभाव कहलाता है। इस विभावके दो भेद हैं-</p>
+<p>आलम्वन-विमाव और उद्दीपन-विमाव। जिसमें प्रीति विमावित हो,</p>
+<p>वह आलम्वन-विभाव है। यह आलम्वन-विभाव भी दो प्रकारका</p>
+<p>होता है—(१) विषयालम्वन और (२) आश्रयालम्वन ।</p>
+<p>प्रीति जिसके उद्देश्य हो उसका नाम 'विषयालम्वन' और</p>
+<p>प्रीति जिसके आधार हो वह 'आश्रयाल्म्वन' है। जैसे श्रीकृष्ण-</p>
+<p>प्रेममें श्रीकृष्ण भगवान् विषयालम्वन हैं और श्रीकृष्णभक्तगण ही</p>
+<p>आश्रयालम्वन हैं। जिसके द्वारा प्रीति-उद्दीपन हो उसका नाम</p>
+<p>उद्दीपन-विमान है; जैसे श्रीकृष्णके आभूपणादि, वस्तादि श्रीकृष्णका</p>
+<p>स्मरण कराते हैं । ( नृत्यादि भी मावको उद्दीपित करते हैं, इनको</p>
+<p>अनुमाव कहा गया है)। भक्तिरसमें वर्णित भाव सव स्थायी</p>
+<p>होते हैं। साधनमक्तिमें भाव स्थायी नहीं माने जाते। शान्त</p>
+<p>श्रीकण्णभक्ति-रख-तत्त्व - भक्ति-रसके उपासक सनकादि, कपिल मुनि, दत्तात्रेय आदि माने जाने हैं । भीष्मपितामह भी शान्तरसके उपासक थे । श्रीकृष्ण- प्रेमा होने हुए भी वे श्रीकृष्णकी अनन्त, अखण्ड, असीम, अविनाशी, • शान्त-न्नस्ररूपये हो उपासना करते थे। भोष्मजीने महाभारतके • युद्धमें अपने पैने वागोंसे भगवान्का कवच तोड़ दिया था और</p>
+<p>उनके दार्रारते रुधिरकी धाराण् वहा दी थीं, तो भी वे उन्हों</p>
+<p>श्रीकृष्णके अनन्य भक्त हैं और उन्हींका ध्यान करते हैं---</p>
+<p>वर्गास्त्राजां</p>
+<p>ਨਸਿਸਸਵਸਤ</p>
+<p>हदि हदि घिछितमात्मकल्पितानाम् ।</p>
+<p>प्रतिरंजमिव नेकघार्कमेक</p>
+<p>समधिगतोऽसि विधृतभेदमोहः॥</p>
+<p>( श्रीमद्वा० १।९।४२)</p>
+<p>'जन्म-फर्मरहित और अपनेहीसे उत्पन्न किये प्राणियोंके</p>
+<p>हृद्यपें जो एक होकर भी अनेकपात्रपतित प्रतित्रिम्बद्दारा</p>
+<p>अनेकचा प्रतीत सूर्यकी भांति अनेकरूप प्रतीत होता है, उस</p>
+<p>ईखरको भेदरछि और मोहसे शून्य चित्तद्वारा मैं प्राप्त हुआ हूँ।'</p>
+<p>त्रससंहितामें कहा है—</p>
+<p>प्रेमाञ्चनच्छ्ररितभक्तिविलोचनेन</p>
+<p>सन्तः सदैव हृदयेऽपि विलोकयन्ति ।</p>
+<p>इयामसुन्द्रमचिन्त्यगुणप्रकाशं</p>
+<p>गोविन्दमादिपुरुपं तमहं भजामि॥</p>
+<p>‘प्रेमरूपी अञ्जन जिन भक्तिरूपी नेत्रोंमें लगा हुआ है, उन</p>
+<p>नेत्रोंसे भक्तजन सदा अपने हृदयमें भगवान्के दर्शन करते हैं। उन अचिन्त्य गुणोंके प्रकाशक आदिपुरुप गोत्रिन्द झ्यामसुन्दरको में भजता हूँ।'</p>
+<p>जगत्में कोई दूसरोंपर प्रभुता करके आनन्दानुभव करता है तो कोई आश्रित रहकर ही आनन्दका अनुभव करता है;</p>
+<p>कोई पुत्रको प्राप्तिसे पिता वनकर आनन्दका अनुभव करता है तो किसीको पुत्र वननेमें ही आनन्द आता है; कोई स्रीके प्राप्त होनेमें आनन्द मानता है तो कोई स्रीरूपमें ही आनन्दको प्राप्त है; कोई चञ्चल, अस्थिर, अज्ञान्त रहनेमें अपनेको सुखी मानता है तो कोई शान्त, स्थिर रहनेमें ही सुखका अनुभव करता है; कोई सख्य-प्रेममें आनन्द मानता है तो कोई मित्रद्राहमें ही प्रसन्न होता है। इस प्रकार जगत्में विभिन्न रुचि हैं।</p>
+<p>चचीनां</p>
+<p>वैचित्र्यादजुकुटिलनानापथजुषाम् ।</p>
+<p>(शिवमहिम्नस्तोत्रात ७)</p>
+<p>‘रुचिमेदसे ही जीव टेढ़े-सीधे मार्गोका अवलम्वन करते हैं।’ मनुष्य मिन्न-भिन्न रसोंका अवलम्वन करके उसीमें हवा हुआ है और उपर्युक्त समी सांसारिक सम्वन्ध मायिक, नाज्ञवान् तथा क्षणभङ्गर हैं; परन्तु मनुष्य आसक्तिवश इन सम्वन्धरसोंको भगवान्- से नहीं जोड़ता, इसीसे आनन्दमयकी सृष्टि आनन्दरूप होते हुए भी ( 'आनन्देन खछ इमानि भूतानि जायन्ते' ( तैत्ति० २ । ६ ), 'आनन्दमयोऽम्यासात् ( ब्रह्मसूत्र १ । १२ )’ इत्यादि वच्चनोंसे आनन्दसे उत्पन्न वस्तु आनन्दरूप ही होती है, निरानन्दमय कैसे होगी ? ) उसे दुःखरूप प्रतीत होने लगती है। परन्तु जिस समय वह भगवत्कृपासेया भगवद्भक्तोंकी कृपासे सावधान होकर भगवान्को - अपना समझ छेता है और अपने सम्त्रन्धको पहचान छेता है, उसी समय वह दुःख और शोकसे रहित हो जाता है।</p>
+<p>ब्रह्माजी कहते हैं----</p>
+<p>तावद्रागादयः स्तेनास्तावत्कारागृहं गृहम्।</p>
+<p>तावन्मोहोऽङ्घ्रिनिगडोयावत्रुष्ण न ते जनाः॥</p>
+<p>( श्रीमन्दा० १० । १४ । ३६ )</p>
+<p>‘हे कृष्ण ! लोग जवतक पूर्णतया आपके जन नहीं हो जाते तमीतक उनको रागादि चोरोंका डर वना रहता है, तमीतक उनके लिये घर कैदखाना होता है और तभीतक उनके पैरोंमें मोहकी वेड़ी पड़ी रहती है।'</p>
+<p>दाखरस</p>
+<p>पञ्चत्वं तनुरेतु भूतनिवहाः खांशे विशन्तु स्फुटं</p>
+<p>धातारं प्रणिपत्य हन्त शिरसा तत्रापि याचे वरम्।</p>
+<p>तद्वापीषु पयस्तदीयमुकुरे ज्योतिस्तदीयाङ्गन-</p>
+<p>व्योमि व्योम तदीयवर्त्सनि घरा तत्तालवन्ते ऽनिलः॥</p>
+<p>( अकालजलदस्य )</p>
+<p>दास्यरसका एक उपासक विधाताको नमस्कार करके उनसे प्रार्थना करता है कि 'हे प्रभो ! इस शरीरके पाँचों तत्त्व अपने- अपने कारणमें लय तो होनेवाले हैं ही; आप कुपाकर इतना ही करा दीजिये, जिससे इसका जलीय भाग श्रीकृष्णके कूपमें, तेज भगवान्के दर्पणमें, आकाशका भाग उनके आँगनमें, पृथिवीका भाग उनके मार्गमें और वायुका माग प्रमुके पंखेसे होनेवाली वायुमें विछीन हो जाय । मतलब यह कि अलग-अलग होकर भी पाँचों तत्त्व प्रमुकी सेवामें ही लगे रहें।' कैसी चोखी चाह है !</p>
+<p>दास्य-रसमें यह भाव रहता है कि नन्दनन्दन श्रीकृष्ण खामी हैं और मैं उनका दास हूँ। प्रभुसेवा ही मेरा धर्म है। वह भक्त प्रभुसेवाके लिये अपना सर्वख त्याग देता है। प्रभुके अनुकूल ही वर्तता है। सेवा वही है जो प्रमुके अनुकूछ हो; जो अपने मनको प्रिय लगे और प्रभुके प्रतिकूल हो, वह तो सेवा नहीं है। जिसमें अपने मनके प्रतिकूल सेवा करनेमें अरुचि रहती है, उसको दास्यरस नहीं कहा जाता। दास्यरस वही है जो प्रभुके रुचिके अनुकूल हो, उसमें चाहे अपना मान हो या अपमान । सम्पद्वृद्धि हो या उसका नाश, कुटुम्च वढ़े या उसका क्षय हो जाय, शरीर पुष्ट हो या शीर्ण, दीर्घ आयु हो या प्राणनाश--इन सव वातोंमें- से उसका न किसीमें राग है, न द्वेष है। वह तो केवल अपने प्रमुकी रुख देखता है। वह रुख, प्रमुकी वह मरजी, सम्पत्ति या ऐश्वर्य वढ़ानेवाली हो या नाश करनेवाली, उसे तो उसकी मरजीमें ही आनन्द और सुख है। प्रमुकी मरजी ही अनुकूल है, :प्रमुकी मरजीके खिलाफ सभी प्रतिकूल है; यह केवल भावना या विवेक नहीं, वास्तवमें ऐसा ही ज्ञान होता है। एक दास प्रमुकी सेवामें अनेक खादु भोज्य पदार्थ भेजता है; प्रमु यदि भोजन करते हैं तो उसे आनन्द होता है, नहीं मोजन करते हैं तो चित्तमें क्लेश होता है। पर दास्यभक्ति-रसके उपासक प्रभुकी रुचि मोजन न करनेकी जान हेते हैं तो उनके मोजन न करनेमें ही उन्हें प्रसन्नता होती है। एक दास प्रभुके लिये अनेक आभूषण और वस्त्र भेजता है,</p>
+<p>प्रभु उनको लेकर नदीमें फ्रेंक देते हैं । दास्यभक्ति-रसका तत्त्व</p>
+<p>न जाननेवाळे लोग इससे दुःखी हो सकते हैं, पर दास्यभक्ति-रसके</p>
+<p>थीकणामकि-रस-तन्त उपासकको इसमें आनन्द होगा, क्योंकि प्रभुकी यही मरजी है। वह तो प्रभुका दास है, किसी अन्यका नहीं; प्रभु जिसमें प्रसन्न हों. उसीमें वह प्रसन्न हैं। भक्तिग्रन्थोंमें दाखरसका वर्णन करते हुए कहा गया है----</p>
+<p>दासास्त प्रश्रितास्तस्य निदेशवशवर्तिनः।</p>
+<p>विश्वस्ताः मसुताज्ञानस्विनम्रधियश्च ते॥</p>
+<p>'प्रभुके दास विनयी, आज्ञाकारी, विश्वासी, खामीकी महिमाके ज्ञानयुक्त और विनम्र बुद्धिवाले होते हैं।' भगवान्- के दास खामांके समीप सहैव नीची नजर किये रहते हैं. वे ऊँची दृष्टि ही नहीं करते । खामां जो कुछ भी आज्ञा करते हैं, उसके पालनमें किजिनमात्र भी पीछे नहीं हटते । खामी उन दासोंको जो कोई वस्तु या त्रात गुप्त रखनेको कहते हैं, वे उसकी विश्वस्ततासे रक्षा करते हैं और अपने प्रभुसे अधिक कुछ नहीं है ऐसा मानते हुए सदा-सर्वदा विनयी वने रहते हैं । दास्यभक्ति-रसमें चार वातें</p>
+<p>भक्तिशास्त्रोंमें दाख-भक्तोंके चार भेद किये हैं----</p>
+<p>अविकृत, आश्रित, पारिपद और अनुग।</p>
+<p>अंधिकृत दास-जिनको नियमित कार्यका अधिकार दिया गया हो; जैसे ब्रह्मा, इन्द्र, यमादि ।</p>
+<p>आश्रित दास-काल्यिनाग, बहुलाश्व राजा, इक्वाकु आदि ।</p>
+<p>पारिपद दास-उद्धव, दारुक, सात्यकि, श्रुतदेव आदि ।</p>
+<p>अनुग दास-सुचन्द, मण्डन, स्तम्ब, सुतम्व, ये लोग व्रजमें स्यामसुन्दरकी सेवामें रहते ये और स्यामके सदृश ही वस्त्राभूषण धारण करते थे।</p>
+<p>दास्यभक्तिके पुजारी अपने आनन्दको सर्वधा त्यागकर सेवा- कार्यमें ही तत्पर रहना चाहते हैं, इसीमें उन्हें परमानन्द मिलता है। एक समय दारुक सारथि श्रीनन्दनन्दनको थके हए देख रयमें हीं भगवान्को हवा करने लगा और जव श्रीकृष्ण निद्रित हो गये, तत्र वह भगवानकी रूपमाधरीको निरखता और पंखा झळता हुआ मन-ही-मन कहने लगा----</p>
+<p>नैन चकोर मुखचंदहपै वारि डारों.</p>
+<p>वारि डारौँ चित्तहि मनमोहन चितचोर पै।</p>
+<p>प्राणहकों चारि डारों हसन दसन ळाळ,</p>
+<p>हेरन कुटिलता औँ लोचनकी कोर पै॥</p>
+<p>नेत्रोंद्वारा रूपमाधुरीका पान करते-करते जन्न आनन्दकी इदिसे सेवामें किञ्चित् आलस्य आता देखा, तब वह हड़वड़ाकर अपने मनके आनन्द और सुखसे प्रार्थना करके कहने लगा-- 'हे आनन्द ! मैं तुम्हें नहीं चाहता, तुम मेरे हृदयसे तुरन्त हट जाओ;</p>
+<p>तुम्हारे आनेसे प्रमु-सेवामें विन्न होनेकी सम्भावना है, इसलिये</p>
+<p>तुम त्याख्य हो।'</p>
+<p>सख्यरस</p>
+<p>श्यामं हिरण्यपरिधि वनमाल्यवई-</p>
+<p>घातुप्रवाळनटवेशमनुवतांसे</p>
+<p>श्रीकणाभक्ति-रस-तत्त्व</p>
+<p>विन्यस्तहस्तमितरेण</p>
+<p>धनानमञ्ज</p>
+<p>कर्णोत्पलालककपोलमुखाव्जहासम् ॥</p>
+<p>‘स्यामर्शारीरपर ख़वर्णपीतपट ऐसा जान पड़ता है</p>
+<p>मातो स्यामघनघटामें इन्द्रके धनुपका मण्डल शोभायमान है।</p>
+<p>गलेमें वनमाला है, मोरके पंख, धातुओंके रंग और नवपछवोंसे सुसजित विचित्र नटवर वेप देखने ही योग्य है । एक सखाके कंधेपर दांहिना हाय रक्खे हुए वाएँ हायसे आप कमलका फुल घुमा रहे हैं; कानोंमें कमल, कपोल्पर काली-काली अलकों और प्रकुछ मुखकमल- में हँसीकी अपूर्व शोभा है।'</p>
+<p>इस रसमें श्रीकृष्ण विषयालम्बन और उनके प्रिय सखागण आश्रयालम्बन हैं । इस रसके पुजारी श्रीकृष्णसे अपने मित्रत्वका सम्बन्ध मानते हें । जहाँ मित्रता है, वहाँ ऊँच-नीचका व्यवहार नहीं होता । व्यवहारमें समता रहती है। श्रीकृष्णको कोई कुछ भी माने, या उनका कितना ही प्रभाव वतावे, सखा किसी मर्यादाके वन्धनमें नहीं रहता । मित्रत्वके सम्बन्धसे जब जैसे व्यवहारकी आवझ्यकता होती है, वह वैसा ही करता है । अर्जुन श्रीकृष्णको आजा देता है-</p>
+<p>सेनयोरूभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ (गीता ११२१)</p>
+<p>‘दोनों सेनाओंके वीच मेरा रथ खड़ा करो’-- और श्रीकृष्ण भी तुरन्त वैसा ही करते हैं। दोनों ओरसे संकोचग्रन्य व्यवहार है। महाभारत-युद्धके समय अपने प्यारे सखाके घोड़ोंको यमुनाजीमें छे जाकर स्तान कराना श्रीकृष्णका दैनिक कार्य था। युद्धकाल्झें</p>
+<p>तत्त्वविचार घोड़ोंकी लगाम और चानुक हाथमें लेकर आप सृतस्थान (कोचवक्स) पर बैठ जाते थे, बोड़ोंकी टापोंसे उड़ती हुई धृष्टि झ्यामसुन्दरके धुँधराछे त्रालोंपर और मुखचन्द्रपर अपूर्व ज्ञोभा देन लगती थी ।</p>
+<p>वाल्यावस्थाके व्रजसखाओंसे तो आपके कटु-मधुर वचन, मान-अपमान, मार-पीट, उच्छिष्ट भोजन करना-कराना, दाव देना- हेना आदि समी कुछ खच्छन्दतासे चटता था । कहीं विपमताका नाम भी नहीं था। श्रीकृष्ण जव अपने वालमखाओंके साथ वनमें गैया चराने आते थे, तव माता यशोदा तथा गोपिकाएँ सभी अपने-अपने लालोंके लिये वनमें खानेको कुछ भोजन साथ दे देती थीं। त्रज-वालकगण गौओंको किसी सुरम्य स्थानपर यसुनातटपर चरनेको छोड़ देते। भोजनके पदार्थोको छींकोंमें रखकर गाछमें लटका देते और खयं अनेक प्रकारके खेल खेलने लगते । कोई वंशी वजाता, कोई सींग वजाता, कोई अमरकी ज्यों गुनगुनाता, कोई कोयळ, मोर या वंदरकी वोली वोलता, कोई पक्षियोंकी छाया पकड़ने दौड़ता, कोई हंसकी ज्यों चलता, कोई वगुलेकी ज्यों बैठता, कोई मोरकी ज्यों नाचता, कोई वंदरकी भाँति कूदता और कोई मेंढककी ज्यों उछलता। इस प्रकार अनेक भाँतिकी क्रीडाएँ करते- करते जब उन्हें भूख लगती, तव जहाँ छींके टॅंगे रहते वहाँ सव लौट जाते । यहाँ भी वही क्रीडा होती, एक दूसरेके छीके लोग पीछेसे उतार छेते। कोई किसीका डींका छिपा देता । इस प्रकार आपसमें हँसी-मजाक चलता। आखिर सव मिलकर किसी वृक्षकी सुन्दर छायामें बैठ अपने-अपने छींके खोळकर भगवान्के साथ भोजन करते । उनके बैठनेका शुकदेवजी वर्णन करते हैं----</p>
+<p>श्रीकणाभक्ति-रस-तन्व</p>
+<p>कृष्णस्य विष्वक् प्रंतराजिमण्डलै-</p>
+<p>रभ्याननाः फ़ल्लहशो वजाभँकाः।</p>
+<p>विपिने</p>
+<p>विरेज-</p>
+<p>सहीपविष्ठा</p>
+<p>यथाम्मोरुहकर्णिकायाः ॥</p>
+<p>चछदा</p>
+<p>(श्रीमद्भा० १०'। १३।८)</p>
+<p>‘प्रफुछनयन सन्न ग्वालनाल त्रजमें कृष्णको चारों ओरसे घेरकर उन्हींकी ओर मुख करके मण्डली बनाकर बैठे, उस समय कृष्ण तो कमल-कुसुमकी कर्णिका और गोपनालक सन पँखुड़ीके समान शोभायमान हुए ।'</p>
+<p>अब यहाँको लीलाको देखिये----सब ग्वालबाल अपने-अपने भोजनको, कोई पत्तोंपर, कोई फूलोंपर, कोई पत्थरपर सामने रख- कर भोजन करने लगे। बीचमें बैठे श्रीकृष्ण भोजन करते हैं।</p>
+<p>गोपवालक बढ़िया चीज खुद कैसे खायँ ? नन्दनन्दन तो उनके जीवन-प्राण हैं । कोई एक लड्डू लाया था, उसे मुखमें ले लिया । खाने लगा, पर ज्यों ही जीमको यह पता लगा कि यह तो वहुत ही खादिष्ट है, वहीं उसका खाना रुक गया । कृष्णको अपनी ओर खींचा और अपने मुँहसे निकालकर वह लड्डू तुरन्त उनके मुखमें दे दिया। क्या ही अनोखा भाव है ! ऐसे ही सभी बालक अपनी-अपनी जूँठन वड़े त्याग और प्रेमसे श्रीकृष्णको खिळा रहे हैं। श्रीकृष्ण उनके अतिप्रिय थे। कमी-कमी गोपबालक भी श्रीकृष्णका भोजन उनके हाथसे छीनकर खा जाते थे। श्रीकृष्ण भगवान्को पवित्र अनुच्छिष्ट पदार्थोंका मोग लगानेवाले भक्त तो सदैव मिलते रहते हैं; पर ऐसे प्यारे भक्त दुर्लम हैं, जो खादिष्ट उच्छिष्ट पदार्थको</p>
+<p>तत्त्वविचार निःसंकोच अर्पण करें । यह संख्य-रसाम्बाद वैक्वंठमें में। दुर्खभ हैं । इस रसका पानकर केवल गोपसन्या ही मुन्गी नहीं होने थे. खर्य ठावुर भी इसी दुर्छभ रसके लिये गोकुल्में पंचार थे।</p>
+<p>ग्वेटनेमें भी वही खुटा खाता था, कहीं संकोलका नाम नहीं। दाव देने-छेनेमें, मार-पीटमें. कुण्णका तुळ भी मुलाहिजा नहीं । नटखट कृष्णने कहीं कुछ गड़बड़ की तो तुर्न्त सब बायकोंने मिलकर उसे खेलसे अलग कर देनेका प्रम्नाव पारा किया । जैसा प्रस्ताव, वैसा ही काम भी । चला निकली यहां से ! ज्यागयुन्दर ढीले पड़े और लगे खुशामदें करने । एक दिन ऐसा ही हुआ । सखाओंने वह फटकार वतायां कि वैकुंठमें वैठकर यमराजको डरानेवाले त्रसकी सारी ताकत गुम हो गया । ल्ये गिड्गिडाकर क्षमा माँगने । क्योंकि साथ खेले त्रिना इनसे भी तो रहा नहीं जाता या ।</p>
+<p>खेलनमं को काको गुसैयाँ।</p>
+<p>हरि हारे, जीते श्रीदामा, वरवस ही कत करत रसेयाँ॥</p>
+<p>जाति-पाँति हमते वड़ नाहीं, ना हम वसत तुम्हारी छैयाँ।</p>
+<p>अति अधिकार जनावत ताते, जाते अधिक तुम्हारे गैयाँ ॥</p>
+<p>रूठ करे तासों को खेले, हाहा खात, परत तव पैयाँ।</p>
+<p>स्रदास प्रभु खेल्यो ही चाहें, दाँव दियो कर नंद दुहैयाँ॥</p>
+<p>( चरसागर )</p>
+<p>‘क्या हुआ जो हजार दो हजार गोएँ ज्यादा हैं, खेलना है</p>
+<p>तो ईमानदारीसे खेळो । नहीं तो दूर होओ हमारे दलसे अभी !</p>
+<p>यह रूठना हमें नहीं सुहाता !'</p>
+<p>सच वात तो यह है, श्रीकृष्ण इन फटकारोंको ( जो उन्हें वैदिक स्तुतिसे भी कहीं अधिक प्रिय होती है ) सुननेके लिये ही ऐसी चालें चला करते थे । खुशामदकी स्तुतियाँ और यशोगान करनेवाले भक्त तो सदा ही मिलते रहते हैं, फटकार वतानेवाले भक्त दुर्लम हैं!</p>
+<p>मित्रोंकी डॉंट सुने कई दिन हो गये, मनमोहनकी इच्छा हुई कि आज मित्रोंके प्रेममरे वाग्वाग सुनें । आपने कहा, 'मैया ! आज सारी गायोंको सब एक ही साथ मिलकर चरावेंगे । अलग- अलग करनेसे ठीक सम्हाल नहीं होती। आज सब मिलकर ही सम्हाल रक्खो ।' सबने कहा, ठीक है ! ऐसा ही हुआ । थोड़ी ही देरमें इधर-उधर ताककर झ्याम खिसके और जाकर पेड़की शीतल छायामें सो गये । गोपवालकोंने सोचा, 'कुछ थक गया होगा, अमी सोकर उठेगा तो काम करेगा।' श्रीकृष्णके मनकी बात नहीं बनी। इससे आप उठे और सखाओंसे त्रिना कुछ कहे-सुने ही एक सुहावने कदम्वपर चढ़कर लगे वंशी वजाने । ग्वालबालकोंने यह देखकर परस्पर कहा, यह तो वड़ा शरारती है । अपनी गायें हमें सम्हलाकर खुद पहले तो सो रहा और अत्र आनन्दसे कदम्वपर चढ़कर वंशी वजाता है । गौओंके पीछे घूपमें इधर-उधर दौड़ना तो हमारे जिम्मे और सुखसे चैनकी वंशी बजाना इसके ! कैसा चतुर-चूडामणि है ? इसीलिये इसने आज सव गायोंको शामिल करवाया था। चलो, अलग करो इसको गायोंको; बड़ा है तो अपने घरमें है । सखा खीझ गये और वोले---</p>
+<p>न्यारी करो, हरि ! आपनी गैयाँ ।</p>
+<p>नाहिन बनत, लाल, हम तुमलों,</p>
+<p>कहा भयो, दस गैयाँ अधिकैयाँ॥</p>
+<p>तन्वविखार હ્યુ</p>
+<p>ता हम चाकर नंदवावाके,</p>
+<p>तुम हमरे नाथ-गुसैयाँ।</p>
+<p>आपन रहत नींदको सातो,</p>
+<p>हम चारत तेरी वन वन गैयाँ॥</p>
+<p>जाय कटँव चढि येठे.</p>
+<p>कवह</p>
+<p>हम गैयन सँग लगत पठेयाँ।</p>
+<p>हार सरके प्रभने,</p>
+<p>सानी</p>
+<p>अव नहिं जाउँ सोहि नँदकी दुहैयाँ ॥</p>
+<p>( जुरसागर)</p>
+<p>इससे यह नहीं समझना चाहिये कि श्रीकृष्णके ये वालसखा झ्यामसन्दरको केवल फटकार हां वताते थे, वे उन्हें प्राणोंसे वढ़कर प्यार भी करते थे। श्रीकृष्णकी तनिक-सी उदासी उनके मनको असहा हो उठती थी । वे उन्हें जरा-सी भी तकलीफमें नहीं देखना चाहते थे। मगवान्ने जव गोवर्धन-पर्वतको हाथपर उठा लिया, तव इन सरल वालसखाओंने भी अपनी-अपनी लक्कटियोंका सहारा लगाकर उन्हें सहायता दी । अन्तमें ये उनसे कहने लगे-</p>
+<p>उन्निद्रस्य ययुस्तवात्र विरति सप्तक्षपास्तिष्ठतो</p>
+<p>हन्त आन्त इवासि निक्षिप सखे श्रीदामपाणौ गिरिम्।</p>
+<p>आधिविंध्यति नस्त्वमर्पय करे किं वा क्षणं दक्षिणे</p>
+<p>दोण्णस्ते करवाम काममधुना सव्यस्य संवाहनम् ॥</p>
+<p>'हे श्यामसुन्दर ! तूने विना ही सोये खड़े-खड़े सात रातें विता दीं। तुझे वड़ा कष्ट हो रहा होगा; अन यह पहाड़ श्रीदामको दे दे, वह इसे उठा लेगा । तेरा कप्ट देखकर हम लोगोंको वड़ा कप्ट हो रहा है। यदित् हमारी यह वात नहीं मानता तो कम-से-कम पहाड़को वायें हाथसे दाहिनेपर तो छे छे। इतनेमें हम तेरा वायाँ हाथ मल देंगे, जिससे तेरी पीड़ा तो मिट जायगी ।' वलिहारी !</p>
+<p>भक्तिग्रन्थोंमें श्रीकृष्णके सखा चार प्रकारके बतलाये गये हैं--</p>
+<p>? सहद-जो श्रीकृष्णसे उम्रमें बड़े थे और श्रीकृष्णकी सम्हाल रक्खा करते थे, यथा-सुभद्र, वलमद्र, मण्डलीभद्र, गोभट, इन्द्रभट आदि ।</p>
+<p>? सखा-जो श्रीकृष्णसे उम्रमें छोटे थे, जैसे-विशाल, देवप्रस्थ, वृपभ, ओजस्ती आदि ।</p>
+<p>३ प्रियसखा-जो श्रीकृष्णके समानवयस्क थे, जैसे श्रीदाम, सुदाम, दाम, वसुदाम, अंग्रु, भद्रसेन आदि ।</p>
+<p>४ प्रियनर्मसखा--जो विशेष भावपूर्णऔर रहस्यकी लीलाओं- में श्रीकृष्णके साथ रहते थे, यथा-सुवल, अर्जुन, वसन्त, उज्ज्वल आदि ।</p>
+<p>वात्सल्यरस</p>
+<p>नौमीड्य तेऽभ्रवपुषे तडिदम्यराय</p>
+<p>गुञ्जावतंसपरिपिच्छलसन्मुखाय ।</p>
+<p>कवलवेत्रविषाणवेण-</p>
+<p>वन्यस्रजे</p>
+<p>लक्ष्मश्रिये मृदुपदे पशुपाङ्गजाय॥</p>
+<p>(श्रीमद्भा० १०।१४।१)</p>
+<p>‘हे स्तुतिके योग्य ! मैं आपको प्रणाम करके आपकी स्तुति करता हूँ । आपके नील्नीरद्याम शरीरमें पीतपट बिजलीके समान शोभा पा रहा है, घुँ वचीके गहने कानोंमें और मोरपुच्छका मुकुट मस्तक- पर शोभा दे रहा है, गलेमें वनमाला है, मोजनकी सामग्रीका कौर,</p>
+<p>तच्छचिछार वेंत, सींग और मुरली आदि आप हांथमें लिये हुए हैं तथा हे गोपनन्दन ! आपके चरणसरोज बड़े ही सुकुमार हैं।'</p>
+<p>वात्सल्यरसमें भगवान्की ठीक बालक समझकर ही उपासना की जाती है। इस रसमें विभूति और ऐम्वर्यका ज्ञान नहीं रहता; यहाँ तो जैसे माता-पिता अपने छोटे बच्चेको जिस स्नेहसे पालते और उसका सर्व प्रकार हितचिन्तन करते हैं, वही भाव रहता है। हमारे ठालको कहीं कष्ट तो नहीं हो गया, बच्चा कहीं भूखा तो नहीं है, उसके लिये कौन-कौन-से खिलौने मँगवाने हैं ? बस, यही चिन्ता रहती है। घरका सारा काम-काज छोड़कर माता इसी काममें प्रधानतासे लगी रहती है और इसीमें उसे परम सुख मिलता है। झ्यामसुन्दरके वात्सल्यरसके उपासकोंमें माता यशोदा. रोहिणी, देवकी, नन्दवावा, वसुदेवजी आदि थे । माता यशोदा- को तो संवेरेसे टेकर रातको सोनेतक अपने प्यारे ठलाके नाना प्रकारके कामसे कमी छुट्टी ही नहीं मिलती थी। सवेरा होते ही माता जगाने लगती-</p>
+<p>जागो वंसीवारे छलना, जागो मोरे प्यारे।</p>
+<p>रजनी वीती, भोर भयो है, घर घर खुले किवाँरे ॥</p>
+<p>कृष्णल्लाके उठनेपर माता उनके आँख-मुँह धोकर अपने बहुमूल्य आँचलसे पोंछती है, नये कपड़े पहनाकर दूध पिलाती है, गोदमें लिये मोदभरी इधर-उधर घूमती है, कभी लालको माखन- रोटी देकर आँगनमें वैठा देती है। कौआ आता है, रोटी छीनकर छे जाता है। छछाजी रोते हैं, कागके पीछे दौड़ते हैं। आँगनमें विखरी माखन-रोटीकी जूँठन कौए, मोर और बंदर छे जाते हैं,</p>
+<p>श्रीकष्णभक्ति-रस-तन्त श्रीकृष्ण रोटी बगलमें छिपाते हैं, पर बंदर हाथसे छीन भागते हैं; स्यामसुन्दर पीछे दौड़ते हैं, बंदर घुड़की देता है तो रोने लगते हैं, कभी-कभी वंदरोंका-सा मुँह बनाकर बदलेमें आप भी घड़की देते हैं। माता देखकर दौड़ती है, प्रसन्न होती है। एक दिन श्रीकृष्ण खेलमें रम गये, खानेतककी सुधि न रही, सारा शरीर धूलसे सन गया । माता दौड़कर गयी और कहने लगी----</p>
+<p>कृष्ण कृष्णारविन्दाक्ष तात एहि स्तनं पिव।</p>
+<p>अलं विद्यारेः क्षुत्क्षान्तः क्रीडाश्रान्तोऽसि पुत्रक ॥</p>
+<p>हे रामागच्छ ताताश सानुजः कुलनन्दन।</p>
+<p>प्रातरेव कृताहारस्तद्भवान् भोक्तमर्हति॥</p>
+<p>प्रतीक्षते त्वां दाशाईं भोक्ष्यमाणो वजाधिपः।</p>
+<p>पद्यावयोः प्रियं धेहि खग्रहान यात वालकाः ॥</p>
+<p>धलिधसरिताङ्गस्त्वं पुत्र मज्जनमावह।</p>
+<p>जन्मर्क्षमय भवतो विप्रेभ्यो देहि गाः शचिः॥</p>
+<p>पश्य पश्य वयस्यांस्ते मातृसृष्टान् खलंकतान् ।</p>
+<p>त्वं च स्नातः कृताहारो विहरख खलंकृतः॥</p>
+<p>(श्रीमद्भा० १०।११।१३-१७)</p>
+<p>'हे कृष्ण, हे मेरे प्राणधन, हे कमल्लोचन, आ, दूध तो पी ले। वहुत खेल चुका; अत्र, बेटा, भूख लगी होगी, खेलते-खेलते थक गया होगा । लाल वलराम, अपने छोटे भाईको साथ लेकर जल्दी चला आ। तुम दोनोंने वहुत सवेरे कलेवा किया था, अव तो भोजनका समय है । आओ, दोनों मोजन कर छो । व्रजनाय ( श्रीनन्दजी ) रसोईमें बैठे तुम्हारी बाट देख रहे हैं । आओ, हमें प्रसन करो;</p>
+<p>तत्त्वविचार वड़ी अवेर हो गयी है, तुम्हार सायी वचोंको भी अपने-अपने घर जाने दो । मेरे चाँद ! तेरा शरीर घूटसे भर गया है, आकर नहा छे। आज तेरा जन्मोत्सव है, नहा-घोकर ब्रासणोंको गो-दान दे। देख तेरे ये कितने ही साथी कैसे अच्छे लगते हैं, इनकी माताओंने इन्हें नहला-धुलाकर अच्छे-अच्छे गहने-कपड़े पहनाये हैं: तू भी स्तान करके भोजन कर हे और अच्छे-अच्छे कपड़े-गहने पहनकर फिर यहाँ आकर खेल ।' खेलमें रमे हुए त्रहादिवन्दित व्याम जब नहीं उठेतो माता हाथ पकडकर उन्हें घर हे गयी।</p>
+<p>माता यशोदा अपने झ्यामल्लाको आंगनमें वठाकर दृसरे काममें लग गयी थी, इतनेमें ही असुर तृणावर्त आंधीके रहपमें आकर उन्हें उठा छे गया। फिर जब भगवान्के द्वारा मारा जाकर वह नीचे गिरा तो श्रीकृष्ण उसके शरीरपर खेलने लगे । गे। वियोंने दौड़कर मुर्छित यशोदाको जगाकर कहा कि तुम्हारे पूर्वपुण्यसे झ्यामसुन्दर</p>
+<p>सक़शल हैं। यशोदा दौड़ी और पुत्रको गोदमें उठाकर कहने</p>
+<p>लगी, मुझे धिकार है जो मैं अपने लालका भार भी न सह सकी</p>
+<p>और इसे गोदसे उतारकर नांचे वैठा दिया । उस माताको धिकार</p>
+<p>है जो वच्चेका भार न सह सके---</p>
+<p>नवनीतमिवातिकोमळो</p>
+<p>व्यथते यो वत</p>
+<p>मातुरङ्कतः ।</p>
+<p>कर्ध खरपांशुराकरा-</p>
+<p>तृणवर्षं सहते स मे सुतः॥</p>
+<p>‘मेरा ढाढ तो नवनीतसे भी अधिक कोमढ है, इसको मेरी</p>
+<p>थीकण्णमक्ति-रस-तत्त्व स्नेहभरी गोदमें भी पीड़ा हुआ करती है। हाय ! इसने प्रचण्ड धूल-कंकड़ और तुणोंकी वर्षाको कैसे सहा होगा ?'</p>
+<p>एक दिन माताने श्रीकृष्णको ऊखलसे वाँधना चाहा, रस्सी दो अंगुल छोटी होती गयी । आखिर माताको धकी समझकर भगवान आप ही वॅंध गये---</p>
+<p>जिन वाँघे सुर असुर नाग नर प्रवल कर्मकी डोरी।</p>
+<p>सोइ अविछिन्न ब्रह्म जसमति हठि चाँध्यो सकत न छोरी॥</p>
+<p>(विनयपत्रिका)</p>
+<p>इसी मधर अवस्थाको दिखलाती हुई भावक गोपत्राला अनन्त व्रह्मको वेदोंमें खोजनेवाले व्रह्मोपासकोंके प्रति कहती है---</p>
+<p>परमिममपदेशमाद्रियध्वं</p>
+<p>नितान्तखेदखित्राः।</p>
+<p>निगमवनेप</p>
+<p>विचिन्नत भवनेषु वल्लवीना-</p>
+<p>मपनिपदर्थमलखले</p>
+<p>निवद्धम् ॥</p>
+<p>( लीलाशुकस्य )</p>
+<p>'वेदोंमें ब्रह्मको खोजते-खोजते उन्हें न पाकर दुखी हुए व्रहाप्रेमी ऋषियो ! इधर सुनो, हम वतावें तुम्हारे व्रह्मको; यदि तुम वाम्तवमें त्रह्मका साक्षात् दर्शन चाहते हो तो उस गोपीके घरपर जाकर देखो, जहाँ वह उपनिषद्का तत्त्व ब्रह्म ऊखलमें वँधा वैठा है।'</p>
+<p>उस वात्सल्यरसकी महिमाका कौन वर्णन कर सकता है, जिसको पान करनेके लिये खयं त्रिमुवनपतिको गोपकुलमें आकर ऐसी छीला करनी पड़ी !</p>
+<p>माधुर्यरस अधरं मधुरं वदनं मधुरं</p>
+<p>नयनं मधुरं हसितं मधुरम्।</p>
+<p>मध्र गमनं मधुरं</p>
+<p>हृदयं</p>
+<p>मधुराधिपतरखिल</p>
+<p>मधुरम् ॥</p>
+<p>मधुरं चरितं मधुरं</p>
+<p>चचतं</p>
+<p>वसनं मधुरं वलितं मधुरम्।</p>
+<p>चछितं मधुरं स्रमितं मधुरं</p>
+<p>मधुरम् ॥</p>
+<p>मधुराधिपतेरखिल</p>
+<p>( श्रीवलनाचायरेय श्रीमधुराष्टकात् )</p>
+<p>श्रीश्यामसुन्दरके सब अंग, सब वस्तु, सब चरित्र और सारे व्यवहार ही मधुर हैं । इस रसमें रूपमाधुर्य, वेणुमाधुर्य, लीला- माधुर्य और प्रेममाधुर्यके आधारभूत श्रीकृष्ण ही एकमात्र चिपया- लम्वन हैं और त्रजाङ्गनाएँ आश्रयालम्वन हैं ।</p>
+<p>इसमें वंशीष्वनि, वसन्तऋतु, कोयल्का खर, नवजलघर और केकोकण्ठ इत्यादि उद्दीपन विमाव हैं; और कटाक्ष, हास्य, तृत्य आदि अनुमाव हैं; इस रसके अन्यान्य भी अनेक भाव हैं। श्रीमती राधिका और अन्य कतिपय गोपिकाएँ इस रसकी उपासिका मानी जाती हैं । इस रसमें स्यामसुन्द्रसे क्या सम्वन्ध है, इस वातका निर्णय होना कठिन है। कोई-कोई इसे कान्तामाव या श्रङ्गाररस भी कहते हैं । इस रसमें दास्य, सख्य, वात्सल्य आदि सभी भाव</p>
+<p>आते-जाते रहते हैं । इसमें जव श्रीमतीजी कृष्णकी सेवा करती</p>
+<p>श्रीकणाभक्ति-रस-तत्त्व हैं तव दास्यमाव और जब श्रीकृष्ण राधिकाकी सेवा करते हैं तब मात्यभाव है । जैसे--- ब्रह्म में हुँढ़्यो पुरानन वेदन, भेद सुन्यो चित चौगुने चायन। देख्यो सुन्यो न कहूँ कवहूँ, वह कैसो सुरूप औ कैसे सुमायन ॥ हेरत हेरत हारि फिरवो रसखानि, वतायो न लोग-लगायन। देख्यो कहुँ वह ऊँज ऊटीरमें वैठी पछोटत राधिका-पायन ॥</p>
+<p>(रसखान)</p>
+<p>कभी-कभी श्रीमतीजी इसी चिन्तामें मग्न हो जाती हैं कि श्रीकृष्ण जन कुझमें आते हैं तो उनके कोमल चरणकमलोंमें कंकड़- पत्यर-काँटे चुभते होंगे । यहाँ वात्सल्यमाव आ जाता है । इस रसमें कभी श्रीमतीजी श्रीकृष्ण वनती हैं और कभी श्रीकृष्ण राधा वनते हैं। एक मक्त कहते हैं--- मोरपला, गरे गुंजकी माल, किये नवभेष, वड़ी छवि छाई। पीतपटी दुपटी कटिमें लपटी, लकुटी 'हठी' मो मन भाई ॥ छटी लटें, इलें कुंडल कान, वजै मुरली धुनि मंद सुहाई। कोटिन काम गुलाम भये, जब कान है भानुलली बनि आई ॥</p>
+<p>( इठी )</p>
+<p>इस रसमें श्रीराघाजी श्रीकृष्णनाम जपती हैं और वह श्रीकृष्ण- स्मरणमें ऐसी मग्न हो जाती हैं कि-</p>
+<p>स्याम-स्याम रटत ज्यारी आपहि स्याम भई।</p>
+<p>पूँछत निज सखियनसों, प्यारी कहाँ गई ॥</p>
+<p>उधर श्रीकृष्ण राधा-राधा रटते हैं---</p>
+<p>नामसमेतं कृतसङ्केतं वादयते मृदु वेणुम्।</p>
+<p>( श्रीजयदेवस्य-गीतगाविन्दाद्)</p>
+<p>तन्वविचार</p>
+<p>कमी श्रीकृष्ण मान चरने हें तो श्रीमणिकाओं मनानी है. और कमी श्रीराधियाजी मान करती है तो उन्हें श्रीजण्ण मनाते हैं।</p>
+<p>इस रसमें कर्गा-पार्मा उन्मत्तको-तो दुआ हो जानी है और प्रेमकी इतनी गाढ़ता होती है कि प्रेमीके लिये मर्यस्वका त्याग हो जाता है । जैसे---</p>
+<p>घर तजा, वन तजा, नागर नगर तजा.</p>
+<p>वंसीवट-तट तजा, काइपे न लजिहाँ।</p>
+<p>देह तजा, गेह तजा, नेह कही कैंच तजा,</p>
+<p>आज राज काज सब ऐते साज सजिहाँ ॥</p>
+<p>वाचरो भयो है लोक, वाचरी कहत सोकों</p>
+<p>वावरी कहेते में काह ना वरजिहाँ।</p>
+<p>कहैया-सुनैया तजा, वाप और भैया तजा,</p>
+<p>देया तजों मैया। पै कन्हेया नाहि तजिहों ॥</p>
+<p>(नागरीदात)</p>
+<p>यह रस बिलक्षण है, इसके विशेष लिखनका अधिकार नहीं !</p>
+<p>वोलो श्रीकृष्ण भगवान्को जय !</p>
+<p>不可不可 man from the man</p>
+<p>प्रजावत्सल श्रीराम</p>
+<p>कौसलपुरवासी नर-नारि बुद्ध अरु वाल।</p>
+<p>प्रानह तें प्रिय लागहों सब कहूँ राम कृपाल ॥</p>
+<p>( श्रीराम० वाल० )</p>
+<p>अवधवासी नर-नारि कतारथरूप।</p>
+<p>लमा</p>
+<p>ब्रह्म सचिचदानंद्घन रघुनायक जहँ भूप॥</p>
+<p>(श्रीराम० उत्तर०)</p>
+<p>जगतमें अनेक राजा हो चुके हैं और होंगे; पर रघुकूलभूषण अवधेश श्रीरामके समान न कोई हुआ, न होगा । आज भी संसार- में जब कोई किसी राज्यकी प्रशंसा करता है तो सर्वोच प्रशंसामें वह यही कहता है कि यहाँ तो 'रामराज्य' है। इससे सिद्ध है श्रीरामका राज्यशासन ही आदर्श था । वास्तवमें यदि कोई सव इतिहासोंका तुल्नात्मक अध्ययन करे तो उसे यही कहना होगा कि श्रीरामराज्यके सदृश सुशासन और किसीके भी राज्यकालमें नहीं हुआ । रामराज्यकी इतनी प्रशंसा क्यों है ? इस वातको यदि कोई जानना चाहते हों तो देखिये---एक समय दशरथ महाराजके हृदयमें यह इच्छा हुई कि मैं वृद्ध हो गया हूँ, श्रीराम राज्यके सर्वभा योग्य हैं, इनको युवराजपदपर अभिषिक्त किया जाय। अपने इस मनोरथको महाराजने समामें सवको छनाया और समीने छनकर</p>
+<p>Sec.</p>
+<p><em>Scan pages 27–68 of the <a href="https://archive.org/details/wg159">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p43-1">
+<p>जो भक्त भगवत्प्रेममं तहान हां जाता है, अपना सर्वस्व, लोक- परलोक, रच्छा-वालना, कर्म-धर्म, सभी कुछ श्रियतन परमात्माके चरणोंनें ने छात्रर कर उसकी लीलाका यन्त्र, उसका अनुगत सेवक वन जाता है, उतके सीरे बन्धन टूट जाते हैं, अतएव उसका मोक्ष तो खयंतिऊ है। उसके एक बन्धन अवस्य रहता है, वह है मोक्षाधार परमात्माका प्रेम-बन्धन; उसको वह छोड़ना चाहता नहीं। ----सम्पादक&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. तत्त्वविचार">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. तत्त्वविचार
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. श्रीरामतत्त्व">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. श्रीरामतत्त्व
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

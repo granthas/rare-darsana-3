@@ -1,0 +1,767 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-17.html">
+<link rel="prev" href="chapter-16.html">
+<link rel="next" href="chapter-18.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-17.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-">Chapter 10: भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय<a class="headerlink" href="#chapter-10-" title="Permanent link">&para;</a></h1>
+<h2 id="101-">10.1 भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय<a class="headerlink" href="#101-" title="Permanent link">&para;</a></h2>
+<p>सन १८८१ की मनुष्य-गणनाके समय इसमे १००५७ मनुष्य थे, जिनमे ८६०४ हिंदू और १४५३ मुसलमान । इसमें वहुत अच्छे मकान, उजड़ा हुआ किला जो सन १८६० में नाकामकर दिया गया, तहसीली,पुलिस स्टेशन,अस्पताल और स्कूल हैं। पुराने किलेके स्थानपर ५०००० रुपयेके खरचसे एक नया बाजार बना है। यहां थोड़ी तिजारत होती है। प्रधान निवासी महाराष्ट्र वाह्यण हैं, जो दक्षिणी पण्डित कहे जाते है । इनके पुरुष पेशवाके दिपोटोके मधीन अफसर थे।</p>
+<p>जालौन जिला-यह झांसी डिवीज़नका उत्तरी जिला है। इसके उत्तर यमुना नदी, मश्चिम ग्वालियर और दतिया राज्य, दक्षिण समथर राज्य और वेतवा नदी और पूर्व वाओनी राज्य है जिलेकी कचहारेयां उराईमे है।</p>
+<p>जिलेका क्षेत्रफल १४६९ वर्ग मील है । इस वर्षकी मनुष्य--गणनाके समय इस जिलेमे ३९६४९१ मनुष्य थे, जिनमे २०४३०१ पुरुष और १९२१९० स्त्रियां जिलेके कोंच कुसबेमें १३४०८, काल्पीमे १२७१३ और जालीन और उराईमे दुश दुश हजारसे कम मनुष्य थे। जिलेमें चमार, त्राह्मण और राजपूत अधिक हैं।</p>
+<p>काल्पी।</p>
+<p>उराईसे २१ मील ( झांसीसे ९२ मील पूर्वोत्तर ) काल्पीका रेलवे स्टेशन है । काल्पी जालौन जिलेमें यमुनाके दृहिने एक पुराना कसवा है। यह २६ अंश ७ कला ३० विकला उत्तर अक्षांश और ८९ अंश ४७ कला १५ विकला पूर्व देशान्तरमे स्थित है।</p>
+<p>इस सालकी जन-संख्याके समय काल्पीमे १२७१३ मनुष्य थे, जिनमें ९०८७ हिन्दू ३५७६ मुसलमान, ३९ जैन और ११ छस्तान।</p>
+<p>नदीके बगलमे वर्तमान काल्पीकी पश्चिमी सीमापर बहुत तवाहियां हें जिनमें ८४ गुम्बज चाला मकबरा और १२ बड़े मकबरे प्रसिद्ध हैं। काल्पी प्रथम तवाहियोंके समीप थी, परन्तु धीरे धीरे दक्षिण-पूर्वको हटी है । यमुनाके तीर टूटा हुआ पुराना किला है ।</p>
+<p>यमुनांपर रेलवेका पुल ‘इण्डियन निडलेड रेलवे’ के सम्पूर्ण पुलोसे वड़ा और सुन्दर है। इसमें १० दरवाजे हैं, जिनमे प्रत्येक २५० फीट लम्बा है। इसके पाए ६० फीट पानीके ऊपर और १०० फीट नीचे हैं। गर्नीके दिनोमे यगुनापर नावका भी पुल बनता है।</p>
+<p>काल्पीका कागज और मिश्री प्रसिद्ध है।</p>
+<p>इतिहास-संवत् १८७४ का बनाहुआ पद्यमे ‘तुलसी शब्दार्थ प्रकाश’ नामक एक भाषा अन्थ है, जिसके द्वितीय भेदमे लिखा है कि काल्पीमें व्यासजीका अवतार हुआ ।</p>
+<p>काल्पीको वासुदेवने वसाया, जिसने सन३३०ई०से सन४००तक कम्वामे शासन किया था।</p>
+<p>अकवरके राज्यके समय सन ई० की १६ वीं शताव्दीमें काल्पीमे ताम्वेके सिक्केकी टकसाल थी। महाराष्ट्रोंके बुन्देलखंडपर हाथ डालनेके उपरान्त उनकी गवर्नमेण्टका सदर स्थान काल्पी थी।</p>
+<p>सन १८०३ ई० मे जब बुन्देलखण्ड अंगरेजोके हाथमे था, नाना गोविन्द रावने काल्पीको छे छिया । उसी वर्षके दिसम्बर मासमे अंगरेजोंने महासरा किया और कई घण्टोंकी रोकावटके वाद शहर उनके अर्धान हुआ, तव काल्पी उस मुल्कमें मिला दी गई जो राजा हिम्मतखांको दिया गया था। उसके मरनेपर सन १८०४ ई० मे यह फिर अंगरेजोके पास आई । अंगरेजोने इनको गोविन्दसिहको दे दिया । जिसने सन १८०६ ई० मे चन्दु वस्ति- योंके बदलेमे काल्पीको अंगरेजोंको दिया।</p>
+<p>सन १८५८ई० की २२ वीं मईको अंगरेजी अफसर सर रोजुने झांसीकी रानी, वान्दाके नवाव और राव साहेवके अधीन १२००० आदमीकी फौजको परास्त किया । रानी, नवाव और रावसाहेव ग्वालियरको भाग गए।</p>
+<p>हमीरपुर ।</p>
+<p>काल्पीसे २८ मील दक्षिण-पूर्व ओर बांदासे ३९ मील दक्षिण यमुना और वेतवाके संगमके पास इलाहाबाद विभागमे जिलेका सदरस्थान हमीरपुर छोटा कुसवा है । यह २५ अंश ५८ कला उत्तर अक्षांश और ८० अंश ११ कला ५० विकला पूर्व देशान्तरमे है । लोग कहते आते हैं कि, करचुली राजपूत हमीरदेवने इसको वसाया, जिसको मुसलमानेाने अलव- रसे खदेर दिया था । यह अकवरके समय एक जिलेकी राजधानी था । हमीरका उजड़ा पुजड किला मुसलमानी कवरे पुराने समयकी निशानियां है। यहां मामूली सरकारी इमारताके अति- रिक्त २ सराय और १ वंगला है और ग़ल्लेकी थोड़ी तिजारत होती है । वलवेके समय यहां बहत यरोपियन मारेगए थे।</p>
+<p>सन १८८१ की मनुष्य-गणनाके समय हमीरपुरमे ७१५५ मनुष्य थे, जिनमे ५५४६ हिन्दू, १५९४ मुसलमान, और १५ क्रस्तान थे।</p>
+<p>हमीरपुर जिला-जिलेके उत्तर यमुना नदी पश्चिमोत्तर वाओनीके देशी राज्य और वेतवा नदी, पश्चिम ढासन नदी दक्षिण अलीपुर, छत्तरपुर और चरखारी राज्य और पूर्व वांदा जिला है। हमीरपुर जिलेका सदर स्थान है, परन्तु इस जिलेमें राठ सबसे बढ़ा कसवा है।</p>
+<p>जिलेका क्षेत्रफल २२८८ वर्गमील है । इस वर्षकी मनुष्य-गणनाके समय इस जिलेमें ५१४१०४ मनुष्य थे। अर्थात २६०८३५ पुरुष और २५३२६९ स्रियां। जिलेमे ८ कसवे हे. जिनमेंसे राठमें १२३११ और खरेला, महोवा, हमीरपुर, मौधा, कुल पहाड, जैतपुर और सुमेरपुरमे दगद्श हजारसे कम मनुष्य थे। जिलेमे चमार, लोधी और त्राह्मण अधिक हे ( चमारकी संख्या अधिक है, इससे वह प्रथम लिखा गया ) वीजानगरमे ५ मीलके घेरेमे एक झील है। गढोलीमे जो हमीरपुर कसवेसे ३५ मील है, वर्षभरमे दो मेला होते है।</p>
+<p>इतिहास-सन १६८० मे महोवाका जिला राजा छत्रशालके अधीन हुआ । उसके मरनेके उपरान्त लगभग १७३४ में राज्यका तिहाई भाग पेशवाको मिला, जिसका एक हिन्मा महोबा बना । हमीरपुरके वर्तमान जिलेका वडा हिस्सा राजा छत्रजालके पुत्र जगत्राजके। मिला, जो ७० वर्षतक उसकी संतानोंके अधीन रहा । सन १८०३ में जव अंगरेजोंने हमीर- पुरका अधिकार किया, तव वुंदेखखढके दूसरे भागोके समान इस जिलेकी भी वुरी अवन्धा थी । सन १८४२ मे जमीनको मालगुजारी घटा करके नया वदौवस्त हुआ ।</p>
+<p>तालवेहट।</p>
+<p>झांसीसे ३१ मील दक्षिण 'झांसी इटारसी' सेक्सन पर नालवेहटका रेलवे स्टेकन है । तालेवहट ललितपुर जिलेमें एक खूबसूरत कसवा है इसमें उत्तम हथियार वनते हैं । सन १८८१ की जन-संख्याके समय तालवेहट मे ५२९३ मनुष्य थे।</p>
+<p>इसके पास एक वर्गमीलसे अधिक भूमि पर बनाई हुई एक झील है । चट्टानी सरहद होकर जो पानीकी धारा वहती है, उसको एक वान्धसे रोक दिया गया है।</p>
+<p>उरछाके राजा बीरसिंह देवका वनवाया हुआ एक किला है, जिसको सन १८५८ ई० में अंगरेजी अफसर सर रोज़ने नाकाम कर दिया ।</p>
+<p>ललितपुर ।</p>
+<p>तालवेहटसे २५ मोल ( झांसीसे ५६ मील दक्षिण ) पश्चिमोत्तर प्रदेशके झांसी विभागमें जिलेका सदर स्थान शहजाद नदीके पश्चिम किनारेके निकट ललितपुर एक कृसवा है । यह २४ अंश ४१ कला ३० विकला उत्तर अक्षांश और ७८ अंश २७ कला ५० विकला पूर्व देशान्तरमे है। इस सालकी जन-संख्याके समय इसमे ११३४८ मनुष्य थे, जिनमें ८६५३ हिन्दू, १६१९ मुसलमान, १०३० जैन, २६ छस्तान, १९ सिख और १ दूसरे।</p>
+<p>प्रधान सड़कोंपर पके मकान हैं। कृसबेके मध्यमें एक नया बाजार वना है और यहां जैन और खैराती अस्पताल है। ललितपुर पहले प्रसिद्ध नहीं था पर अब बढ़ती पर है।</p>
+<p>ललितपुर जिला-यह झांसी डिवीजनका दक्षिणी जिला है। इसके उत्तर और पश्चिम वेतवा नदी, दक्षिण-पश्चिम नारायणी नदी, दक्षिणविन्ध्याचल घाट और मध्यदेशमें सागर जिला, दक्षिण-पूर्व और पूर्व उरछा राज्य और ढासन नदी और पूर्वोत्तर यामुनि नदी है।</p>
+<p>जिलेका क्षेत्रफल १९४७ वर्ग मील है। इस वर्षकी मनुष्य-गणनाके समय इस जिलेमें २७४०२९ मनुष्य थे । अर्थात् १४१३५४ पुरुष और १३२६७५ स्त्रियां । जिलेमे चमार लोधी, काछी, अहीर और बाह्यण अधिक हैं। राज्यकी प्रधान नदी बेतवा है। इस देशके प्रातविभागमें हीन दशामें पुराने किले मिलते हैं। जिलेके दक्षिणी भागमें गोंड़ोंके बनाए हुए टूटे फूटे पुराने मन्दिर छितराए हुए हैं। जिलेके जंगलमें कई प्रकारके बाघ, सांभर, सूअर, हरिन, भेडिया आदिका शिकार होता है।</p>
+<p>चन्देरी ।</p>
+<p>छछितपुरसे १८ मीछ पश्चिम मध्य भारतके ग्वालियर राज्यमें जिलेका सद्र स्थान चन्देरी कृसवा है। इसको पूर्व समयमें चेदी और चन्देली कहते थे। यहांका सेला और पगड़ी उत्तम होती हैं। इस समय यह प्रसिद्ध नहीं है, परन्तु एक समय बहुत प्रसिद्ध और किलावंदी कियाहुआ सुन्दर शहर था। आईन अक़बरीमें लिखा है कि, चंदेरीमें १४०००पत्थरके मकान, ३८४ बाजार, ३६० कारेवान सराय, और १२००० मसजिद हैं। एक ऊंची पहाड़ीपर किला है, जिसने एक समय ८ महनिके महासरेका वर्दाश्त किया था। तवाहियोंसे जान पड़ता है कि, पुराने शहरकी इमारतों मेंसे कई एक उत्तम और बड़े विस्तार की थीं।</p>
+<p>संक्षिप्त प्राचीन कथा-महाभारत-( द्रोणपर्व्व-२२ वां अध्याय ) चेदीराज शिशुपालके पुत्र धृष्टकेतु कुरुक्षेत्रके संग्राममे पांडवोकी ओरसे लड़ा था। (१२३ वां अध्याय) वृष्टकेतु को द्रोणाचार्य्यने मारा ।</p>
+<p>श्रीमद्भागवत—( दुशमस्कन्ध–५३ वां अध्याय ) चन्द्रेलीके राजा दमघोपका पुत्र शिशुपाल था, जो रुक्मिणीसे विवाह करनेके लिये कुण्डिनपुरमे गया । वहांसे वह कृष्णचन्द्रसे पराजित होकर अपने घर लौटगया और रुक्मिणीको हरण करके श्रीकृष्णचन्द्र द्वारिकामे ले आए।</p>
+<p>सागर।</p>
+<p>ळळितपुरसे १० मील दक्षिण जाखलोनका स्टेशन और ३९ मील दक्षिण वीना जंक्शन है। जाखलीन स्टेशनसे २ मील दक्षिण जुहाजपुरमे हिन्दुओं और जैनोंके पुराने मन्दिरोका झंड है और बीना स्टेशनसे कई मील दक्षिण वीना नदीपर पुल है।</p>
+<p>वीना जंकुशनसे ४६ मील पूर्व सागर सेक्शन पर सागरका स्टेशन है । सागर मध्य प्रदेशके जबलपुर विभागमें जिलेका सद्रस्थान समुद्रके जलसे १९४० फीट अपर सागर नामक उत्तम झीलके फिनारे एक छोटा शहर है। यह २३ अंश ४९ कला ५० विकला उत्तर अक्षांग और ७८ अंश ४८ कला ४५ विकला पूर्व देशान्तरमे स्थित है।</p>
+<p>इस सालकी जन-संख्याके समय सागरमे ४४६७४ मनुष्य थे। अर्थात् २३७२५ पहुप और २०९४९ स्त्रियां । जिनमे ३३५६२ हिन्दू ९००७ मुसलमान, १२०४ जैन, ८०४ क्रस्तान ५३ एनिमिष्टिक, २७ पारसी, और १७ बौद्ध । मनुष्य-संख्याके अनुसार यह भारतवर्षमे ९० वां और मध्य प्रदेशमें तीसरा शहर है।</p>
+<p>सागर झील १ मील चौडी है, जिसके किनारोंपर स्नानके बडे वडे घाट हैं, जिनपर वहुतेरे देवमन्दिर वने हैं । शहरमें चौड़ी सड़कें वनी हैं ।</p>
+<p>झीलसे 🕹 मील पूर्व बड़ा जेलखाना है, जिसमें ५०० कैंदी रह सकते है डिपूटी कमिश्नरकी कचहरी एक पहाड़ी पर है। सेशन कचहरी थोड़ी उत्तर है। किठेकी पश्चिम दीवारके नीचे जहरकी कोतवाली है। झीलसे करीव १ मील पूर्व टकशाल घर है, जिससे एक मील उत्तर फौजी छावनी तक सिविल स्टेगन है, जिसके द्रवाजेके पास गिर्जी हे । छावनीमें एक यूरो- पियन रजामेट और देशी सवार और पैदल रहते है।</p>
+<p>किला-झीलके पश्चिमांत्तर एक ऊंचाई पर ६ एकड़ भूमिगर किला है। मोटी दीवारांमे २० फीटसे ४० फीट तक ऊंचे २० टावर हैं। अधिक हिस्सेमे महाराष्ट्रोंकी पुरानी दो मंजिली इमारते हैं । अङ्गरेजी गवर्नमेंटने एक मेगजीन ( शस्त्रागार ) एक वडी इमारत जो इस समय द्वा सम्बन्धी चोजोके काममे लाई जाती है और एक यूरोभियन गार्डके लिये वारक ( सैनिक- गृह ) वनवाए हैं। केवल पूर्व ओर एक फाटक है ।</p>
+<p>इसमें अव तहसीली और इंजिनियरका आफिस हे ।</p>
+<p>इस किलेको सन १७८० ई० के लगभग महाराष्ट्रोंने वनवाया ।</p>
+<p>सागर जिला-मध्य देशके अंतिम पश्चिमोत्तरमे सागर जिला है । जिसके उत्तर ललितपुर जिला और मिजावर, पन्ना, चरखारी देशी राज्य, पूर्व पन्ना राज्य और दुमोह जिला, दक्षिण नरासिंहपर जिला और भोपाल राज्य और पश्चिप भोपाल और ग्वालियर राज्य हैं।</p>
+<p>जिलेका क्षेत्रफल ४००५ वर्ग मील है। सन १८८१ की मनुष्य-गणनाके ममय इस जिलेमें ५६५९५० मनुष्य थे। जिलेमें ५ कसवे थे, जिनमेंसे सागरको छोट्कर गटकोटा, देवरी, खोराई और रेहलीमें दूझ दूझ हजारसे कम मनुष्य हैं। जिलेमें चमार, जायण, लोयी, काछी, अधिक हैं। आदि निवासियों में गोंड और सौरा हैं। चैत्रमासमे मेला होता है, मेलेमे लगभग ७० हजार मनुष्य आते हैं।</p>
+<p>इतिहास-कहा जाता है कि, बहुत पूर्व समयमे एक वनजारेने सागरकी झीलको बनवाया परन्तु वर्तमान शहर ई० सनके १७ वी शतकके अंतका है। इसकी वृद्धि एक बुंदेला राजपूतसे हुई, जिसने सन १६६० ई० में एक छोटा किछा वनवाया और पारकोटा नामक एक गांव बसाया जो अब नए शहरका एक महल्ला है। पश्चात् सागर राजा था छत्रशालके अधीन था, जिसको वह अपनी दूसरी मिलकियतोंके साथ अपने मित्र पेशवाके हाथमें छोड़कर मरगया। पेशवाने गोविंद पण्डितको देशका प्रबंधकर्त्ता नियत किया, जिसके वंशवाले अंत तक इन्तजाम करते रहे । सन १८१८ में अङ्गरेजोने वाजीराव पेशवासे इसको लेलिया इसके अंतर पिंडारी प्रधान अमीरखांने और सन १८०४ ई० में सिंधियाने दो वार सागरको छटा।</p>
+<p>दमोह।</p>
+<p>सागरसे जबलपुर जानेवाली सड़कपर सागरसे लगभग ५० मील पूर्व जबलपुर विभागमे जिलेका सदर स्थान दुमाह एक कृसवा है। यह २३ अंश ५० कला उत्तर अक्षांश और ७९ अंश २९ कला ३० विकला पूर्व देशान्तरमे स्थित है।</p>
+<p>इस वर्षकी मनुष्य-गणनाके समय द्मोहमे ११७५३ मनुष्य थे। अर्थात् ९४१८ हिन्दू १६९९ मुसलमान, ५७९ जैन, ३९ एनिमिष्टक और १८ क्रस्तान।</p>
+<p>दमोहमे मामुली सरकारी इमारतोके अतिरिक्त कोई दर्शनीय चीज नहीं है। पुराने देव मन्दिरोको मुसलमानोंने नष्ट कर दिया था।</p>
+<p>दमोह जिला-जिलेके उत्तर बुन्देलखंड, पूर्व जबलपुर, दक्षिण नरसिंहपुर, और पश्चिम सागर आदि जिले है ।</p>
+<p>सन १८८१ में जिलेका क्षेत्रफल २७९९ वर्गमोल और मनुष्य-संख्या ३१२९५७ थी, जिनमे ५४२१ आदि निवासी, २४२३ कवीरपंथी और १३७ सतनामी थे । जिलेमे लोधी, चमार और गोंड अधिक है। जिलेमे दमोहके अतिरिक्त हट्टा एक कसवा है।</p>
+<p>दमोह जिलेके कुण्डलपुर और बांडकपुरमें मेले होते हैं, जिनमें बहुत वस्तुओकी खरीद बिक्री होती है।</p>
+<p>कुण्डलपुर-कुण्डलपुरमें जैनोंके देवता नेमीनाथका मन्दिर है । होलीके पश्चात् यहा मेला होता है और १५ दिन तक रहता है। आस पासके जैन नेमीनाथके दुर्शनके लिये आते है।</p>
+<p>वांडकपुर-सन १७८१ ई० मे दमोहके महाराष्ट्र पण्डित नागोजी वझालके पिताने स्वप्न देखनेके उपरांत यहां यागेश्वर महादेवका मन्दिर वनवाया । यहां वसंतपंचमी और फाल्गुनकी शिवरात्रिको मेला होता है। यात्रीगण मन्नत करके नर्मदाका पवित्र जल महादेवपर चढाते हें। लगभग १२००० रुपये भेटमे चढ़ते है जिनमेंसे 🦹 पंडे लोग और 🐇 मन्टिरका स्वामी छेता है। सन १८८१ में ७०००० आदमी मेलेमें आए थे।</p>
+<p>इतिहास-महोवाके चंदेळ राजपृत सागर और दमोहके] वर्तमान जिलोंपर अपने कर्म- चारियों द्वारा राज करते थे । ११ वीं सद्कि अन्तमे चंदेल राज्यकी घटतीके समय टमोहका बड़ा भाग गोडोके दखलमें हुआ, जिसका सदर स्थान वुँदेलखडके खटोलामें था। सन् १६०० ई० के लगभग बुन्देला प्रधान राजा बीरसिंह देवने उनके पराक्रमको नष्ट किया । अंतमे अंगरे- जोंने सन १८१८ मे महाराष्ट्रोंसे इसको छे लिया ।</p>
+<p>राजगढ ।</p>
+<p>मध्य भारतके भोपाल एजेसीके पोलिटिकल सुपरिंटेडेटके अधीन मालवामे राजगढ एक छोटा राज्य है । मुग़लोंके राज्यकी घटतीके समय ऊमत राजपूतोंने जमतवार जिलेको जीता सन १४४८ ई० में उमतवारके सरदारने रावतकी पदवी पाई। सन १६८१ मे वहांके प्रधानके पुत्रने, जो मन्त्री भी था, अपने पितासे राज्यको वांटलिया। जो राज्यका भाग मन्त्रीको मिला, वह नरसिहगढ़ कहलाता है और जो प्रधानको रहगया, वह राजगढ़ है। अंतमे नर- सिंह गढ़ हुलकरके और राजगढ़ सिंधियाके अधीन हुआ। राज्यकी मालगुजारी लगभग ५००००० रुपया है, जिसमेसे ८५१७० रुपया सिधियाको और लगभग १००० रुपया झाला- वारको दिया जाता है। सन १८७१ से रावत मोतीसिंह मुसलमान होगया और महम्मद अबदुल वासिद्खाँ अपना नाम रक्खा । उसने सन १८७२ मे अंगरेजी गवर्नमेटसे नवावकी खिताव पाई उसके सरनेपर सन १८८० मे उसका पुत्र बख्तावर सिंह रावत हुआ। सन १८८२ में उसके मरने पर उसके पुत्र वर्तसान रावत वलवहादुर सिंह, जिनकी अवस्था ३३ वर्षकी है, उत्तराधिकारी हुए। यहांके रावतको ११ तोपोकी सलामी मिलती है और सैनिक वल २४० सवार, ३६० पैदल, ४ मैदानकी और ८ दूसरी तोंपें और १२ गोलंदाज हे।</p>
+<p>सन १८८१ में इस राज्यका क्षेत्रफल ६५५ वर्गमील और मनुष्य-संख्या ११७५३३ थी। जिनमे १०४१६६ हिन्दू, ५८३० मुसलमान, ३५२ जैन, ६ क्रुस्तान, ४ सिक्ख, और ७१७५ आदि निवासी थे। आदि निवासियोंने ३५६८ भील, ३२०९ मीना, और ३९८ मोगिया थे।</p>
+<p>राजगढ़ राजधानी २४ अंश कला ३० विकला उत्तर अक्षांश और ७६ अंग ४६ कला ३८ विकला पूर्व देशान्तरमे स्थित है। जन-संख्या सन १८८१ मे ६८८१ थी। अर्थात् ५६१७ हिन्दू, ११३४ मुसलमान और १३० दूसरे थे।</p>
+<p>नरसिंहगढु।</p>
+<p>मध्य भारत भौपाल एजेसीके अधीन नरसिंहगढ एक छोटा देशी राज्य है। सन १६६७ ई० मे परोसा राम अपने वाप राजगढ़के रावतका मन्त्री हुआ, जिसने नरसिंहगढ़को नियत किया । और सन १६८१ मे रावतसे राज्यको बांट लिया, वहीं नरसिंहगड़का राज्य हुआ । राज्यकी मालगुजारी ५००००० रुपया है, जिसमेंसे ५८००० नपया हुलकरको दिया जाता है । सन १८७२ मे नरसिंहगढ़के रावतको राजाकी पट्वी मिली । नरसिंहगढका वर्तमान नरेश ५ वर्षकी अवस्थाका ऊमत राजपूत राजा महताव सिंह है । यहाके राजाओंको ११ तोपोकी सलामी मिलती है और सैनिक बल ९८ सवार, ६२५ पेटल, १० तोप और २४ गोलंटाज हैं।</p>
+<p>सन १८८१ ई० मे राज्यका क्षेत्रफल ६२३ वर्गमील और मनुग्य-सरया ११२४३७ धी, जिनमे १००९५२ हिन्दु, ४९५८ मुसलमान, ३१८ जैन. १ सित्रन्य और ६१९८ आदि निवासी थे। आदि निवासियोंमे ३१०४ मीना, २८२८ मील, २५२ देखवाली और १४ मोगिया और राज्यमे १ कसवा और ४१६ गांव थे।</p>
+<p>भोपाल शहरमे ४० मीलसे अधिक पश्चिमोत्तर नरसिंहगढ राजवानी है। यह २३ अंग ४२ कला ३० विकला उत्तर अक्षांश और ७० जंग ५ कला ५० विकला पूर्व देशान्तर म है, जिसको सन १७८० मे अचलसिंहने वनवाया। राजमहल किलेमें है । सन १८८१ की मनुष्य-गणनाके समय कसबेमें ११४०० मनुष्य थे, जिनमें १०३९८ हिन्दू ८८६ मुसलमान, और ११६ दूसरे।</p>
+<p>भिलसा ।</p>
+<p>वींना जंक्शनसे २८ मील दक्षिण ( झांसीसे १२३-मील ) वसोदाका स्टेशन है, जिससे करीब १५ मील पश्चिम टोंक राज्यमे सिरोंज तिजारती कसवा है, जहां माघ फागुनमें एक प्रसिद्ध मेला होता है और एक महीने तक रहता है।</p>
+<p>बीनासे भिलसा तक देशोमे बहुत हरिन हैं।</p>
+<p>वसोदासे २५ मील ( झांसीसे १४८ मील ) दक्षिण भिलसाका स्टेशन है । भिलसा ग्वालियर राज्यमें बेतवा नदीके दहिने अर्थात् पूर्व समुद्रके जलसे १५४६ फीट ऊपर एक चट्टान पर छोटा क़सबा है। जिसमे ७००० के लगभग मनुष्य वसते हैं। बाहरी चौड़ी सडकपर अच्छे मकान वने है । आसपासके स्थानोंमें बहुत उत्तम तम्बाकू होती है । भिलसा-हिन्दू, मन्दिरोकी यात्रा और बौद्ध स्तूपोंकेलिये प्रसिद्ध है। देवताओंके मन्दिर बेतवा नदीके मदानोंमें।</p>
+<p>किला-किलेकी दीवार पत्थरकी है। चारो बगलोमें खाई है। किलेमें १९ 🗧</p>
+<p>फीट लम्बी, जिसका सुराख १० इंचका है, एक पुरानी तोप है । कहा जाता है कि, दिसीके वादशाह जहांगीरकी आज्ञासे यह वनवाई गई । वादशाह अकबरने सन १५७० ई० मे दिलीके राज्यमे भिल्लाको मिलालिया था।</p>
+<p>बौद्धस्तूप-अधिक फैलेहुए और कदाचित हिन्दूस्तानमे सबसे उत्तम बौद्धस्तूपोंके झुंड भिलसाके पड़ोस और सांचीमें हैं। एक जिलेमे उत्तरसे दक्षिण ६ मील और पूर्वसे पश्चिम करीब १० मीलके भीतर स्तूपोके पांच वा छः झुडोंमे २५ से अधिक और ३० से कम स्तूप हैं।</p>
+<p>सांची।</p>
+<p>भिलसाके स्टेशनसे ५ मील सांचीका स्टेशन है। सांचीमे ११ बौद्ध स्तूपीका एक झुंड है, जिनमें बड़ा स्तूप प्रधान है।</p>
+<p>बड़ा स्तूप गुम्बजके आकारका है, जिसका व्यास १०६ फीट और ऊचाइ ४२ फीट है। सिरेपर ३४ फीट व्यासका एक चिपटा स्थान है। १४ फीट ऊंचे और १२० फीट व्यासके ढाछुएं पुत्रतेपर गुम्बज है । स्तूपमें भीतरी ईटें और वाहरी पत्थर लगे है । स्तूपके वगलोम गोलाकार दीवार है, जिसमें चारोओर ४ फाटक वा तोरन है। सांचीके स्तूप सन ई० के २५० वर्ष पहलेसे पहली सदी तकके बने हुए होंगे।</p>
+<p>सांचीके स्तूपोंके अतिरिक्त इससे ५ मील दूर सोनारीके पास ८ स्तूपोका झुंड है, जिनमे से २ सम चतुर्भुज चौगानमें हैं, ३ मील अधिक अन्तर पर सधाराके पास १०१ फीट व्यासका एक स्तूप है, एक स्तूपके भीतरसे, जिसका व्यास २४ फीट है दो डिव्वोंमे सारिपुत्र और महा मोगलानकी हडि़्यां निकली है । यह दोनो वुद्धके जिप्य थे । सारिपुत्रका देहांत बुद्धकी वर्तमानतामे होगया और मोगलायनका बुद्धके निर्वाणके पीछे ।</p>
+<p>सांचीसे ७ मील भोजपुरके पास ३७ स्तूप हैं । सवसे वडे स्तूपका व्यास ६६ फीट है ।</p>
+<p>भोजपुरसे ५ मील पश्चिम अंघोरेके पास ३ छोटे उत्तम स्तूपोका एक झण्ड है, जो सन ई० के २२० वर्ष पहले और पहली सदीके वीचके वने हुए हैं ।</p>
+<p>सन १८८३ ई० में हिन्दुस्तानकी गवर्नमेंटकी आज्ञासे स्तूपोंके प्रधान झण्डोंपर अधिक ध्यान दिया गया। गिरेहुए फाटक खड़े किए गए, घेरे मरम्मत हुए और जहां गिरे थे वहां फिर बनाए गए और स्तूप असली शकलमे सुधारे गए ।</p>
+<p>भोपाल ।</p>
+<p>भिलसासे ३३ मील ( झांसीसे १८१ मील ) दक्षिण कुछ पश्चिम भोपालका स्टेशन है । मध्य भारतके मालवा प्रदेशमें एक प्रसिद्ध झीलके उत्तर किंनारेपर देशी राज्यकी राजधानी समुद्रके सतहसे १६७० फीट ऊपर भोपाल एक छोटा शहर है। यह २३ अंश १५ कला ३५ विकला उत्तर अक्षांश और ७७ अंश २५ कला ५६ विकला पूर्व देशांतरमे स्थित है।</p>
+<p>इस सालको जन-संख्याके समय भोपालमें ७०३३८ मनुष्य थे। अर्थात् ३६८९१ पुरुप और ३३४४७ स्त्रियां । जिनमें ३५७८८ मुसलमान, ३२४८७ हिन्दू, ८५६ एनिसिष्टिक, ८०३ जन, १९३ सिक्स, १८८ क्रस्तान और २३ पारसी थे। मनुष्य-सख्याके अनुसार यह भारत- वर्षमे ४७ वां और मध्य भारतमें तीसरा शहर है।</p>
+<p>भोपालकी झील ४ है मील लम्बी और १ है मील चौड़ी है । शहर २ मीलकी दीवारसे घेरा हुआ है। चेरेके भीतर किला है। शहरके वाहर एक तिजारती वस्ती है और दक्षिण पश्चिम एक बड़े चट्टानपर फ़तहगढ़ नामक किला है, जिसमे भोपालकी वेगम रहती है । वेग- मके महलमे कारगिरोके वहुत काम नहीं है, तिसपर भी यह विशाल भवन देखने योग्य हे । मृत खुद्सिया वेगमकी वनवाई हुई जुमामसजिद, मृत सिकन्दर वेगमकी मोती मसजिदऔर टकशाल और तोपखाना, खुद्सिया वेगन और सिकन्दर वेगमकी वाटिका भोपालम देखनेकी प्रधान वस्तु हैं।</p>
+<p>भोपाल शहर साफ़ है। सड़कोंपर रोशनी होती है। खास शहरमें सब जगह कलका पानी है। शहरके पूर्व नवाव हयातमहम्मदखांके मन्त्री छोटे खांकी वनवाई हुई २ मील लम्बी झील है। इसका वांध पका है। भोपालमे एक जनाना अस्पताल और एक जनाना स्कूल हें।</p>
+<p>भोपाल राज्यमे सिहोर-( जन-संख्या १६२३२) प्रसिद्ध स्थान है। भोपालसे पश्चिम ओर ११४ मोलकी नई रेलवेकी शाखा उज्जैनको गई है।</p>
+<p>भोपाल राज्य-मध्य भारत-मालवाके भोपाल पोलिटिकल एजेंसीमे यह एक देशी राज्य है। सन १८८१ में इसका क्षेत्रफल ६८८३ वर्गमोल और मनुष्य-संख्या ९५४९०१ थी। अर्थात् ७४७००४ हिन्दू, ८२१६४ मुसलमान, ११९४१८ आदि निवासी, ६८२२ जैन, १५५ क्रस्तान, १३६ सिक्ख और २ पारसी ।</p>
+<p>इसके उत्तर और पश्चिम सिंधियाराज्य और कई छोटे राज्य, पूर्व मध्य देशमें सागर जिला और दक्षिण नर्म्मदा नदी है। वेगमके ६९४ घोड़ सवार, २२०० पट्ल, १४ मैटानकी तोपे और ४३ दूसरी तोपें २९१ गोलंदाजोंके साथ हैं। भोपाल राज्यकी मालगुजारी ४० लाग रुपया है। राज्य अंगरेजी सरकारको ३० • ०इजार पाउंड देता है। भोपालमें अंगरेजी फौज रहती है।</p>
+<p>सिहोर-भोपालसे २४ मील दक्षिण-पश्चिम एक नवीके दहिने किनारेपर सिहोर एक कसवा है। यहां भोपालके पोलिटिकलं एजेट रहते हैं और यह कौजी स्टेजन है। २४१ जैन, ६९ क्रस्तान, ५४ एनिामिष्टिक और ११ पारसी, कुल १६२३२ मनुष्य थे।</p>
+<p>इतिहास-राजा भोजने भोपालको बसाया, इसलिये पहले इसका नाम भोजपाल था। डज्जैनका सुप्रसिद्ध राजा भोज करीब १२०० वर्ष पहले था।</p>
+<p>भोपालके नवाव खान्दानके नियत करनेवाला अफ़गानिस्तानका दोसत महम्मद है जो औरंगजेवके अधीन कर्मचारी था, और सन ई० के १८ वे शतकके आरंभमें उसके मरनेपर स्वाधीन बनगया । उसके वंशवाळे सदा अङ्गरेजी सरकारके मित्र रहे ।</p>
+<p>सन १८१७ ई० से भोपालके नवाव और अङ्गरेजोंके बीच जो संधि हुई, उसके अनुसार नवाब ६०० घोड़े सवार और ४०० पैदलके खर्च देनेलगी । थोड़ेही दिनोके जपरान्त नवाव इत्तफाकन एक लड़केकी वन्दूकसे सारा गया उसका वालक भतीजा उसका कायममुकाम सुरतहर किया गया और नवाबकी लड़की सिकन्दर वेगमसे उसके विवाहका निश्चय हुआ। लेकिन नवावकी विधवा खुद्सिया,वेगमने राज्यको अपने हाथमे रखना चाहा । इसलिये उस लडकंने गईों लेने और नवावकी लड़कीसे विवाह करनेसे इनकार किया । बड़े झगड़ेके पीछे सन १८३७ ई० से नवाबका दूसरा भतीजा जहांगीर महम्मद भोपालका</p>
+<p>तवाब बनाया गया । सन१८४४ ई० मे वह मरगया । उसकी विधवा सिकन्दर वेगमने सन १८६८ ई० तक भोपालका राज्य किया । वह एक लडकी शाहजहां वेगमको छोड़गई, जो गद्दी पर वैठी। इस वेगम साहिबाका पहला पात सन १८६७ ई० मे सुलताना जहांबेगम नामक लड़कीको छोड़ कर मरगया था । पतिके मरने पर इसने अपनी माताकी तरह पर्दामें रहना छोड़ दिया था । चेगम साहिबाने सन १८७१ ई० मे अपना टूसरा विवाह किया। तवसे राज्यके काम करने पर भी यह पर्देंभे रहने लगीं। यह फिर विधवा होगई । इसकी लड़की ( भविष्य वेगम ) सुछताना जहांवेगमका विवाह सन १८७४ ई० मे हुआ, जिसके दो लडके और एक लड़की है।</p>
+<p>भोपालकी वर्तमान बेगमका नाम नवाव शाहजहां बेगम जी सी एस. आई. सी. आई और अवस्था ५१ वर्षको है। वेगमको सरकारसे १९ तोपोकी सलामी सिलती है।</p>
+<p>हशंगाबाद ।</p>
+<p>भोपालसे ४६ मील ( झांसीसे २२७ मील दक्षिण कुछ पश्चिम ) हुरांगावाद्का स्टेशन है मध्य प्रदेशके नम्मेदा विभागमे जिलेका सदर स्थान नर्म्मदा नदीके बाएं अर्थात् दक्षिण हुशंगाबाद एक कसबा है, जिसको गुजरातके वादशाह हुशग शाहने वसाया। यह २० अंश ४५ कला३० विकला सत्तर अक्षांश और७७ अंश ४६ कला पूर्व देशान्तरमे स्थितहे ।</p>
+<p>इस सालकी जन-संख्याके समय यहां १३४९५ मनुष्य थे अर्थात् ९९०९ हिन्दू, २९७२ मुसलमान, ३४७ जैन, १९० झस्तान, ५१ एनिमिष्टिक, और १९ पारसी।</p>
+<p>हुइांगाबाद पहुँचनेसे पहले नर्भदा पर रेल्वेका पुल मिलता है ।</p>
+<p>नर्म्मदा विभागके कमिश्नर हुइांगावादमे रहते हैं और देशी पैदल सेनाका एक हिस्साभी रहता है ।</p>
+<p>नर्मदा और वर्रातवा नदियोके संगमके समीप विन्द्रभानु म्थान पर कार्तिकी पूर्णमासी को वड़ा मेला होता है, जिसके पास महादेवका मन्दिर है ।</p>
+<p>हुरांगावाद जिला—मध्य देृञके नर्स्मदा विभागमें हुञगावाद जिला है। जिसके उत्तर नर्म्भदा नदी जो भोपाल, सिंधिया और हुलकर राज्योसे इसको अलग करती है, पूर्व दूधी नदी नरसिंहपुर जिल्लेसे इसको अलग करती है, दक्षिण पश्चिमी वरार, वैतूल और चिंद्वाडा जिले और पश्चिम निमार जिला है ।</p>
+<p>सन १८८१ में जिलेका क्षेत्रफल ४४३७ वर्गमील और मनुष्य-संख्या ४८८७८७ थी, जिनमें ९७५३७ आदि निवासी, ३३७२ कवीरपंथी और ९ सतनामी थे। आदि निवासियोमें ६१००९ गोड, २८५५८ कुरकू, ६६०४ भील, ८९४ जवर, ३७५ कोल और ९७ कवारथे। हिन्दुओमे राजपूत और त्राह्मण अधिक हैं। जिलेमे ४ कुसवे हैं। इस वर्षकी मनुष्य-गणनाके समय हुशंगाबाद्मे १३४९५, हरदामें १३५५६ तथा सोहागपुर और सिउनीमें द्रा द्रा हजारसे कम मनुष्य थे।</p>
+<p>इतिहास-जिलेके पूर्वी भागमे ४ गोड राजा है । जिलेका मध्यभाग देवगढ़के गोड़के अधीन था और अखीर पश्चिमभागमे मकराईका गोंड़ राजा खाधीन था । अकवरके समयमें इंडिया एक जिलेका सदर स्थान थीं। सन १७२० में भोपाल खावानके नियत करनेवाले दोस्त महम्मदने हुरांगावाद क़सवेको लेलिया और इसके साथ वहुत देश सिउनीसे तावातक या सोहागपुर तक भी मिलादिया । सन १७९५ के पश्चात् नागपुरके राघोजी भोसलेके सूवेदार वेनीसिंहने हुशंगावाद कसवे और उसके किलेको छीन लिया। उसके पीछे भोंसले और सोपालसे कई वार लड़ाई हुई । सन १८६० मे संपूर्ण जिलेपर अंगरेजोका अधिकार हुआ ।</p>
+<p>इटारसी जंक्शन।</p>
+<p>झांसीसे २३८ मील दक्षिण कुछ पश्चिम 'इटारसी जंकूशन' है, जहांसे रेलवे लाइन ३ ओर गई है।</p>
+<p>पश्चिम-दक्षिण 'ग्रेट इंडियन</p>
+<p>७३ मऊ छावनी</p>
+<p>पेनिनसुला रेलवे’</p>
+<p>८६ इन्दौर</p>
+<p>मील प्रसिद्ध स्टेशन</p>
+<p>१११ फतेहावाद जंक्ञन ( उर्ज्ञन</p>
+<p>२१ सिउनी</p>
+<p>के निकट)</p>
+<p>४७ हरदा</p>
+<p>१६० रतलाम जंकुशन</p>
+<p>११० खण्डवा जंकुशन</p>
+<p>२७७ चित्तौरगढ जंकुशन</p>
+<p>१५३ वुरहानपुर</p>
+<p>पूर्वोत्तर जवलपुर तकं 'मेट</p>
+<p>१८७ भुसावल जंक्शन</p>
+<p>इडियन पेनिनसुला रेलवे'</p>
+<p>२०१ मनमार जंकुशन</p>
+<p>उमने आगे ‘इप्ट इंडियन</p>
+<p>३४० नासिक</p>
+<p>रेलवे'</p>
+<p>४३० कल्याण जंकृशन</p>
+<p>मोल-प्रसिद्ध न्टेशन</p>
+<p>४६३ वंबई विक्टोरिया टरमीनस</p>
+<p>७३ गाइन्दारा जरूशन</p>
+<p>स्टेशन खंडवा जंकुशनसे प-<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">1</a></sup><sup id="fnref:p216-2"><a class="footnote-ref" href="#fn:p216-2">2</a></sup></p>
+<p><em>Scan pages 207–216 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p216-1">
+<p>१०१ नर्रामहपर</p>
+<p>श्चिमोत्तर‘राजपृताना मालवा</p>
+<p>१५३ जवलपर</p>
+<p>रेलवे' मील-प्रसिद्ध न्टेशन</p>
+<p>२१० जटनी जय्हान&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-2">
+<p>नोरतमा (ओकार नायके</p>
+<p>२७१ सतना</p>
+<p>हिचे)</p>
+<p>३१९ मानिजपर जंजुझन&#160;<a class="footnote-backref" href="#fnref:p216-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-16.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</div>
+</div>
+</a>
+<a href="chapter-18.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,710 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-8588-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="../lib-kirnavaliwithcom01uday-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>सूचीपत्रम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+सूचीपत्रम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Mimamsa-Nyaya-Prakasa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रास्ताविकं किंचित्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. मीमांसान्यायप्रकाशः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथोत्तरार्धमारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+सूचीपत्रम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+सूचीपत्रम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+सूचीपत्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+सूचीपत्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">सूचीपत्रम्<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">सूचीपत्रम्<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>RRSK, R831R अनभिहिते ९१।१४ आन्निर्मधा १७७।१९, १८५।२९ अनवस्थादीस्थ्य ९।२२ अग्निवां अका १५।२९ अनुद्ति जु २५७१२८ आग्निहोर्च जु १७११, ५७११, ६३१३, अनेकपद २३४।७ 4812, 4415, 49124, अनेन प्रीयतां २७८१९ 0013, 00122, 02122, अन्तरं यावुकां २५१।३ १७५१३०, २२२११ अन्यायश्वाने ९९।२३ अग्रीपोमा सबे १७७।१६ अपादाने प ९१।१६ अम्रीपोमीयं २१७१४ आपि वा नाम ९३।१६ अग्रेः पूर्वाहतिः २३१।४ अपूर्वान्तराङ्गीकारे मीरवस् १९।१= अग्रेरह १६९।२७ अप्रकृतकल्पना ४२।२ अग्रेडक् ५४।२८ अप्रधानेन संबन्धो दोषः ४८ा५ अग्न्याधेयं १७२११७ अमाप्ते तु विधी ३९।२, २३५।२६ अङ्ग्रणविरोधे १६६।३,१६७।६,१६७।१० अप्राप्ते शासमर्थ २२२।४ अतिरात्रे यो २६३।१४, २६४/५ अभिकामं जुहो १४७१२४ अत्यन्तं बलव १३१।९ 2005</p>
+<p>स्वीपत्रम् । জমিমারী স্থারি: ৩ই।২৩</p>
+<p>इन्दारनी रोच १५७२ अभिधाभावनामा २६९।११</p>
+<p>इन्दो देवः सह १२४/२९ आमिलापोप ३५।६. १२४।९</p>
+<p>इसामग्रभण ८०१५, ८११२२, ८२११०, आभाहत म ९१।३१</p>
+<p>55143 अभ्यासाधिकरण १८०७</p>
+<p>उचेक्सचा २७।१५ अरूणया पि ७७।१९, ८६।३०, १६३।२६,</p>
+<p>अदित ज २५७१८</p>
+<p>240184</p>
+<p>उद्देश्येक्योपि वाक्यभेदः १८।२९ आविरलक ३।१२</p>
+<p>उज़िदाधिकरण प्राप अष्टवर्षं जा १९५।?</p>
+<p>उद्मिदा यजे ३१।६, ३२।२७, ४३।२५, अष्टी हवींपि २४२।२</p>
+<p>42125, 45120, 4018. असंजातविरोधन्यायः २७।३३</p>
+<p>5912.</p>
+<p>5014</p>
+<p>.9192 अस्मयुत्तमः ९०१२६</p>
+<p>20612. 2.2128 आकृत्यधिकरणन्यायः ९४१४, ९८१३</p>
+<p>उपक्रमापसंहारयोरेकवा २७१२५ आग्नेयं चतु २६१।३</p>
+<p>उपजीव्यविरोधस्यायु १११।३० आग्नियः कृष्णग्रीवः १९१११७</p>
+<p>उपपर्यते चा ७।३२ आग्नेयमष्टाक २३९।१६</p>
+<p>उपरिष्ठाहरूमा याज्या १८६।१४ आग्नेयोष्टाक ५४१६, ७४१२८, २४६११०</p>
+<p>उपस्थितं परि ११४।१५ आधारमाधा ५०।३१</p>
+<p>उपांशयाज १८७।१६ आधाराग्निहात्राधिकरण ५०1३, ६३.५</p>
+<p>उपोपेस ८५।१५ आडगे ना २१ गर८</p>
+<p>उमयं चात्र १००।६ आज्यभागी यज ११९/५</p>
+<p>ऊहादीनाम १४२।२७ आदित्यो यूप १५।११</p>
+<p>ऋत्विग्भ्यो दक्षि २२३१८, २३६१५ आनर्थक्यप्रति ६५१८, १५८१६</p>
+<p>एकप्रसरताभङ्ग १७४।१, २२०१५ आमनमासे १४६।१९</p>
+<p>एकविशनाति २०५।६ आामिक्षां देवता २०७।१०</p>
+<p>पकाक्तयवसि ५८७ आमिक्षापद २०८।२</p>
+<p>एतया निषादस्थप १६१।२६, १९७१६ आरोग्यकामः सौरे १२४।२५</p>
+<p>एतस्येव रेवतीष ४०1१. ४१११४ आवृत्तिदापः ४०1७</p>
+<p>एवं च प्रकृता १२१।१ आन्नावयोति २५६।९</p>
+<p>ऐन्डवायवं ६२।२, २४६।१९ आश्विनं बहं १८४।६</p>
+<p>ऐन्द्रसानसि १८६।१९ आश्विनो द्रज्ञ १७४।४</p>
+<p>पेन्द्राग्नः संहि १९१।१९ बहो अग्न १०९।२२</p>
+<p>पन्दाग्नमेकाद्दा १५७११, १६३११७ इहो यजति १०९।१९</p>
+<p>पेन्द्रीरुणः १९१।१९ इवं विष्णु २२५।१८</p>
+<p>ऐन्झ्या माई ८५।१, १०३।१ इन्झाग्नी इद् १२२।१</p>
+<p>औदुम्बरो यूपो १३४।६, १४३।२३</p>
+<p>मूचीपत्रम्</p>
+<p>125</p>
+<p>ब्रहेकत्वाधिकरण ३९१४</p>
+<p>बहेर्जहोति २१।५ कदाचन स्त ८५।१४</p>
+<p>बीष्मे राज ११३।१३ कर्तारे कत १०।३० कर्तकरण ७८ा२५, ९१।१५, १००१२५</p>
+<p>घटायोन्मीछितं १७७।३१ कर्मणि द्विती ९१।१४</p>
+<p>घते अपयति १३९।१६ कर्मण्यण ३१२० किमख १२९।२२ किसिदं ७१८</p>
+<p>चतुर्धी संप्रदाने ९१।१५, २२६।११ कृष्णविषाणया १४४।२६</p>
+<p>चित्रया यजेत २१५।१० कृष्णसारङ्गे २१९।२ क्रेप्रोयकारस्य १३२1५ क्रमेण वा नियम्धेत १७८।२३</p>
+<p>छत्रिन्यायः २४२।३० कियायाः परि ४२।१८ काई मन्दमति २७८१६</p>
+<p>जधन्यवृत्तिकल्प १६।६ क्षत आचा १११।१८</p>
+<p>जातपुत्रः दृष्ण ५९।६</p>
+<p>ज्ञाते पुनश्च १४८।४ सळेकपोतन्यायः ६५।७</p>
+<p>जात्वा ते २।३१</p>
+<p>ज्ञात्वा देवं २।२९</p>
+<p>नां</p>
+<p>ज्योतिष्टोमेन २९१४, ३०११३, ३११५, गुणकामाधिकरण ३६।?</p>
+<p>३२१३, ३३१२७, ३४११६, गुणद्रव्ये कथं २९१२, १३०१०</p>
+<p>પ્રદારક, પર્રાર, પદ્દાશ્ક, मुणानां च परा ८९।४</p>
+<p>६०१२९, ६२१४, ६२१३२. गुणान्तरावरु २४२।१०</p>
+<p>4814, 209180 गुणे स्वन्याच्य २६१३, २८११४, ५९१४,</p>
+<p>49.27 गरोः कण्ठा १६८।१३</p>
+<p>टिहाणञ २०७१९ गुरोनाम २।१४ गुहुपतिना ८५।३० मीरवस् ७१।३३, ९५२७, ११३।३२</p>
+<p>तत्प्रह्यं चान्य २२२।१३ गीरबदोपो ५८।२८</p>
+<p>तन्प्रख्यन्याय ६४।३</p>
+<p>तत्र कमो १५६।७ गीरवपराहता ७१२५ मीरवलक्षणवाक्यभेद् ५७३, ५८१५</p>
+<p>तन्न चान्यन्न च २०२१२ गौरवाद्विश्वजिन्न्यायामवृत्ति १२६११४</p>
+<p>तत्समीपे ३२।९</p>
+<p>तथापि तदना २३४।८ गीश्चाश्वश्व २२४।१, २३५।२</p>
+<p>तथापि सर्वसा २७६।१५ ग्रन्थरूपो २७८।८</p>
+<p>मीमांस। ३६ 262</p>
+<p>सूचीपत्रम् तद्भीनत्वा २०८।१०</p>
+<p>दशापावित्रेण ३९।३०, २३३।११ तदर्थस्तज्दिते २०८१४</p>
+<p>दिवं च प्रथिवीं १।९ तद्वितन चतु २२६। ।</p>
+<p>दीक्षितो २६५।५ तनूनपातं १०९।१९, २३७।२५</p>
+<p>दुर्बछेरापि १११।१० तप्रे पयसि २(९) १ =</p>
+<p>हइयते तादुगे २५१।४ तमेवं विद्वा २।३०</p>
+<p>इष्टे फले १७६।२० तस्माच्छक्त्यन् ११४।४</p>
+<p>हुष्टे संभवत्यदु २०१३ तस्मात्तरमापण २३८११</p>
+<p>देवताया विधि २२६।६ तस्माद्दर्शपूर्ण १७२१२२</p>
+<p>देवतासाम्यापेक्षया १५९।२५ तस्माज् के २७८।७</p>
+<p>देवा वे बहा ११६।१९ तस्मिन्सीद् ८३।१९</p>
+<p>दोषत्रयं २०११७ तस्य भेच २३२।२९</p>
+<p>देसस्य चेत २१७।४ तस्येदम् २४३।१०, २४७।१६</p>
+<p>यावाष्ट्रायेच्य २३९।१८ तस्येतस्य यज्ञ १७२१६</p>
+<p>वृच्यावीभ २२४।११ तानि वा एतानि २४४।१</p>
+<p>इव्यसंस्कारकमं १२७।४ ताभ्यामेतद्ग्नी १७६।३०</p>
+<p>बादशेहि ६३।१५ तिमस् ४।२७</p>
+<p>दिरुक्तिदोष ११&lt;।२३ तिस आहुती १४२।२९</p>
+<p>बेक्योदि १९।३ तृतीयस्यामितो ११६।१६ तेषामधॅन १७०।१३</p>
+<p>धर्मपथ्यर्थ २६।३३ त्रयो वेदा २७।१४ विः प्रथमाम ११९।२३</p>
+<p>धाता यथापूर्व ७।३०, ९।७ त्रिवृद्ग्निष्ठ ४०।१८, २०५ा७</p>
+<p>धारवर्थव्यति २७६।१४ त्रीणि ह वे २०४।२९</p>
+<p>धुनोति चासि १७३।११</p>
+<p>धवासि १४६।१८, १४६।२१ द्धि मधु पयो २१६।१ द्धा जह १७१५</p>
+<p>न कलक्षे २४८१८, २४९१२७ द्रधा जहोति देशेष्ठ, ४३१७, ४३१२६,</p>
+<p>न केवला ९२।१३</p>
+<p>4रार, हराष्ट्र, हराष्ट्र, ७२१२,</p>
+<p>न चेद्न्येन १७।७</p>
+<p>नञ्चार्जतो २५१।३१ vaise, vaise, vaise,</p>
+<p>न देवताग्नि १३५।१८</p>
+<p>20510; 22015 द्वेन्द्रिय ४२।१०, ४३।२७, २११।१०</p>
+<p>न वा मुणझाख १४२।% द्विंहोमन्याय १४९।१</p>
+<p>न वा परिसंख्या २३६।२९ दर्शपूर्णमासा ५४।७, १५१।१, १५२।२३</p>
+<p>न शब्दसिद्धि ६८।२९</p>
+<p>203</p>
+<p>सचीपत्रम्</p>
+<p>पाकंत पचि १६१।२ न सी स्वातन्त्र्य १९६।११ न हि संबन्धवाचित्वं १६०।१२</p>
+<p>पाठानुष्ठान १५६।८ न होतार वर्णीते १३९।२</p>
+<p>पाणिग्रहणाचु १९७१५ नाग्रहीतविशेषणा ७।१२</p>
+<p>पिता रक्षति १९६।२९ नातिराजे २६३।१४, २६४।९</p>
+<p>पुंसां नेष्टाभ्य २७४।१ नानुयाजेषु २५६।१</p>
+<p>पुत्रस्तु स्थाविरे १९६।३० नान्तीरक्षे न २५६।६</p>
+<p>पुरस्ताछक्षमा १८५।३१ नामधात्वर्थ २५४।२</p>
+<p>प्रोहाशं चत २६१।२ नायं समीक्षाकारी २९।३२</p>
+<p>पुषा प्रपिष्ट ११२।१३ नावान्तरकिया २९।१, १३०।९</p>
+<p>प्रणाहं देवय १०७१२५ नासुया कर्तव्या १२०१२७</p>
+<p>पुषदाज्येना १४०।१२, १४१।९, १४३।१५ नियुत्वत्या १८६।१६</p>
+<p>पीष्णं चरुम ११२।२२, २३९।१७ निणीयते १५२१२</p>
+<p>पीष्णं वेषणम् ११२।२० निविशेषं न २०६।२५</p>
+<p>पीष्णः इयासः १९१।१८ निषाद्स्थपतिन्याय १९७१८, १६११२४</p>
+<p>प्रकरणमेद ४१।२८ निषेधेन २५११२८</p>
+<p>मकरणविच्छेद्दीष ३७।२५ नीछग्रीवा १३८।२९</p>
+<p>प्रकरणविच्छेदापेक्षया मुख्यार्थपरि- नेक्षेतोबन्त २५२१९, २५३१३, २६२१२</p>
+<p>त्यामो जघन्यः ११५।१५</p>
+<p>प्रकृतहान ४२।२ न्यायप्रकाश १।९</p>
+<p>प्रकृतिप्रत्ययार्थं २१२।२५</p>
+<p>प्रकृती वा ११७।६, २१७।३ पदमज्ञात १५२।१</p>
+<p>प्रजापतिरकामयत २७।२१ पञ्चद्रा सामि ११९।१७, १२०१७</p>
+<p>वजापतिरात्मनो १५।३१</p>
+<p>प्रजापतेर्जाय १३।१७, पञ्चद्दोन स्तु २०५।२६</p>
+<p>249122.</p>
+<p>869128 पञ्च पञ्चनखा २०३।१४</p>
+<p>प्रतद्विष्ण २२५।१९ पञ्चधात्यन्त २५१७</p>
+<p>प्रतिष्ठान्ति</p>
+<p>१२४।२३, पयसा जुहो ६५।२, ७४।३१</p>
+<p>१२५१२,</p>
+<p>283123 परप्रकरण १४८ा३, १५६।१२</p>
+<p>प्रतिपदाधिकरण ४७१०, ४९।१ परमुखप्रेक्षी १८६।३२</p>
+<p>प्रतिनिधिर्नास्तीत्यित्र हेतुः १३६।१४ पर्याग्नकृतं ७७।१</p>
+<p>प्रतिषेधः स २५२।७ पर्युदास २५२।६, २६१।७</p>
+<p>प्रत्ययानां प्रकृत्यर्था देशारेक्ष, इरारेड. पद्मना यजेत १०।३०, ७४।८, ७५।२७</p>
+<p>રર્ગર૮</p>
+<p>0515,</p>
+<p>2613.</p>
+<p>6014</p>
+<p>प्रत्यासत्तिन्यायः २९।१३</p>
+<p>१६३।२५, २१८।२८</p>
+<p>प्रत्युज्जीवन २४७।३० पाकयुक्तः १६१।३</p>
+<p>सूचीपत्रम् 268</p>
+<p>बहिंपि रज २६६।११ प्रत्येकं वाक्य १५४१२७</p>
+<p>बलवाननर्थका १५८।३१ मबलस्य मवत्ति १०८।१७</p>
+<p>बलवानापि १०६।२९ प्रसाणत्वाप्र २४७१२९</p>
+<p>बलाबलाधिकरण ४५।१ प्रमाणबळात्प्रमेयबलं ज्यायः १८३।१</p>
+<p>बलीयोऽपि प्रमाणं कुण्ठितम् १५८१२४ प्रमाणाभावो दोषः ४४।८ प्रयत्नव्यति २७५१५</p>
+<p>बहुषु बहु ९९।४</p>
+<p>बाधिकेव श्राते १०३।२५ प्रयाजादिवाक्या १८१।७</p>
+<p>बाह्यणो न हन्तव्यः २५७११, २५८१३ मयाजानिम्ना १८५ा२४, १८७।११ प्रयाजानुया ११०१२० मवृत्तिहतुं २७४।२</p>
+<p>भक्ष्यान्पञ्चन २०३।२१ प्रससाहिपे पुरु १८६।२०</p>
+<p>भागरूपनाम १३।२९ प्राचीनप्रवणे २८१।१</p>
+<p>भावार्थाः कर्म ४८।२९ माजापत्येश्वर १९२।३२</p>
+<p>भावार्थाधिकरण ४७।१०, ४९।८ मातिपदिकार्थ ९२१७, १००१३१</p>
+<p>भावार्थाधिकरणन्याय १२८१७ माप्ताप्राप्तविवेक ४९।३१, १४३।१३</p>
+<p>भुवो यज्ञस्य १८६।१२</p>
+<p>208125</p>
+<p>मूतं भव्या ८८।१८, ४९।९ माने कर्माण ३९।१, २१८।१५, २३५।२५</p>
+<p>भूगांसोऽभिछ १२४।१२ घाप्यते तम १।६ मायणीयानि १६४।१० मेरितोऽस्मीति २५१।२६</p>
+<p>मतो छः ४१।८</p>
+<p>मत्वर्थलक्षणा ४२।३</p>
+<p>मञ्चमानां तु १०३।२६ फलतो गुणविषि ५०१४</p>
+<p>मन्त्रतस्तु विरो १७९७ फलदेवत १६९।१०</p>
+<p>मरुद्भ्यो गृह ११८।३२ फलबुद्धि २५१।६</p>
+<p>मारुतं सप्त २३९।१७ फलमात्रेयो १२६।१</p>
+<p>माहतः क १९१।१९ फलस्यावि व्यव २५।१५</p>
+<p>मत्वधंळक्षणापरित्यामेन २६।२८ फलार्थिनो हि यामार्थित्वं न तु २२।२२</p>
+<p>माहिष्येण ११३।१७</p>
+<p>मुख्यं वा पूर्व १६६।९</p>
+<p>मर्भन्वती परो १८६।१० बध्रः साम्यः १९१।१८ बहिरान १०९।२२ बहिदेवसद १०४।२, १०५।४२, १०६।७,</p>
+<p>य इष्ट्या प्रजना १६६।४</p>
+<p>१०९११९, ११४११०, १३०१११ य पताविद २१२९</p>
+<p>सुचीपत्रम्</p>
+<p>264 य एवं विद्वान्यी १५२।१७ यजतिष ये २५८११०, २५९१२, २६०१५</p>
+<p>रागादिना प्रष्टु २५१।३० यजेत स्वर्गकामी ४।१, ४।७, ८।३,</p>
+<p>राजस्याय होना १५५।६</p>
+<p>2812, 80124, 228122.</p>
+<p>राजमुचेन स्वा १५३।८</p>
+<p>12916, 293122, 29516,</p>
+<p>राजा राजसयेन १५०।२२, १९४।१</p>
+<p>PORIN, PUSURS</p>
+<p>राजिसजन्यायः १२५।१. १२६।२</p>
+<p>रेवतीनः सप ४१।१६ यजायला वो ४१११०</p>
+<p>रेवत्यधिकरण ४०।१ यत्करोषि २७८।३</p>
+<p>राईी रोहिणी १३८।२८ यत्कृपाछेदा १।५ यचपस्यसि २७८।४ यत्मयाजान् १२७१२१</p>
+<p>छः कर्माण ९०14, ९८10, ९९।१२ यत्प्रयाजानां १४७१</p>
+<p>लक्षणा ५५१२०, ५६१२३ यत्सर्याय च २२९१२</p>
+<p>लक्षणादीप विदाहे, १६११२९ यदानये च २२२।२९, २२३।३, २२९।१.</p>
+<p>लक्षणानङ्गीकारे वाक्यमेद ३०१२७</p>
+<p>२३११४, २३७१२, २४३१२५</p>
+<p>लक्षणावाक्यभेदविचार ५९।३, ६०।७ यद्के चक्ष १२७७</p>
+<p>लाधवानुगुहीतमापि प्रतीतिविरुद्धं नेव यदाग्नेयोष्टाक १७६।३१</p>
+<p>4132 यदाहवनीये ८६।१</p>
+<p>लिङ्गायनुग् २५१।३२ ययपि न कियां ५०।२६</p>
+<p>लोहितोष्णीषा १४३।३ यद्विश्वेदेवाः २४३१५, २४७१४ यथा व इयेनो २३८।६ यज्ञ दुःखेन ३५।५, २२४।८</p>
+<p>बक्तमाख्यात २७५१६ यवाम् पच १७४।२३</p>
+<p>वदत्यबाहा २५४।३ यवाग्वाग्निहोत्रं १७६।६</p>
+<p>बन वा एत १२७/८ यस्य पर्णमयी १०२१९, ११६१२, १२०१६</p>
+<p>वयांस रथ ११३।१, १९५।३ यस्याहिताग्ने १९३।१२</p>
+<p>वपटकतुः १७३१८, २२१११ यामानुसन्त्रणा ११४।३</p>
+<p>वसन्ते बाह्यणो ११३।१३, १६३।२४, यादन्या वाचा काम १४१।१८</p>
+<p>રુષાર याबदक्तं वा ११९।३१</p>
+<p>वाक्यभेद ३६।३२, ३७।११, ४०।१४, युच्मयुष ९०१२५</p>
+<p>89123, 8212, 4612, योगाडाढि ११२।३, ११३।९, १९५।४</p>
+<p>46128, 4910 यो वे प्रयाजानां १४७ा७, १४७ा३१</p>
+<p>वाक्यभेददोषापेक्षया लक्षणादाेषो लघी- यः करोति वृतो १७२।१८</p>
+<p>यान् २८१२४ यः कल्पः स कल्पपूर्व ७१४</p>
+<p>वाक्यभदादिदायपत्रकम् १९१२ 208</p>
+<p>सचीपत्रम् वाक्यभेदे गीरवस् ५४।२५, ५५।२०.</p>
+<p>विशिष्टविधाने गौरवम् ३०।१, ५७।२८</p>
+<p>4818</p>
+<p>विशेष्यं नाभिया ७।२२ वाक्यानामक ७५११४</p>
+<p>विश्वजिता य शाट वाक्यार्थप्रातेपत्तिन्यायः १६=।२८</p>
+<p>विश्वाजिदधिकरण १२४।१ वाक्यार्थाविभि ६०।३</p>
+<p>विश्वजिन्न्याय १२६।२,</p>
+<p>240120, बाग्देवतावतारं १।८</p>
+<p>22218 बाजपेयाचिकरण ३५११</p>
+<p>विषयस्येष्ठ २५१।२७ वाजपेयेन स्वा ३५।१५</p>
+<p>विष्णुह्रपांशु २३१।७ वाजपेयेनेष्टा १७१।४</p>
+<p>विष्णवां स्यात २२५।१७ बायब्यं खेत १३।८, १३।२१, १३।२५,</p>
+<p>वेदं कृत्वा १११।२१, १७३।७</p>
+<p>52122, 2551c</p>
+<p>वेदस्याध्ययनं ७१२ यायचे क्षेपि १३।१. १३।२०</p>
+<p>वेदाध्ययन ७।३ बायो शतं ४१।१२</p>
+<p>वेदा वा प्राय २७११ बाय्यतापेच १३११०</p>
+<p>वैकल्पिकेष्वपि २६५।१३ वारुणः पेत्वः १९१।२०</p>
+<p>वेड्यात्त करणः ११३/२१. विकल्पोऽपि न २४२।११</p>
+<p>वेच्याञ्झ्योस्त ११३।२० विकृती च न १२१।२</p>
+<p>वेश्वदेवीं कृत्वा १८९११, १९०११० विषया विन्द २।३१</p>
+<p>वेश्वदेवीं सांग्र १४६।२० विधात्री च ७३।२७</p>
+<p>वेश्वदेवीमा २३९।१८ विधाने वानु ३२।८, ४७।७, ४९।१९,</p>
+<p>विश्वदेवेन यजे २३९।३,</p>
+<p>28412,</p>
+<p>40126, 42120</p>
+<p>28018 विधित्सितम्ण २३७।१२</p>
+<p>वेश्वदेव्यामिक्षा २०७ाभ, २४६।१ विधिना त्वेक १४।२१</p>
+<p>वेश्वानरं द्वाद्वा १५७।? विधिप्रतिवेधी ५०।६</p>
+<p>विषम्यनेईण्ये ९।२८ विधिरत्यन्त २०२।१</p>
+<p>बीहिमियजे अपार्ड, ८९ा२८, २१०ा६ विधिरिष्टकलो २५१।२५</p>
+<p>बीहीनवह ७९।३१. १३९।१३, १६३।२५, विभिशक्त्यप ३१।३</p>
+<p>246120, 24618 विभिश्वाधिकरो २५१।२९</p>
+<p>बीहीन्मोक्ष ७९।१५, ८९।३०, ११६।८, विभूतपापा २००।१०</p>
+<p>१६६।२६, १६७।४, १६८।२८ विभेग्रेक्येनापि तथेव १८।३२ विरुद्धत्रिकद्वयापात्तः २३।३३, २८।१.</p>
+<p>34120, 00125,</p>
+<p>शंभः सर्वदेवेश १५।२४</p>
+<p>2=2184</p>
+<p>शरकशन्यायः १३९।३ विवक्ष्यते यदा ४२।१८</p>
+<p>शरमयं बहिः १३८।३१ विशिष्टग्रहणं नेष्ट अ?३</p>
+<p>शराद वेश्यः ११३।१३</p>
+<p>सचीपञम्</p>
+<p>220</p>
+<p>समिधो यज १०९।१८, १२३।१, जाल्यकः श्वावि २०३११५ शितिप्रष्ठो १९१।१८</p>
+<p>1462125. 203120. जिल्पो बेख १९१।१८</p>
+<p>200129, 200128, 200120 जीव्येपस्थि ६०।२२</p>
+<p>161122, 230120</p>
+<p>सम यजेत २०२।२४ जन्मध्वम १४११२८, १६२११६</p>
+<p>सर्वत्र योगिकः १६०।११ डायात्कतीर ९१।१० जोकप्रोडिझत १९८।३२</p>
+<p>सवंबाख्यात ३१।२</p>
+<p>स स्वर्भः स्यात ५८।११. १२४।४ इयेनचितं ९४।३२</p>
+<p>सह पद्यना १८३।६ इयेनेनाभि ४।१७, २३८।३</p>
+<p>सांमाय्यं वा १५९१५ w218, अतिलिङ्ग ४४।१६, ४५।८,</p>
+<p>सामर्थ्यं सर्व १०४।१</p>
+<p>808189. 836186</p>
+<p>सामान्यावीचि १२१७ श्रत्येवापपद २०८।३</p>
+<p>साम्रा स्तवीत २०५१२० श्रीतव्यापार ५८१६</p>
+<p>सायं जहोति २२५।३ श्वाविभं २०३।२०</p>
+<p>मारस्वतं २३९।१७</p>
+<p>सारस्वती मेथी १९१।१७, २१९।५ षोडाज्ञिनं ग्र २५७१२९</p>
+<p>सावित्रं दा २३९।१६ षोडगिनं न २५७।२९</p>
+<p>सास्य देवता ६२।१९. ७७।१२, २०७।६.</p>
+<p>22419 संख्यायाः सं ४०१२४</p>
+<p>सिद्धे शब्दार्थ ९९।६ संख्यायां कारके १००14</p>
+<p>सश्रवा वे नाम ११६।१९ संदंशन्याय १४७।४</p>
+<p>सक्तद्ववियोः २४०११</p>
+<p>सुचीकटाह १८।२४ संध्यामपासते २००१९</p>
+<p>सयांचन्द्रमधा ९१८ संखटहोमस्वरूपम् २२७।३० स एष द्विवत्यः १५८।३</p>
+<p>सर्योज्योति २२७१२६, २२९१५</p>
+<p>सोमापाष्णं १३४।२३ समदश प्राजा १८९१२०</p>
+<p>सोमेन यजेत १७१८, ३०११४, ३२११, सप्तमीविशेषणे २२२।२६</p>
+<p>ક્ષરારર, ક્ષરાર્ટ, ક્ષ્પારક, सप्रम्यधिकर ९१।१६</p>
+<p>४६११७ पराइ१, परा१, समानकर्तक १७३।२९</p>
+<p>4812, 4013, 6614, समानयत १४७14</p>
+<p>50125, 93123, 9816, समानाभिधानश्चतेः १०१२, ११।४</p>
+<p>22015 समिधः समिधो १८०१९. २३७१९ सामधामाधाने ११९१२०</p>
+<p>सोऽरोदीत २६६।२२</p>
+<p>सीम्यं चरुम् २३९।१६ समिपो अग्न १०९१२१, १७८१२८,</p>
+<p>सीम्यश्वरुः २४७।१</p>
+<p>200122</p>
+<p>200</p>
+<p>सुचीपत्रम्</p>
+<p>सीय चरुं १३१ा२५, १३२ा२५, १६९ा२९</p>
+<p>स्वाहाग्निस् १०९।२३</p>
+<p>स्तोम हविधि ४०।२५</p>
+<p>स्वाहाग्नी १०९१२४ स्थयतिर्मिषादः १६१।२५</p>
+<p>म्बाहा देवा? १०९१२४ स्थानाच्चोत्पत्ति १८२१२९</p>
+<p>स्वाहा प्रजा १०९१२३ स्थाणी तु दे १६८।२३</p>
+<p>स्वाहा मह १८९१२४ म्थाणी स्थाण्वा १६८।१</p>
+<p>म्बाहा सोमम १०९।२३ स्यानं ते सब ८३।१, १०१।३२, १०२।३०</p>
+<p>स्वाहेन्द्रस् १०९।२४ स्रवेणावय १०४।१३, १०५।८</p>
+<p>स्वाहन्द्राग्नी १०९।२४ स्वमांऽनतिश १९४।११ स्वाध्यायाच्येत १४११०, १५१२ स्वाराज्यकामी १५४।११</p>
+<p>हिरण्यमाचेया ४८।१२ स्वार्थबोधे समा ७५।१४</p>
+<p>इन्नहोर्भ ८०१२५ स्वाहाकारं यज १०९।१९</p>
+<p>हदयस्यान्ने ७६।३</p>
+<p>The second second second talah talah series dari kalang</p>
+<p>A DECEMBER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF THE OWNER OF</p>
+<p>1000 and the second second and the second second and a loss and a loss the second second present of the local division of the and the second the state of the second second second second second second second second second second second second second se</p>
+<p>And the second second</p>
+<p>And Annual Property of the 100 ward and, for the little of</p>
+<p>DATE OF TAXABLE AND ADDRESS.</p>
+<p>the state of the second and the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second seco and the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second seco a ---- I all some to - ----</p>
+<p>1000</p>
+<p>Darsana Sauskich Lik- Purvanitmansa Purvanimansa</p>
+<p>NEW DELHI</p>
+<p>Issue record. Call No .- SalM/Apa/Abh-8588 Author-Apadeva. Title- Mimamsa-Nyaya-prakasa. Borrower's Name</p>
+<p>Date of Issue</p>
+<p>Date of Return</p>
+<p>P.T.O.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0330.jpg" alt="Page 330 of the scan: a picture, a plate or a page with little text." loading="lazy" width="666" height="997">
+<figcaption><strong>Scan page 330.</strong> Page 330 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0331.jpg" alt="Page 331 of the scan: a picture, a plate or a page with little text." loading="lazy" width="669" height="1006">
+<figcaption><strong>Scan page 331.</strong> Page 331 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 320–332 of the <a href="https://archive.org/details/in.gov.ignca.8588">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. अथोत्तरार्धमारभ्यते">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. अथोत्तरार्धमारभ्यते
+</div>
+</div>
+</a>
+<a href="../lib-kirnavaliwithcom01uday-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

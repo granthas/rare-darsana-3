@@ -1,0 +1,686 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31560-text/some-applications-of-heavisides-operational-methods.html">
+<link rel="prev" href="permeability-and-the-increase-of-volume-of-contents-of.html">
+<link rel="next" href="the-indian-summer-as-a-characteristic-weather-type-of-the.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-some-applications-of-heavisides-operational-methods" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituary-notices-of-members-deceased-the-life-and-services.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OBITUARY NOTICES OF MEMBERS DECEASED / THE LIFE AND SERVICES OF LOUIS PASTEUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="permeability-and-the-increase-of-volume-of-contents-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PERMEABILITY AND THE INCREASE OF VOLUME OF CONTENTS OF LIVING AND OF ARTIFICIAL CELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="some-applications-of-heavisides-operational-methods.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-some-applications-of-heavisides-operational-methods" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-summer-as-a-characteristic-weather-type-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE “INDIAN SUMMER" AS A CHARACTERISTIC WEATHER TYPE OF THE EASTERN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prehistoric-misnomers.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PREHISTORIC MISNOMERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rate-of-movement-in-vertical-earth-adjustments.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE RATE OF MOVEMENT IN VERTICAL EARTH ADJUSTMENTS CONNECTED WITH THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discussion-of-a-kinetic-theory-of-gravitation-il-and-some.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCUSSION OF A KINETIC THEORY OF GRAVITATION / IL; AND SOME NEW EXPERIMENTS IN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-explorations-of-the-american-museum-of-natural-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE EXPLORATIONS OF THE AMERICAN MUSEUM OF / NATURAL HISTORY IN CHINA AND MONGOLIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contact-metamorphism-in-the-western-adirondacks.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CONTACT METAMORPHISM IN THE WESTERN / ADIRONDACKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clinical-significance-of-the-histological-lesions-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE CLINICAL SIGNIFICANCE OF THE HISTOLOGICAL / LESIONS OF RHEUMATIC FEVER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-significance-of-the-gall-bladder.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE SIGNIFICANCE OF THE GALL BLADDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stratigraphy-of-the-white-river-beds-of-south-dakota.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE STRATIGRAPHY OF THE WHITE RIVER BEDS OF / SOUTH DAKOTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symposium-on-the-inheritance-of-acquired-characters.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SYMPOSIUM ON THE INHERITANCE OF ACQUIRED / CHARACTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-germ-cell-and-serological-influences.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE GERM-CELL AND SEROLOGICAL INFLUENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-the-effects-of-long-continued-rotation-in-rats-inherited.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ARE THE EFFECTS OF LONG-CONTINUED ROTATION / IN RATS INHERITED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modifications-in-the-albino-rat-following-treatment-with.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. MODIFICATIONS IN THE ALBINO RAT FOLLOWING / TREATMENT WITH ALCOHOL FUMES AND X-RAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="experimental-modification-of-the-germ-plasm-and-its-bearing.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. EXPERIMENTAL MODIFICATION OF THE GERM-PLASM / AND ITS BEARING ON THE INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="infra-red-spectra.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. INFRA-RED SPECTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minutes.html" class="md-nav__link">
+<span class="md-ellipsis">
+MINUTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-some-applications-of-heavisides-operational-methods" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-some-applications-of-heavisides-operational-methods">Chapter 3: SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS<a class="headerlink" href="#chapter-3-some-applications-of-heavisides-operational-methods" title="Permanent link">&para;</a></h1>
+<h2 id="31-some-applications-of-heavisides-operational-methods">3.1 SOME APPLICATIONS OF HEAVISIDE’S OPERATIONAL METHODS<a class="headerlink" href="#31-some-applications-of-heavisides-operational-methods" title="Permanent link">&para;</a></h2>
+<p>getting solutions of the partial differential equations of physics have received some attention recently,’ they do not appear to be as generally known as they deserve to be. These methods are particularly well adapted to obtaining the normal expansions required for the solution of many problems; many of these may be obtained by setting up artificial, although physically possible, problems, and the expansions result almost automatically. A number of illustrations will be given in this paper; the problems selected are those which involve more than one independent variable, besides the time.</p>
+<p>In these applications, use is made of Heaviside’s Expansion Theorem, which may be stated as follows:</p>
+<p>Denoting the operator 4/at by #, and assuming that the solution of the differential equation, satisfying the boundary conditions, can be obtained in the operational form v = —— vr, I.1 where ? is a constant, then the solution of the problem is</p>
+<p>Yio) , = Y(pm)_</p>
+<p>1700) &amp; 2 DZ") ‘Pala? |" a<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">1</a></sup> where the p,, denote the real roots of Z(p) = 0 in ascending order of magnitude, and the summation is to be taken over all the real roots, except zero. This solution makes r = o at / = o.</p>
+<p>2. The first problem considered is that of the distribution of temperature in a wire of circular section, carrying a steady electric current, at any time after the current begins to flow. The two ends of the wire are kept at a temperature »v = 0, and radiation is supposed to take place from the lateral surface of the wire into the medium, at temperature v = 0, so that the amount of energy radiated from unit surface, in unit time, is proportional to its temperature.</p>
+<p>Let I be the length of the wire, and @ the radius of its cross-section; k the thermal conductivity, ¢ the specific heat, and p the density. Let H be the heat generated in unit volume and unit time by the electric current. By considering a tube of length dx, internal radius r, and wall thickness dr, the partial differential equation may be written als) ed a3 fr ,1d on 1a where « = k/cp, and w = H/k. The boundary conditions are</p>
+<p>2 = 0,at x= oand at x = J, 2.2</p>
+<p>— k—=hratr =a, 2.</p>
+<p>or 3 where / is the emissivity, or exterior conductivity. At t= 0, the whole wire 1s at temperature v = 0.</p>
+<p>Before proceeding to the general solution, it will be convenient to consider first two special cases, no radial temperature gradient, and no longitudinal temperature gradient.</p>
+<p>3. No Radial Temperature Gradient. In this special case it is necessary to write the condition at r = a into the differential equation, with the result fv 2h lov ot ak a 2: With</p>
+<p>N ery Pp, and any -, the differential equation becomes</p>
+<p>— Ww, 3.2 and its complete solution is v= end beeB +o: where A and B are constants: determining them by the condition 2.2, we get sinh q(* — 1) — sinh gx + sinh gi</p>
+<p>@ sinh gl or Writing ¢ = —,’, oe sin s(x — /) — sin sx + sin sf</p>
+<p>* sin sf This equation is of the form 1.1 and we can apply the expansion theorem to it directly. The roots of Z = 0, or s* sin si = o, are 5 = nz/I, where n is any integer. With Z = ¢ sin si, we have tp a hee)</p>
+<p>dZ_tr, _,. 2 Mix?) and with the values given for s, ¥ = sin s(x — J) — sin sx + sin sl = — {ry — ( — 1)*} sin =. When » = 0, g = 4, and therefore</p>
+<p>¥(0) _ ,, sinh Me — 1) ~ sinh ax + sinh</p>
+<p>Z(0) M sinh ae ee)</p>
+<p>A rte The complete solution, for the case of no radial temperature gradient, may therefore be written</p>
+<p>« Sin (2n — 1) * exp. - M+ (an — aL</p>
+<p>= (2n — 1)x 1+ ear As this solution must reduce to v1; = o when / = 0, we find the Fourier expansion j ax</p>
+<p>_etpotn = moma a HSE 9 — r+ "=! (on — 1)3 t+ Gn — 1 valid foro = x &lt; J; this may be verified directly.</p>
+<p>4. No Longitudinal Temperature Gradient. In this case the differential equation 2.1 becomes ov , lov ant yar = © = with g = — »/x. The solution of this equation, satisfying the condition of remaining finite at r = 0, is v= Je(qr)A — where A is a constant, and J, is the Bessel function of ordero. At ry = a the boundary condition 2.3 leads to</p>
+<p>Au wh a</p>
+<p>Ft kJo(ga) — kqJi(qa)} using the relation Jo'(x) = — J,(x). The symbolic solution of the problem, corresponding to 1.1, is therefore</p>
+<p>= Fo(gr) — holga) + kaJi(ga)</p>
+<p>@*{hJo(qa) — kqJ,(ga)j When p = 0, g = 0, and using the first terms in the series, ai Se i a(x) 4 we find</p>
+<p>¥(o) _ ak Le. the temperature at / = ~, or p =o.</p>
+<p>The roots of</p>
+<p>Z=¢ |hJo(ga) — kgJ(qa) = 0 are the roots of bet, (x) = Jo(x), 4.2 where b=. 43 It is known that the roots of this equation are all real? Denoting these roots by a,, we have, for the permissible values of g, Making use of the differential equation satisfied by Jy(ga), we find for the values of p(dZ/dp), with these roots, dz ka,? ( a?</p>
+<p>P= -S(S and the complete solution, for the case of no longitudinal temperature gradient, is</p>
+<p>25 mf bette 2 5 e( Sr) &lt;o 4.4</p>
+<p>= oy" we an"</p>
+<p>i _ on (Ota? 1) Solan) Since for { = 0, » = 0, we have the expansion, writing r/a = x, a ae nat a (Pee? + 1) Tien) 3 v= valid foro Sx &lt;1. This result can be obtained directly, using the Dini expansion in Bessel Functions."</p>
+<p>5. The general case, where there is both a radial and a longitudinal temperature gradient, will now be considered. Assume a solution of 2.1 in the form v= RX +R, where R and R; are functions of r only, and X a function of x only; and then taking Ri = %, given by 4.4, which is a solution of 4.1, we find that R and X must be solutions of the differential equation<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">2</a></sup> On separating the variables, this leads to the two equations a 1aR ror, ox = (2+6)x, 5.2 where # is a constant. The solution of 5.1 is</p>
+<p>\: R = AJo(Br), and writing</p>
+<p>Pi B= 4, 5.3 the solution of 5.2 is</p>
+<p>X = Be# + Ce. Since the temperature must be the same at equal distances from the two ends, we can write</p>
+<p>X = Ble= + es), We thus arrive at the symbolic solution of the problem</p>
+<p>= ABJ,(ar) {em + et} +m, where t, given by 4.4, satisfies the boundary condition at r = a. In order that the first term, also, may satisfy this condition, it is necessary that 8a be a root of the equation 4.2. Then the permissible values of § are given by One of the two constants, A and B, may be chosen arbitrarily; in order to make » = oatx =o and at x =/ in the steady state, choose</p>
+<p>BS areal In the steady state, ? = 0, q = 8 = a,/a, and we have, at x = 0 and at x =f,</p>
+<p>Dns (2 )= w{F+ ioe = |. By comparison with 4.5 we see that the constants A, are given by a. = 2alnw I</p>
+<p>‘ id aat(*F +2) 1(0,) We now apply the expansion theorem, 1.2, to</p>
+<p>FO) es</p>
+<p>Z(p) 1+ ef! This gives an 2s, er + gail-=) ” Pa + ¢* faz} I + 2! 3,</p>
+<p>—s som I) sin (2m — = Ae fcr oe ou = a? FE exp. — «{ 2+ (om — tS i.</p>
+<p>a, ed For the final solution of the general case, we find a (= ’) Ss, Ss</p>
+<p>__ 2ahw &lt;= a / e* +e k p&gt; = |x if 25;</p>
+<p>oF lar tap rten| rbee as (2m — 1) sin (2m — 1)== 5.5 a ne = I</p>
+<p>De den &gt; pe</p>
+<p>Pat On" gar x exp. — Se (am — mzte Since » = o when f = o, we see by means of the expansion 4.5 that et: ais we (2m — 1) sin (2m — n=</p>
+<p>Sai = Pat Tas + (2m 1))= =</p>
+<p>I+e¢ at ra ‘This also comes from 5.4, putting ¢ = 0. This Fourier expansion may easily be obtained directly, and is valid foro &lt;x &lt;1, but not at the limits. Therefore the conditions at the two ends of the wire are not satisfied by this solution initially; the reason for this lies in the assumption made that the electric current attains its steady value instantaneously, which, of course, is impossible.</p>
+<p>6, After the steady state is reached, the whole amount of energy radiated from the wire in unit time is</p>
+<p>W = 2rah [eae where v, is the temperature atr =a. This gives, when both radial and longitudinal temperature gradients are considered,</p>
+<p>W = wwka'l — Srey</p>
+<p>*e* +12! or +5) Neglecting the longitudinal temperature gradient, we would have</p>
+<p>W = xa'wkl = wall, which is equal to the whole amount of heat generated in the wire in unit time. Neglecting the radial temperature gradient, we would have Q ex ie —I</p>
+<p>P. Nak]</p>
+<p>W, = witkal — 2ra*wk aj “+ exp. NE I If, in the general expression for W, we take only the first term in the infinite series, assume that 4k may be neglected in comparison with a@,/a, and take a, = ¥(2ha/k), we get the same expression for the total heat radiated as is given by neglecting the radial temperature gradient. We thus have the result that when 6 is large, the first root of bxJi(x) = Jo(x) is given approximately by (2/6). How large 6 must be in order</p>
+<p>PROC, AMER. PHIL. 50C., VOL, LXIT., C, AUG. 10, 1923. that this relation may be satisfied may be seen from the following table:</p>
+<p>b ay v¥(2/d)</p>
+<p>I 1,256 L.4t4</p>
+<p>10 0.442 O.447</p>
+<p>100 O.141 O.1414 From this it appears that if § = k/ah is as large as 10, the error in neglecting the radial temperature gradient is small.</p>
+<p>7. The next problem considered is that of a sphere, exposed to radiation from one side, so that over half the surface of the sphere the radiation received on unit surface in unit time is ecos #. The angle @ is measured from the axis of the hemisphere receiving the radiation. The whole surface of the sphere is supposed to radiate energy into the medium at the rate hp per unit area, vp being the temperature of the surface.</p>
+<p>The differential equation of the conduction of heat in spherical polar codrdinates, when there js symmetry about the axis, is</p>
+<p>Far re) * ramos (sine) + a * ne taf a I @d/f. - where p = d/dt, « = k/ep, and gt = pix.</p>
+<p>Assume a solution » = RO, where R is a function of r only, and © a function of @ only. Separating the variables, the equation breaks down into the two equations</p>
+<p>R , 20R see oe ie oe tor tie &lt;8 |R=o, 72 angae sin o&gt;) + a(n + 1)0 =o, 7.4</p>
+<p>1 af. a m can have only integral values. The solution of 7.2 is* where</p>
+<p>Ss ize x</p>
+<p>I @ |*sinx This solution remains finite at r = o. 7-3 is Legendre's equation, *J. J. Thomson, “Recent Researches in Electricity and Magnetism," Pp. 364. and its solution is</p>
+<p>6 = P,(cos 8). Therefore, tient D&gt; AaP (cos 6)5, (gr). The boundary condition at r = a is</p>
+<p>— k= = iw — SO), where ‘ f(0) = cos @ for —x/2 £0 &lt; + 4/2</p>
+<p>= oforx/2 = 0 S 37/2. We now develop /(@) in an infinite series of zonal harmonics, 50 as to satisfy these conditions. Writing cos = », we have where</p>
+<p>B, = f pPa(u)du.</p>
+<p>an-+1 The first few coefficients, B,, are thus found, as follows:</p>
+<p>Byes: Nee</p>
+<p>3 = 13</p>
+<p>By, ae By ee a4</p>
+<p>By = 25 Bie es,</p>
+<p>16 512 Then, atr = a, k &gt; A4l45.'(¢a) 4 hS.(qa)}Pa(u) = 2; B.Pals). Equating the coefficients of P,,(u) on the two sides of this equation, hh weit ees</p>
+<p>* kgSx'(ga) + hS,(ga) and the symbolic solution of the problem, corresponding to 1.1, is</p>
+<p>€ oy B,,5.(gr)P..(cos @) where b = k/ak, and the numerical coefficients, B,, are given by 7.4.</p>
+<p>We now apply the expansion theorem to each term of the infinite series in the operational solution. S,(x) and S,'(x) are given by the series</p>
+<p>Sa(x) = (— 1) ras -@nty</p>
+<p>S.!(x) _ i r)}* pant r35-@nty When p = 0, g = 0, and using the first terms in these series, we find, for # = 0,</p>
+<p>SalGt) (“y, b-qaS,'(qa) + S,(ga) a} 1+ nb</p>
+<p>The roots of the equation</p>
+<p>Z = b-qaS,'(qa) + 5,(ga) = 0 are the roots of Denote these roots by an,,. Then the permissible values of p are</p>
+<p>Pu = — a Since ~ = — xg", we find, using the differential equation. satisfied by 5,(ga), dz 1 os = — 5 — 6 + bea? — bn(n + 1)}5,(qa).</p>
+<p>morti —b+ Pam, a — bn(n + 1) } Saleem, ») 8. Instead of using the S, functions, we may use the Bessel functions of order half an odd integer. The relations between these functions are</p>
+<p>S.'() = (- oz = Fansa(2) = Tmsal*) and the an, . are the roots of</p>
+<p>(t+ bn) Jenci(x) = bx J n+a(x)- Asv = oat? = 0, we get the expansion, writing x = r/a,</p>
+<p>J an+1( Cm, n¥) of yer Le See es fa+1 = 2 aT nb) fr — b + Ban? — bn(m + 1) Souzi(aem, 0)’ valid for o &lt;x &lt;1, but only for positive values of }, since only these have any physical significance. This ‘expansion has been obtained for even integral values of n, as well asm = 0 and » = I, only; but by making the assumption that the energy falling on half the sphere is equal to € cos*@ per unit area in unit time, the same expansion may be obtained for odd values of n. These same expansions may be obtained from the Dini expansions in Bessel functions, and can be shown to be valid for all values of n &gt; — 1, whether integral or not. Taking, in particular, x = 1, and b= 1/(n + 1), we have</p>
+<p>4n + 2 meal n,n where a.,, are the roots of</p>
+<p>(on + 1) Janga(x) = xJonta(™), or the zeros of J¢,—1)/2(*)- This isa known result." Form = 2, the a@m,2 are the roots of tan x = %, and it follows that the sum of the squares of the reciprocals of all the roots (except o) of tan « = x is equal to 1/10. Many other results of this nature may be obtained from these expansions.</p>
+<p>For the temperature of the center of the sphere, at any time, f,<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">3</a></sup> after the radiation begins to fall upon it, we get oe: I ~2&gt; ee</p>
+<p>"(1 —b + Bon, ¢) sin Gare where the a,» are the roots (except 0) of tanx = For a sphere of such material and radius that 6 = I, this expression takes the simple form</p>
+<p>4h = 2m — 1 =e nam S|</p>
+<p>9. A problem similar to the last one is that of an infinitely long cylinder which receives radiation from one side. The differential equation to be solved is, in cylindrical codrdinates,</p>
+<p>0 1a</p>
+<p>1 ov ar rar + fag ge'= 8, where p = — xq’. Separating the variables, as before, we find set &amp; salar) [A, sin 8 + B, cos nd}. At r =a, the radius of the cylinder, the boundary condition is</p>
+<p>Se eee where f(@) = cos @ for —+/2 S08 &lt; + 2/2</p>
+<p>= ofor + «/2 = 8 &lt; 3x/2. The corresponding Fourier expansion is easily found to be</p>
+<p>£(@) = Fem cos ni, 9.1 where et = 1/, fia+1 = O, 9.2</p>
+<p>Can ( 1) hs (an? ae 1) * The surface condition thus leads to the symbolic solution</p>
+<p>SEESS c -/,(gr) cos m8 h &amp;{b-gaJn'(qa) + Jn(qa) where § = k/ah, and the numerical coefficients c, are given by 9.2. Finally, by applying the expansion theorem to each term of this infinite series, the complete solution is found to be v= 5 oo eealeed a" “y a 2s s (=r) exp. - ~, cena? 1</p>
+<p>=&gt; a a a oe a=] (Pan, — Fr + 1) J alam, ») where the a.,, are the roots of or of } 9.4</p>
+<p>(i -+ bn)J n(x) = bxFnsa(x). As v = 0 initially, the expansion results</p>
+<p>I Aled = In (Gm, aX)</p>
+<p>2b-+ nb) p&gt; (Pan? — B+ 1)Jelana) 95 valid foro &lt; x &lt; 1, and for all positive values of 6. This has been found only for even values of 4, with n = Oand » = 1 in addition; but by assuming the incident radiation on half the cylindrical surface to be «cos? @ the same expansion would result for odd values of ». And the Dini expansion theorem shows that this is valid for all values of # &gt; 1/2, integral or not.</p>
+<p>ro. A finite circular cylinder, exposed to uniform radiation over one base, will next be considered. The differential equation, in cylindrical codrdinates, is fy rd, oe ares, ta + gr =0, with » = — xg. By symmetry, » must be independent of 6; = is measured along the axis of the cylinder, height 2/, radius a, with the origin at the center. Separating the variables, by assuming a solution of the form » = RZ, where R, Z depend only on r, = respectively, we get v= D Jo(ar) {Ae ewe 4+ Be- vee) where the summation is over all the permissible values of ) to be determined by the boundary conditions. These boundary conditions are r= q, ke = he. From the condition at s = — we find</p>
+<p>B= Ac-zeh YN — GF he</p>
+<p>10.1</p>
+<p>AVE — +h To satisfy the condition at r = a, we must have b-ha tS (ka) = Jq{da), 10.2 where b = k/ha. Denoting the roots of this equation by a. we have for the permissible values of 3,</p>
+<p>Ae = Gp. In order to satisfy the condition at z = + 1, we must express the constant, ¢, as a Dini series in Jo(apr/a), where am is any root of 10.2; these roots are the same as the roots of 9.4 form =o, Therefore the required series is obtained by putting # = oin9.3, é= ohe</p>
+<p>» Gar 1)Jolan) where a, has been written for Gm,o- So, ats = + 1], we have hom|Ac=! — Bet!) + hf Acs! 4 Bern!) = __'_ 2b</p>
+<p>\~ (Pan? + 1)To(an)’ where</p>
+<p>Ont = het — gf = SE gp Combining this equation with 10,1 A and B are determined, and the symbolic solution of the problem is v= 206 &gt;&gt; (om + hie? + (kom — hee"? Tour)</p>
+<p>=(kow 4h)? — €-2="(Rom —hi)® (Pamt+1)Solam) For the final state, we must put p = 0, ¢ = 0,4. = a»/a, where the a, are the roots of beti(x) = Jolx). 10.3</p>
+<p>We now apply the expansion theorem to each term of the infinite series in the symbolic solution. The roots of are the roots of ko sinh of = — A cosh of, or writing</p>
+<p>B = te, the roots of Z = o are the roots of tan fl iB 4 Denoting these roots, which are all real, and infinite in number, by §., we have for the permissible values of &gt;),</p>
+<p>Po aaa (ss+5 += ary For these values of p, we find dZ _ ,dédo_ _ 2 (p24 om 24 jhe</p>
+<p>PD Pas dp aC + =) 8. + It + kh), which may be written ao — £,( 92 +55 ) ue + 8. *) (28,1 + sin 28,J). Similarly,</p>
+<p>= z (i? + £8,°) cos 8,1 cos 8.2. In order to express the final solution more compactly, put me e.;</p>
+<p>10.5</p>
+<p>Bon (eon )er The final result is</p>
+<p>= Jo =r) r an ocr ae OF ir cite iy; a Sar v= 28 a1 (Pan? + 1)Ju(an) “35 — ps</p>
+<p>8, cos A, cos Bazexp. — «(ee +%):| 10.6 wiv</p>
+<p>(a. + =a) (28,! + sin 28,0) Since v = 0 initially, we must have the expansion, valid for Awt* +Bae * 25° 8, cos 8! cos 8.2</p>
+<p>=o = F 10.7</p>
+<p>Bs sar (8. a =a ) (26./ + sin 2A,/) As far as this expansion itself is concerned, a, may be wholly arbitrary. This expansion may be verified by expanding the left-hand side, denoted f(s), in a Fourier's series, ff) = &gt;a COs Bas, where the 8. are the roots of tan 6l = h/k8, and determining the coefficients, in the usual way.</p>
+<p>11. As an example of the application of this method to three variables, consider the same cylinder as in the last problem, but let the radiation be incident on one half of the curved surface. Using cylindrical coérdinates, the differential equation to be solved fv id , i: , Fp oF Tr art amt ae t oP =&gt; with p = — «xg. Assuming a solution in the form v = 9,2, where p, is a function of r and 6, and Z a function of &lt; only, we get and assuming t; = RO, where R, @ are functions of r, 8, respectively, at ae</p>
+<p>OR YOR + (g@in—Z)R=0. Let f= gt. Then the solutions of these three ordinary equations are</p>
+<p>Z = Ae* + Be™,</p>
+<p>@ = Ceos nd + Dain wi, where n can have only integral values in order that » may be periodic in @ with the period 2x. Taking the origin of codrdinates at the center of the cylinder, and observing that » must be the same at equal distances along the s-axis on each side of the origin, A = B, and yp = A(e™ + &amp;*)(C cos nd + D sin nd) J,(07).</p>
+<p>The boundary conditions are</p>
+<p>Ats = +], pay pa hv,</p>
+<p>Aten baie.</p>
+<p>It follows that Put Therefore these boundary conditions lead to tan Af = ie 6 This is the same equation as was found in the previous problem, and its roots will be denoted by 8... The symbolic solution, satisfying the conditions at s = = J, is therefore</p>
+<p>= * 5 2A cos 8.2(C. cos nf + D, sin n6)J, (cr).</p>
+<p>no) m=) At rf =a the boundary condition is where i) = cos@for — x/2 £0 5+ 4/2</p>
+<p>= 0 for+-7/2 £6 5 + 3x/2. The Fourier expansion for /(@) has already been obtained and is given by equations 9.1 and 9.2. In order to satisfy the boundary condition at rf = 4 for all values of s between -+- /and — |, we need to expand a constant in a Fourier's series of the form t= 3°}, cos Bes, mal where the §,, are the roots of 11.1. We can obtain this by the usual method, or we can get it immediately from 10.7 by taking a =o. Then A, — B, = 2h, and</p>
+<p>&gt; cos Baz sin Bal mal 2fml + sin 28,1 The condition at r = @ now leads to XY 2An cos Bas(C, cos nd -+ Dy sin n0)(koJ,!(ea) -+ hI(oa)) m=la=0</p>
+<p>So fn Cos m4 Cos 6.0 sin Bal</p>
+<p>2d 28nl + sin 2B,l The constants A, are wholly arbitrary. We can therefore take sin Bul 2</p>
+<p>2fpel + sin 2Bal Comparing the coefficients of cos #§ and sin »@ on the two sides of this equation, we get</p>
+<p>Cn = 485 7a) + hTlea) The symbolic solution of the problem therefore becomes</p>
+<p>= Ca Sin Bul cos 28 cos BmtJ.(or);</p>
+<p>Brae 2a Dice (28al + sin 28a) [koTs (ca) + hJ,(ca)} The part of this symbolic solution depending on p is i ‘Jaler)</p>
+<p>Z keJ.(ca) +hJ. (ea) When p = 0, @ =0, and © = —s, The Bessel functions with a purely imaginary argument are therefore required. These functions are given by Therefore,</p>
+<p>Z(0) FBI’ (Baa) + hI.(Bna)</p>
+<p>Denoting the roots of the equation where 6 = k/ha, by a, «, the permissible values of p are given by na =a(arete): With these values of p.,</p>
+<p>E + Soin -) (Fan, = + hat — ken?) J (ae, a)</p>
+<p>Y= ae. ) and the final solution of the problem is</p>
+<p>_ 4 &gt; &gt; €_ sin Bal COS Axe COS ng) T (Bt)</p>
+<p>h = 28a! +sin 28.1 abBela'(Bnt) + In(Bma)</p>
+<p>\~ nds (S27 r exp. _ (a8 nt + a, at If 11.2 aj ae (Rat + as, (Pa, +1 — balan, 5)</p>
+<p>It is easy to show that on putting [= this reduces to the solution of the analogous problem for the infinite cylinder. For when T=, the only root of II.1 is 8 = 0: for this value, singh</p>
+<p>261 + sin 26] 4 The first term in the brackets becomes nb +1 (Z ) leading to equation 9.3</p>
+<p>12. Since v = 0 at ¢ = 0, we have the expansion</p>
+<p>I, (Bar) bapml,' (Bua) + T (By)</p>
+<p>a ( ae =r iy p&gt; (a*8,,7 + fy, a) (Pea,, e+I— b*n*) J (a, Hy)</p>
+<p>lt ee ee A. In this expansion, considered by itself, 8, may have any positive value. Taking 8,0 = I, and r/a = x, we get the expansion b1,/(1) + Ta)</p>
+<p>\~ Os, wl a (ar,, aX)</p>
+<p>IZ.1 valid for all positive values of 6, and for o &lt;x &lt; I.</p>
+<p>If we attempt to expand J,,(x) in a Dini series, we have</p>
+<p>I(x) = &gt; b,S nas, nx). Now (Watson, Le., p. 597),</p>
+<p>2a, 92 if “Malt Talors, att</p>
+<p>(au, 0? — 2) Fas, .) Gow n"(ayn) where a,,, are the roots of b-xJ,'(x) + Ji(x) = 0</p>
+<p>Ja'(a, al =—_ J ales, ») :. It therefore follows that ets, 2 i "ta Tale, af at aCe Sa Can and comparing with the expansion 12.1 we get the definite integral</p>
+<p>_ {bTn'(1) + In) Salers, w)</p>
+<p>fia (OS alas, afldt = are ea) 12.2</p>
+<p>Parmer Pavstcar Lanoratory,</p>
+<p>Prixceton, N. J. THE “INDIAN SUMMER" AS A CHARACTERISTIC</p>
+<p>WEATHER TYPE OF THE EASTERN</p>
+<p>UNITED STATES.</p>
+<p>By ROBERT De C. WARD.</p>
+<p>(Read April 20, 1923.) Description of Indian Summer.—No type of American weather</p>
+<p><em>Scan pages 49–70 of the <a href="https://archive.org/details/in.gov.ignca.31560">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p49-1">
+<p>These methods are described and illustrated by many applications in Heaviside's Electromagnetic Theory, Volumes [I]. and III. His Electrical Papers, Vols. 1. and IL, also contain many references to these methods and show how he was led to formulate them. For additional details regarding these methods, reference may be made to the following papers: Bromwich, Proc. London Math. Soc., 15, 1916, p. 401; Phil, Mag., 38, 1919, p. 407: Proc. Cambridge Phil. Soc., 20, 1970, p. 41. Carson, Physical Review, 10, 1917, p. 217, Herlitz, Ark fur Matematk, Astronomi och Fystk, Band 14, No. 22, 1919.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>OX , .eR, [Skt.] py _</p>
+<p>Ra a ile ae eae = 0. Gray and Mathews, “Bessel Functions," 2d edition, p, 83. ‘Watson, “Bessel Functions,” p. 594.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Watson, Le., p. [Skt.] Lord Rayleigh, Scientific Papers, Vol. L., p. 190.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="permeability-and-the-increase-of-volume-of-contents-of.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. PERMEABILITY AND THE INCREASE OF VOLUME OF CONTENTS OF LIVING AND OF ARTIFICIAL CELLS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. PERMEABILITY AND THE INCREASE OF VOLUME OF CONTENTS OF LIVING AND OF ARTIFICIAL CELLS
+</div>
+</div>
+</a>
+<a href="the-indian-summer-as-a-characteristic-weather-type-of-the.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE “INDIAN SUMMER&#34; AS A CHARACTERISTIC WEATHER TYPE OF THE EASTERN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE “INDIAN SUMMER" AS A CHARACTERISTIC WEATHER TYPE OF THE EASTERN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

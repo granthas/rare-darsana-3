@@ -1,0 +1,603 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-20.html">
+<link rel="prev" href="chapter-19.html">
+<link rel="next" href="chapter-21.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. सोलहवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-20.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 सोलहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 सोलहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16">Chapter 16: सोलहवां अध्याय<a class="headerlink" href="#chapter-16" title="Permanent link">&para;</a></h1>
+<h2 id="161">16.1 सोलहवां अध्याय<a class="headerlink" href="#161" title="Permanent link">&para;</a></h2>
+<p>सोलहवां अध्याय</p>
+<p>गवामयनस</p>
+<p>तिलक स्वयं भी कहते हैं कि प्रवर्ग्य से सम्वन्ध रखने वाले मंत्र बहुत स्पष्ट नहीं हैं, अर्थात् इतने स्पष्ट नहीं हैं कि उनसे यह वात ठीक ठीक निकाली जाय कि वह ध्रुव प्रदेश से सम्वन्ध रखते हैं या नहीं। परन्तु कुछ और सत्र हैं जिनकी व्याख्या में ऐसी द्विविधा नहीं है। उनमें से गवामयनम् है। यह एक वार्षिक सत्र था अर्थात् इसको पूरा करने में प्राय: एक साल लगता था। और भी कई वार्षिक सत्र थे पर उनका समय विभाग गवामयनम्-गज्ञों के मार्ग या चलने-से मिलता जुलता था। मैंने ऊपर कहा है कि इसमें प्रायः एक साल लगता था। इस 'प्राय:' का अर्थ तथा इस सत्र का माहात्म्य इस अवतरण में मिलता है जो ऐतरेय त्राह्मए में मिलता है । इससे मिलता-जुलता वर्एन तैत्ति- रीय सहिंता में भी मिलता है :---</p>
+<p>गावो वै सत्रनासत । शफों छूंगागि सिपासत्यस्तासां दशमे मासि शफाः श्रृंगारयजायंत । ता अनुवन् यस्मे कामाया दीचामहवापाम तमु- त्तिष्ठामेति । ता या उद्तिष्ठंस्ता एता श्रृंगिरायोऽथ चाः समापयिष्यामः संवत्सरमित्यासत तासामश्रद्धया श्रृंगाणि प्रावर्तत । ता एतास्तूपरा ऊर्ज त्वसुन्वंस्तस्मादुताः सर्वानृतून्प्रापोत्तरमुत्तिप्ठंत्यूर्भे एससुन्वन् सर्वस्यप्तो वै गावः प्रेमार्ग्य सर्वस्य चारुतां गताः । सर्वस्य प्रेमार्ग्य सर्वस्य चारुतां गच्छति य एवं वेद ।</p>
+<p>( ऐतरेय जाहाए-४, १.)</p>
+<p>इसका अर्थ यह है:-हमको खुर और सींग निकल आयें इसलिये गउद्यों ने यज्ञ किया । दसवें महीने में उनको खुर झौर सींग निकल आये । उन्होंने कहा जिस लिये हमने यज्ञ किया था वह प्राप्त कर लिया, अब उठें । जो उठ गयीं वह सींग वाली हुई । जिन्होंने यह सोचा कि हम साल पूरा कर सैं उनकी सींगे उनकी श्रश्रदा के कारण चली गयीं । यह वेसींग वाली रहीं । उनको ऊर्ज ( शक्ति ) प्राप्त हुआ । सब ऋतुओ को प्राप्त करके श्रर्थात् बारहों महीने यज्ञ करके वह ऊर्ज के साथ उठीं। (इस प्रकार) गौए सब की प्रेमा- स्पद हई, खबसे उन्हे चारुता मिली (खबने उन्हें सजाया) । जो ऐसा जानता है वह सबका प्रमास्पद होता है, सब से चारुता पाता है।</p>
+<p>इसी लिये सैने ऊपर कहा था कि यह सत्र प्रायः एक वर्ष में समाप्त होता था। इस अवतरए से विदित होता है कि कुछ गउओं ने दस महीने मे ही समाप्त कर दिया, कुछ वारह महीने तक लगी रहीं । तैत्तिरीय संहिता का कहना है कि यज्ञ चाहे दस महीने में समाप्त किया जाय चाहे बारह महीने मे फल एक ही है। इसका किसी ने कारण नहीं बतलाया कि एक ही यहा की समाप्ति के संबंध में दो वैकल्पिक विधान क्यों है। ऐसा पहिले से होता आया है, वस यही कहा जाता है।</p>
+<p>तिलक कहते है कि तैत्तिरीय तथा ऐतरेय संहिता के रचयिताओं तथा भाष्य और टीका करने वालों को यह पता नही था कि उनके पूर्वज कभी घव प्रदेश में रहते थे। गऊ शब्द वेदों में गो-पशु के सिवाय प्रकाश की किरणो और जल की धाराओ के लिये भी आता है। कहीं- कहीं इसका प्रयोग उपा या उपा से सम्बद्ध दिन-रात के लिये भी हुआ है। यहाँ, तिलक के अनुसार, यही अर्थ है। दिन रात दस महीने तक चलते गये। इसके वाद रात आ गयी, चलना वन्द हो गया। यह तो पुराने निवासस्थान की स्मृति हुई । जब सप्तसिन्धव में आकर बसे तो वह कठिनाई न थी, पूरे बारह महीने तक दिन रात चलते रहे । इसी के श्रतुसार जब वह लोग ध्रुव प्रदेश में रहते थे तो सत्र को दस महीने में समाप्त करना पड़ता था, जब सप्तसिन्यव देश में आये तो सत्र को फैला कर वारह सहीने में करने लगे, यद्यपि कुछ लोग अब भी परानी प्रथा का अनुसरण करके दस महीने की ही अवधि मानते थे। इस प्रकार दस और बारह महीने की संख्या का वो कुछ अर्थ निकल आया परन्त कई वाते अब भी वैसी ही रह गयीं। गडओ ने किसो उद्देश्य को सिद्धि के लिये यज्ञ किया था। वह उद्देश्य क्या था ? खुर और सोंग से क्या तात्पर्य्य है ? यदि गऊ का अर्थ दिन रात है तो दिन-रात दस महीने तक चल कर किस सुखद परिएाम पर पहुँचे ? दो महीने के लिये घोर अन्धकार से अभिमूत हो जाना तो यज्ञ फल की प्राप्ति नहीं कहा जा सकता १</p>
+<p>वेदों में कई जगह ऐसा आता है कि अमुक अमुक ने इस यज्ञ को किया। यह बात दो प्रकार से कही गयी है। कहीं ता ऐतिहासिक इति- वृत्त वतलाया गया है। ‘ असुक उद्देश्य से मनु ने यह यज्ञ किया ' ऐति- हासिक वात हो सकती है। सचमच ऐसी घटना हुई थी या नहीं, इसके जॉचने का इमारे पास फोई साधन भले ही न हो पर ऐसा होना अस- स्भव नहीं है। परन्तु जहाँ यह कहा गया है गायो अयजंत-गउओं ने यज्ञ किया—तो वहां ऐतिहासिक घटना का उल्लेख हो ही नहीं सकता। गडएं यहा नहीं कर सकतीं। उनका यज्ञ करना प्रकृति के प्रतिकूल है। अतः गउओं के यहा करने की नात अर्थवाद है। ऐसा कह कर यज्ञ की सहत्ता बतलायी गयी है। इससे तात्पच्ये यह है कि यदि गऊ भी इस यहा को करे तो उसको अमुक अमुक फल प्राप्त हो सकता है। इससे यज्ञ करने वाले को प्रोत्साहन भिलता है। गवामयनम् के संबंध में हमने ऐतरेय संहिता से जो अवतरण दिया है उसके अंत में कहा ही है कि जो इस वात को जानता है अर्थात् जो इन गड़ओं की भांति यज्ञ करेगा वह भी उनकी ही भांति लोगों का प्रेमास्पद हो जायगा। झौर उनसे चारुवा प्राप्त करेगा। छतः यहाँ गडओं का अर्थ छहोरात्रादि करने की आवश्यकता नहीं है। इसे अर्थवाद मानना चाहिये और यह समझना चाहिये कि मनुष्यों ने यज्ञ किया। उद्देश्य यह था कि गडत्रों को ख़ुर और सींग निकल आयें। दस महीने के यज्ञ के बाद यह उद्देश्य सिद्ध हुआ। खुर और सीग निकले। पर कुछ लोग वारह महीने तक यज्ञ करते गये। फलतः खर और सींग तो चले गये पर ऊर्ज-वल-की प्राप्ति हुई। यह लोग भी दशमासिकों की भांति लोकभिय हुए। इसका अर्थ तो यह समम मे आता है कि लोगों ने वर्षो के लिये यज्ञ किया। दस महीने के यज्ञ के वाद वर्षारम्भ में नये वादल देख पड़े। यह वादल आकाश मे इघर उघर उठते थे, इनकी फटी कोर खुर सींग जैसी प्रतीत होती थी। कुछ लोग उस समय यज्ञ वन्द् कर देते थे। अव वादल तो आ हो गये, वर्षा होगी ही, ऐसा मानकर उठ जाते थे। परन्तु कुछ लोग मेयदर्शन मात्र से सन्तुष्ट न होते थे। वादल आकर भी तो चले जा सकते है। अतः वह यज्ञ जारी रखते थे। फलतः कटे छँटे वादल छुप्त हो जाते थे-खुर और सीग गिर जाती थी-और उनकी जगह स,रे नभो- मगडल पर छा जाने वाले वादल आ जाते थे। इन वादलों में ऊर्ज शक्ति, अन्नादि उत्पन्न करने की शक्ति, होती थी। यह दूसरे याजक पूरे साल भर तक यज्ञ करके उठते थे। इस यज्ञ के फल स्वरून ष्ट्रष्टि हुई, धनधान्य की युद्धि हुई, इस लिये यज्ञ करने वाले जनता के स्तेह पात्र हुए। आगे भी जो इस यज्ञ को करेगा वह यह फल पायेगा। दास की इस व्याख्या में कोई खीचातानी नहीं प्रतीत होती, जैसी कि तिलक की व्याख्या मे है। उनको एक ही छोटे से आख्यान के दो पास पास के वाक्यों को सममाने के लिये कई हजार वर्ष पीछे जाना पडता है और फिर भी घाख्यान के कई अंशो का कोई सन्तोपजनक अर्थ नहीं , निकलता। अतः इस सत्र या इसी प्रकार के अन्य वार्षिक सत्रो से ध्रवप्रदेश के पत्त की पुष्टि नहीं होती।</p>
+<p>तिलक ने रात्रिसत्रों को ओर भो ध्यान आकर्पित किया है। कई रेसे यड़ा हैं जो रात्रिसत्र या रात्रिकतु कहलाते हैं । यह नाम यह े तलाता है कि यह यज्ञ रात में किये जाते ये । इनमे से कोई एक रात समाप्त होता था, कोई दुसमें, पर सबसे छंवा सत्र सौ रात्रि तक जाता । भीमांसकों का मत है कि यहां रात्रि का अर्थ दिन करना चाहिये। ै दि यह मान भी लिया जाय तव भी यह प्रश्न रह जाता है कि यह त्र अधिक से अधिक सौ रात्रि ( या सौ दिन या सौन दिन-रात ) तक ही क्यो होते थे। प्राचीन प्रंथकारो ने तो न यह प्रश्न उठाया है, न इसका उत्तर दिया है। तिलक ने प्रश्न भी उठाया है और उत्तर भी दिया है। वह कहते हैं कि यह सौ रात का सत्र ध्रवप्रदेश के किसी ऐसे प्रदेश</p>
+<p>আত ২২ की याद दिलाता है जहां सात महीने तक दिन होता था। एक-एक महीना सबेरे संध्या में चला गया। अव तीन महीने के लगभग वच गये। यह वहां को लंबी रात हुई। यदि ३६५ दिन का वर्ष माना जाय तो ९५ दिन बचे। इसी से यह कतु सौ रात (या रात दिन) तक चलता है। यह लंवो रात वह समय था जब कि इन्द्र की वृत्र, वल आदि श्रसरों से लड़ाई होती थी। यह कैसे हो सकता था कि इन्द्र तो युद्ध में व्यस्त हों और उनके उपासक हाथ पर हाथ घरे वैठे रहें। उधर इन्द्र लड्ते थे, इधर यज्ञ करके लोग उनको सोमपान कराते थे, उनका प्रोत्सा- हन करते थे, यशोगान करते थे।</p>
+<p>इस विषय में हमको इतना ही कहना है कि हम पहिले अध्यायों में देख चुके हैं कि इन्द्र और युत्रादि की लड़ाई वर्षा काल से सम्वन्ध रखती थी, ध्रुवप्रदेश से नहीं। अतः यह सत्र वर्षों के तीन सहीनों में किया जाता था। तिलक ने लाट्यायन श्रौत सूत्र से एक वाक्य उद्धत किया है जो रात्रिसत्रों का समय वतलाता है। वह वाक्य यह है :--</p>
+<p>समाप्ते वा संवत्सरे रात्रिसत्रेषु राजानं कीणीयुः ।</p>
+<p>वर्ष ( अर्थात् वार्षिक छत्र ) के समाप्त होने पर रात्रि-सत्रों में राजा (सोम) को माल लिया जाय।</p>
+<p>वार्षिक सत्र गवामयन दुस महीने पर समाप्त हो सकता था जब कि गडओं को सींग और ख़ुर निकल आते थे। उसके बाद वर्षा होगी और रात्रि सत्र होते रहेंगे । उसी समय सोम मोल लेने का आदेश है ।</p>
+<p>ऋग्वेद में इन्द्र को शतकतु कहा है। इसका एक अर्थ तो है सौ अर्थात् सैकड़ों शक्तियों वाला अर्थात वड़ा बलवान और विभूति-मान । दूसरा अर्थ है सौ यज्ञों वाला। तिलक का अनुमान है कि चूँकि इन्द्र के लिये शतरात्र यज्ञ होता था इसलिये वह।शतकतु कहलाते हैं। यह अनु- मान ठीक प्रतीत होता है। पुराणों में कहा गया है कि जो सौ अश्वमेध यज्ञ करता है वह इन्द्र पद पाता है। अश्वमेध भी सोम सत्रों,में से ही है पर उसकी अवधि घोड़े की यात्रा के ऊपर निर्भर करने के कारण अ- निश्चित है। सम्भवतः यह पौराणिक विश्वास वैदिक काल की इस प्रथा की स्मृति है कि इन्द्र के लिये यहा करने वाले सौ रातों तक सत्र किया करते थे । अवेस्ता में वेरेथुझ को मेषहे सतीकरहे-सत (शत-सौ) शक्तियो वाला मेष (मेढ़ा) कहा है। ऋकू ८--२,४० में कहा गया है कि मेच्यातिथि की सहायता के लिये इन्द्र मेष वने थे।</p>
+<p>तिलक का अनुमान है कि सतोकरहे का अर्थ सौ शक्तियों वाला नही वरन् सौ कतुओं (यज्ञो) वाला है। यह सौ दिन रात जब कि यज्ञ होता रहता या इन्द्र के लिये गहरी लड़ाई के दिन थे। लड़ाई का कुछ अनुमान इस मंत्र से होता है :---</p>
+<p>अध्वर्धवो यः शतं शम्वरस्य पुरो विमेदारमनेव पूर्वीः ।</p>
+<p>ये। वर्चिनः शतमिन्द्रः सहस्रमपावपङ्गरता सेाममस्मै ॥</p>
+<p>( ऋक २-१४, ६)</p>
+<p>हे अन्वर्यु आं, जिस इन्द्र ने शम्बर के सौ पुराने पुरो केा वज्र से तोड़ डाला, जिसने वचीं के सौ-हज़ार, बहुत से, लड़के मार डाले, उसकेा साम पिलाञ्चो ।</p>
+<p>शंवर का अर्थ है जल को ढकने वाला। यही शब्द जादू टोना करने वालों की वोली में सामरी हो गया। यह शंवर आदि असुर क्या करते थे यह इसी मंत्र के चार मंत्र आगे वतलाया गया है। उसमें ( ऋक् २-१४,२ ) मे अष्वर्युत्रो से कहा गया है कि वह उस इन्द्र को सोम पिलावें ' यो अपो वत्रिवांसं वृत्र जघानाशन्येव वृत्तम् ' जिसने पानी को ढंकने वाले वृत्र को उस प्रकार मारा जिस प्रकार विजली ड्रपे को सार डालती है। यह शब्द इस वात को स्पष्ट कर देते हैं कि जिन सौ दिनो तक रात्रि सत्र होता रहता था उनमें इन्द्र उत्तरी धुवप्रदेश की सौ दिनों की छंवी रात के अंधेरे से नही वरन् वर्पा के काले वादलों से और उनके घिर आने से उत्पन्न अंधेरे से लड़ते रहते थे। पुरो को तोड़ने के कारण ही इन्द्र के पुरसिद् और पुरंदर नाम पड़े।</p>
+<p>किसी समय सभी आय्यों में वर्ष की गएना दस महीने की होती थी, जो कि अब प्रदेश के दस महीने के छंबे दिन के कारण ही हो सकता था, इसके प्रमाण में तिलक यह वात पेश करते हैं कि रोमन वर्ष के पिछले चार महीनों के नाम सेप्टेम्बर ( सप्तम मास ), आक्टोबर ( अष्टम मास ), नावेम्बर ( नवम मास ) और डेसेम्बर ( दुशम मास ) हैं। यदि मान भी लिया जाय कि रोमन लोग आर्य्य थे तो भी यह वात समम में नहीं आती कि धुवप्रदेश में दस ही महीने का वर्ष क्यों हो। यदि वह लोग अपने लंबे दिन का ठीक ठीक विभाग करके उसके दस महीनों में वॉट सकते थे तो रात को इसी प्रकार दो महीनों में बॉटने में कौन सी बाधा थी ? यह तो था ही नहीं कि रात लगते ही वह घोर मूर्छी में पड़ जाते थे और फिर नये दिन के उदय होने पर ही जागते थे। जब वह इस अँघेरे में जागते रह कर रात्रिसत्र करते थे, और इस लंबी रात को दिनों में बॉटने की चुमता रखते थे, तो फिर महीनें में क्यों नही बॉट पाते थे और वर्ष की गएना में इन दो महीनों को क्यों नहीं जोड़ते थे ? कहा जाता है कि न्युमाने रोमन पश्चाङ्ग का सुधार किया। इसके विपय में दो जनश्रतियां हैं। प्छटार्कने न्यूमा के जीवन- चरित में लिखा है कि क़ुछ लोग कहते हैं कि उसने वर्ष में, जो उसके समय तक दस महीने का होता था, दो महीने जोड़े, दूसरों का कहना है कि उसने दो पिछले महीनेंा को वर्ष के आरंस में कर दिया। तिलक पहिली कथा को ठीक मानते हैं। हमारी समम में दूसरी ठीक है। न्यूमा के पहिले वर्ष मार्च से आरम्भ होता होगा। तब सेप्टेम्बर आदि चार महीने सचमुच सातवें, आठवें, नवें और दसवें मास रहे होंगे। इनके बाद जनवरी और फरवरी आते होगे। न्यूमा ने वर्ष को जनवरी से आरम्भ किया। इससे सेप्टेम्बर आदि के नाम तो वही पुराने रह गये पर इनके स्थान नवें, दसवें, ग्यारहवें और वारहवें हो गये।</p>
+<p><em>Scan pages 185–191 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-19.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. पन्द्रहवां अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-21.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. सन्नहवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. सन्नहवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

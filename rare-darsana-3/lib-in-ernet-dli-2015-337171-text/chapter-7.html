@@ -1,0 +1,684 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-337171-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. পাতঞ্জলদর্শন - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. পাতঞ্জলদর্শন
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bharatiya Darshan Shastrer Sankshipta Parichay (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+দর্শনপরিচয় / ভারতীয় দর্শন-শাস্ত্রের সংক্ষিপ্ত পরিচয় ও তদ্বিরুত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+অধ্যক্ষ, গোঁরীসেন গ্রন্থমন্দির
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+নিবেদন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+উপক্রমণিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বৈদিক দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. সাংখ্যাদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. পাতঞ্জলদর্শন
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. পাতঞ্জলদর্শন
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 পাতঞ্জলদর্শন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ন্যায়দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. বৈশেষিক দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. মীমাংসাদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বেদান্তদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. শঙ্করদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. রামানুজদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. পূর্ণপ্রজ্ঞদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. জীগোবিন্দভাষ্য
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. শৈবদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. নকুলীশপাশুপতদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. প্রত্যভিজ্ঞাদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. রসেশ্বরদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. পাণিনিদর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. তথাকথিত বেদমার্গ-বিরোধী দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. লোকায়ত বা চাৰ্ব্বাক দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. আৰ্হত বা জৈন দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. বৌদ্ধ দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. মানবত দর্শন বা ভারতীয় ভাব দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+অনুক্রমণিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+শুদ্ধিপত্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 পাতঞ্জলদর্শন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: পাতঞ্জলদর্শন<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 পাতঞ্জলদর্শন<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>পাতঞ্জলদর্শন</p>
+<p>“একো দেব: সৰ্বজৃতেষু গৃঢ়:</p>
+<p>সর্বব্যাপী সর্বজৃতাত্মরাত্মা।</p>
+<p>কর্মাধ্যক্ষ: সর্বভূতাধি গস:</p>
+<p>সাক্ষী চেতা কেবলো নিগ্ধ লক ॥”</p>
+<p>-- ব্রক্ষোপনিষদ, ২৯শ হত। --- ব্ৰক্ষোপনিষদ্ বলিতেছেন, এক অনিৰ্বচনীয় দিব্য পদাৰ্থ সৰ্ব্বজীবে গৃঢ়ভাৰে ( কাঠ্রে অগ্নির স্তায় ) অবস্থান করিতেছেন। তিনি সর্বব্যাপক, নিথিল জীবের অস্তরাত্মা, সর্ব্বকর্ম্মের অধ্যক্ষ ও সর্ব্বভৃতের একমাত্র অবলম্বন শ্বরূপ। তিনি সাক্ষাৎ দর্শন করেন-কোন ইন্দ্রিয় সাহায্যই তাহা প্রয়োজন হয় না, তিনি চিনায়, অন্বিতীয় ও গুণাতীত- যাহাকে প্রাপ্ত হইলে সংসারবন্ধন হইতে মুক্ত হওয়া যায়, যাহার প্রসাদে দিখাদৃষ্টি লাভ করা যায় এবং যিনি মৃত্যুকবল হইতে পরিত্রাণ করেন, তাঁহাকে স্তুতি করি।</p>
+<p>দর্শনে এই দিব্য-পদার্ধের অবতারণা করিয়াছেন পতঞ্জলি মুনি। ভগবান পতঞ্জি মহামুনি কপিল প্রবর্ত্তি সাংখ্যমত স্বীকার করিয়া সাংখ্যোক্ত পদার্থ-নির্ণর-তত্তের উপর আরও একটি দিব্যপদার্থ অর্থাৎ ঈশ্বরতন্দ্বে অবতারণা করিয়া অমৃগ্য বোগরত্ব উপদেশ করিয়াছেন। এই নিমিত্ত পাতঃলদর্শনের অপর আর এক নাম সেখর-সাংখ্য।</p>
+<p>পাতপ্রজন্মশ্রন</p>
+<p>গাতঞ্বলদর্শনে তর্ক নাই, বুক্তি নাই, বিচার নাই, আছে বোগের † কথা, সাধনা ও সিদ্ধির কথা, তণ্ডই কাজের কথা। কাজ করিলেই যোগতন্ত আয়ত্ব করিতে পারা যায়—কথার পর কথা গাঁথিয়া বা পাহাড প্রমাণ তর্কের জাল বুনিয়া তুলিলেও যোগতত্বের বিন্দু বিসর্গও বঝিতে পারা যায় না—মামুষ ত্রিবিধ চু:খ হইতে পরিত্রাণ লাভ করিতে পারে না।</p>
+<p>এখানে একটি কথার উল্লেখ করা আবস্তাক বলিয়া মনে হয়। যোগ সাধন অতীব তরহ ব্যাপার, যৌগিক ক্রিয়া মহা কষ্টসাধ্য, যোগ-অভ্যাস বডই কঠিন, এমনই সব ভ্রান্ত ধারণা সাধারণত: আমরা সকলেই মনে মনে পোষণ করি। কিন্ধ, যথার্থ বলিতে গেলে, আমরা সকলেই প্রায় অস্ত্রবিন্তর যোগী : হাসির কথা নয়, ভই একটি সামাক্ত সামাক্ত দৈনিক ঘটনা হইতে উদ্বাহ্যৰ প্ৰদ্নত চটল---</p>
+<p>১ম। কোন একটি বিন্তালয়ে ছাত্রদিগের সাম্বাৎসরিক মিলনোৎসবে যোগদান করিয়া রসার্ণর চিত্তরঞ্জন গোস্থামীর রঙ্গকোঁতক দেখিতেছিলাম, সে আজ অনেক দিনের কথা। আমার পার্শেই একটি আট নর বৎসৱের বালক বসিয়াছিল, সে হঠাৎ আমাকে বলিল ‘আচ্চা লোকে এত হাসিতেছে কেন।' আমি অবস্থ তাহাকে সাধারণ উত্তরই দিলাম। সে বলিল ‘না হাসিয়া কি থাকা যায় না’---আমার কৌতৃহল হইল, জিজ্ঞাসা করিলাম, 'ভূমি কি না হাসিয়া থাকিতে পার ?' সে সহজ ভাবেই বলিল ‘হাঁ পারি।’ আমি বলিলাম ‘আচ্ছা না হাসিরা চুপটি করিয়া বসিরা ধাক ত নেথি।' আন্চৰ্যা, বালকটি প্ৰায় আধ ঘন্টা কাল চণটি করিয়া ৰসিয়া বহিল, সকলেই হাসিডেছিল সে মোটেই হাসিল না--সে 'হাসিব<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">1</a></sup></p>
+<p>লৰ্শনপ্ৰিচয না' ৰলিয়া হাসিল না। বালকটি অবস্ত জানিল না বে সে যোগতত্বের এক অঙ্গ আয়ত্ম করিয়াছে, যোগের কথায় বলিতে গেলে তাহা জনেকটা----</p>
+<p>“বিতর্কবাধনে প্রতিপক্ষভাবনম।”</p>
+<p>-- পাতঞ্জল, ২র পাদ ৩০ হত। --বিতর্ক বন্ধি ( যোগের শত্রু তামস মনোবুত্তি-হিংসাদি ) তলিবারক বস্তি উত্তেজিত করিলেই বিনষ্ট হয়। যাহা হউক আমি আন্চর্য্য হইলাম।</p>
+<p>২য়। তপস্থা যোগের একটি অঙ্গ; “ছাত্রানাম অধ্যয়নং তপ:"--কোন ছাত্র একদা একমনে পড়িতেছিল 🗧 তাহার হাতের কাছে একটি ছোট্ট ষডি ছিল ও সে পড়িতে পড়িতে থেয়াল বশত: যড়িটিকে হাতে লইয়া আন্তে আন্তে ঠকিতেছিল। ছাত্রটি এক মনেই পড়িতেছিল, কিন্তু কথন যে ইতিমধ্যে ঘড়িটির কাচ ও কাঁটা ভাঙ্গিয়া গিয়া তাহার হাতে বিঁধিয়া গিয়াছিল ও তাহার হাত হইতে রক্তকরণ হইতেছিল তাহা সে মোটেই লক্ষ্য করে নাই বা বুঝিতে পারে নাই। বাহু-বস্তুর জ্ঞান ভাঙার ফিরিয়া আসিল তথন, যথন তাহার সহোদর ভ্রাতা, কাগু দেখিয়া, অবাক হইয়া, সে বিষয়ে তাহার দৃষ্টি আকধণ করিল !</p>
+<p>উক্ত উদাহরণগুলির মত আরও অনেক দৃষ্টান্ত বোধ হয় অনেকেরই জানা থাকিতে পারে। চিকিৎসক যখন তাহার রোগীকে 'chloroform' দিয়া অস্ত্রোপচার করেন তথন তিনি কি যোগের প্রক্রিয়া অবলম্বন করেন লা ? আবার, পাশা থেলিতে খেলিতে সময়ে সময়ে থেলোয়াড় এমনই তন্মর হইরা বার, বখন, তাহারই পুত্রের সর্পাঘাতের ত্র:সংবাদ ওনিরা তাহাকে বলিতে তনা গিয়াছে ‘কা’দের সাপ’। ‘কচে বার’ বা 'খুটির চালে' তাহার মন এমনই 'মসগুল্' ছিল যে সম্পূর্ণভাবে অস্তমনত্ব</p>
+<p>পাতগ্রহাদর্শন অবস্থায়, একার অসম্ভব হইলেও, সে সাপটির মালিকের সংবাদ্বই জিজাসা করিয়াছিল। খেলোয়াডটির এ’হেন অবস্থার কিছ প্রশংসা করা চলে না, কিন্তু এ অথস্থা যে তাহার যোগের অবস্থা তাহা ত অস্বীকার করা যায় না। তা'ই বলিতে হয়, যোগ-সাধন সহজ-সাধ্য না হইলেও. যোগতন্ত্ব যে আজগুৰি বা অসন্তৰ কিছু, তা' মোটেই নয়।</p>
+<p>পাতঞ্জলদর্শনের আরও একটি নাম সাংখ্য-প্রবচন। তাহার কারণ মহৰ্ষি পতঞ্জলি সাংখ্য-প্ৰবন্ত্ৰীত পঞ্চ-বিংশতিতম্ব ( যথা-পুৰুষ, প্ৰকৃতি, মহতত্ব, অহঙ্কার, পঞ্চতন্মাত্র, একাদশ ইন্দ্রিয় ও পঞ্চ মঙাভুত) স্বীকার করিয়াছেন এবং আরও একটি অধিক তম্ব প্রচার করিয়াছেন। সেই তৰটিই ঈশ্বর-তম্ব।</p>
+<p>“অথ প্রধান পুরুষব্যতিরিক্ত: কোহয়ং ঈশ্বরোনাম।” -পাতঞ্জলদর্শনের 'ব্যাসভান্তে' ঈশ্বর প্রশক এইরপ উক্ত হটরাছে; অর্বাৎ প্রকৃতি ও পুরুষ হইতে স্বতন্ত্র এই যে ঈশ্বর, তিনি- কে? তগবান পতঞ্জলি বলিলেন, ঈশ্বর "পুরুষ বিশেষ" । সাংখ্যোক্ত পুরুষ ( জীব ) যেমন বহু, পুরুষ-বিশেষ (ঈশ্বর) সেরপ বহু নহেন, তিনি এক ও অদ্বিজীয়।</p>
+<p>পুর্বেই উক্ত হইয়াছে পাতঞ্জল দুর্শনের অপর এক নাম সেশ্বর-</p>
+<p>মহর্ষি কপিল প্রবর্ত্তিত সাংখ্যদর্শনে তুইটি মূল তন্ধের সাংখ্য। অবতারণা করা হইয়াছে, প্রকৃতি ও পুরুষ; প্রকৃতি জড়াত্মক, সর্ব্ব বাহু লগতের মূল এবং পুরুষ নিগুণ, নিত্য ও চৈতক্ত স্বরাগ-এবং এতছভয়ের সান্নিধ্য হেতৃ জীব-জগতের সৃষ্টি; ইহাদের সান্নিধ্য ঘটে</p>
+<p>১। “পুরি (আজুনি) শেতে যঃ স পুরুষঃ”--বিনি আজাতে অব্ছান করেন তিনিই পুরুষ।</p>
+<p>দর্শনপরিচয আল্ট বশত:। মহর্ষি পতঞ্জলি এ বিষয়ে আরও একট আলোক দেখাইয়া বলিলেন, অনুষ্ঠ কিছু প্রকৃতিকে চালিত করিতে পারে না, কারণ উভয়ই জড়াত্মক :-কাজেই এই অনৃষ্ঠের যিনি পরিচালক তিনিই ঈশ্বর।</p>
+<p>ঈশ্বর-তন্ত বিষয়ক প্রন্তাবটি আরও একট পরিচার করিয়া মহবি পতঞ্চলি বলিলেন, যেমন দ্ফটিক জবা পুষ্পের সায়িধ্য-ছেত্র ব্রক্তবর্ণ ধারণ করে, নি:সঙ্গ পুরুষও তজপ অন্ট বশত: প্রকৃতির সারিধ্য-হেতৃ আলী ও ভোক্তরণে প্রতীয়মান হন। অদৃষ্ট শান্ত, ঈশ্বরই এই অদৃষ্ঠের সাধন করেন, এবং প্রকৃতি ও পুরুষ আবার স্বস্থরপে অবস্থান করেন আমরা জগতে পরিমাণের তারতম্য বা উৎকর্ষ অপকর্ষ হিসাবে অনেব কিছু দেখিতে পাই, উৎকুষ্ট হইতে উৎকুষ্টতর বহু বিষয় লক্ষ্য করি--- যাঁহাণ্ডে সক্ষতত্ত-বীজ নিতাই চরমোৎকর্ষ বা পরাকাষ্ঠা প্রাপ্ত হইয়াছে, মহযি পতপ্রাল তাঁহাকেই ঈশ্বর নামে অভিহিত করিয়াছেন। ঈশ্বরজা ও তাহার লক্ষণ নির্দ্ধেশ করিয়া মহর্ষি পতঞ্জলি বলিঃাছেন---</p>
+<p>"क्रभ-कर्य-विभाकामरेय-तभन्नामुठेः शुक्रधविरमघ झेखतः ॥</p>
+<p>“তত্র নিরাতশয়ং সর্বজ্ঞবীজম।।</p>
+<p>“পূর্ক্ষেমামপি গুরু: কালেনানবচ্ছেলাৎ।</p>
+<p>"C' alba: egga: 1"</p>
+<p>-পাতঞ্জল, ১ম পাদ, ২৪ম-২৭ম হত। --ক্রেশ&gt;. কর্ম্ম বিপাক² ও আশয়° যাঁহাকে ম্পর্শ করিতে পারে না, যিনি</p>
+<p>১। কেশ পঞ্চবিধ, যথা— অবিভা (মিথ্যা জ্ঞান), আন্মিতা ( বিভিন্ন বস্তুতে অভেদ প্রতীতি ), রাগ ( অন্তরাগ ), ঘেষ ( বিরাগ ), ও অ, তনিবেশ ( মরণ ভয় )।</p>
+<p>২। বিপাক অর্থে তিবিধ কর্ণ্মফল অর্থাৎ পরিণাম বুঝার। জন্ম হেতু, আয়ু চেতু, अ लाग एठ- अरे जिवित कर्मावन । ৩। আশর অর্থে ইচ্ছাবা বাননা বুঝার।</p>
+<p>পাত্রপ্রজন্মন পুরুষ-বিশেষ অর্থাৎ যাবতীয় সংসারী-আত্মা ও যুক্তাত্মা হইতে যিনি পৃথক বা সতন্ত্র, তিনিই ঈশ্বর। তাঁহার নিরতিশর জ্ঞান থাকায়, অর্থাৎ তাঁহাতে জ্ঞানের চরম উৎকর্ষ বিশ্বমান-হেতৃ, তিনি সৃর্বজ (onniscient)। তিনি ব্রহ্মাদি পূর্ব্ব পূর্ব্ব আচার্যাগদেরও গুরু অর্থাৎ উপদেষ্টা, কারণ কালের বারা তিনি অনবচ্চিন্ন (eternal &amp; primeval) অর্থাৎ তিনি কালের অতীত, সর্ব্বকালেই তাঁহার অন্তিত্ব বিভ্তমান-তিনি এক, অনাদি ও নিত্যসুক্ত। তাঁহার বোধক-শব্দ বা প্রকাশক (indicating syllable ) প্রণৰ অর্থাৎ ওঁকার।</p>
+<p>পাতঞ্জলদর্শনের "ব্যাসভাষ্য" নামে বেদব্যাস বিরচিত একথানি অতীব প্রাচীন ভাক্ত প্রচলিত আছে, এবং বাচম্পতি মিশ্লের “তত্তবৈশারদী” ও বিজ্ঞানভিক্ষর “যোগণার্ত্তিক” এই ব্যাসভায়েরই চীকা। ইহা ব্যতীত ভোজরাজরুত একখানি উপাদের পাতঞ্জলদর্শনের বুদ্তিও প্রচলিত আছে। বিজ্ঞানভিক্ষ রচিত “যোগবার্ত্তিক” ব্যতীত তাঁহার প্রণীত “যোগসার-সংগ্রহ” ও পণ্ডিত কালীবর বেদান্তবাগীশ কত “পদবোধিনী বৃত্তি” নামে পাতজ্ঞলদর্শনের আরও তুইখানি উল্লেখযোগ্য গ্ৰন্থ আছে ৷</p>
+<p>মহর্ষি গতঞ্জলি স্বীয় দর্শন ১৯৪ হত্রে লিপিবদ্ধ করিয়াছেন ও সেগুলি চারিটি পাদ বা পরিচ্ছেদে বিভক্ত করিয়াছেন, যথা---‘সমাধি-পাদ’’, ‘সাধন-পাদ’--- ( ক্রিয়াযোগাদি সাধন-প্রকরণ ), ‘বিভৃতি-পাদ’ ( ধ্যান ধারণাদি বিভৃতি-বিবরণ) ও ‘কৈবল্য-পাদ’ । তিনি সাংখ্যোক্ত ১। 'সমাধি পাদ' জনেক হলে 'বোগ-পাদ' নামে উল্লিখিত আছে, কারণ যোগই পাতঞ্জলদর্শনের মুখ্য আলোচ্য বিষয়। বোগের লক্ষণাদি ইহাতে বণিত হইয়াছে। &lt;। কৈবল্য পাদে সিদ্ধি পঞ্চক নিরপণ, বিজ্ঞানবাদ নিরাকরণ, সাকারবাদ সংস্থাপন ও কৈবল্য বিবৃত হইয়াছে।</p>
+<p>দর্শনপরিচয পঞ্চবিংশতত ও ঈশ্বর-তত্ত এই হড় বিংশতি তত্ত স্বীকার করিয়াছেন বটে, কিন্দ্র এ সকল তন্ত্র গৌগভাবে প্রতিপাদন করিয়াচেন মাত্র. আলোচনা করেন নাই। যোগই পাতঞ্জলদর্শনের মুখ্য আলোচ্য বিষয়।</p>
+<p>যোগশান্তের চারি পর্বে বা অধ্যায়, বথা-হের, হের-হেতু, হান ও হানোগায়।' অক্সান্ত দর্শনের ক্সায় পাতঞ্জলদর্শনেরও মতে সংসার দ্রঃখময়, অতএব হেয়। এই হেয় সংসারের নিদান বা হেড কি? প্রকৃতি ও পুরুষের সংযোগ। প্রকৃতি ও পুরুষের সংযোগ জন্ম এই সংসারের তথা জীবের ত্রিবিধ ছঃখের অত্যস্ত নিবৃত্তি অর্থাৎ উচ্চেদ সাধিত হইতে পারে-ইগারই নাম হান। এই হানের উপায কি? প্রকৃতি ও পুরুষের নিশ্চল ভেলজান। পাতঞ্জল মতে এই ভেনজান লাভ করাই মোক লাভের একমাত্র উপায়। ভগবান পতঞ্জলি ৰলিলেন, শুধুই তত্ত্ব সমূহের সহিত পরিচিত হইলেই এই ভেলজ্ঞান লাভ করিতে পারা যায় না---এই পরম-জ্ঞান লাভের একমাত্র উপায় যোগ। পাতঞ্জল যোগশান্ত্রে তাই প্রথমেই উল্লিখিত হইয়াছে---</p>
+<p>“অথ যোগাঁহুশাসনম ॥”</p>
+<p>“যোগশ্চিত্তরতির্নিরোধ: ॥”</p>
+<p>-পাতজল, ১ম পাদ ১ম ও ২য় হত। ্য। “থথা চিকিৎসাশান্নং চতুবু হিং রোগঃ রোগকেতুঃ, আরোগ্যং ভৈষজ্ঞামিতি এবমিদমপি শাস্ত্রং চতুব চিমেব, তদ যথা সংসারঃ, সংসারছেডুঃ, মোক্ষঃ, মোক্ষোপায় ইতি ।” -পাতঞ্জল. ২য়- ১৫ল স্ত্রের ব্যাসভাগ্য। অর্থাৎ যেমন চিকিৎসা শান্ত- রোগ, নিদান, আরোগ্য ও উবধ-এই চারি অধ্যায়ে বিতক্ত, সেইরূপ বোগলান্ত্রও চারি অধ্যায়ে বিতক্ত, যধা-সংসার (ক্স:খ বছল তাই হেয়), সংসারহেতু ( প্রকৃতি পুরুষের সংযোগ হেরহেড়), মুক্তি ( উক্ত সংযোগের অত্যন্ত নিবস্তি-হান) ও মুক্তির উপায় ( হানোপায়- সমাগ্দর্শন )।</p>
+<p>পাক্ষেলালম্বন --- যোগের অন্দর্শাসন ( উপদেশের পুনরুপদেশ ) বিরুত করা বাইতেছে, অর্থাৎ হিরণ্যগর্ভ প্রভৃতির উপনিষ্ঠ যোগ-শিক্ষা পুনরায় আরম্ভ করা ৰাইতেছে। মনের বুদ্তি সমূহকে (functions of the mind) একাস্ত ভাবে রুদ্ধ করার নাম যোগ; অর্ধাৎ, মনোরত্তিকে বহিমুঁখ ( retrospective ) হইতে অন্তম খীন (introspective ) করাই যোগ। মনের পাঁচ প্রকার বন্তি ( অবস্থা) বর্ত্তমান, যথা-ক্ষিপ্ততা, মচতা, বিক্ষিপ্ত, একাগ্রতা ও নিরুদ্ধতা। ক্ষিপ্ত ও মৃঢ় চিত্তে যোগ অসন্থব; বিক্ষিপ্ত চিত্তে যোগের আরন্ত। বিকিপ্ত চিন্তকে 'ক্রিয়াযোগের' • হারা একাগ্র করিতে হয় : চিন্ত একাগ্র হইলে সাধক তবেই প্রকৃত যোগের অধিকারী হন-কারণ, একাগ্র ও নিরুদ্ধ চিত্তই যোগের উপযোগী এবং অভ্যাস ও বৈরাগ্যের ছারা চিত্তবৃত্তির নিরোধ হইতে পারে। এই চিত্তবৃত্তির নিরোধ ছারা সমাধি ও সিদ্ধির নামই যোগ।</p>
+<p>তবে, এখানে একটি প্রশ্ন উঠিতে পারে যে চিন্তবুত্তির নিরোধের সঙ্গে সঙ্গেই জ্ঞানেরও নিরোধ হয়, কারণ চিত্তবৃত্তিই জ্ঞান প্ররণ এবং জ্ঞানের নিরোধ হইলে আত্মার নিত্যন্দের ব্যাঘাত ঘটে, কারণ আত্মা জ্ঞান স্বরূপ। ইহার উদ্ভের, উক্ত জ্ঞান প্রকৃতিজ, চিত্তবৃত্তির নিরোধের সঙ্গে সঙ্গে প্রকৃতিজ এই খণ্ড-জ্ঞানেরই নিরোধ হয়, কিন্তু আত্মার স্বরূপ যে পূর্ণজ্ঞান তাহা নিত্য, প্রকৃতি-চুষ্ট নহে। যোগ-উপদেষ্টা পতঞ্জলি বলিতেছেন, চিত্তবৃত্তির একান্ত নিরোধ দারা প্রকৃতি ও পুরুষ—জগতের এই হুই তদ্বের স্বরূপ বোধ হয়, আর সেই স্বরূপ-জ্ঞানই আত্মা। সে আত্মা কেমন ? গীতাকারের কথায় বলিতে হয়---<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">2</a></sup></p>
+<p>204</p>
+<p>দর্শনপরিচয</p>
+<p>"ন জায়তেশ্ৰিয়তে বা কদাচিয়ায়ং ভূত্বা ভবিতা বা ন ভূয়ঃ।</p>
+<p>আলো নিত্য: শাশ্বতোৎরং পুরাণো ন হক্ততেহস্তমানে শরীরে ॥"</p>
+<p>--গীতা. ২।২•শ লোক।</p>
+<p>-সকল জীবের হান্যন্থিত মণিকোটায় যে আত্মার বস্তি,</p>
+<p>“ৰুৱা মৃত্যু নাহি তার দেহের মতন</p>
+<p>বার বার নাহি ক’রে জনম গ্রহণ।</p>
+<p>পরিণাম শৃস্ত আত্মা, নাহি বুদ্ধিক্ষয়,</p>
+<p>শরীর হইলে নষ্ট, বিনষ্ট না হয়॥"—"স্বধাকর" গীতা।</p>
+<p>এই আত্মসাক্ষাৎকারই পাতঞ্জলোব্দ যোগের চরম অবস্থা, সমাধি-</p>
+<p>প্রজ্ঞার পরম পরিণতি। আত্মদর্শন হইলেই পুরুষ স্বরূপে অবস্থান করেন,</p>
+<p>হুৰ্থ ও হংধের অতীত কৈবল্য * অবহা প্রাপ্ত হইয়া জীব মুক্তি লাভ</p>
+<p>করে ।</p>
+<p>মহর্ষি পতঞ্জলি যোগশন্দ বিশেষ অর্থে ব্যবহার করিয়াছেন। 🗇 জল প্রদর্শিত যোগ অর্থে সংযোগ নছে বরং বিয়োগ বা উদ্যোগ বুঝায়। পাতঞ্জলের ‘ভোঞ্ববৃত্তিতে’ উক্ত হইয়াছে—</p>
+<p>“পুং প্রকৃত্যার্বিয়োগো &gt; পি যোগ ইত্যুদিতো যয়া” -প্রকৃতি ও পুরুষের যে বিয়োগ বা বিবেকজ্ঞান বা পার্থক্যজ্ঞান পাতঞ্জল শান্ত্র তাহাকেই যোগ বলে। 'পাতঞ্জলদর্শনে যোগশব্দে ঈশ্বরের সহিত জীবের সংযোগ বুঝার না, কিন্তু চিন্ত নিরোধের উদ্যোগ বা ব্যাপার</p>
+<p>* "Kaivalya, from Kevala ( কেবল) alone, means the isolation of the Soul from Universe ( objective world-apie) and its return to itself and not any other else"-Prof. Max Muller in "Indian Philosophy."</p>
+<p>পাঁডপ্রজন্মশ্রি (process) बांख दक्षांब'-- "दक्षित्र स्वार्थ)।" • भूतांगांति मांख अरह কিন্ধ যোগনৰ বাপিক অৰ্থে, সংযোগ অৰ্থেই, ব্যবহৃত হইয়াছে ! মুনি যাজ্ঞবন্ধ্য বলিয়াছেন---</p>
+<p>“সংযোগোযোগ ইত্যক্তো জীবাত্ম পরমাত্মনো:।” --জীবান্থা ও পরমান্থার যে সংযোগ তাহারই নাম যোগ; অবশ্ব ইহা সংযোগ, প্রযন্থ বা উদযোগ ভিন্ন সিদ্ধ হয় না। গীতায় শ্রীভগবান বলিয়াচেন-</p>
+<p>“সর্বভুতস্থমাত্মানং সর্বভূতানি চাত্মনি।</p>
+<p>ঈক্ষতে যোগযুক্তান্থা সৰ্বত্ত সমদর্শনः ॥”</p>
+<p>--গীতা, ৬া২৯শ স্নোক।</p>
+<p>-- সর্বত্ত সমদৃষ্টিশীল, সমাহিত চিত্ত যোগী সমন্ত ভূতে আত্মাকে 'এবং ভূতগণকে আত্মাতে অবলোকন করেন। সমস্ত ভূতে যে আত্মা বিরাজিত-যোগসিদ্ধ যোগী যাঁহাকে দর্শন করেন, তিনি পরমাত্মা ( ভগবান) ভিন্ন আর কে? যোগীর এই যে সিদ্ধ-অবস্থা, এ অবস্থার বিষয় শ্রীমন্তাগবতকার আরও স্পষ্ট নির্দ্ধেশ দিয়াছেন, যথা—</p>
+<p>আত্মানমত্র পুরুষোৎব্যবধানমেকম</p>
+<p>অম্বীক্ষতে প্রতিনিবৃত্ত গুণ প্রবাহ: ॥ ** Yoga in the Philosophy of Patanjali does not mean union with God or anything, but effort ( Gyanny ), pulling oneself together, exertion, concentration. The idea of absorption into the supreme Godhead (798) orms no part of the Yoga theory -Prof. Max Muller in "Indian Philosophy".</p>
+<p>চলন্দ্রপারচয</p>
+<p>সোহপ্যেতরা চরমরা মনসোনির্ত্তা</p>
+<p>তন্মিন মহিয়াবসিত: স্বথতঃথবাছে ॥"</p>
+<p>--- শ্রীমন্তাগবত, া২৮।৩৫-০৬ সেকি।</p>
+<p>---সে অবস্থায় প্রকৃতির প্রবাহ নিবন্ত হইলে, পুরুষ অথও অব্যবধান ( ধ্যান, ধ্যাতা ও ধ্যেয়ের ভেদহীন ) আত্মাকে দর্শন করেন এবং চিত্তরভির চরম নিব্রন্তিতে স্থথ ছ:থের অতীত মহিমময় ব্রদ্ধস্বরূপে প্রতিষ্ঠিত হন।</p>
+<p>ভগবান পতঞ্জলি যোগ শিক্ষাকরে চিত্তপ্রসাধন অর্থাৎ চিত্তনির্দ্মল করিবার উপায় ব্যক্ত করিয়া যোগের আটটি সাধন-আকের ( অর্থাৎ “বুত্তিলয়” নামক চরম-যোগের পূর্ব্ব-সাধক বা করণ) বর্ণন করিয়াছেন। অষ্টম সাধন-অঙ্গের মধ্যে বহিরঙ্গ পাঁচটি ও অস্তরঙ্গ তিনটি।</p>
+<p>(ক) বহিরত সাধন-অঙ্গ, যথা-</p>
+<p>यम् (abstinence)</p>
+<p>21 FART (obligation to perform certain acts)</p>
+<p>আসন (special posture for meditation)</p>
+<p>entitiata ( regulation of the breath )</p>
+<p>e evoltets (abstraction of the organ from their natural functions)</p>
+<p>(খ) অন্তরক সাধন-অঙ্ক, যথা----</p>
+<p>&gt; vizei (steadfastness)</p>
+<p>al anta (contemplation)</p>
+<p>•1 ज्यादि ( meditation )</p>
+<p>WITCH BEATING</p>
+<p>যম, যথা----</p>
+<p>আहिश्मा (abstenence from slaughter &amp; evil action ).</p>
+<p>२। जजा ( abstinence from falsehood )</p>
+<p>৩। আন্তের বা আচৌর্য ( abstinence from theft )</p>
+<p>उन्नहर्ग ( abstinence from inconstinence )</p>
+<p>৫। অপরিগ্রহ ( অর্থাৎ ত্যাগশক্তি, ভোগ্যবন্থর গ্রহণে আশক্তি</p>
+<p>जाग, जश्र-abstinence from accepting )</p>
+<p>নিয়ম, যথা----</p>
+<p>বাহ ও অন্ত:শে৳ ( অর্থাৎ শুদ্ধ থাকা-purification )</p>
+<p>२। मल्डांव ( जन्ति-contentment )</p>
+<p>ও। তপস্থা (penance)</p>
+<p>8। जाशांग (study of the Vedas, carienta, मन ७ वन)</p>
+<p>৫। जेवातांभागनां ( devotion to God )</p>
+<p>যেভাবে স্বিরভাবে অধিকক্ষণ স্থথে বসিয়া থাকিতে পারা যায় তাহাঁর নাম আসন।2 অনেকে হয়ত বলিবেন 'বিলক্ষণ ! আমাদের স্থাধ কাজ নাই, যোগের আসন করিরা স্থির হওয়া ত দুরের কথা অন্থিরই হইতে হয়।' কিন্তু, কোন ভয় নাই--আৰু বাহা কষ্টকর, অজ্ঞান ৰশত: কাল তাহাই স্থপায়ক হয়, ইহা কিছু নুতন কথা নয়। শিশু</p>
+<p>সম্বরোপাসনা করিতে হইলে কারিক, বাচিক ও মানসিক সমস্ত ব্যাপারই ঈশবে অর্পণ করিবে। বখন যে কার্য্য করিবে, জনের প্রতি দৃষ্টি না রাখিয়া, হুথের অনুসন্ধান না করিয়া, সমস্ত কার্য্যাই সেই পরমগুরু পরমেশ্বরে সমর্পণ করিবে। সকল সময়ে কেবল তাঁহারই ধ্যানে রত থাকিবে-তোমার সমাধি লাভ হটবে।"--"চরিতাভিধান।"</p>
+<p>২। "তিরস্থমাসনম"-পাতপ্রতা, ২র পার ৫৬শ পুরে। প্রথমে হামা দিতে থাকে, দাডান তথন তাহার পক্ষে বড়ই কউসাধ্য ব্যাপার, তাই বলিয়াসে যথন আবার বড হয় তখন সে কিছু হামা টানিতে থাকেনা এবং দাঁডানও তখন তাহার পক্ষে তেমন একটা কষ্টসাধ্য কাজ নয়-কিন্তু যা'ক সে কথা। কথা হইতেছিল আসনের কথা, যোগের কথা: পদ্মাসন, সিদ্ধাসন প্রভৃতি আসন বিভিন্ন প্রকার ও সক্ষত্ত চৌরাশী আসন আছে।</p>
+<p>এই আসন ক্রয়ের পর স্বাস ও প্রশ্বাস উভয়ের গতি সংযত হইয়া যায়, ইহাকে 'প্রাণায়াম' বলে-প্রাণ + আয়াম, অর্থাৎ প্রাণ-বায়কে সমাকরণে সংযত করণ, প্রাণ ইচ্ছাধীন হুইলে চিন্ত সহজেই অমুকুল বা স্থির হয়। ইন্দিয়গণ যখন সাধাৰণ ভাবে নিজ নিজ গ্ৰহণীয় বিষয় পৰিত্যাগ কৰিয়া চিত্তের,অন্ধগত•হইয়া তাহার স্বরূপ গ্রহণে তৎপর হয় সেই অবস্থাকে ‘প্রত্যাহার’ বলে।</p>
+<p>চিত্তকে কোন বিশেষ স্থানে বন্ধ করিয়া রাখার নাম ‘ধারণা’ ও সেই বস্তু বিষয়ক জ্ঞান স্থায়ী হইয়া নিয়ত এক 👘 চিত্তে স্থির হইলে তাহাকে ‘ধান’ বলে। ধ্যান যথন ধ্যেয় বস্তুকেই উদ্ধাসিত বা প্রকাশিত করিয়া ধ্যান, ধ্যেয় ও ধাতা এই তিনের ভেদ লপ্ত করিয়া দেয় ( অর্থাৎ, ‘আমি ধ্যান করিতেছি’ ইত্যাদি প্রকার ভেদ-জ্ঞান লুপ্ত করিয়া দেয়) ও চিত্তবৃত্তি যখন থাকিয়াও না থাকার স্থায় ভাসমান হয়, তখন তাহা 'সমাধি' আথ্যা প্রাপ্ত হয়। সমাধি চুই প্রকার, 'সম্প্রজ্ঞাত-সমাধি' ও 'সমাধি-প্রজা'। একাগ্রচিন্তের যোগের নাম সম্প্রজাত, অর্থাৎ নির্মাল চিন্ত অভিমত বস্তুতে তশ্বর হইলে তাহাকে সম্প্রজ্ঞাত যোগ বলে, কারণ ধ্যেয়-বস্তু তৎকালে সমাকস্কপ জানিতে পারা যায়। নিরুদ্ধ চিত্তের বোগের নাম সমাধি-প্রজ্ঞা, ইহাকে ঋতন্তরা-প্রজ্ঞাও বলে, কারণ এই</p>
+<p>পাতজ্ঞলদর্শন</p>
+<p>খত বা সভাকেই প্রকাশ করে---ইহাকে অসম্প্রজাত-সমাধিও বলা হয়, কারণ ধ্যেয়-বস্তুর বুন্ত্রিও নিরুদ্ধ হয় বা বিলীন হইয়া যায় বলিয়া তৎকালে তাহার কিছুই জানা যায় না, তাহার সমস্ত বুত্তি তিরোহিত হয়, শুধু সংস্কার মাত্র অবশিষ্ঠ থাকে—ইহাই বোগের চরম অবস্থা। চিত্ত পুনরায় তথন প্রকৃতিকে আশ্রা করে, ভোগায়ত দেহেরও তথন আর আবশ্যক থাকে না এবং এইরপে প্রকৃতি নিযুক্ত হইলে সৎ চিৎ আনন্দময় পুরুষও সম্পূর্ণভাবে নিঃসঙ্গ হন অর্থাৎ প্রকৃতির বন্ধন হইতে মুক্ত হন, আর তাঁহার শরীর হয় না, জন্ম মৃত্যু হয় না, তথে তুঃথের আগুন্ত ভোগ কবিজেও হয় না।</p>
+<p>সাধনাবস্থায় যোগাভ্যাসের ফলে যোগীর কতকগুলি অলোকিক শক্তির সঞ্চার হয়, ইহাদিগকে ‘বিভৃতি বা সিদ্ধি’ ( occult power ) বলে। পাতঞ্জলদর্শনের তৃতীয় পাদে সিদ্ধির সবিস্তার উল্লেখ আছে: যোগ সাধনার পক্ষে এই সকল মোটেই সহায়ক নহে, অস্তরায় স্বরূপ। সমাধি-রহিত যোগীর পক্ষে এই সকল সিদ্ধি বিভৃতি বলিয়া গণ্য হয়, কিন্তু সমাধিযুক্ত যোগীর পক্ষে ইহারা উপসর্গ মাত্র, ইহারা তাঁহাদের কিছুই ক্ষৃতি করিতে পারে না, বরং সহায়করপে কার্য্য করে।</p>
+<p>বস্তুত:, বাহু বিষয় হইতে মনকে আরুষ্ঠ করিয়া ‘চিন্তু’ ( চিন্তুনীয় ) পরমার্থ বিষয়ে তাহাকে নিবেশ করিবার পুন: পুন: প্রচেষ্টাকে যোগান্ডাস বলে। চিন্ত বন্ত চুই প্রকার, 'ঈশ্বর ও অক্সান্ত তব্ব'-- ঈশ্বর, চৈতন্ত ও অপরিণামী এবং অক্সাক্স তত্ত জড় ও পরিণামী। পরিণামী তত্ত্বকে অপরিণামী এবং অনাত্মাকে আত্মা মনে করার নামই ‘বন্ধন’। সমাধি দারা চিত্তের ষ্টের্য্য সম্পাদিত হইলে যোগীর বন্ধন বিনষ্ট হয়, ত্রিতাপের</p>
+<p>দর্শনপরিচয় লয় হয় ও পরিগামী ও আত্মার ত্বরণ বোধ ঘটে। অন্তষ্টের বিনাশ তখনই হয় এবং অন্ত নষ্ঠ হইলে স্টেও আর হয় না--যোগী মুক্তি বা কৈবন্য পান---আর এই বিশেষ অবস্থায়েই চিৎশক্তি ( পুরুষ) ব্দরণে প্রতিষ্ঠিত হন। যোগশাস্ত সম্বন্ধে তাই কথিত হইয়াছে---</p>
+<p>“আলোক্য সর্বন্দান্তাণি বিচাব্য চ পুনঃ পুনঃ।</p>
+<p>ইমমেকং স্থানিপরং যোগশাস্ত্রমতং তথা ॥</p>
+<p>যন্মিন যাতি সৰ্ব্বমিদ্বং জাতং ভৰতি নিশ্চিতম।</p>
+<p>তন্মিন পরিশ্রম: কার্য্য: কিম্ব্রুৎ শান্ত্রভাষিত্র ॥”</p>
+<p>----শিবসংহিতা, ১১৮শ স্তত্ত।</p>
+<p>---সর্ববশান্ত দর্শন করিয়া এবং পুন: পুন: তাছার বিচার করিয়া এই মাত্র:নিশ্চয় করা হইয়াছে, এবং যোগশাস্ত্রেরও এই মত, যে যাহাতে সমস্ত পদার্থ গমন করে ও থাঁহা হুইডে জন্ম প্রধানত: তাঁহাকে জানিবার জন্স পরিশ্রম করাই কর্ত্তব্য—শান্ত্রলিখিত অন্তান্ত বিষয়ের আলোচনা করিয়া কালকেণ করার কি প্রয়োজন আছে ? একমাত্র ঈশ্বরোপাসনা বারাই জীব এই বিভূকে জানিতে পারে ও স্বস্বরূপে প্রতিষ্ঠিত চইতে পারে। মহর্ষি গতঞ্জলি বর্ণিত এই বিচু বা ঈশ্বর নিত্য ও নিরতিশয় -- অনাদি ও অনন্ত। তিনি সর্বজ্ঞ এবং তিনিই জ্ঞানের পূর্ণ প্রতীক। “অরতার চূড়াত যেমন পরমাণু, বৃহত্বের শেষ সীমা যেমন আকাশ--- পরমাণু হইতে কুন্ততর এবং আকাশ অপেকা বৃহত্তর কোন জিনিবেরই বেমন করনা করা যার না, ডেমনই জ্ঞান-শক্তির অরতার সীমা কুত্ত জীব এবং ঐ জান-শক্তির আডিশযোর পরাকাটা ঈশ্বর।” ›</p>
+<p>"ওঁ নমো তগৰতে বাহুদেবায়।" ১। "চরিতাভিধান"--উলেন্দ্রচন্দ্র মুখোগাধ্যার।</p>
+<p>ভায়ের কথা উত্থাপন করিলে ত্বত:ই অজ্ঞতা-প্রস্ত অভ্যায় প্রসন্তই আসিয়া পডে। মৈয়ায়িকের প্রতি আবহুমানকাল হইতে বিজ্ঞপবাক্য- বাণও কিছু কম বৰ্ষিত হয় নাই।</p>
+<p>“ৰীয়ং করনমেব শান্তমিতি যে জানন্তি তে তার্কিকা:।”</p>
+<p>-- স্থায়শান্তের আলোচনায় নিজ নিজ করনাকে শান্ত বলিয়া যাঁহারা বিবেচনা করেন জনসমাজে তাঁহারাই তার্কিক বলিয়া পরিচিত—ইহাই নৈয়ায়িকদিগের প্রতি "চৈতন্সচল্লোদর" নাটক প্রণেতা কবি কর্ণপুরের বিজপোক্তি। এমন কি পুরাণেও উক্ত হইয়াছে---</p>
+<p>"আম্বীক্ষিকীমধীয়ান: শার্গালীং যোনিমাপ্লু য়াৎ।"</p>
+<p>– আম্বীক্ষিকী বা ভায়-বিভা অধ্যয়ন করিয়া লোকে ধুর্ত্তের প্রতীক শৃগালম্ব প্রাপ্ত হয়। ইউরোপের দর্শন-বিজ্ঞানের বিভৃতির ‘লৌলুসে’ আমরা এখনও স্থায়শাস্ত্রের প্রতি বিদ্ধুপ করিয়া অনেক কিছুই বলিয়া থাকি, যেমন--</p>
+<p>“তৈলাধার পাত্র কিন্থা পাত্রাধার তৈল ?”---অথবা,</p>
+<p>"তাল চিপ করিয়া পড়ে, না পড়িয়া চিপ করে ?"---অথবা,</p>
+<p>“পৰ্বতো বহিমান ধুমাৎ” না “পৰ্বতো ধুমমান বহে: ?”</p>
+<p>- এমনই আরও কত কি; কিন্তু এই গুলির প্রত্যেকটিই যে স্থান- শান্তের এক একটি তত্ত্ব নিরূপক প্রান্ধন দৃষ্টান্ত এবং জ্ঞান নির্ণয়ের হেতৃ, তাহা</p>
+<p>দর্শনপরিচয ধীৰভাবে বিবেচনা করিবার মত শিক্ষা আমাদের নাই এবং সে চেষ্টাও , আদরা অনেকদিন পূর্ব্বেই ত্যাগ করিয়াছি। বস্তুতঃ, যে শান্ত্রের হারা জ্ঞান কি এবং অজ্ঞানই বা কি, উভয়ের রূপ ও পার্থক্যের স্বরপ বুঝিতে পারা যায় তাহাই স্থায়শাস্ত। ‘প্রমাণ’ কাহাকে বলে, কিরপে জ্ঞানের প্রামাণ্য ও অপ্রামাণ্য ব্রিতে পারা যায়, প্রকৃত জ্ঞান আমরা কিরপে লাভ করিতে পারি, কিরপই বা দোষ থাকিলে যথার্থ জ্ঞানোদয় আমাদের হয়না প্রভৃতি, যাহা অন্সান্ত শাস্ত্রগ্রন্থ একাস্ক উপেক্ষণীয়, এবস্বিধ বিষয়গুলি যে শাস্ত্রে বিশেষভাবে বিচার করিয়া সিদ্ধান্ত কিরা হইয়াছে তাহার নাম ন্তায়শীন্ত। বস্তুতঃ যে তত্ত্বসমূহের নির্ণন্ন ব্যতিরেকে কোন শান্ত্রেরই একান্ত বৎপত্তি লাভ করিতে পারা যায় না, সেই জ্ঞান-প্রমাণ্য-তত্ত্বের নির্ণয় যে শাস্ত্র-পাঠে করিতে পারা যায় সেই শাস্ত্রই ক্রায়শাস্ত্র বলিয়া থাতে।</p>
+<p>পাশ্চাত্য দর্শন, জ্ঞানের প্রকৃষ্ট তত্ত্ব-কথনে নীরব। পাশ্চাত্য দর্শনে জ্ঞানের চরম ব্যাখ্যা অন্নভৃতি (introspection)। “মণিরত্নমালায় ভগবান শঙ্কর স্বামী বলিতেছেন, "বোধোহি ক:---যন্ত বিমুক্তি হেতৃ:।"--- জ্ঞান কি ? যাহা মুক্তিলাভের উপায় তাহাই জ্ঞান। অর্থাৎ, বাহার দারা সর্বভূতান্তরাত্মা “ব্রহ্মকে” জানা যায়, দেখা যায়, লাভ করা যায়, তাহাই জ্ঞান; এবং এই জ্ঞানই মুক্তির হেতু-- "জ্ঞানাৎ মুক্তি"।</p>
+<p>শুতি তাই বলিতেছেন—</p>
+<p>“নিত্যোহনিত্যানাঞ্চেতনন্চেতনানা-</p>
+<p>মেকো বহুনাং যো বিদধাতি কামান।</p>
+<p>তমাত্মন্থং যে২ন্থপগ্ৰন্থি ধীরা-</p>
+<p>জেষাং শান্ধি: শাৰতী নেতরেষাম ॥"</p>
+<p>जा राजने ज</p>
+<p>সকল অনিত্য বন্ধর মধ্যে বিনি একমাত্র নিত্য. চেতনপদার্থ. সকলের যিনি একমাত্র চৈতন্তের হেতৃ, যিনি এক হইয়াও সকলের কামনা পূর্ণ করেন, তাঁহাকে যে সকল পণ্ডিত ব্যক্তি আত্মন্ত জানিয়া সাক্ষাৎ প্ৰত্যক্ষ করেন তাঁহারাই নিত্য-শান্তি অর্থাৎ মুক্তি বা কৈবল্য প্রাপ্ত হন : অন্ত আর কেহই এই নিত্য-শান্তি পাইবার অধিকারী নছে। ভক্তিও জ্ঞান-ভিন্ন বা জ্ঞান-শন্ত নহে, ভিত্তি 'সমিৎরপা'।</p>
+<p>পুর্ব্বেই উক্ত হইয়াছে যে “আম্বীক্ষিকী” ক্লায়দর্শনের অপর আর একটি নাম। অতু অর্থে পশ্চাৎ এবং ঈক্ষা অর্থে দর্শন-অর্থাৎ, শ্রবণের পর আত্থার মনন বা আলোচনার নাম ‘অন্বীক্ষা’। জায়শান্ত অন্বীক্ষার নির্ব্বাহ করে বলিয়া তাহার নাম আশ্বীক্ষিকী। ক্রায়দর্শনের ভাষ্মকার বাংস্তায়ন অন্বীক্ষিকী-বিছাকে সকল বিছার প্রদীপরূপে (Science of Sciences) বলিয়া বর্ণনা করিয়াছেন। তিনি বলিয়াছেন, "সেয়মান্বীক্ষিকী---</p>
+<p>প্রদীপ: সর্ব্ববিন্থানামুপায়: সর্ব্বকর্ম্মণাম্।</p>
+<p>আশ্রাঃ সর্বধর্মাণাং বিভোদ্দেশে প্রকীর্ত্তিতা ॥”</p>
+<p>-বাৎস্থায়ন, স্থায়ভায়। -- জায়শাস্ত্র সর্ববিছার প্রদীপস্বরূপ, সর্বকর্ম্মের উপায় ও সর্ব ধর্ম্মের আশ্র। কিন্ধু এমন যে ক্লায়শান্ত্র, ইহার প্রতি অহেতৃক উপেক্ষা করিয়া অনেকেই ধলিয়া থাকেন, 'এত স্থায়ের কচ্ কচিতে কাজ কি বাপু ! প্রচলিত বিজ্ঞানাদি শান্তের অনুশীলন করিলেই যথন জগতের প্রায় স্কল<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">3</a></sup> ৰিষ্তমান। ইংসংসারে সকল বিষয়ই আত্মার প্রয়োজন সাধক ; সমন্ত বন্ত আত্মার্থ বলিয়াই প্রিয়, আত্মার অভিল্যিত সম্পাদক বলিয়াই আমরা ধন, এখাগ্য, বন, স্ত্রী, পুত্র পরিবার প্রভৃতি সকলই ভালবানি। কাজেই আজ্মাই নিরতিশর প্রিয়, আজ্ম অপেক্ষা প্রিয়-বন্তু নাই। বহুদারণাক উপনিষদ্ধ বলিতেছেন---</p>
+<p>“ন বা আরে ( মৈত্রেরি।)</p>
+<p>সর্বান্ত কামায় সর্বাং প্রিয়ং ভবতি,</p>
+<p>आखानछ कामांच मर्दर लिया जवणि ।"</p>
+<p>--- त्रमांत्रनाक, २।४।१ म र्वाश्म। হুতৰাং এই আত্মতত্ব না জানিয়া বাঁছাৱা আত্মার প্রীতিসাধক বিষয়গুলি জানিতে ইচ্ছা করেন তাঁহাদিগকে মোহান্ধ বই আর কি বলা যাইত পারে ? তাঁহাঁদের এহেন যুক্তিজাল বিন্তার করা একান্তই হাস্তা? আর এক কথা, দেশে দেশে প্রথিতয়শা "মনীষিগণ যে ভারতীয়ন্দলি সমধিক আন্থাবান ও ভক্তিমান, যে ভারতীয়দর্শন বৃদ্ধির নির্মাণতা- সম্পাদনের উপায়, প্রতিভার আকর, তর্কের ' লীলাক্ষেত্র, আত্মজ্ঞানের উৎস, মুক্তির সোপান এবং মুক্তাভন্নরোগের অদ্বিতীয় মহোষধ, যে ভারতসন্তান সেই ভারতীয়দর্শনের অন্থশীলনের জন্স যত্ন ও পরিশ্রম করিতে পরান্থথ তাঁহাকে বিচারষ্ট ভিন্ন আর কি বলা যাইতে পারে। দর্শনশান্ত্রকে দুর হইতে ব্যাত্তরূপে কল্পনা করিয়া ভীত হইবার কোন প্রবোজন নাই। সাংসপুর্ব্বক নিকটে গেলে দৃষ্ট হইবে যে, উহা &gt;। স্তায়দর্শনের আলোচনার তর্ক শক্তি বৃদ্ধি পার বলিয়া এই দর্শনের অপর আর এক নাম “তৰ্কশান্ত্ৰ”। anter a ব্যান্ত্র নহে, পরস্থ বিচিত্রবর্ণশোভিত সুর্ষ্টি। উহা হইতে তীক- नथनः होचाउत चत्र नाहे, रकुपुर्वक उहाक लाहन कतिल पृष्टिकत স্বমধুর ক্ষীর পাওরা যাইবে-- "আলঙ্কসে বদ্বয়িং তদিদং স্পর্লকমং রক্তম"---যাহাকে অগ্নি বলিয়া আশঙ্কা করিতেচ, তাহা অগ্নি নহে,* ज्यार्थात्रा तुख ।" +</p>
+<p>স্তায় দর্শন মহযি অক্ষপাদ গোতম প্রণীত। ‘অক্ষপাদ’ মহযি গোতমের আর এক নাম; এই জন্স তাঁহার প্রবর্ত্তি দর্শনকে অক্ষণাদ দর্শনও বলে। অক্ষপাদীয় ক্লায়স্তুত পাঁচ অধ্যায়ে বিভক্ত এবং প্রত্যেক অধ্যায়ে চুইটি করিয়া পরিচ্ছেদ বা আহিক আছে। ন্তায়দর্শনের হত্ত সংখ্যা ৫২৮টি। বাৎস্যায়ন প্রণীত "ক্লায়-ভাষ্ম", উদ্বোতকরের "ক্লায়- বার্ত্তিক", মলিনাথের "নিষ্ণটকা", জয়স্তভট্টের "স্থায়মঞ্জরী" ও 'স্থায়- বার্ত্তিকের বাচম্পতি মিশ্র রুত "তাৎপর্য্যটীকা" ও উহারই উদয়নাচার্য্য প্রণীত “তাৎপর্য্য পরিতদ্ধি” প্রভৃতি ফ্রায়দর্শনের অনেকগুলি উৎরুষ্ট প্রাচীন গ্ৰন্থ প্ৰচলিত আছে।</p>
+<p>ইহা বাতিরেকে ‘ক্রায়দর্শনের’ প্রমাণতন্ত্র সংক্রান্ত নবাক্সায়শাস্ত্র বাঙ্গালী জাতির গৌরব স্বরূপে দেশে দেশে আদৃত হইয়া আসিতেছে। “কুত্তমাঞ্চলি”, “বৌদ্ধাধিকার”, “তত্ত্বচিন্তামণি”, “শন্দশক্তি-প্রকাশিকা”, “মুক্তিবাদ” প্রভৃতি গ্রন্থ নব্যস্তায়ের বিশেষ পরিচিত গ্রন্থ এবং রঘুনাথ শিরোমণি কৃত "দীধিতিপ্রকাশ" ও 'তন্থচিন্তামণির টীকা' হরিরাম বৃত টীকা, জগলীশ তর্কালঙ্কারের "তর্কামৃত" ও "মাথুরী", অৱমৃভট্ট বিরচিত “তর্কসংগ্রহ”, গদাধর ভট্টাচার্য্যের “গাদাধরী”,<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">4</a></sup></p>
+<p>দৰ্শন প্ৰৱিচয জ্বানন্দ সিদ্ধাৰুবাগীশের দীকা এবং ঐ টীকারই সহামেব প্সভামকর কৃত টীকা, বিশ্বনাথের "ভারকারিকা" ও "সিদ্ধান্তমক্তাবলী" এবং তাঁহার চীকাকার মারহাট্রী মহাদের দিনকরের নাম সকলই বিশেষভাবেই শউলেথযোগা। মিথিনার পক্ষধর মিশ্র ও তাঁহার শিশ্ব বাস্থদেব সার্বভোম, নব্বীপের এই ভইজন অনন্যসাধারণ নৈয়ারিকের শিশ্ব, রখনাথ শিরোমণিই নব্য-ক্লায়ের প্রবর্ত্তক হিসাবে ভারতের যাবতীয় নৈয়ায়িকদিগের পজ্য । চেমন গ</p>
+<p>ক্লায়দর্শনের মতেও সংসার চংখময়। স্থথ চংখামুবিদ্ধ, অতএব সুথকেও এক প্রকার তুংথ বলিয়া গণ্য করা উচিত। “নহি সুখং হুংখৈৰ্বিনা লভ্যতে"-- হুংখের কশাঘাত না থাকিলে জগতে স্থখের এত আদণ্থ হইত না। জন্মিলেই চু:খ, কাজেই চু:খের নিবারণ কল্পে জন্মগ্রহণ রহিত করিতে হইবে। অন্মের হেতৃ প্রবৃত্তি, প্রবৃত্তি ধর্মাধর্ম্বের কারণ, ধর্ম্মাধর্ম্ম স্থুখ ডু:থের কারণ; জন্ম না থাকিলে ফল ভোগ হয় না, অতএব কর্মফল জন্মের কারণ। বস্তুতঃ, জীব প্রবৃত্তির বশে কর্ম্ম করে এবং তাহারই ফলে তাহাঁকে জন্মগ্রহণ করিতে হয়। প্রবৃদ্ধির হেড কি? প্রতির হেতৃ দোষ। দোষ ত্রিবিধ, রাগ অর্থাৎ আসক্তি, ত্বের ও মোহ অর্ধাৎ প্রমাদ-এই তিনটি ভিন্ন কোনও বিষয়ে জীবের প্রবৃত্তি জন্মে না। আবার, এই লোমের হেড কি ? লোমের হেড মিথ্যাজ্ঞান : কাজেই এই মিথ্যাজ্ঞানের উচ্ছেদ সাধন করিতে না পারিলে হুংখের একান্ত নিরুত্তি হয় না। শরীর ও ইক্রিয়াদির সহিত সম্বন্ধ থাকিলে চুংথের একাস্ত নিরুত্তি হইতে পারে না: অতএব, আম্বাকে শরীরাদি হইতে পৃথক করিতে হইবে এবং এই অবস্থায় উপনীত হইলেই আত্মার মুক্তি। আত্মাকে পাষাণাদি জড়- পদার্ধের স্থায় স্থথ-তু:থের ও জ্ঞানাদির অভীত করিতে হইবে; বস্তুত:,</p>
+<p><em>Scan pages 43–63 of the <a href="https://archive.org/details/in.ernet.dli.2015.337171">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p44-1">
+<p>युक् बाजू + वड, - (बात, "युक्ति नमा(ब)"-'addition' नरह ।&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>ক্রিয়াবোগের অঙ্গ তিনটি—তপঃ, সাধ্যায় ও ঈষর-র্জনিধান।&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>জ্ঞাতব্য বিষয় জানিতে পারা যায় ( ? ) তথন দর্শনশাস্ত্র-প্রতিপান্থ আত্মা বা মুক্তি বা ব্ৰন্ধকে না জানিলেই বা ক্ষতি কি 🖓 আপাত দৃষ্টিতে বুক্তি বেশ সমীচীন বোধ হইলেও এই প্রকার উক্তিতে বেশ একটু অন্ততরস&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>"জীগোগাল বহু মল্লিক কেলোশিগ্," ৰক্ষুতা—মঃ মঃ চক্ৰকান্ত তৰ্কালছার।&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. সাংখ্যাদর্শন">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. সাংখ্যাদর্শন
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. ন্যায়দর্শন">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. ন্যায়দর্শন
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

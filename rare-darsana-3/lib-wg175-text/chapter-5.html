@@ -1,0 +1,619 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. पहिला अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 पहिला अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 पहिला अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: पहिला अध्याय<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 पहिला अध्याय<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>पहिला अध्याय</p>
+<p>मनुष्य की उप-जातियाँ</p>
+<p>हमारी भाषा में जाति भी एक विचित्र शब्द है। यह इतने विभिन्न अर्थों में प्रयक्त होता है कि इसके लिये विदेशी भाषात्रों में कोई एक पर्य्याय मिल ही नहीं सकता । हम अंग्रेज जाति, हिन्दू जाति, राजपूत जाति, जाह्य जाति आदि शब्दो का प्रयोग करते हैं। यह स्पष्ट है कि इन प्रसङ्गों में 'जाति 'का अर्थ एक नहीं है। अंग्रेज जाति, जर्मन जाति कहते समय हमारा तात्पर्य्य ‘राष्ट्र’ से रहता है, जो घंमेजी के ‘नेशन ' का पर्य्याय है । हिन्दू और मुस्लिम, इसाई और वौद्ध सम्प्र- दाय हैं। अतः इस प्रकरण में ' जाति ' का प्रयोग एक सम्प्रदाय विशेष के खनुयायियों के लिये होता है। राजपूत या जाट कुछ ऐसे मनुष्य हैं जिनमे खान पान आचार आदि में वहुत कुछ समता है. जो आपस मे विशेष नियमों के अनुसार वैवाहिक सम्बन्ध करते हैं और जो अपने को एक या एक से अधिक विशिष्ट व्यक्तियों के वंशज मानते हैं। इस प्रकार यह शव्द अंग्रेजी के ‘ट्राइव’ या ‘छैन’ का समानार्थक हुआ। ब्राह्मग्र, कायस्य आदि वर्ण या उपवर्ग है। इन नामों के साथ मिलनेपर जाति शब्द अंग्रेजी के 'कास्ट' के अर्थ का वोध कराता है। यहाँ पर इस शब्द के अंग्रेजी पर्य्यायों के देने का इनता ही इप्रसिप्राय है कि यह वात स्पष्ट हो जाय कि जहाँ विदेशी भाषाओं में कई शब्दों से काम लिया जाता है वहाँ हम लोग असावधानी से एक ही शव्द का व्यवहार कर दिया करते है । इससे इसकी परिभाषा करना कठिन हो जाता है</p>
+<p>न्याय के आचाय्यों ने कहा है ‘समान-प्रसवात्मिका जातिः '--- जाति समानप्रसवात्मि है, त्रर्थात् जिन जिन का प्रसव-जन्म- समान है, एक प्रकार से होता है, वह एक जाति के हैं ! यहाँ सब कुछ ‘ प्रसव ’ और ‘ समान प्रसव ’ के अर्थ पर निर्भर है । वनस्पति और 'पूरा दोनों प्रकार के प्राखी किसी न किसी प्रकार से अपने पूर्वज के शरीर से उत्पन्न होते हैं। अतः सव की जाति एक है। माता के डिग्माणु और पिता के ग़ुककीट के संयोग से उत्पन्न होने वाले तो सभी जीव- सतुष्य, सिंह, साँप, कौन्त्रा-एकजातीय माने जाने चाहियें। इससे भी संकीर्थ चेत्र में देखा जाय तो माँ का दूध पीने वालों में, चाहे वह मनुष्य हों यां कुत्ते, चूहे हों या ऊँट, किसी भी प्रकार का प्रसवमेद नहीं देख पड़ता। 'इसलिये इस दृष्टि से तो इन सब को एक ही जाति मे परिगणित करना चाहिये। पर यह अर्थं भी वहुत व्यापक है। इसके अनुसार तो मनुष्य की भी कोई पुथक जाति नही रह जाती।</p>
+<p>यदि ' जाति ' को अंग्रे जी के 'स्पीशीज ' का समानार्थक सान लें तो प्राणिशास्त्र में इसका एक ऐसा लच्चरा मिलता है जो व्यवहार की दृष्टि से उपयोगी है। यदि यह निर्णय करना हो कि दो प्रकार के जीव एक जाति के हैं या भिन्न जातियों के तो यह देखना चाहिये कि इनमें यौन सम्वन्ध होता है या नहीं । यदि नहीं होता तो उनकी जातियाँ भिन्न हैं। यदि होता है तो यह देखना होगा कि इस सम्यन्ध से सन्तान होती है या नहीं। यदि सन्तान नहीं होती तो भी उनकी जातियाँ भिन्न हैं। यदि सन्तान होती है तो यह देखना चाहिये कि सन्तान को सन्तान होती है या नहीं । यदि नहीं होती तो उनकी जातियाँ अवश्य भिम्न हैं । इसका एक उदाहरए ऐसा है जिससे सभी परिचित हैं। घोडों और गधों में यौन सम्बन्ध भी होता है और सन्तति भी होती है पर इस सन्तति-खचर-को सन्तान नहीं होती। इसलिये घोड़े त्रोर गधे भिन्नजातीय हैं। पर किसी भी दो प्रकार के घोड़े हों उनकी वंश परम्परा बराबर चलती रहेगी। अतः सब घोड़े समजातीय हैं। इस कसौटी पर रखने से मनुष्य की दूसरे प्रकार के प्राणियों से विषम- जातीयता तत्काल प्रमाणित हो जाती है। मलुष्य मलुष्य के साथ ही यौन संबंध द्वारा वंशोत्पादन कर सकता है ।</p>
+<p>इस परख से एक वात और भी सिद्ध हुई जो वड़े महत्त्व की है। सभी मनुष्य एक जाति के हैं। रंग, रूप, वर्ण, विद्या, धन, वल, अधिकार श्रादि मे लाख भेद हों परन्त सभी प्रकार के स्त्री पुरुपों में यौन सम्वन्ध हो सकता है और स्थायी वंश परम्परा चलायी जा सकती है। समाज ने चाहे जितने भेद सान रक्खे हों पर प्रकृति को इन भेदों का पता नहीं है। उसकी दृष्टि में सब मनुष्यों की एक जाति है। विज्ञान भी ऐसा ही कहता है।</p>
+<p>ऐसा अनादि काल से चला आता है, ऐसा कोई नहीं कहता । प्राणि- शास्त्र के विद्यानों का सत है कि सतुष्य को उत्पन्न हुए तीन लाख वर्ष - या इससे कुछ थोड़ा अधिक हुआ। तीन लाख नहीं पॉच लाख या दस लाख सही, जारम्भ में सम्भवतः भिन्न भिन्न स्थानों में मतुष्य या उससे मिलती जुलती भिन्न भिन्न प्राणि-जातियाँ उत्पन्न हुईं । भूगर्भ के अध्य- यन से ऐसा ही अनुमान होता है। प्रकृति ऐसे प्रयोग करती ही रहती है। न जाने कितने खिलौने वनाती है स्त्रीर विगाड्ती है तव जाकर कोई एक स्थिर जाति बना पाती है। आज कल की सभी पुछ पचि जातियों का ऐसा ही इतिहास है। अस्तु, यह कई मनुष्यसम-पुराने राव्यो में, किम्पुरुप, किन्नर-जातियाँ उत्पन्न हुईं और फैली परन्त प्रकृति को उनमे से श्रधिकांश पसन्द न आर्या। वह तत्कालीन जीवन संग्राम का सामना करने मे असमर्थ रहीं अतः नष्ट हो गर्या । केवल एक वह जाति वच रही जो परिस्थिति के पूर्णतया अनुकूल थी। उसी के वंशज मनुष्य हैं। एक प्रश्न यह उठता है कि क्या सभी मनुष्य एक ही पूर्वजो की संतान हैं या भिन्न भिन्न ? इस प्रश्न का अर्थ यह है कि आरम्भ में मनुज्य जाति पृथ्वी के किसी एक देश में पैदा होकर वहाँ से सारे भूमगडल पर फैल गयी या एक ही साथ पृथ्वी के विभिन्न प्रदेशों में मतुष्य पैदा हुए ? इस प्रश्न का उत्तर देना कठिन है । पशुत्रों को तो कई जातियों के विषय में यह ज्ञात है कि यह अमुक प्रदेश से दसरे देशो मे फैली परन्तु मनुष्य के सम्वन्ध मे कुछ पता नहीं है। यह भी एक प्रश्न है कि यदि सब सतुष्य एक ही पूर्वजों के वंशज हैं तो वह कौ सा भाग्यशाली भू-भाग था जहाँ मनुष्य का पहिले पहिले अवतार हुआ। यह सब रोचक प्रश्न हैं। अपना लाखों वर्ष का इतिहास रोचक होना ही चाहिये। परम्तु कोई निश्चित उत्तर देना सम्भव नहीं है। इतना ही कहा जा सकता है कि यदि मतुष्य किसी एक जगह से चारो आर छिटके हैं तो उनको एक दूसरे से पृथक हुए लाखों नहां तो पचासों इजार वर्ष तो अवश्य ही हो गये। इस समय इतना ही निश्चित रूप से कहा जा सकता है कि मूल में चाहे जैसे उत्पत्ति हुई हो मतुष्यमात्र की एक जाति है।</p>
+<p>परन्तु ऐसा होते हुए भी मनुष्य मनुष्य में कई प्रकार के भेद हैं। कुछ प्रत्यच हैं, कुछ परोच, कुछ एक ही शरीर में मिट जाते हैं, कुछ दो तीन पीढ़ा मे दूर होते हैं; झुझ के दूर होने की सम्भावना में भी सन्देह है। कुछ भेद व्यक्ति व्यक्ति के विभाजक हैं, कुछ समुदाय समु- दाय के । आपस मे विद्या, बुद्धि, धन आदि अनेक प्रकार के भेद होते हुए भी सब अंग्रेजसब जर्भनों से भिन्न हैं। यहाँ जो वस्तु विभाजक है उसका नाम पृथक् राष्ट्रीयता है। इसी प्रकार और वलों के साथ राष्ट्र- भेद होते हुए भी सब मुसल्मान सब ईसाइयों से भिन्न हैं क्योंकि दोनो समुदायों मे सम्प्रदाय भेद है।</p>
+<p>राष्ट्र और सम्प्रदाय को ही मॉति एक और विभाजक भी है जो इन दोनों से भी अधिक व्यापक है। जव एक अंधेज और एक हवशी से भेंट होती है, जब एक भारतीय और चीनी से सामना होता है, भारत में ही जब एक भारतीय ब्राह्मण या राजपूत किसी डोम या भील गोंड से मिलता है, तो दोनो के चित्त में एक विचित्र भाव उठता है। एक प्रकार के अजनबीपन का अनुभव होता है। दोनों ही एक से शिचित, एक से मम्पन्न, एक ही सम्प्रदाय के अनुयायी, एक ही राज के नागरिक हो, उनके सामाजिक और राजनीतिक विचार मिलते हों, फिर भी यह भाव नहीं जाता। यह बात केवल रंग के भेद से हो नहीं होती । अमेरिका में ऐसे हबशो हैं जिनके कुल वहाँ आज १५०-२०० वर्ष से रह रहे हैं। उनके और अमेरिका के अँप्रेजो के रंग में वहुत कम भेद है। भारत के वहुत से ब्राह्मण चत्रियों का रंग गोंड भील के रंग से अधिक गोरा नहीं होता । फिर भी मेद का अनुभव होता है और खिचाव होता है।</p>
+<p>इस अनुभूति के कुछ कारण तो प्रत्यत्त हैं। इनमें सव से पहिला स्थान रंग का है। कुछ मनुष्य-व्यक्ति ही नहीं वरन लाखों व्यक्तियों के समुदाय-गोरे होते हैं, कुछ गेहूं आं, कुछ पीले, कुछ तॉ वे के रंग के, इछ काले। यह ठीक है कि रंग का वहुत वड़ा सम्बन्ध देश के जल वायु से है। ठंडे देश में जाकर कालों का रंग भी कुछ खिल जाता है श्रीर उनकी सन्तान धीरे धीरे गोरी हो चलती है; गरम देश में छाकर गोरों का रंग भी सांवला हो जाता है और उनकी सन्तान भी धीरे धीरे काली होने लगती है। फिर भी रंग की छोर सब से पहिले दृष्टि जाती है । यूरोप के गोरे मनुष्य सभी रंगीन मनुष्यो को अपने से भिन्न और छोटा मानते हैं । इसका राजनीतिक कारण भी है। आज यूरोप वालों का एशिया और अफ्रीका पर आधिपत्य है। उनको डर है कि एक दिन इन महाद्वीपो के पीले गेहुयाँ वादामी और काले आदमी स्वतंत्र हो जायंगे और गोरो से वदला लेगे। पर इस राजनोतिक डर के साथ हो रंग-द्वेप स्वतंत्र रूप से भी वर्तमान है। अफ्रीका में वादासी रंग के अरवों के। काले रंग के हव- शियों के प्रति ऐसा ही भाव होता है। यह वात हम भारत में भी देखते हैं। जो लोग प्रायः गोरे होते हैं वह उनके साथ जो प्रायः काले होतेहैं मेल नहीं खाते । वादमी या गेहूँ त्रॉ या सॉवला रंग तो गोरे रंग के उपसेद मान लिये जाते हैं परन्त काला रंग तो नितान्त भिन्न सममा जाता है। काले रंग के साथ एक और वात हो गयी है। जिन लोगों ने संस्कृति और सभ्यता की उन्नति में भाग लिया है; जो दुर्शन, साहित्य और विज्ञान के चेत्रो मे अपनी छतियाँ छोड़ गये हैं; जिम्होंने जगद्व्यापी सम्प्रदायों का प्रवर्तन किया है; जिनके हाथो स्थापित सम्राज्यों को गाथात्र्यों से इतिहास के पन्ने भरे पड़े हैं; जिनकी गोद मे वह प्रसिद्ध महापुरुष पत्ने जिनका प्रभाव करोड़ों मतुष्यों के जीवन पर पड़ा है, वह सब गोरे या पीले या बादामी रंग के।थे। सारतीय ज्ञाय्य, चीनी, मिश्री, यहुदी, ज्ञरब युनानी, जापानी, ईरानी, रोमन, तुर्क, अप्रेज, जर्मन, फ्रांसीसी सभी प्राचीन, अर्वाचोन और अधुनिक उन्नत राष्ट्र जिनका इतिहास मानव सभ्यता का इतिहास है इन्हीं रंगों के भीवर आते हैं। यदि शुद्ध काले लोगों ने स्वतंत्र रूप से कभी उन्नति की थी तो इतिहास का वह अव्याय छुप्त है; कम से कम उसका प्रभाव उनके पड़ोसियो पर नहीं पड़ा। अमे- रिका के ताम्रवर्ण वालों ने भी एक प्रकार की सभ्यता का विकास किया था। उनका देश छीन लेने पर भी यूरोपियनों को उनके लिए कुछ हद तक आदर था परन्तु कालों को किसी सभ्यता का ऐतिहासिक प्रमाण नहीं सिलता । वह या तो जंगली अवस्था में पाये गये या दूसरे रंग वालों के अधोन । इन वातों का ऐसा परिखाम निकला कि काला रंग अवनति, अप्रगति, संकीर्णता आदि का द्योतक हो गया और घृणास्पद हो गया। लोग काले रंग वालों को छोटा और अपने से सर्वया भिन्न सममने लगे हैं।</p>
+<p>परन्तु रंग अकेला नहीं रहता । उसके साथ और भी कई वाहरी विशेषताए पायी जाती हैं। कुछ लोगों की नाक चपटी होती है, कुठ की झॉखें छोटी और तिरखी होती हैं, कुछ के होठ मोटे होते हैं, कुछ के बाल ऊन जैसे होते हैं । हवशियों, अर्थात शुद्ध काले रंग वालों, के होंठ मोटे और बाल ऊन जैसे होते हैं। पीले रंग वालों की नाक चपदी, आँख छोटी और तिरछी और गाल पर की हड़ी उमरी होती है। जल वाय के प्रभाव से रंग बदल जाने पर भी यह बातें रह जाती हैं। इस लिये पहिचान हो जाती है। हमारे देश में भोटियों का रंग अब पीला नहीं रहा है परन्तु और वातों में, अर्थात् नाक आंख की बनावट तथा गाल की हुड़ी के उमार में वह अब भी चीनियों से मिलते हैं।</p>
+<p>श्रीर भी कई भेद हैं जिनका नरदेह शास्त्र में विस्तार से श्रध्ययन होता है । यहां हम उनमें से क़छ का उल्लेख कर सकते हैं । एक प्रमुख भेद का नाम है शिरोनाप। यदि किसी के सिर की लम्बाई क और उसकी चौड़ाई ख है तो उसका शिरोनाप - ख × १०० हुआ।</p>
+<p>ক্ত प्रदेशों के निवासियों के सिर की लंबाई अधिक होती है, कुछ की चौड़ाई । एक ही देश में पहाड़ों में रहने वाले प्रायः चौड़े सिर वाले और नगरों में बसने वाले प्रायः लम्बे सिर वाले होते हैं। इस प्रकार भिन्न भिन्न प्रदेशो के निवासियों के मस्तिष्क के आयतन और तौल में भी भेद होता है । किसी का मन्तिष्क बड़ा और भारी, किसी का छोटा और हल्का, किसी का बड़ा और हल्का और किसी का छोटा और भारी होता है। नरदेह शास्तियों ने इन सव चीजों की तथा इनके अतिरिक्त श्रौर कई चीजो की जैसे उस कोए की जो नाक चेहरे के साथ वनाती है, पूरी पूरी नाप तौल कर रक्खी है । इस प्रकार के भेदों के उपस्तित्व को स्वीकार करना ही होगा। परन्तु वात यहीं समाप्त नहीं होती। वहुत से विद्वानों ने इनके आधार पर सतुब्य जाति को कई दुकड़ों में बॉट दिया है। इन दुकड़ों को उपजातियां ( अंग्रेजी मे रेसेज ) कहते हैं। प्रत्येक उपजाति के शिरोनाप, मस्तिष्क आयतन, मस्तिष्क तौल, आँखों की बनावट इत्यादि का पूरा पूरा व्योरा गिनाया जाता है । उपजातियां कितनो है, इसके विषय में मतमेद है। क्युविश्वर और क्वात्रफाज ने ३, लिनियस और हक्सलेने ११, च्छमेनवाख ने ५, वफ़ॉनने ६, प्रिचर्ड, हएटर और पेशोलने ७, अगासिज ने ८, देसमूलॉ और पिकरिंग ने ११, हैकेल और म्युलर ने १२, सेराट विंसेस्ट ने १५, वुं ने १६, टोपिनार्ड ने १८, मार्टन ने ३२, कॉकोर्ड ने ६०, बर्क ने ६२ और ग्लिडन ने १५० उपजातियां गिनायी हैं। इससे यह तो स्पष्ट हो है कि यह विभाजन वहुत सुकर नहीं है। जिन ग्रेणो को एक परिडत एक उपजाति का लचुरए मानता है उसी को दूसरा दूसरी उपजाति का लिग मानता है। फिर भी कुछ उपजातियों के नामों को सभी लेते हैं। आर्थ्य, सेमेटिक, मङ्गोल और हवशी पृथक उपजातियां है ऐसी धारए। व्यापक है। यह धारएा केवल विद्वानो में नहीं, उनसे भी बढ़कर साधारया जनता में फैली हुई है । प्रभावशाली राजपुरुष इस धारणा को पुष्ट करते हैं और अपनी नीति का अंग बनाते हैं। ऐसा माना जाता है कि</p>
+<p>(क) उपजातियों के शारीरिक भेद इतने टढ़ और अमिट है कि वस्ततः ऐसा माना जा सकता है कि यह मनुष्य की पृथक् जातियां हैं। यदि यह उपजातियां पृथक् पूर्वजों से नहीं भी उत्पन्न हुई हैं तो भी लाखो वर्षों तक पृथक् रहते रहते इनके पारस्परिक भेद स्थायी हो हो गये हैं।</p>
+<p>( ख ) उपजातियों में शारीरिक मेदों के साथ मानस मेद भी हैं। सब की बौद्धिक शक्ति न तो एक प्रकार की है न वरावर है।</p>
+<p>(ग) उपजातियों की संकरता से वंशलोप, पतन त्यौर सभ्यता का हास होता है।</p>
+<p>(घ) एक उपजाति में दुसरी के गुए नहीं आ सकते और न कोई उपजाति अपने सहज गुणों का अतिरोहण कर सकती है।</p>
+<p>( ङ ) निक्रष्ट उपजातियों की संख्या बहत है झतः सदैव इस वात का डर रहता है कि वह उत्क्रष्ट उपजातियों को दवा लेंगी । सभ्य राष्ट्रों का यह कर्तव्य है कि उपजातिसंकरता को रोकें, उपजात्यन्तर विवाह न होने द, निकुष्ट उपजातियों को दुवा कर रक्खें और राष्ट्र के भीतर ऐसा शासन विधान रक्खें जिससे वह लोग जा निकुष्ट उपजातियों के हैं अधिकारास्डर न हो जायं। यह बातें उन लोगों को भी भली लगती हैं हैं जो इनके वैज्ञानिक आधारों को सममतने की जमता नहीं रखते। इससे उनके अभिमान को सहायता मिलती है और स्वार्थ की भी सिद्धि होती है। आज अमेरिका के संयुक्त राज की सभ्य देशों में गएना है। धन है, विद्या है, लोक ांत्रात्मक शासन है परन्तु यह सब होते हुए भी लोग उन हबशियों के साथ जो वहाँ आज सौ-डेढ सौ वर्ष से रह रहे हैं बराबरी का बर्ताव करने को तैयार नहीं है। ज़रा ज़रा सी बात पर हबशी मारे जाते हैं, अदालतों में उनके साथ न्याय नहीं होता । और इन सब बातों का एक मात्र कारण यह धारणा है कि हबशी उपजाति निकुष्ट है, यदि वह दवाकर न रक्खी गयी तो थोड़े दिनों में इतना फले फुलेगी कि गोरो को दवा लेगी, यदि गोरो के साथ यौन सम्बन्ध की अनुमति दी गयी तो गोरो का पवित्र रक्त दूषित हो जायगा। रक्तसंकरता को बचाने के नाम पर ही भारतीयों को दृष्त्रण अफ्रीका और आस्ट्रेलिया से दूर रक्खा जाता है। जर्मनी के नाजी शासकों ने इस प्रकार के विचारो को अपनी राजनीति का मुख्य अग बना कर जो विभीषिक। मचा रक्खी है वह हमारे सामने है। यहूदी होना जर्मनी मे महापाप है। जिन लोगो के शरीर में दो या तोन पीढी पहले का भी यहूदी रक्त वह रहा है वह वेचारे सभी नागरिक अधि- कारो से वश्चित कर दिये गये है। लाखों नर नारी दाने विना मर रहे है। न जर्मनी मे रहने पाते है, न विदेश जा सकते हैं। उनका वेवल यही अपराध है कि वह यहूदी हैं और उनके आरितत्व से जर्मनो के पनित्र नॉर्डिक' रक्त के दूषित होने की सम्भावना है, और झुद्ध जर्मन ष्ट्रार्थ्य सभ्यना लाञ्चिछत होती है। स्त्रार्थ, मूड़वाह और राजशक्ति का यह संमिश्रण आजकल का एक भयावह द्यविषय है।</p>
+<p>यह उपजाति-विद्रेष बहुत पुराने समय से चला आता है। जब वैदिक काल के आण्यों का सप्तसिन्धव ( पछाव ) देश के वाहर अनाय्यों से सामना हुआ तो उन्होंने भी वैसा ही अनुभव किया जैसा आज यहूरी को देख कर जर्मन करता है। लड़ाई मे अनाय्यों को नष्ट करने का प्रयत किया, उनके ऊपर सव प्रकार के अपशच्चों की बौछार की गयी। फिर भी उनकी संख्या इतनी थी और ज्यो-ज्यों आर्थ्य लोग पूर्व और दत्तिण की ओर बढ़े त्यो-त्यो इतनी बढ़ती गरी किन तो उनको आमूल नष्ट करना सम्भव था न उनको देश से निकाला जा सक्ता था। इसलिये आय्यों ने अपने लिये ही बन्धन वनाये। सह- निवास, सहभोज, विवाह - सभी वातो में अनाय्यों का सम्पर्भ सीमित<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup> और यथा-सम्भव निषिद्ध ठहरा दिया गया। इन वातों का एक मात्र उद्देश्य यह था कि आयर्थ रक्त पवित्र वना रहे और वहु संख्यक अनाय्यों से मिल कर आय्यों का व्यक्तित्व नष्ट न हो जाय । अव्यवस्थित ढंग से रहने वाले आर्य्य जो वात्य कहलाते थे स्यात् वह भी नगरवासी अनाय्थों से अच्छे समझे जाते थे। त्रेता काल में जब विन्ध्य को पार कर आर्य्य लोग दत्तिए की ओर वढे तो वहाँ भी उन्हें अनाय्य मिले। यह लौग सभ्य थे, नगरों में रहते थे, इन पर च्यार्थ्य सभ्यता की भी कुछ छाप पड़ चुको थी। फिर भी ज्ञार्य्य लोग इनको अपने जैसा मनुष्य मानने को तैयार न थे। जिन्होंने साथ दिया वह वानर ( मनुष्य की भांति के प्राणी ) कहलाये, जिनसे रात्रता थी वह राचस कहे गये। यदि वानर और राचुस केवल राष्ट्रों के नाम होते तो कोई दात न थी पर इन लोगों का जो वर्णन किया गया वह ऐसा था कि उससे इनके मनुष्य होने पर पद्में पड़ गया । आज तक करोड़ों हिन्द्र ऐसा ही मानते हैं कि किष्किन्धा निवासी वन्दर भाछ थे और लंका के रहने वाले विलच्च प्रकार के प्रांगी थे जिनके राजा के दस सिर और वीस हाथ थे ! ज्याज सी कोल, सील, गोंड ज्यादि के प्रति ज्याय्यांभिमानी जाहा- रणादि के मन मे जो प्रथक्ता और अजनबी-पन का भाव उठता है उसकी तह में यही उपजाति विद्वेष है।</p>
+<p>जो भाव इतना व्यापक है उसके वैज्ञानिक आधारो पर थोड़ा सा विचार करना आवश्यक है। जैसा कि हमने ऊपर देखा है वैज्ञानिक घाधार मुख्यतः शारीरिक वनावट का भेद है । वनावट में भेद खवश्य है परन्तु उस सेद की वैसी व्याख्या नहीं को जा सकती जैसी कि ऋपनी अपनी उपजाति की प्रशस्ति गाने वाले करना चाहते हैं।</p>
+<p>यूरोप के कुछ भागो के लोगों के सिर लंबे होते है । उनकी लंवाई चौड़ाई से अधिक होती है। इन प्रदेशों में यह वात उठी कि उन्नत उपजातियों के सिर लंबे होते हैं। इससे एक पग आगे वढ कर यह वात निकली कि जिम लोगो के सिर लंवे होते हैं वह उत्हुष्ट और जिनके सिर चौड़े होते हैं वह निऋष्ट उपजातियों के होते हैं । वस यही कठिनाई पड़ती है। कुछ उन्नत लोगों के सिर निःसन्देह छंबे होते हैं परन्तु सब लंबे सिर वाले उन्नत नहीं हैं। इसके विरुद्ध यह भी देखा जाता है कि कई चौड़े सिर वाले समुदायों का भी सभ्यता के इतिहास में ऊँचा स्थान है। नगरों के निवासी प्रायः लम्वे सिर वाले होते है परन्तु कहीं कही इसके विपरीत भी पाया जाता है। यह भी देखा गया है कि जल- वायु के प्रसाव से दो चार सौ वर्षों में सिर की छंवाई चौड़ाई में अन्तर पड़ जाता है। गाल की उभरी हड्डी जहाँ कुछ असभ्य या अर्धसभ्य लोगों में पायी जाती है वहाँ डच जैसे आर्घ्य माने जाने वालो में भी मिलती है। कुछ दिनो तक यूरोप में वसने पर चीनियों की और चीन से वसने पर यूरोप वालो की आँखों में अन्तर पड़ जाता है। मस्तिष्क दुद्धि का स्थान है ग्रतः मस्तिष्क के नाप तौल का वहुत वड़ा सहत्त्व होना चाहिये पर यहाँ भी कोई सन्तोषजनक वात नहीं मिलती। यूरोपियन और हवशी के मस्तिष्कों के आयतनों में ६ से १० घन इंच का छंतर होता है पर इससे यह नही कह सकते कि कम आयतनवाला छोटी उपजाति का है क्योकि यूरोपियनों में ही पुरुष और जी के मस्तिक्कों के आयतन में १२ से १३ वर्ग इंच का अंतर होता है। यह तो नहीं कहा जा सकता कि यूरोप में पुरुष एक और सी दूसरी उपजाति की होती है। मस्तिष्क के तौल से भी कुछ ठीक वात नहीं निकलती । लंगूरों से छोराङ्ग छोटांग का सस्तिष्क सबसे भारी होता है। इसका तौल लगभग ७००-८०० आस (२८००-३२०० रत्ती ) होता है । आख्ट्रेलिया के आदिम निवासियों का मस्तिष्क इससे कुछ ही भारी, ९००-१००० त्रास ( ३६००-४००० रती ) होता है । उधर नार्डिक यूरोपियन या उत्तर भारत के ब्राह्मणादि के मस्तिष्क का तौल लगभग १५०० ग्राम ( ६००० रत्ती ) होता है । इससे तो यह अनुमान होता है कि आस्ट्रेलिया के निवासी सब से निक्रष्ट और ६००० रत्ती वाले सवसे उदहुछ है। परन्तु चीन का झौसत मस्तिष्क तौल यूरोप के औसत मस्तिष्क तौल से अधिक है और उत्तरी धुव प्रदेश के रहने वाले अर्ध सभ्य एरिवमो का मस्तिष्क किसी से भी कम नहीं है। लंबाई और उन्नति में भी कोई संबंध नहीं मिलता । लंबे मन्ष्य भी जंगली होते हैं श्रीर नाटे मनुष्य भी सभ्य होते है।</p>
+<p>जो लोग उपजाति भेद पर जोर देते हैं वह केवल शारोरिक भेदों को ही नहीं, बौद्धिक मेदों के अस्तित्व को भी मानते हैं। इस देत्र में लिखने पढ़ने वाले गोरे ही रहे हैं अत. उनको ऐसा हो जॅचा कि प्रायः स.रे ब्दात्त गुग् जनमे और प्रायः सारे दुर्गुग दूसरों में हैं । जो गोरे हैं वह प्रतिभाशाली, विचारशील, सच्चरित्र, दयालु होते हैं, पीलों का मुख्य गुग् करता है, यद्यपि कुछ हद तक वुद्धिमान् वह भी होते हैं। कालों में यदि कोई गुए है तो एक, उनकी कल्पना शक्ति तीव्र होती है और उनको संगीत से प्रेम होता है। यह उदाहरण मात्र हैं। यही और इससे मिलती जुलती बातें बड़े बिस्तार के साथ चड़ी बड़ी पोथियों में लिखी पड़ी हैं और आज भी लिखी जा रही है। यह प्रवल धारणा है- और इसका जोरो से प्रचार किया जाता है-कि अनाय्य लोगों की बौद्धिक सम्पत्ति कम होती है। यदि आर्य्य और अनार्य्य लड़कों को एक साथ पढ़ाया जायगा तो साधारण चलते ज्ञान का तो व्यनाय्य वहत जल्दी संग्रह कर लेगे और इस प्रकार आय्यों को पीछे धकेल कर उनकी जीविका भी छीन लेंगे परन्तु गणित, विज्ञान, दर्शन आदि गम्भीर विषयों मे वह आगे न बढ़ सकेगे। अतः एक और तो ऐसे लड़कों की सुविधा के लिये शिचा की मय्र्शदा कम करनी होगी, दूसरी स्रोर विद्या स्रौर सभ्यता की प्रगति रुक जायगी। ऐसा कहा जाता है कि दक्तिणी अमेरिका में स्पेन और पुर्तगाल से आये हुए आवर्य कम हैं और आदिम निवासी तथा हवशी बहत । इसीलिये उत्तरी अमेरिका के बराबर ही लबा चौड़ा और मौतिकें सम्पत्ति से परिपूर्य होते हुए भी दचिए अमेरिका प्रगति शील नहीं है - यही भाव अव्यक्तरूप से भारत में देखा जाता है। जो लाग वर्णन्यवस्था के अनयायी हैं उनका यह टढ विखास है कि यदि अन्त्वजों या अनाय्यों को ऊँची शिचा दी भो जाय तो मां वह उन्नत नहीं हो स कते । उनके हाथों संस्कृति और सभ्यता को तो चृति पहुँच सकती है पर वास्तविक कल्याए न उनका होगा न दसरों का।</p>
+<p>यह बातें भी अपरिपक विकारों और सुदुमाहों का परिणाम हैं। जो लोग ज्याज उन्नत है वह कल वर्वर थे, जो कल वर्वर थे वह आज उन्नत हैं। यूरोप मे सब से पहिले यूनान ने आगे पॉव वढ़ाया और अमर कीर्ति स्थापित कर गया । उन दिनों शेष यूरोप जंगली था । आज उन्ही जंगलियो। के वंशज प्रगति मे अप्रगएय है, यून न का इस चेत्र मे कोई स्थान नही है। सारत और मिश्र पीछे पड गये हैं, जिनको इन्होंने सभ्य वनाया वह आगे निकल गये है। आज से तेरह सौ वर्ष पूर्व अरवों को कोई जानता न था; मुहम्मद के उदय के थोड़े ही दिनों वाद उन्होंने संस्कृति के एक नये अध्याय की रचना की। शिवाजी के पहिले सहाराष्ट्र और गुरूगोविन्द सिंह के पहिले पंजाव के जाटो के गुर्गों को कौन जानता था ? छतः ऐसा मानने का कोई पृष्ठ प्रमास नही है कि कुछ लोगो मे उदात्त और कुछ में हीन वौद्धिक और अध्यासिक गुग झमिट रूप से वर्रमान है और एक के गुए दूसरे में नहीं आ सकते !</p>
+<p>यदि ऊपर की विवेचना ठीक है तो यह वात तो स्पष्ट हुई कि सनुष्यों में एक दूमरे से सर्वथा भिन्न शारीरिक वनावट तथा मानस शक्तियो वाली उपजातियां नहीं हैं। उपजातियाँ हैं ही नही, आव्ये मंगोल, हवशी आदि विभाजन सर्वथा कृत्रिम है, ऐसा भी नहीं कहा जा सकता। यह भी प्रत्यच्च देख पड़ता है कि सव मनुष्यो की सांस्कुतिक अवस्था एक सी नहीं है। और एक दूसरी वात और भी देख पड़ती है, यद्यपि अभिमान के मारे लोग उसे मानना नहीं चाहते । वह यह है कि यद्यपि कुछ सूभागो के निवासी प्रधानतचा आर्य्य या प्रधान- तया मंगोल या प्रधानतया हवशी या प्रधानतया सेमेटिक है परन्त बहुत से सभ्य देशों में सैकड़ों वर्षों के भीतर उपजातियों में सांकर्च आ गया है। विशेषतः उन देशो के निवासी जहां कई वार विदेशी आक्रमण हुए है इस वात का दावा नहीं कर सकते कि उनमे किसी एक ही उपजाति को रक्तधारा वह रही है। भारत की तथोक्त ऊँची जातियाँ चाहे कितना भी अभिमान करें पर उनको आकृतियां और इतिहास पुकार पुकार कर कहते हैं कि वह सांकर्ज्यदोष से वची नहीं हैं।</p>
+<p>उपजातियों में जो प्रत्यच सेद हैं उनका कारण भी कुछ होना चाहिये। जब यह बात निश्चित है कि मनुष्यमात्र की जाति एक है तो फिर उपजातियों की उत्पत्ति इसी प्रकार हुई होगी कि लोग एक दूसरे से बहुत प्राचीन काल में प्रथक् हो गये। सब के पूर्वज एक रहे हों या अनेक और सव आदिम मनुष्यों का जन्म किसी एक प्रदेश विशेष में हुआ हो या युगपत् कई प्रदेशों में परन्तु वहुत दिन हुए मनुष्य श्रलग अलग टोलियों से वॅट गया। यह वॅटवारा कव हुआ ठीक नहीं कहा जा सकता। पृथ्वी पर कई वार भौगर्भिक उपद्रव हुए हैं, ऋतुविपर्य्यय हुआ हे। जहाँ आज ठंड पड़ती है, वहाँ कमी गर्मी पड़ती थी; जहाँ म्याज गर्मी है कभी वहाँ वर्फ विछी थीं। जहाँ समुद्र है वहाँ स्थल था, जहाँ स्थल है वहाँ समुद्र था। फिर भी छलग हुए ४०-५० हजार वर्ष तो हुए ही होंगे, क्योकि १०-१२ हजार वर्ष पहिले तो प्रथक् उप- जातियाँ वन चुकी थीं।</p>
+<p>छछ लोग वर्फीले प्रदेशों में जा पड़े, छछ मरुभूमि में वसे, छछ भूमध्यरेखा के पार्श्ववर्ती गर्म प्रदेश में रहने लगे, ऊछ को घास वाले लंबे लंबे मैदान मिले, कुछ ने अपने को समुद्र से विरा पाया। इन सब जगहों में एक सी परिस्थिति न थी-जीवन संग्राम का स्वरूप अलग अलग था। प्रकृति से तो सर्वत्र ही लड़कर रोटी छीननी थी परन्तु प्रकृति का चेहरा सबैत्र एक सा न था। जंगल, मैदान, वर्फ, मरुस्थली समुद्रतट मे अलग अलग प्रकार के शत्रुओं का सामना करना पड्ता था, परिस्थितियों के अनुकूल ही मनुष्यों की शारीरिक और मानस शक्तियों का विकास हुआ। किसी को शारीरिक अस अधिक करना पड़ता था, किसी को शरीर के साथ बुद्धि से भी अधिक काम लेना पड़ता था । कोई धूप से मुलस कर अकर्म्भण्य हो गया, किसी का वर्फ और ठंडी हवा के सारे नाको दम था। जो लोग भाग्य से ऐसी जगह पड़े जहाँ ऋतु भी उम न था और भोजन भी सुप्राप्य था उनको मह नत्तत्र की क्रीड़ा देखने का भी अवसर था और जगत के रहस्यों के विषय में सोचने की भी प्रयुत्ति होती थी। इस प्रकार परिश्यितियो ने हजारों वर्ष में इन प्रथक् टोलियों के कुछ गुर्णों को जगा और कुछ को दवाकर तथा इनके अवयवों के गठन में अपने अनुकृल परिवर्त्तन करके इनको प्रथक उपजातियो का रूप दे दिया। वाजरूप से सब में सभी गुण होते हुए भी, कुछ ऐसे गुण सुप्त हो गये जिनकी उस परिस्थिति में कोई उपयोगिता न थी। इन्हीं वातों ने उपजातियों के इतिहासो को विभिन्न बना दिया। हिमाच्छन्न उत्तरीय धुव प्रदेश या उप्रफ़ीका के तप्त- बालकामय प्रान्तों में किसी उच्चकोटि की सभ्यता का उदय होना आश्चर्य्य की वात होती । यह ऐसे भूभाग हैं ही नहीं जहां दर्शन, विज्ञान, कला, साहित्य, के लिये चित्त को स्फ़ूर्ति मिल सके। मनष्य म्रपने को जीवित रख ले यही बहुत है। यहाँ बड़े वड़े राज्य या साम्राज्य भी नहीं स्थापित हो सकते थे। यही सब वातें हैं जिन्होने हजारो वर्षों में उपजातियों को एक दूसरे से नितान्त भिन्न वता दिया। किसी उपजाति का जीवन देवलोक से टकर लेने लगा, किसी का शिकारी पग्रञ्चों से थोड़ा ही ऊपर उठ पाया ।</p>
+<p>अव इनमें से किसी को उत्कुप्ट और किसी को निकुप्ट कहने के पहिले उत्कर्ष का अर्थ भी समम लेना चाहिये। साहित्य, कला, विज्ञान, दर्श न ग्रच्छी चीजें हैं । यह जीवन को सुन्दर, सुखद वनाती हैं, इनकी सहायता से हम कम से कम कुछ देर के लिये घपने दुःखों को भूल जाते है और विराट् के साथ अपने एकाल्य का अनुभव करते हैं। ज्ञान में स्वयं एक प्रकार का उपानन्द है, फिर वह हमे परिस्थितियो को. वातावरण को, जीतने में सहायता देता है। इसलिये घाज सनज्य भूगर्भ में, समुद्र के जल के नीचे, आकाश में, ठंडे देशो मे, गरम देशो में, स्वच्छन्दता से आता जाता है और प्रकृति के ऊपर विजयी होता है। यहाँ बैठे बैठे करोड़ो कोस दूर की वातें जान लेता है, कई हजार कोस पर रहने वालों से वात कर लेता है। यह वातें निःसन्देह उपादेव है और उस्कर्ष की वोधक हैं। जिन लोगों में यह पायी जाती हैं, जिन्होंने इनके आविष्कार और प्रचार में सहायता दिया है, वह निःसन्देह उत्क्रष्ट हैं। पर एक और वात है। जो प्राणी अपने वाता- वरण के अनकूल नहीं होता वह उस वातावरण के लिये निक्रप्ट है। समुद्र की मञ्जली सीठे जल के लिये और नदी की मञ्चली समुद्र के लिये निकुष्ट है। इस दृष्टि से विचार किया जाय तो प्रत्येक उपजाति उस वातावरण के लिये जिसमें उसको जीवन निर्वाह करना था ठीक थी। यदि ऐसा न होता तो वह कव की नष्ट हो गयी होती। एक वाता- वरण में रहने वाले दूसरे वातावरण में कप्ट पाते, रह ही न पाते । इस दृष्टि से तो वह वहाँ के लिये निकुष्ट थे। गरम अफ्रीका का रहने वाला ध्रुव प्रदेश के लिये लिइ.ए. ध्रुव प्रदेश का निवासी अप्रो का के लिये निक्वर था। हजार वैज्ञानिक साधनों के होते हुए भी ठंडे यूरोप के रहने वाले गरम देशों में नहीं पनपते । उनको बहुत से रोग घेर लेते हैं. शरीर और मस्तिष्क की शक्तियाँ क्षीए हो जाती हैं, वहुधा तो दो तीन पीड़ियों में वंश का लोप हो जाता है। इसी प्रकार वह उपजातियाँ जो जंगल पहाड़ो में वदी थीं सभ्य वातावरण के लिये अनुकूल न थीं या यों कहिये कि सभ्य वात।वरण उनके खनकूज न था। उनमें से कुछ तो नष्ट ही हो गयीं, उनमें एक आदमी भी न वचा। कडयो का शारीरिक ऋौर नैतिक पतन हो गया। हम लोग जो हजारों वर्ष से सभ्य वाता- वरण में रहते आये हैं उनको अपनो तुलना मे निरुष्ट भले ही कहें परन्त यह उनके साथ एक प्रकार का अन्याय है। यदि उनको भी अव भर मिले तो उनके भी वह गुए। जो हजारों वर्षों से काम मे न आने के कारण प्रसुप्त हो गये हैं जागरित हो उठें और वह भी सभ्य श्रौर संस्ठत कहलाने के अधिकारी बन जायं । परन्तु यदि हम उनको यकायक अपने मुकाबिले मे ला खड़ा करेंगे तव तो वह नहीं ठहर सकते । बौद्धिक, नैतिक, ज्ञाध्यासिक, सभी दृष्टियों से वह निकृष्ट पाये जायंगे। इजारो वर्ष की मैल एक दिन मे नहीं युल सकती परन्तु जीवन संघषे मे कितनो को धोने का अवकाश ही नहीं मिलता ।</p>
+<p>संकरता के दोष भी इसी कारण होते है। जिनकी सांस्कृतिक श्रवस्था एक सी है, जिनके शरीर और मस्तिष्क मिलवी जुलती परि- स्थितियों में काम करने के अभ्यस्त हैं, उनमें विवाह होने से कोई हानि न होगी, चाहे वह किसी देश के रहने वाले हों और किसी उपजाति के हों। परन्तु जिनकी सांस्कृतिक अवस्थाओं मे वहुत अन्तर है उनका विवाह सचमुच श्रनमेल विवाह है। प्राचीन काल में जैसे विवाह प्रति- लोम कहलाते थे वह अनमेल विवाह की पराकाष्टा रहे हों परन्तु त्राज भी ब्राह्मण और गोंड भील डोम का विवाह, कुलीन भारतीय या यूरोपियन छौर हव्शी का विवाह, कम अनमेल नही हैं । ऐसे विवाह अच्छे नहीं होते। इनसे जो सन्तान होती है वह या तो दो तीन पीढ़ियों में निर्वश हो जाती है या दुर्वल श्रीर रोगी होती है। ऐसा न भी हुआ तो उसमें संस्कृत पूर्वज के गुरा दव जाते हैं निकुष्ट पूर्वज के गुग्ए ऊपर आ जाते हैं। यदि ऐसे वहुत से विवाह हो जायं तो सभ्यता और संस्कृति को चति पहुँचने की काफी सम्भावना है। ऐसे विवाहों से जो सन्तान होगी उसमें अपने असभ्य पूर्वजों से क्रता, भौतिकता, रूढ़िपरता और अपने सभ्य पूर्वजो से कुटिलता, चातुर्य्य श्रीर स्वार्थपरता श्रा जायगीः न उसमें श्रसभ्य पूर्वजों की सादगी रह जायगी, न सभ्य पूर्वजों की विचारशीलता और धर्म्भवुद्धि। अतः ऐसे विवाह कदापि श्रेयस्कर नहीं हो सकते। इस कहने का यह</p>
+<p>"असज्ञत इस बात को फिर दुहराता हूँ कि उपजातिद्वेष वड़ा भयावह भाव है। आज कल इसमें झुठे विज्ञान की पुट मिल गयी है। यदि यह प्राकृतिक हो तो भी किसी प्रकार यह सिद्धि नहीं होता कि इसका होना श्रेयस्कर है। सनुष्य ने अपनी प्रकृति को, अपने स्वभाव को, दवा कर ही उन्नति की है। इसी का नास संयम है। उपजातियों के श्रनावश्यक भेदों को मिटना है, उनको एक सांस्कृतिक स्तर पर ले आना है। नाक आख की आकृति में भेद रहे तो उससे कोई हानि नहीं होती । जब तक यह भाव रहेगा कि एक मनुष्य दूसरे मनुष्य से प्रकृत्या ऊंचा है तब तक संघर्ष रहेगा, अशाति रहेगी । आर्थ्य, सेमेटिक, मंगोल, इवशी सव ही मतुष्य जाति के अंग हैं और इनको एक दूसरे के निकट लोने में ही जगत का कल्याए है। इस सम्वन्ध मे उनका ही जो आज सभ्य और संस्कृत हैं दायित्व है। यदि श्रमिमान में पड़ कर उन्होंने दूसरों को कुचलने का प्रयास किया, जैसा कि हो रहा है. तो घोर अनुर्थ होगा।</p>
+<p>আৰু 3 तात्पर्च्य नही है कि कोई सदा के लिये उत्कृष्ट है; अभिप्राय केवल इतना है कि जव तक संस्कृति भेद है तव तक सांकर्य्य वचाना चाहिये और सब को ऊपर उठाने का प्रयत्न करते रहना चाहिये। आज से कई इज़ार वर्ष पहिले यह अदेश दिया गया था ट्रणुष्वम् विश्वमार्य्यम्- विश्व को छाय्य वनाओ।</p>
+<p><em>Scan pages 20–37 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>े ऐसा यह मत है कि सब उपजातियों में आर्य्य उपजाति अेय्ठ है और नॉडिक उसकी सब से शुद्ध शाखा है। जमनी, नार्वे, स्वीडेन और डेन्मार्क के रहने वाले नॉर्डि क साने जाते हैं।</p>
+<p>স্মা০ ২&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: आयों का आदि देश">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+आयों का आदि देश
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ढूसरा ऋध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

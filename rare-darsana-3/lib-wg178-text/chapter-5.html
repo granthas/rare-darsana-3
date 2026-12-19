@@ -1,0 +1,976 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>संक्षिप्त-प्राचीन कथा - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">संक्षिप्त-प्राचीन कथा<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">संक्षिप्त-प्राचीन कथा<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>संक्षिप्त-प्राचीन-कथा ।</p>
+<p>लिंगपुराण--( ४७ वां अध्याय ) शिवपुराण ( ज्ञान संहिता ४७ वां अध्याय और विष्णुपुराण ७४ वां अध्याय ) राजा प्रियव्रत के बड़े पुत्र ‘आग्नीध्र’ ने जंबूद्वीपके ९ खंडों को अपने ९ पुत्रो को विभाग कर दिया, जिनमें हेमनामक दक्षिण का ‘वर्ष’ अर्थात् दक्षिणी खंड; जो हिमालय युक्त है, आग्नांत्र के वड़े पुत्र 'नााभे' को मिला । नाभि का पुत्र 'ऋषभ' हुए और ऋषभके १०० पुत्र हुए। राजा ऋषभ अपने बड़े पुत्र 'भरत' को राजतिलक देकर आप परमधाम को गए । यह हिमालय के दक्षिण का देश भरत के अधिकार मे हुआ,इसलिये इस देश का नाम भारतवर्ष पड़ा।</p>
+<p>श्रीमद्भागवत-५ वां स्कंध-दूसरे अध्याय से ७ वें अध्याय तक और गरुडपुराण ५४ वां अध्याय-राजा प्रियन्नत का पुत्र आम्रीध्र जंबूद्वीप का राजा हुआ, जिसके ९ पुत्र थे,- नाभि, किंपुरुष, हरिवर्ष, इलावृत, रम्यक, हिरण्यमय, कुरु, भद्रारव और केतुमाल । वे अपने अपने नामसे जंबूद्वीप के ९ खड करके राज्य भोगने लगे। नाभि के पुत्र राजा ऋषभदेवके १०० पुत्र हुए, जिनमें भरत सबसे बड़ा था, उसके नाम से इस खंड को भारतवर्ष कहते हैं । इस वर्ष का नाम पहले ‘ अजनाभ’ था, परन्तु जयसे भरत राजा हुए, तवसे इसका</p>
+<p>नाम भारतवर्ष प्रसिद्ध हुआ ।</p>
+<p>ब्रह्मवैवर्त ( कृष्ण जन्मखंड-५९ वां अध्याय )</p>
+<p>विष्णुपुराण-( दूसरा अंश तीसरा अध्याय-)-और बृहन्नारदीयपुराण (तीसरा अध्याय) क्षार समुद्र से उत्तर और हिमालय पर्वतसे दक्षिण भारतवर्ष ( हिंदुस्तान ) है।</p>
+<p>अग्निपुराण-(११९ वां अध्याय) समुद्र से उत्तर और हिमवान् पर्वत से दक्षिण ९ सहस्र कोस विस्तार का भारतवर्ष है। स्वर्ग और मोक्ष पद के प्राप्त करनेवाले मनुष्योंके लिये यह कर्मभूमि है। मनुस्मृति-( दूसरा अध्याय ) पूर्व के समुद्र से पश्चिम के समुद्र तक नर्मदा नदी और हिमवान् पर्वत के वीच के देश को 'आर्यावर्त' देश कहते हैं। सरस्वती और टषद्वती, इन दोनो देव नदियों के अंतर्वती देश को 'व्रह्मावर्त' कहते हैं । इस देश में चारों वर्ण और संकर जातियों के बीच, ज़ो आचार परंपरा क्रमसे चले आते हैं, 'उसे 'सदाचार' कहते हें। कुरुक्षेत्र, मत्स्य, पंचाल और शूरसेन ( मथुरा ) देशों को ‘व्रहार्षि-देश’ कहते है, जो झझावर्त से कुछ निकुष्ट है । इन देशों से उत्पन्न हुए ब्राह्मणोंके समीप पृथ्वी के सब छोगो को अपना अपना आचार व्यवहार सीखना उचित है। हिमालय और विंध्य पर्वतो के मध्य में ‘बिनशन’ देश के पूर्व और प्रयाग के पश्चिम जो भूमि है, उसे, ‘मध्यदेश’ कहते है। द्विजासियों को यत्नपूर्वक इन देशों का अवलंबन करना चाहिये।</p>
+<p>वशिष्ठस्मृति—( पिहिला अध्याय ) हिमालय के दक्षिण और विंध्य पर्वत के उत्तर जो धर्म वा आचार है, वह जानने योग्य है, इसी देश को 'आर्यावर्त' कहते हैं।</p>
+<p>महाभारत-( शांतिपर्व-१९२ वां अध्याय ) उत्तर मे सव गुणा से रमणीय, पवित्र, हिमालय पर्वतके बगल में पुण्य और कल्याणकारी, जो सब सुन्दर देश हैं, उन्हींको 'परलोक' कहा जाता है। वहां पर कोई मनुष्य पापकर्म नहीं करता, सदा सव पवित्र और निर्मल रहा करते हैं । वे देश स्वर्ग के समान सब गुणों से युक्त हैं । जो देश है, वह देवताओका बनाया हुआ है, उसका 'व्रह्मावर्त' कहते हैं । हिमालय और बिन्ध्य इन दोनो पर्वतो के मध्य में कुरुक्षेत्र से पूर्व और प्रयाग से पश्चिम जो देश है, उसको ‘मध्यदेश’ कहते हैं । हिमालय और विंध्य पर्वतों के बीच मे पूर्वके समुद्र से पश्चिमके समुद्र तक जो देश है, उसको ‘ आर्यावर्त' कहते है।</p>
+<p>कूर्मपुराण-( ब्राह्यीसंहिता-उत्तरार्द्ध-१६ वां अध्याय ) द्विजोंको हिमालय और विंध्य पर्वतों के मध्य में वास करना चाहिए । पूर्व वा पश्चिम के समुद्रवर्ती देशों को छोड़ करके पूर्व अथवा पश्चिम के आगोके ग्रुभ देशों में वे वास कर सकते हैं, किन्तु अन्य देशों में उनको निवास नहीं करना चाहिए।</p>
+<p>लिगपुराण-( ५२ वां अध्याय ) भारतवर्ष के मनुष्य अनेक वर्ण की होते है और कर्म के अनुसार आयुप भोगते हैं, परंतु उनकी परम आयुष १०० वर्ष की है। वे इन्द्रद्वीप, कशरू, ताम्रद्वीप, गभस्तिमान्, नागद्वीप, सौम्य, गांवर्व, वारुण, कुमारिका खंड, इत्यादि देशो मे बसते है। म्लेच्छ, पुलिद, किरात, शवर आदि अनेक जातियां चारोंओर वसती हैं। उनके अंतर यवन रहते है। मध्य में बाहाण, क्षत्री, वेक्य और जूद्र इन चारा वर्णों का निवास है।</p>
+<p>विष्णुपुराण-( दूसरा अंश तीसरा अध्याय ) भारत के पूर्व में किरातदेश, पश्चिम मे यवन देश है और मध्य में बाह्यण, क्षत्री, वैदय और शूद्र बसे है।</p>
+<p>गरुडपुराण-( पूर्वार्द्ध, ५५ वां अध्याय ) भारतवर्ष में ९ द्वीप है, इन्द्रद्वीप, करोरु, ताम्रवर्ण, गभस्तिमान्, नाग, कटाह, सिंहल, सौम्य, और वारुण भारत मे पूर्व किरात, पश्चिम यवन, दक्षिण अंध और उत्तर तुरुष्क वसते हैं, और इसके मध्य भाग में बाहाण, क्षत्रिय, वैइय और शूद्र निवास करते हैं।</p>
+<p>वामनपुराण-( १३ वां अध्याय ) भरतखंड मे भी ९ खंड होरहे है और समुद्र करके अंतरित हुए नवों खंड आपस में अगम्य हे-(१) इंद्रद्वीप, (२) कसरू, (२) ताम्रपर्ण, (४) गभस्तियान, (५) नागद्वीप (६) कटाह, (७) सिंहल, (८) वारुण और ( ९ ) कुमाराख्य । दाक्षिण उत्तर के सध्य कुमाराख्य खंड हे पूर्व में किरात, परिचम मे यवन, दक्षिण मे अंध्र और उत्तर में तुरुष्क स्थित है, बाह्मण, क्षत्री, वैदय और श्रद मध्य भाग में वसते है।</p>
+<p>मध्य भाग में मत्स्य, मुर्कुद, कुणि, कुंडल, पांचाल, कोशल, वृप, शवग, कोवीर, सुलिंग, शक, समार्शख, पश्चिम तक वा ाक, वाट धान, आभीर, कालतोपक, पश्चिम दिशा में नर्मदा, भारुकच्छ, सारस्वत, सौराष्ट्र अवनी और अर्वुद, उत्तर में गायार, यवन, सिंधु सोवोर, फैकेय, कांवोज, वर्व्वर, अंग, चीन, पूर्व में वंग, मदगर, प्रागज्योतिप प्रष्ट, षिदेह और मागघ, और दक्षिण में चोल, मुपिकाध, महाराष्ट्र, कलिंग, आभीर, झवर,नल, इत्यादि देश है। विव्य पर्वतके मूल में मेकल, उत्कल, दशाण, भोज, तोसल, कोशल त्रेपुर, नेपप अवंती वीतिहोत्र और पर्वतों के समीप खस, त्रिगर्त, किरान, शिग्दाद्रिक देशह</p>
+<p>मत्स्यपुराण-(११३ वां अध्याय) कु, पांचाल, शाल्व, जांगल, शूरसेन, मद्रकार, माहा, पट्टचर, मत्स्य, किरात, कुल्य, कुंतल, काशी, कोशल, अवंती, कलिंग, मूक औरअंधक यह सध्य के देश है वाह्वीक, वाटधान, अभीर, कालतोपक, यह शूद्रोंके देश हैं और पहन, आंतखीडत, गांधार, यह यवनों के देश है। सिंधु, सौवीर, मुद्रक, शक, पुलिद, कैकय आदि दरा देशों में क्षतिय, वैश्य और शूद्र बसते हैं।</p>
+<p>उत्तर में आंत्रेय, भरद्वाज, प्रस्थल, जांगल इत्यादि पूर्व मे अंग, वंग, मालव, प्रागज्यो।तिष, पुंडू, विदेह, ताम्रलिप्तक, शाल्व, मागघ, दक्षिण में पांडच केरल, चोल, नवराष्ट्र, कलिंग, कारुप, शबर, पुलिंद, विध्य, वैदर्भ, दंडक इत्यादि, विन्ध्य के समीप मे भारुकच्छ, साररवत, कच्छिक, सौराष्ट्र आनर्त और अर्बुद, विंध्याचल के पीठपर मालव, करुष, मेकल, उत्कल, दशाण, भोज, किर्धिकधक, तोशल, कोशल, तैपुर, निषध, अवंती इत्यादि और पर्वतों मे लिगर्त मंडल किरात इत्यादि देश बसे हैं। ( १२० वां अध्याय )- हिमवान पर्वत के प्रष्ठभाग के मध्य में कैलास पर्वत है।</p>
+<p>आदिव्रह्मपुराण-( २६ वां अध्याय ) भारतवर्ष १०००० योजन है, जिसके पूर्व मे किरात, परिचम में यवन आदि और मध्य में त्राह्मण, क्षतिय, वैद्य और शूद्र बसते है और मध्य में मत्स्य, क़ुल्य, बाह्लीक, मेकल, गांधार, यवन, सिंधु, सौबीर, भट्रक, कलिंग, कैकय, कांबोज, बर्व्वर, पुष्कल, काइमीर देश पूर्व में अंधक, प्रागज्योतिष, मद्र, विदेहदेश, दक्षिण में कुमार, वासक, महाराष्ट्र माहिषक कालिंग आभीर, पुलिंद, मैलेय, बैदर्भ, दंडक, भोजवर्धन, कौलक, कुंतल देश और विध्याचलके प्रष्ठपर दशार्ण, किस्किंधक, तोपल, कोशल, तुसार, कांवोज, यवन देश हैं।</p>
+<p>कूर्मपुराण-( वाह्यीसंहिता ४६ वां अध्याय ) पूर्व कुरु, पांचाल, मध्यदेश, और काम रूप दक्षिण में पुंड, कलिंग, मंगधदेश इत्यादि पारियात्र पर्वत पर सौराष्ट्र आभीर, अर्बुद, मालक, और मालवा और पश्चिम में सौबीर सैधव, हूण, शाल्व, कान्यकुव्ज सद्र, अंवर और पारसीक देश है।</p>
+<p>महाभारत--( भाष्मपर्व-९ वां अध्याय ) महेंद्र, मलय, सहूय, शुक्तिमान, ऋक्षवान, विंध्य और पारियात्र, येही पहाड़ों के ७ कुल है। इनके पास अप्रसिद्ध हजारों पहाड़ विद्य- मान हें ( महाभारत में हिमालय, कैलास, गंधमादन, अंधुद आदि पहाड़ों के भी नाम है )।</p>
+<p>वाराहपुराण-( ८३ वां अध्याय ), मत्स्यपुराण-( ११३ वां अध्याय ), भविष्यपुराण ( ५७ वां अध्याय ), कूर्मपुराण ( ४७ वां अध्याय ), आदिव्रह्मपुराण-( २६ वां अध्याय ),गरुडपुराण ( पूर्वार्द्ध, ५५ वां अध्याय ), अग्निपुराण-( ११९ वां अध्याय ) और विष्णु पुराण ( दूसरा अंश-तीसरा अध्याय ) महेद्राचल, मलयाचल, सहूयाचल, शुक्तिमान, ऋक्ष- वान, विंध्याचल और पारियात्र ये ७ भारतवर्ष में मुख्य पर्वत है । मत्स्यपुराण ( ११३ वां अध्याय ), कूर्मपुराण ( ज्ञाह्वीसंहिता, ४६ वां अध्याय ),वाराहपुराण ( ८३ वां अध्याय ), भविष्यपुराण ( ५७ वां अध्याय ), आदिज्ञह्मपुराण ( २६वां अध्याय ) और विष्णुपुराण ( द्वितीय अंश, तृतीय, अध्याय )-हिम - यमुना, लोहिता ( रामगंगा ), गोमती, सरयू, गंडकी, कौशिकी ( कोशी ), सिंध, शतदू, ( स्तलज ), बिपाशा ( व्यासा ), ऐरावती ( रावी ), चन्द्रभागा ( चनाव ), सरस्वती, दूब- द्वती, देवीका, कुहू, धूतपापा, बाहुदा, निखिरा, चक्षुमती, वितस्ता ( झेलम ), निइचला, इक्ष और त्रिशिरा, महेन्द्राचल से बिसामा, ऋषिकुल्या, त्रिभांगा, पितृसोमा, बहुला इक्षु इत्यादि नदियां; मलयाचल से ताम्रपर्णा, कृतमाला, पुष्पजाती, जप्तलावती, आदि नदियां; सहयाचल से गोदावरी, भीमरथी (भीमा), ऊष्णा, वेणी, तुंगभद्रा, कावेरी, सुप्रयोगा, पापनाशिनी आदिः शुक्तिमान पर्वत से काशिका, सुकुमारी, मंदवाहिनी, इत्यादि, पारियाल पर्वत से चर्म- ण्वती ( चंवल ), वेत्रवती ( वेतवा ), चन्द्रनाभा, पर्णाशा, कावेरी, ( ओंकारनाथ के पास- वाली ), बेणुमती, वेदवती, मनोरमा, इत्यादि, ,ऋक्षवान पर्वत से चित्रकूटा, तमसा, करतोया पिशाचिका, बिशाला, बिरजा, बालुबाहिनी, दशाणी इत्यादि और विंध्यर्पवत से बैतरणी, , बेणा, शीघोदा, विपाशा, इत्यादि नदियां निकली हैं। तापी ( तापती ) मदी का निकास स्थान किसी पुराण में विन्ध्याचल, किसी में ऋक्षवान पर्वत और किसी पुराण में पारियात्र पहाड़ लिखा है; इसी प्रकार से नर्मदा, सान, मंदाकिनी, महानदी, क्षिप्रा, मही, और पयोष्णी का भी। मनुस्मृति-( १० वां अध्याय ) ब्राह्मण, क्षत्री, वैश्वय, शूद्र, अम्बछ, निषाद, बिल केजीवों को मारने वाला ज्य, सूत (सारथी), मागध, बैदेह (अंतःपुर का रक्षक), अयोगव ( काष्ठ चीरने व.ळा ), क्षत्ता ( बिछ के जीवों का मारने वाला ) चांडाल, आक्षत, आभीर, धिग्वर्ण ( चर्मकार), पुकस ( बिल के जीवों को मारने वाला ), कुक्कुटक, श्वपाक, बेण ( करताल मृदंग बजाने वाला ), मुर्ज, काक, झल्ल, मल्ल, निछावि, नट, करण,खस, द्रविड़, सुधन्वा, आचार्य, कारूख, बिजन्मा, मैत्रा, सात्वत, सैरिंध, मैत्रेय (राजा को जगाने वाला), मार्गवा ( नौकाचलाने वाला), कारावरट, ( चर्म छेदक), मेद ( जं ली पशुओं ी हिंसा करने वाला), पांडुपाक ( बांसुरी वेचने वाला), आहिंडक, स्वपाक ( जल्लाद का कार्य करने वाला), अंत्यावसाई इमशान कार्य से जीविका करने वाला )।</p>
+<p>औशनस्मृति-( आरंभ में ) वेणुक, चर्मकार, रथकार, ( स्तुति करने, वाले ), चांडाल ( मल को उठाने वाला ), इवपच ( कुत्ते का मांस खाने वाला ), आयोगव ( वस्त्र युनने और कांसे क व्यापार से जीविका करने वाला ), ताम्रोपजीवी ( ठठेरा ), सूनिक ( सोनी ), उद्रन्धक ( बस्रो को धोने वाला ), पुलिंद ( मांस वृत्ति करने वाला ), पुल्केस ( सुरा वृत्ति- वाला ), रजक (धोवी ), रंजक (रगरेज ), नत्तेक (नट), वैदेहिक (वकरी, भैंस और गो को पालने वाला ), सूचिक ( दरजी ) पाचक ( रसोइया ), चक्री ( तेल वा लवण की जीविका करने वाला तेली ), भिपक ( वैद्यक करने वाला ), अंवष्ठ ( खेती और लकड़ी से जीविका करने वाला), कुंभकार ( मट्टी के पात्र वनाने वाला ), नापित ( नाई ), पार्शव (पहाड़ों पर रहने वाला ), मणिकार, उप्र ( राज का दन्ड धारण करने वाला ), शुंडिक (सूली देने का काम करनेवा ), सूचक ( दरजी ), क ( वढ़ई ), मत्स्यवंधक), (धीवर) कन्टकार।</p>
+<p>अंगिरास्मृति-(आरभ मे) रजक, चर्मक (चमार), नट, गुरुड, केवर्त, भेद, भीछ।</p>
+<p>पाराशरस्मृति (११ वां अध्याय ) दास, नापित ( नाई ), गोपाल, अर्छ सीरी उप वाधिया ). भरट, भेदु, चांडाल, दास, श्वपच, कोलक ।</p>
+<p>गौतमस्माति-( चौथा अध्याय ) अंबछ, उम्र, निषाद, दौष्यन्त, पार्शव, सूत, मागध, अयोगन, बैदेहक, चांडाल, धीमर, पुष्कस, मुजकन्टक, माहिष्य, वैदेह, यवन, कर्ण।</p>
+<p>वशिष्ठस्मृति-( १८ वां अध्याय ) चांडाल, वेण, अंत्यावसायी, रोमक, पुल्कस, सूत अंबष्ठ, निषाद, उम ( भील ) पार्शव ।</p>
+<p>पद्मपुराण-( सृष्टिखंड तीसरा अध्याय ) कायस्थ, कर्ण, ( १५ वां अध्याय ) कायस्थ दा</p>
+<p>( भूमिखंड--२९ वां अध्याय ) निषाद, किरात, भील, नाहलक, भ्रमर, पुलिंद, सूत, मागध, बंदी; चारण (नट)। स्वर्गखंड-१८ वां और ३१ वां अध्याय ) चमार, पासी,कोरी।</p>
+<p>नहाचैवर्तपुराण-( नहाखंड १० वां अध्याय ) गोप, नाई, भील, मोदक, कूंवर, तांबोली सोनार, करन, अम्बष्ठ, मालाकार, कर्मकार, इांखकार, कुविंदक, कुंभकार, कांसकार, सूत्रधार, चित्रकार, अट्टालिकाकार, कोटक, तैलकार, तीवर, सेट, मल्ल, मातर, भड, काड, कलंद, चांडाल, चर्मकार, मांसछेद, पोंच, कत्तार, काउरा, हडी, डम, गंगापुत्र, खुगी, मदक, राजपुत्र शोंडक, आंतरी, कैवर्त, धीवर, रजक, कोयाळी, सरवस्वी, व्याथ कुद्र (कोटिक ), वागतीत, म्लेच्छजाति, जोला, शराक सूत, भट ( भाट )।</p>
+<p>( कृष्ण जन्म खंड-८५ वां अध्याय ) सोनार, कायस्थ।</p>
+<p>भारतवर्षीय अंग्रेंजी गवर्नमेंटकी एक वर्षकी आमद और खर्च-</p>
+<p>सन् १८८७-८८ ईसवी।</p>
+<p>करोड</p>
+<p>खर्च रुपया</p>
+<p>आमदनी रुपया</p>
+<p>करोड</p>
+<p>लाख</p>
+<p>लेख</p>
+<p>भूमि, अफिजन, भूमि से</p>
+<p>निमक, आबकारी, अफिजन से</p>
+<p>स्टाम्प, कष्टम, निमक से आबकारी से</p>
+<p>जंगल विभाग, और राजि- स्टारपंसे</p>
+<p>स्टरी में। परदेश की आमदनी</p>
+<p>रेलवे में. रफतनी का महसूछ,</p>
+<p>डाक, टेलीग्राफ और टक- जंगलकी आमदनी,</p>
+<p>शाल में _ रजिंस्टरी की आमदनी,</p>
+<p>नहर इत्यादि में और देशी राजाओं से कर</p>
+<p>सेना में खर्च रेलवे से आमदनी.</p>
+<p>चेतन</p>
+<p>छुरी, पेशन, कागज, डाक, टेलीग्राफ और टक-</p>
+<p>कलम, वंटा, इत्यादि, शाल से, नहर इत्यादि से,</p>
+<p>सूद्</p>
+<p>घाट, रास्ता इत्यादि अदालत, पुलिस,</p>
+<p>सीमा रक्षा जहाज, शिक्षा, चिकित्सा</p>
+<p>अकाल निवारन और विज्ञान से, छापा, कागज और कलम से,</p>
+<p>रेल इत्यादि</p>
+<p>जोड़ सैनिक विभाग से. घाट, रारता और मकान से,</p>
+<p>जोड़,</p>
+<p>भारत</p>
+<p>हैद्रा वाट्( दृक्षिण ) प्रदेग</p>
+<p>मेतर</p>
+<p>सध्यः</p>
+<p>नवद्</p>
+<p>लाद, दभोई, सोजिजा, ऊंहा, वासो, हा-रिका।ग्वालियर, उन्जैन, मडेशर, तीमच, सा-जापुर, वारनगर, नरवर, भिलसा, चंदरी। ..वगलोर, मैंसूर, श्रीरंगपट्टन, क्वेलिर,</p>
+<p>गुलवर्ता, कादि-</p>
+<p>वाद, नंदेर, कल्यान, हिंगौली, नारांपेट, वा-</p>
+<p>मराशिर, प्रमानी, सिकदरावाद् बलारम, हो-</p>
+<p>रावाद, रायचूर, वीढ, गढवाळ, मोमीता-</p>
+<p>रंगल, इंडुर, वस्मथ, वीद्र, तिर्मळ, मनवट</p>
+<p>वडौदा, पाटन, वीसनगर, काडी,सारी, सिद्धपुर, वाड्नगर, अमरेले), शहर और कसने इत्यादि</p>
+<p>सिमोगा, तमकूर, चिकवालापुर।</p>
+<p>हेररावाद, औरंगावाद,</p>
+<p>लगवाद, इलेर, असार्ध । देशी राज्योंका विवरण ।</p>
+<p>30000000</p>
+<p>000000582</p>
+<p>00000523</p>
+<p>30500305 माल्गुजारी मनुष्य-सल्यासन् १८८१ ई०</p>
+<p>2924004</p>
+<p>9224595</p>
+<p>252250</p>
+<p>8522825</p>
+<p>26938 क्षेत्र फल,ब्रीमील</p>
+<p>28352</p>
+<p>38082</p>
+<p>81111111111111111111</p>
+<p>हेद्रावाद</p>
+<p>म्बालियर</p>
+<p>बढौदा राज्य</p>
+<p>मेसर नंवर</p>
+<p>मध्यभारत</p>
+<p>( मालवा )</p>
+<p>कइमीर</p>
+<p>राजपुताना</p>
+<p>मध्यभारत</p>
+<p>राजपुतान।</p>
+<p>राजपूताना प्रदेश</p>
+<p>मद्रास</p>
+<p>पंजाब</p>
+<p>पहुंच</p>
+<p>तिव</p>
+<p>सुजात,</p>
+<p>श्रीनाथद्वारा</p>
+<p>४९००००० पटियाला, नारतवल, वूसी, सुनाम, महेद्रगढ़</p>
+<p>डन, नवल्गह, सांभर, झुंझनू, रामगह,द्यपुर, संडळा इत्यादि ।</p>
+<p>६१०००००|जयपुर, जिकार, फतहपुर, माधवपुर,</p>
+<p>६६०००००|त्रिवद्रम, अलेपी, कीलन, नागरकोयछ ।</p>
+<p>सोंपर,</p>
+<p>इंदोर, मऊ, रामपुर, मांडू, मंडलेश्वर</p>
+<p>४१०००००|जोघपुर, नागोड़, पाली, कचवाड़ा शहर और कसने इत्यादि</p>
+<p>चित्तौर,</p>
+<p>८००००००)श्रीनगर, जंबु, अनंतनगर,</p>
+<p>मीरपुर, बारामूला, बटाला</p>
+<p>विलारा, डिडवाना, फतोदो</p>
+<p>રે७००००० उद्यपुर, भिलवाह्ना,</p>
+<p>४०००००० भोपाल, सिहोर।</p>
+<p>कांकरौली,</p>
+<p>समाना ।</p>
+<p>00000000 मालगुजारी सन् १८८१ ई०</p>
+<p>৶ঢ়৾৾ঢ়৸৵ঽ</p>
+<p>248585</p>
+<p>०२०११भट</p>
+<p>3040803</p>
+<p>555250</p>
+<p>ગમદેદ્વદેમદે</p>
+<p>5580388</p>
+<p>502812 (J3023 मनुष्य-संख्या</p>
+<p>6693</p>
+<p>28854</p>
+<p>09368</p>
+<p>008802</p>
+<p>4942</p>
+<p>0082</p>
+<p>30000 क्षेत्र फलवर्ग मोल</p>
+<p>ट्रावंकोट</p>
+<p>पटियाला</p>
+<p>जोधपुर</p>
+<p>वदयपुर</p>
+<p>भोपाल</p>
+<p>कड्मरि</p>
+<p>जयपुर</p>
+<p>इन्दोर राज्य नंतर चंवहें( काठियावार )ववहें</p>
+<p>( कांठियावार )बनई</p>
+<p>काठियावार</p>
+<p>गुजरात</p>
+<p>मालवा</p>
+<p>दिचमोत्तर</p>
+<p>राजपूतानावंबहे</p>
+<p>राजपूतानाांजाच</p>
+<p>राजपूताना</p>
+<p>राजपूतान।</p>
+<p>राजपुताना</p>
+<p>राजपृताना</p>
+<p>मध्यभारत</p>
+<p>मद्रास</p>
+<p>बगाल</p>
+<p>वीकानेर चुरू रतनगढसुजनगढ भटनेर</p>
+<p>वहावलपुर, अहमदपुर खांपुर उच्छ</p>
+<p>जूनागढ, विरावल सोमनाथ,पहन</p>
+<p>आरतीकोलम, मतनचेरर तिचुर</p>
+<p>0.000 मांढवी, सुज, अजर मांढवा</p>
+<p>रामपुर, तांडा शाहावार</p>
+<p>कोल्हापूर, इंचलकरंजी</p>
+<p>झालरापाटन छावनो....</p>
+<p>भरतपुर, दींग, कामा</p>
+<p>अलवर, राजगढ भावनगर,</p>
+<p>कुचविहार</p>
+<p>नवानगर</p>
+<p>रतलाम</p>
+<p>गोडल</p>
+<p>कोटा</p>
+<p>टोक 3800000</p>
+<p>290000</p>
+<p>0000082</p>
+<p>2300000</p>
+<p>2200000</p>
+<p>3800000</p>
+<p>5200000</p>
+<p>0000028 200000</p>
+<p>2 800000</p>
+<p>0000022</p>
+<p>3600000</p>
+<p>220000</p>
+<p>2200000</p>
+<p>000000</p>
+<p>3800000</p>
+<p>2400000</p>
+<p>৬৩২৪৫৬৫০২৪৮</p>
+<p>228085</p>
+<p>82502</p>
+<p>803258 820512</p>
+<p>988385</p>
+<p>800203 800323</p>
+<p>६४५५४०</p>
+<p>६४२९२६</p>
+<p>330028</p>
+<p>わのとのとち</p>
+<p>828002</p>
+<p>30025</p>
+<p>409029</p>
+<p>205003</p>
+<p>200820282028</p>
+<p>8058</p>
+<p>2300 2280</p>
+<p>9592</p>
+<p>3226 5400</p>
+<p>১৯২৮</p>
+<p>88822</p>
+<p>ちょうちゃく</p>
+<p>3088</p>
+<p>2598</p>
+<p>250</p>
+<p>2369</p>
+<p>२२ (वहावलपुर२३ रामपुर</p>
+<p>क्र्चविहार भावनगर</p>
+<p>कोल्हापुर</p>
+<p>चीकानेर</p>
+<p>झालावार</p>
+<p>नवानगर</p>
+<p>जूनागढ</p>
+<p>कोचीन</p>
+<p>रतलाम</p>
+<p>भरतपुर</p>
+<p>रामपुर</p>
+<p>अल्डवर</p>
+<p>ਸੰਫਿਲ 97 T</p>
+<p>कोटा</p>
+<p>टाक</p>
+<p>स सा</p>
+<p>( माल्जना )चंबई( काठियाचारसध्यभारतसध्यभारतसाल्य( माल्जापंजानदंबईराजपूतानावबईपनाव</p>
+<p>काठियाचार</p>
+<p>मध्यभारत-( डुँदेलखंड )</p>
+<p>्वघेळखंडे)पंजाय</p>
+<p>चुंदेलखंड )</p>
+<p>राजण्ढतात्तावंबह्</p>
+<p>मध्यभारत प्रदेश</p>
+<p>मध्यभारत</p>
+<p>राजपूताना</p>
+<p>मध्यभारत</p>
+<p>बारी, राजखेरा, पुरानी, छावनी</p>
+<p>कपुरथळा, पुगवारा, फगवारा, सुल्तापुरचूंदी .... ... ...सौरवी .... .... शहर और कसने इत्यादि</p>
+<p>टीकमगढ</p>
+<p>रीवां, सतना ....<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">1</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">2</a></sup><sup id="fnref:p65-3"><a class="footnote-ref" href="#fn:p65-3">3</a></sup> मध्यभारत( डुंदेलखड )मन्यभारत</p>
+<p>(कारियावाड्)बंगाल काटियावार</p>
+<p>तथाराजपुतानामध्यभारत( धुहेल्खंड )मध्यभारत</p>
+<p>पंजावतथाराजपुतानावर्वह</p>
+<p>मध्यभारत( माल्जना )राजपुतानापंजावबनईमदरास বববরংনং वयु ।</p>
+<p>मलियर कोटलबांसवाडा<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">4</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">5</a></sup><sup id="fnref:p66-3"><a class="footnote-ref" href="#fn:p66-3">6</a></sup><sup id="fnref:p66-4"><a class="footnote-ref" href="#fn:p66-4">7</a></sup></p>
+<p>काठियाचार</p>
+<p>( डुंदेलखंडपश्चिमोत्तर</p>
+<p>विंदलखंड प्रदेश</p>
+<p>मध्यभारत</p>
+<p>मध्यभारत</p>
+<p>राजपूताना</p>
+<p>मध्यभारत</p>
+<p>राजपूताना</p>
+<p>मध्यदेश</p>
+<p>मध्यदेश</p>
+<p>पंजाव</p>
+<p>पंजाबबंबई</p>
+<p>तथा</p>
+<p>तथा</p>
+<p>तथा</p>
+<p>तथा शहर और कसने इत्यादे</p>
+<p><em>Scan pages 56–67 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p65-1">
+<p>जरछा टिहरी। धौलपुरदतिया धानगढ़ा</p>
+<p>राधनपुरजोट्</p>
+<p>प्रतापगढ जाबरा नाभाकांवे धाढ 800000080000008000000 000000 54000524000 800000 000000 900005 000000 220000 10000539</p>
+<p>600003</p>
+<p>600009</p>
+<p>600003 000000 माहगुआरी 2895446-923492 24252298805298805 55828558285582855828558585585855858558585585855858558585585855858558585585855858558585585855858558585585855858558585585855858558585585855858558585585855858558585585855858558585585855858 38488 882288 828202 32388 मनुष्य संस्यासन्१८८१ ई० १३०५१२४ 2000 3245 836240225022302230&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>00 000 00 000 00 00 2538 0202 でのと 80000 क्षेत्र फलबर्ग मोल धानगड़ा મ્ પુરયलाचूंहीमारची नाभाकावेप्रतापगढराधनपुरजींद धौल्युरदतिया जावरा राज्य લરહ્ય रीवां योउ 9701&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-3">
+<p>5av a N N K N N करीदकोट तरसिहगढकरौली फेसुनगढमंहो.... अगरताळा पदुकोटा चरखारी गलनपुर बैरपुरगरवंदर तिगढ लमदो दुवास पञा&#160;<a class="footnote-backref" href="#fnref:p65-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>6
+6
+7
+7
+7
+6
+6
+6
+6
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7
+7</p>
+<p>3400003400003540000364000036400000 00000hh&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</p>
+<p>840000</p>
+<p>000052</p>
+<p>100000</p>
+<p>400000</p>
+<p>100000</p>
+<p>400000</p>
+<p>100000 200500</p>
+<p>22553328602055555555555555555555555555555555555</p>
+<p>9009869098830588305883058</p>
+<p>302020</p>
+<p>528355</p>
+<p>36833</p>
+<p>हरुभूभूर</p>
+<p>093282</p>
+<p>१५६३७</p>
+<p>883084</p>
+<p>2356 5000500050005000</p>
+<p>3840</p>
+<p>225&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-3">
+<p>0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 0010 00&#160;<a class="footnote-backref" href="#fnref:p66-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-4">
+<p>8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8</p>
+<p>368</p>
+<p>3008</p>
+<p>のつの</p>
+<p>मल्यिरकोटल</p>
+<p>[Skt.] मंडो</p>
+<p>नरसिंहगढकरेंाली</p>
+<p>मार्चत नाही</p>
+<p>फरीद्कोट</p>
+<p>वांसवाडालिमडो</p>
+<p>पहुकोट</p>
+<p>चरखारो</p>
+<p>पालनपुर खेरपुरोरवंदर</p>
+<p>राजगढ</p>
+<p>समथरदेवास</p>
+<p>टिपरा</p>
+<p>पञ्चा</p>
+<p>200</p>
+<p>0'07</p>
+<p>(1)11) जगदलपुर १७५००० मिरोही आनु ... [Skt.] या [Skt.] २१४००० विसमढ [Skt.] २३५००० विंबा.... २२५००० विजावर २१०००० इंगरपुर २१०००० नाहन [Skt.] सालगुजारी 28485528538528485 25480 69530 82848 355335 205599 322903 &#36;96283 368306 543329 223264 358339 ትወወትያ ያ सन् १८८१ई० मनुष्य-संख्या 8920930503684 3070 08832 2000 840 826 3223 602 085 0002 5000 5000 5000 5000 5000 5000 5000 500 2253 क्षत्र फलवर्ग मील मिलाहाडी राजनंदगांव जैसलमेरनागोडा राजकोट सिज्य अजयगढ विज्ञावर हरारपुर सिरमोर उतरपुर र्धरागढ सरोही टिहरी गरतर चित नम्बर င်ရှိ urN ເມພ ,17'9&#160;<a class="footnote-backref" href="#fnref:p66-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: भारतवर्षीय संक्षिप्त विवरण">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: संक्षिप्त ऐतिहासिक विवरण">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

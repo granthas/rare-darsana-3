@@ -1,0 +1,663 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg232-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. क्षत्रिय-वर्ण-विभाग। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. क्षत्रिय-वर्ण-विभाग।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1919 -Yajurved Adhyay 30 Ke Narmedh Prakaran (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+यजुर्वेदका ख. गाय। अध्याय ३० के ‘नरमेध प्रकरण।’
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+यजुर्वेद अध्याय ३० के ‘नरमेध प्रकरण’का थोडासा परिचय।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. यजुर्वेदका स्वाध्याय पुरुष-मेध-प्रकरण-पूर्वार्ध
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. पुरुषमेध प्रकरण १. (पूर्वार्ध)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मंत्र ५ से २२ तक वसु-वि-भाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. क्षत्रिय-वर्ण-विभाग।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. क्षत्रिय-वर्ण-विभाग।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 क्षत्रिय-वर्ण-विभाग।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. वैश्य-वर्ण-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शुद्र-वर्ण-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. चारौं वर्णींके लिये सामान्य उपदेश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. प्राजापत्य-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. मृत्युका दंड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+यजु० अध्याय ३० के मंत्रोंके अन्य ग्रंथोंमें स्थान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक सुभाषित भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+मंत्र-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 क्षत्रिय-वर्ण-विभाग।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-">Chapter 4: क्षत्रिय-वर्ण-विभाग।<a class="headerlink" href="#chapter-4-" title="Permanent link">&para;</a></h1>
+<h2 id="41-">4.1 क्षत्रिय-वर्ण-विभाग।<a class="headerlink" href="#41-" title="Permanent link">&para;</a></h2>
+<p>(Military and Police department.)</p>
+<p>“(१) क्षत्राय राजन्यम्।” [२]</p>
+<p>'क्षत्र' शब्दका अर्थ=Dominion राज्य; power शक्ति; supremacy प्रधानता; government राज्यशासन; governing body राज्य- शासक मंडल; warrior, soldier लटवरया क्षत्रिय; martial spirit, heroic valour शौर्यप्रताप; bravery शौर्ययुक्त धेर्य । 'क्षत-त्राणात् क्षत्रं । क्षत्रेण युक्तः क्षत्रियः ।' क्षत अर्थात् वणसे बचानेवाला शौर्य क्षत्र कहलाता है, यह शौर्य जिसके पास होता है, वह क्षत्रिय होता है। 'क्षणू-हिंसायां' इस घातुसे 'क्षत' शब्द बनता है। हिंसा, दुःख, कष्ट, हानी, अवनति' आदि उसका आशय है। अवनतिसे जो बचाता है, शत्रओंसे जो अपने राष्ट्रको बचाता है वह 'क्षत्+त्र-इय' (क्षत्रिय) होता है। जिन गुणों से राष्ट्रका खत्व रहता है, और देशका संरक्षण होता हे उन गुणोंका नाम 'क्षत्र' ( क्षत्+त्र=Protection from danger, destruction or peril.)</p>
+<p>(क्षत्राय) शौर्यवीर्यके लिये (राजन्यं) क्षत्रियको प्राप्त करो। (For heroic valour, appoint or approach a warrior. )</p>
+<p>सुवीरका लक्ष्ण।</p>
+<p>नयसीद्वति द्विपः कृणोप्युक्थशांसिनः ॥</p>
+<p>नृभिः सु-वीर उच्यसे ॥ ऋ. ६१४५१६ ॥</p>
+<p>‘( द्विपः ) द्वेप करनेवाले शत्रुओंसे ( अतिनयसि ) बचाकर पार ले जाते हो (इत उ) और निश्चयसे लोकोंको ( उक्थ-शंसिनः ) स्तुति करने योग्य ( कृणोषि ) करते हो, इसलिए ( नृभिः ) सब मनुष्य अथवा सब नेता लोक तुमको ( सु वीरः ) उत्तम शूर ( उच्यसे ) कहते हैं।'</p>
+<p>अर्थात् झूर पुरुपका यही कार्य है कि, वह लोकोंका शत्रुओंसे संरक्षण करे और उनको एक ईश्वरके उपासक बनावे। तथाः---</p>
+<p>शूरग्रामः सर्ववीरः सहावान् जेता पवस्व सनिता धनानि ॥</p>
+<p>तिग्मायुधः क्षिप्रधन्वा समत्स्वसाळ्हः साह्वान् पृतनासु शत्रून्॥</p>
+<p>死. らいのいる 11</p>
+<p>‘( शूर-प्रामः ) शौर्य वीर्यादि क्षात्रगुणोंसे युक्त ( सहावान् ) सहन शक्तिसे युक्त, ( जेता ) विजयशाली, ( धनानि सनिता ) धनोंका उत्तम विभाग करनेवाळा, ( तिग्मायुधः ) जिसके भयंकर शस्त्रास्त्र हैं, ( क्षिप्र- धन्वा ) धनुष्ययुद्धमें प्रवीण ( समत्सु अपाळहः ) युद्धोंमें शत्रुओंके लिये असहा परंतु ( पृतनासु शत्रून् साह्वान् ) युद्धोंमें शत्रुओंके साथ मुकाबला करनेवाला जो होता है वह ( सर्व-वीरः ) सब प्रकारसे वीर कहा जाता है। हे ईश्वर ! इन गुणोंसे हमको ( पवस्व ) पवित्र करो ।' तथा--- धृतवताः क्षत्रिया यज्ञनिष्कृतो बृहद्विवा अध्वराणामभिश्रियः ॥ अग्निहोतार ऋतसापो अद्रहोऽपो अस्जन्ननु वृत्रतूर्यं ॥</p>
+<p>死. १०१६६१८ ॥</p>
+<p>‘( धत-वताः ) वत धारण करनेवाले, नियमोंके अनुसार चलनेवाले, ( यज्ञ-निष्कृतः ) सत्कार-संगति-दानात्मक सत्कर्म करनेवाले, ( बृह- दिवाः ) अत्यंत तेजस्वी, ( अ-ध्वरणां अभिश्रियः ) अहिंसामय</p>
+<p>कमौसे शोभनेवाले, ( अग्नि-होतारः ) हवन करनेवाले ( ऋत-सापः ) सत्य-निष्ठ, (अ-द्रुहः) धोखा न करनेवाले जो क्षत्रिय होते हैं, वे ( वृत्र-तूर्ये) शत्रुके साथ होनेवाले युद्धमें (अपः अनु अस्जन्) अपने सब कर्म ठीक करते हैं।' तथाः---</p>
+<p>असमं क्षत्रं असमा मनीपा। ऋ. १।५४।८॥</p>
+<p>‘अतुल क्षात्र तेज और अतुल बुद्धि हो।’ शौर्य भी बहुत होवे और बुद्धि भी बडी उत्तम होनी चाहिए । बुद्धिके बिना केवल शौर्य कोई कामका नहीं। तथाः---</p>
+<p>वयं राष्ट्रे जागृयाम पुरोहिताः । तै. सं. ११७१० ॥</p>
+<p>यजु. ३।२३ ॥ शत. बा. ५।२।२।५</p>
+<p>‘( वयं ) हम सब ( राष्ट्रे ) अपने राष्ट्रमें ( पुरः-हिताः ) अग्रभागमें होकर ( जागृयाम ) जागते रहें।' अपने अपने राष्ट्रकी उन्नतिके लिये सब देशके लोक सदा जागते रहें, अर्थात् अपनी राष्ट्रीय उन्नतिके विषयमें कोईभी बेफिकिर न रहे। तथा----</p>
+<p>महते क्षत्राय महत आधिपत्याय महते जानराज्याय ।</p>
+<p>तै. सं. १।८११०</p>
+<p>यजु. ९।४०।</p>
+<p>‘बडे (क्षत्राय) शौर्यके लिये, बडे (आधिपत्याय) अधिकारके लिये तथा बडे (जान-राज्याय For re-public) जनताके शासनके लिये' प्रयत होना चाहिए। यहांका 'जान-राज्य' शब्द लोकशासन ( government by the people and for the people.) अर्थात् सब लोकोंकी अपनी स्वसंमतिसे अपने उद्धारके लिये चलाया हुआ शासनका भाव बताता है।</p>
+<p>अस्तु । इस प्रकार शूरके शौर्यवीर्यआदि गुणोंका वर्णन वेदमंत्र कर रहे हैं, वह सब यहां देखना उचित है।</p>
+<p>“( २ ) बलाय अनु-चरम् ।” [८५ ]</p>
+<p>( बलाय ) सैन्यके लिये ( अनु-चरं ) आज्ञाके अनुसार चलनेवालेको रखो। ( For army, appoint a good follower. )</p>
+<p>“(३) बलाय उप-दाम्।” [५०]</p>
+<p>(बलाय) शक्तिके लिये ( उप-दां) सहारा देनेवालेको रखो ( For force keep, supporters.)</p>
+<p>“( ४ ) नरिष्ठायै भीमलम्।” [ १४ ]</p>
+<p>‘नरिष्ठा’ का अर्थ-( १ ) नरि-ष्ठा अर्थात् मनुष्योंमें स्थिरता ॥ ‘स्थ, स्था, स्थान' का अर्थ-State, condition अवस्था, स्थिति; locality लोकोंके अंदरका स्थान; a country, region, district देश, प्रांत, office, rank, dignity ओहदा, वर्ग, महत्व; objec- इष्ट उद्देश; a stamina of a king-dom (i. e. army, treasure, town and territory ) राष्ट्रीय बल, राष्ट्रीय तेज, देशका सत्व ॥ 'नारे-छा'का अर्थ-मनुष्योंके अंदरका सत्व ॥</p>
+<p>( नरि-ष्टाये ) जनता के राष्ट्रीय सत्वके लिये ( भीमलं ) महाप्रता- पीको रखो। (For a stamina of a kingdom, appoint terrible brave persons.)</p>
+<p>“( ५ ) नारकाय वीर-हणम्।” [ ६ ]</p>
+<p>‘नार-क’ का अर्थ--- ‘नराणां समृहो नारः ।’ मनुष्योंके समुदायका नाम नार होता है। Multitude of mon मनुप्योंका संघ। 'नारं जन- संघं करोति इति नार-कः' जो मनुष्योंका संघ बनाता है वह नारक कहलाता है । नर=leader नेता ।</p>
+<p>‘वीर हन’ का अर्थ-इात्रुके सुर पुरुपोंको चुन चुन कर सारनेवाला। (Killer of brave men of the enemy, sharp-shooter)</p>
+<p>(नारकाग) गैन्य संघके छिये (वीर-हणं) रात्रुवीरोंको मारनेवा- टेको रग्वे। (With a body of troops appoint sharp-shooters, who can kill brave warriors of the enemy.)</p>
+<p>“( ६ ) प्र-मदे कुमारी-गुत्रम् ।” [ १८ ]</p>
+<p>'मसद' का अर्थ-Violent जवरदस्त, प्रवल, प्रचंड: strong बल्वान: joy. pleasure सुख, खुशी।</p>
+<p>'कुमार' का अर्थ—Lambda prince राजपुत्र; god of war युद्धका देव; 'कु-मारः'-( कुल्मितः मारः यस्य ) जिसका हमला बहुत वुरा है, ( one whose attack is very horrible. )</p>
+<p>‘कुमारी’ का अर्थ-राजपुत्री, युद्धकी देवी, दुर्गा अर्थात् पास जानेके लिये कठिन, ऐसी स्त्री कि जिसका तेज सहन करना बहुत कठीन है।</p>
+<p>'कुमारी-पुत्र' का अर्थ-बडी शुर प्रभावशाली स्त्रीका पुत्र । 'पुत्+ त्र' अर्थात् कष्टोंसे बचानेवाला वास्तवसें 'पु-त्र' कहलाता है । 'कुमारी' शब्दका अर्थ अविवाहिता लडकी ऐसा प्रचलित है वह यहां अभीष्ट नहीं है।</p>
+<p>(प्रमदे) बलवान शत्रुके लिये (कु-मारी-पु-त्रं) शूर स्त्रीके वीर पुत्रको रखो। ( For a violent enemy, appoint a brave son of a brave lady.)</p>
+<p>“(७) पुरुषव्याघाय दुर्मदम्।” [ ३३ ]</p>
+<p>(पुरुप-व्याघाय) मनुष्योंके शेरके लिये (दुर्-मदं) प्रचंड आवेश- चालेको रखो। (For a tiger among men, appoint a powerful strong man.) पुरुष-व्याघ्र उनको कहते हैं कि जो अपनी इर्रवीरताके कारण तथा धीरताके कारण मुखियापनको प्राप्त हुआ है। इस प्रकारके शत्रुके साथ अपने प्रचंड वीरको सामनेके लिये रखना चाहिए।</p>
+<p>“(८) पिशाचेभ्यो वि-दल-कारीम् ।” [ ३९ ]</p>
+<p>(पिशाचेभ्यः) पिशाचोंके लिये (वि-दल-कारीं) विशेष प्रकारकी सैन्यकी रचना करनेवालेको रखो। (For blood-thirsty men, appoint one who is expert in making special arrangment of his troops.)</p>
+<p>'पिशितं आचामतीति पिशाचः ।' रक्तमांसभक्षक, A man-eater, cannibal नरमांसभोजी मनुष्य, कचा मांस खानेवाला तथा रक्त पीनेवाला मनुष्य पिशाच कहलाता है।</p>
+<p>'विदल-कारी' का अर्थ 'विमेदन करनेवाला' । ( One who makes division, split-maker ) रक्तांमसभो नी अथवा खून-चूस आदमीयों. के लिये अर्थात् उनको स्वाधीन काबू करनेके लिये ऐसे आदमीको रखो कि, जो उनमें विभेद उत्पन्न कर सके। ( For blood-thirsty men appoint one who can cause splits among them.)</p>
+<p>“( ९ ) यातु-धानेभ्यो कण्टकी-कारीम् ।” [ ४० ]</p>
+<p>‘यातु-धान’ का अर्थ-चोर, डाकू, छुटेरे, धानकी चोरी करनेवाछे। जो मार्गोंमें रहकर प्रवासियोंको ऌटते रहते हैं।</p>
+<p>'avzah' an au-Vexations, troublesome, av देनेवाला मनुष्य; an enemy of good government सुराज्यका विरोधी; an enemy of order सुव्यवस्थाका विरोधी ॥ 'कंटकः'-कांटा, चुभनेवाला पदार्थ, चुभनेवाला नोकदार शस्त्र ॥ 'कंटकिन् =नोकदार शखोंको धारण करनेवाला सैनिक ॥ 'कंटकी-कारी'=नोकदार शखधारी सैनिकोंका सैन्य तैयार करनेवाला।”</p>
+<p>(यानुधानेभ्यः) डाकुओंके लिये (कण्टकी-कारीं) भालेवाले सैन्य- को रखो। ( For plunderers appoint spears-men or lancers.)</p>
+<p>अथवा इस संत्रका यह भी अर्थ हो सकना है कि, ( यातुधानेभ्य: ) डाकुओंका बंदोवम्त करनेके लिये ( कंटकी-कारीं ) राज्यव्यवस्थाका विरोध अथवा दंगा फिसाद, करनेवाले जो लोक होते हैं, उनकोहि रखो। अर्थात् उनसे यह काम लो, ताकि उनका सब बल डाकुओंको हटानेमें लगेगा और नागरिकोंके कप्ट भी दूर होंगे।</p>
+<p>“( १० ) ईर्यताया अकितवम् ।” [ ३८ ]</p>
+<p>'ईर्यता' का अर्थ-Movement हलचल; rising जागृतिकी हल- चल; agitation उन्नतिके लिये लोकोंकी हलचल; pronouncement, proclamation चोपणा; driving away the enemies शत्रुओंको दूर इटानेका प्रयतः; activity for raising one's position अपनी अवस्थाको उच्च बनानेकी हलचल ।</p>
+<p>‘ईर्यता’ का अर्थ-Activity पुरुषार्थ करनेकी विलक्षण फूर्ती power शक्ति; energy प्रभावशाली बल; instigation प्रेरणा; destruction of enemies शत्र-विनाश। १४४</p>
+<p>'कितवः' का अर्थ-A. cheat धोकेबाज, कपटी, fraudulent मझार, फरेबी छली; crazy person निर्बल, पागल, संशयी; unsound अनिश्चित ज्ञानवाला ॥ 'अ-कितव' का अर्थ--जो धोकेबाजी, कपट, छल, मकारी, फरेबी न करता हो तथा जो बलवान, बुद्धिमान निश्चित ज्ञानवाला होता है उसको 'अ-कितव' कहते हैं। जुवेबाजको भी कितव कहते हैं और जो जुआ आदि हानिकारक खेल नहीं खेलता, उसको 'अ- कितव' कहते हैं।</p>
+<p>'कितव' शब्दका 'ज्ञानी' ऐसा अर्थ पहले आ चुका है। 'कित्-ज्ञाने' इस धानुसे यह शब्द बनता है, 'न विद्यते अधिकः कितवः यसात् स अ- कितवः' अर्थात् 'जिससे अधिक ज्ञानी कोई नहीं, जहां जिस प्रकारका ज्ञान चाहिए वहां उस ज्ञानका उपयोग करके कार्यकी सिद्धि करनेमें प्रवीण' ऐसा भी इसका अर्थ हो सकता है। दोनों प्रकारके अर्थ देखकर पाठक विचारपूर्वक अर्थका निश्चय करें।</p>
+<p>(ईर्यताये) अपनी अवस्था उच्च बनानेके लिये (अ-कितवं) निश्चित ज्ञानवाले और धोकेवाजी न करनेवाले मनुष्यको प्रयुक्त करो। ( For raising one's position approach or appoint one who is not a cheat, crazy or unsound person.)</p>
+<p>“(११) दिष्टाय रज्ज-सर्पम्।” [२८]</p>
+<p>'दिष्ट' का अर्थ-Military order, command, आज्ञा हुकुम, सैन्य संचालकका आदेश; direction हिदायत, आज्ञा; aim. goal इरादा, निज्ञाना, अंतिम साध्य, अखीरी मतलब ।</p>
+<p>'रज़ु' का अर्थ-A rope, cord, string रस्सा, रस्सी, धागा, डोरी, line ढकीर, रेषा, पंक्ति। 'रजन्सर्प' का अर्थ---रस्से परसे चढने उतरनेमें प्रवीण, निश्चित लकीर पर चलनेवाला।</p>
+<p>( दिष्टाय ) आज्ञाके लिये ( रज्ज-सर्पं ) निश्चित मार्ग पर चलनेवालेको रखो। (For execution of order, appoint one who can go by the fixed line.)</p>
+<p>“(१२) उत्सादेभ्यः कुब्जम् ।” [५८]</p>
+<p>'उत्साद' का अर्थ-Rising up-wards उन्नति करना, उपर उठाना; settlement निश्चित प्रबंधकी स्थिरता; elevation उन्नति; accomplishment पूर्णता, सिद्धि; over-throwing गिराना, पछ- टाना; destruction नाश, शत्रुविनाश ॥</p>
+<p>'कुब्ज' का अर्थ-A curved sword तलवार जो सीधी नहीं होती परंतु जरासी आगे जाकर गोल होती है। a curved swordsman उक्त प्रकारकी तलवार चलानेवाला।</p>
+<p>( उत्सादेम्यः ) शत्रुविनाशके लिये ( कुब्जं ) तलवार बहादरको रखो। ( For destroying the enemies appoint good swordsmen.)</p>
+<p>“( १३ ) पाप्मने सैलगम् ।” [ १४२ ]</p>
+<p>'सैल' का अर्थ-'सेल अथवा सैल'-A kind of weapon एक प्रकारका शस्त्र । 'सैलेन सह गच्छति इति सैलगः' अर्थात् जो सदा अपने साथ शस्त्र धारण करता है वह 'सैल-ग' होता है।</p>
+<p>'पाप्मन्'=पाप+मन्=का अर्थ-Injurious, hurtful दुःख देने- वाला, सतानेवाला; wickedness, sin, तेढेपन, पाप; crime गुन्हा; criminal गुन्हेगार।</p>
+<p>( पाप्मने ) गुन्हेगारके लिये ( सैल-गं ) शस्त्रधारिको रखो। ( For criminals appoint an armed guard.)</p>
+<p>“( १४ ) अवऋत्यै वधाय उपमन्थितारम् ।” [ ७८ ]</p>
+<p>'अव-ऋति' का अर्थ-Assault, attack हमला, धावा; envy शत्रुता, वैर, अदावत; abuse गाली देना, दुरुपयोग । 'अवऋति-वध' का अर्थ--- भात्रुताके कारण हमला करके किया हुआ वध, ( Murder by assaulting.)</p>
+<p>मनु. उन्न. १०</p>
+<p>( अव-ऋत्ये वधाय ) हमला करके वध करनेवालेके लिये ( उप-मंथि- तारं ) खिलबिली मचानेवालेको नियुक्त करो ( For an assailant appoint a stirrer. )</p>
+<p>‘उपमन्थिता’ का आशाय यह है कि, हमला करके वध करनेवाले दुष्टोंमें इस प्रकार खिलबिलीके साथ डर उत्पन्न करना कि वे फिर वैसा कर्म न करें, और शासनके भयसे कोई दुष्ट फिर ऐसे गुन्हे करनेके लिये प्रवृत्त न हो सके।</p>
+<p>राजनीति-विभाग।</p>
+<p>( Political diplomacy. )</p>
+<p>“(१५) ऋतये स्तेन-हृद्यम् ।” [८१]</p>
+<p>'ऋति' का अर्थ-Enemy शत्रु; an army of the enemy शत्रका सैन्य; an assault by an enemy शत्रका हमला।</p>
+<p>( ऋतये ) शत्रु सैन्यके लिये ( स्तेन हृदयं ) ऐसे मनुष्यको रखो कि, जिसका हृद्य चोरके समान विचार गुप्त रखता है । ( For dealing with the enemy appoint such a man as has a thievish heart.)</p>
+<p>शत्रुके साथ व्यवहार करनेके समय, अथवा युद्धके समय खुलंखुला सब बातें तथा सब कृत्य नहीं करने चाहिए। उस समय सब विचार तथा सब व्यवहार बडे गुप्त रखने होते हैं; इसलिये ऐसे समय इन कार्योंके लिये ऐसे मनुष्य रखने चाहिए कि, जिनके हृदय चोरके समान होते हैं। चोर अपना सब व्यवहार जैसे छिपकर करता है वैसे जिनके व्यवहार गुप्त होते हैं। जो हृद्यके गुप्त बातोंको छिपाकर रख सकता है, और किसी प्रकार भी अपने चेहरे आदिके भावोंसे उन गुप्त बातोंका प्रकाश नहीं करता वह मनुष्य 'स्तेन-हृदय' ( secret-heart ) कहलाता है।</p>
+<p>“( १६ ) बैरहत्याय पिशुनम्।” [ ८२ ]</p>
+<p>'पिशुन' का अर्थ-Indicator, one who points out बताने-</p>
+<p>280 वाला, सूचना देनेवाला; one who evinces proves or makes evident सिद्ध करके बतानेवाला।</p>
+<p>(वैर-हत्याय) शत्रुत्वके नाशके लिये ( पिशुनं ) अपनी बातको सिद्ध करके बतानेवालेको नियुक्त करो। ( For removing enmity appoint one who points out the truth. )</p>
+<p>सचाईको बतानेसे और दोनों तरफसे सचाईका स्वीकार करनेसे शत्रुत्वका नाश हो सकता है। यह मंत्र न्याय-विभागमें भी रखा जा सकता है। परंतु मैंने इसको यहां इसलिये रखा है कि, इसका दूसरा भी एक अर्थ संभवनीय हैः---</p>
+<p>(वैर-हत्याय) शत्रुवीरोंका नाश करनेके लिये ( पिछुनं ) चुगलि करने- वालेको रखो। ( For destruction of heroes of the enemy, appoint one who is a back-biter or tale-bearer.)</p>
+<p>प्रवल रात्रुका नाश करनेका 'मेद' उपाय है। शत्रुके वीरोंमें आपसमें द्वेप उत्पन्न करनेके लिये चुगली करनेवाले लोकोंको रखना। जिससे, वह चगल्लोर चुगलियां कर करके, शत्रके वीरोंमें झगडे खडे करके, शत्रुका बल घटायेगा। साम, दाम, दुण्ड और मेदु ये चार उपाय राजनीतिमें कहे हैं, उनमें 'मेद' उसको कहते हैं कि, जिन उपायोंसे शत्रदलमें ( Sowing dissensions ) मतभेद उत्पन्न किये जाते हैं। विचारकी एकताके कारण बल बढता है, और विचारकी भिन्नता होनेके कारण बल घटता है। शत्रके मनुष्योंमें आपसमें मतभेद, भिन्न विचार अथवा आप- सके झगडे बढानेका काम करनेवालेको 'पिशुन' कहते हैं।</p>
+<p>इस मंत्रके अर्थके विषयमें विचारी खाध्यायशील विद्वान अधिक सोच कर सचे अर्थकी खोज करें।</p>
+<p>. “(१७) विविक्तयै क्षत्तारम्।” [८३] 'विविक्ति' का अर्थ-Separation विभिन्नता, मेदुभाव; division पक्षमेद । 180 ( विविक्तये ) भेदभाव उत्पन्न करनेके लिये ( क्षत्तारं ) विभाग कर- नेवालेको रखो। (For making divisions appoint a split-maker.)</p>
+<p>“(१८) औपद्रष्ट्याय अनुक्षत्तारम्।” [८४]</p>
+<p>( औपद्रष्याय ) निरीक्षणके लिये ( अनु-क्षत्तारं ) निप्राणी करनेवाले परिचारकको रखो । (For superintendence appoint an attendant )</p>
+<p>अपने अपने कार्य करनेके लिये नियुक्त किये हुए लोक ठीक प्रकार कार्यं कर रहे हैं या नहीं इसका निरीक्षण करनेके लिये उस कामके लिये योग्य निरीक्षक रखने चाहिए । जो उन कार्य करताओंके पीछे पीछे रहकर उनके कार्यका अच्छी प्रकार निरीक्षण करते रहें।</p>
+<p>“( १९ ) आध्यक्ष्याय अनुक्षत्तारम्।” [ ७० ]</p>
+<p>(आध्यक्ष्याय) सबकी अध्यक्षता अर्थात् सबका निरीक्षण करनेके छिये ( अनु-क्षत्तारम् ) निरीक्षकको रखो । पूर्ववतहि इसका भाव प्रतीत होता है; परंतु यहां 'आध्यक्ष्य' शब्द्से निरीक्षकोंका परीक्षण करनेवालेका भाव दिखाई देता है।</p>
+<p>क्षत्ता, अनुक्षत्ता ये शब्द तर्खाणोंके वाचक भी हो सकते हैं, परंतु इन अर्थोंका यह कोई संबंध नहीं दिखाई देता। इसका अधिक विचार विचारी पाठक कर सकते हैं। यदि 'तर्खाण' ऐसा अर्थ कोई करेंगे तो ये मंत्र शुद्रवर्गमें चले जायगे।</p>
+<p>शस्त-विभाग।</p>
+<p>“(२०) मेधायै रथकारम्। [१९]</p>
+<p>(२१) शरव्यायै इषुकारम् । [२५]</p>
+<p>( २२ं ) हेत्ये धनुष्कारम् ।” [ २६ ]</p>
+<p>(२३) कर्मणे ज्याकारम्।” [२७]</p>
+<p>( मेधाये ) शक्तिके लिये ( रथ-कारं ) रथीयों और रथ कर्ताओंको नियुक्त करो। (शरव्याये) बाणोंकी वृष्टि करनेके लिये (इषु-कारं) बाण बनानेवालोंको प्राप्त करो । ( हेत्यै ) हथियारोंके लिये ( धनुष्कारं ) धनुष्य आदि बनानेवालोंको प्राप्त करो। ( कर्मणे ) युद्धके कार्योंके लिये ( ज्या-कारं ) धनुष्यकी डोरी आदि पदार्थ बनानेवालेको प्राप्त करो ।</p>
+<p>अर्थात् युद्धके सब साहित्यके छिये उस साहित्यके बनानेवालोंको रखो अथवा प्राप्त करो ।</p>
+<p>अश्वादि-बल-विभाग।</p>
+<p>“( २४ ) अ-रिष्यै अश्व-सादम् । [ ८८ ]</p>
+<p>(२५) अर्मेभ्यो हस्ति-पम्। [६१]</p>
+<p>(२६) जवाय अश्व-पम् ।” [६२]</p>
+<p>(अ-रिष्ये) सुरक्षितताके लिये (अश्व-सादं) घोडे सवारको रखो (अर्मेभ्यः) गतिके लिये (हस्ति-पं) हाथि-सवारको रखो। (जवाय) वेगके लिये ( अश्व-पं ) घोडे सवार, साइस, अथवा घोडोंका पाछन करने- वालेको रखो । इसी प्रकार 'हस्ति-प' शब्दसे हाथियोंका माहत, हाथियोंका अच्छी प्रकार पाछन करनेवाला आदि भाव समझने चाहिए। यहां योग्य अर्थकी खोज विचारी पाठक करें।</p>
+<p>सभा-संमति ।</p>
+<p>“( २७ ) आस्कंदाय सभा-स्थाणुम् ।” [ १३७ ]</p>
+<p>'आस्कंद' का अर्थ-Invasion चढाई, हमला; attack, assault, outrage हमला, धावा; battle, war युद्ध ।</p>
+<p>'सभा-स्थाणुं' का अर्थ-A man who makes a firm assembly. जो स्तंभके समान सभाका आधार होकर सभाको स्थिर रखता है।</p>
+<p>( आस्कंदाय ) युद्ध के लिये ( सभा-स्थाणुं ) सभाके आधारभूत पुरु- पको प्राप्त करो। ( For war approach a man who makes the assembly firm.)</p>
+<p>युद्धके लिये लोक सभाकी अनुमति अथवा संमति लेनी होती है। इसलिये सभाके उन सभासदोंको प्राप्त करना, कि जो सभाके आधाररूप होते हैं। जिनके अनुकूछ होनेसे सभाका मत अनुकूछ होगा, तथा जिनके विरोधसे सभाका मत प्रतिकूल होनेकी संभावना होती है।</p>
+<p>अरण्य-विभाग।</p>
+<p>(Forrest department.)</p>
+<p>“(२८) वनाय वन-पम्।” [१५१]</p>
+<p>(वनाय) वनके लिये (वन-पं) वनका संरणकरनेवालेको रखो। (For forests appoint a Conservator of forest.)</p>
+<p>“( २९ ) अन्यतो अरण्याय दाव-पम् ।” [ १५२ ]</p>
+<p>(अन्यतो अरण्याय) दूसरे प्रकारके बडे अरण्यके लिये (दाव-पं) अग्निसे बचानेवालेको रखो। (For other thick wood appoint a forest-fire-guard.) शहरोंके पास जो जंगल रखते हैं, जहां थोडे कष्टसे मनुष्य जाकर- वनका विहार कर सकते हैं उन प्रदेशोंको वन कहते हैं। परंतु जो घन- घोर जंगल होते हैं जहां साधारण मनुष्य विशेष कष्टके विना नहीं पहुंच सकते, उन बिकट वनोंको अरण्य कहते हैं।</p>
+<p>“(३०) पर्वतेभ्यः किंपुरुषम् [१२२]</p>
+<p>(३१) सानुभ्यः जम्भकम् । [१२१]</p>
+<p>( ३२ ) गुहाभ्यः किरातम्।” [ १२० ]</p>
+<p>(पर्वतेभ्यः) पहाडोंके लिये (किंपुरुषं) साधारण पुरुषको रखो। ( सानुभ्यः ) पर्वतोंके ऊपरके स्थानोंके लिये ( जम्भकं ) धडाकेदार आदमीको रखो। ( गुहाभ्यः ) गुफाओंके लिये ( किरातं ) जंगली मनु- ष्यको रखो ॥</p>
+<p>“( ३३ ) नदीभ्यः पुंजिष्ठम् । [ ३१ ]</p>
+<p>( ३४ ) सरोभ्यो धैवरम् । [ १११ ]</p>
+<p>(३५) तीर्थेभ्यो आन्दम्। [११७]</p>
+<p>( ३६ ) याद्से शावल्याम् । [ १५५ ]</p>
+<p>( ३७ ) उत्कूलनिकूलेभ्यः त्रिष्ठिनम् ।” [ ९६ ] ( नदीभ्यः ) नदियोंके लिये ( पुंजि-ष्ठम् ) संघोंमें रहनेवाले साधारण मनुष्यको रखो। ( सरोभ्यः ) सरोवरोंके लिये ( धैवरं ) धीवरको रखो। (तीर्थेभ्यः) तेरकर पार होनेवाले जलके स्थानोंके लिये (आन्दं) बंध बनानेवालेको रखो। ( यादसे ) जलके साधारण स्थानोंके लिये ( शा- बल्यां ) जंगली मनुष्यको रखो । ( उत्कूल-निकूलेभ्यः ) पानीके चढाव और उतारके स्थानोंके लिये (त्रि-स्थिनं) तीनों स्थानोंमें रहनेवालोंको रखो ।</p>
+<p>पानीके चढावका एक स्थान, पानीके उतारका दूसरा स्थान तथा जहां चढाव और उतार नहीं होते ऐसा तीसरा स्थान । इन तीनों स्थानों पर जाने आनेवालोंकी सहायताके लिये व्यहारदक्ष मनुष्य रखने चाहिए शेष जलके स्थानोंके लिये उस उस स्थानके लिये योग्य मनुष्यको रखना चाहिए।</p>
+<p>“( ३८ ) विषमेभ्यो मैनालम् ।” [ ११८ ]</p>
+<p>( वि-समेभ्यः ) विषम अर्थात् ऊंचे नीचे स्थानोंके लिये ( मैनालं ) स्थानोंको मिननेवालेको रखो। जिसको सब स्थानोंका ज्ञान है, ऐसे मनु- ध्यको रखो ताकि उससे सबको लाभ पहुंचे।</p>
+<p>“(३९) वैशन्ताभ्यो वैन्दम् । [११२]</p>
+<p>( ४० ) नड्वालाभ्यः शौष्कलम् । [ ११४ ]</p>
+<p>(४१) पाराय मार्गारम् । [११५]</p>
+<p>( ४२ ) आवाराय कैवर्तम् ।" [ ११६ ] (वैशन्ताभ्यः) छोटे तालावोंके लिये (वैन्दं) खबरदारी करनेवाले को रखो, जो उन तालावोंके पानीको ठीक प्रकार शुद्ध रखें तथा चारों ओरकी सफाईके विषयमें खबरदारी रखें।</p>
+<p>(नड्डलाभ्यः) नरसलवाले स्थानोंके लिये ( शौष्कलं ) खुष्क करने वालेको रखो। जो नरसलोंको सुखाकर उन खुष्क नरसलोंसे बाण अथवा तीर बनाता है। (पाराय) नदी आदिके पार होनेके लिये (मार्गारं) मार्ग जाननेवालेको रखो । जो ठीक मार्गसे पार ले जा" सकता तथा आगेका मार्ग भी बता सकता है। ( आवाराय ) पानीके स्था- नोंमें आश्रयके लिये (कैवर्त) जो पानीमें रहनेवाला होता है उसको रखो। 'के उदके वर्तते इति कैवर्तः' जो उदकमें रहता है, अर्थात् पानीमें सहायता करनेसें प्रवीण । तैरना आदि अच्छी प्रकार जाननेके कारण जो दूसरोंको जलके डरसे बचा सकता है।</p>
+<p>“( ४३ ) उप-स्थावरेभ्यो दाराम् ।” [ ११२ ]</p>
+<p>( उप स्थावरेभ्यः ) उप वन आदिके लिये ( दाशं ) निकृष्ट मनुष्यको रखो। अथवा ( उप-स्थ-अ-वरेभ्यः ) पास रहनेवाले कनिष्ठोंके लिये ( दाशं-दासं ) जाननेवाले ( Knowing man ) को रखो । अर्थात् जो उनकी व्यवस्था करनेकी पद्धति जानता है उसको रखो ताकि उनका प्रबंध ठीक प्रकार हो सके।</p>
+<p>‘‘( ४४ ) ऋक्षिकाभ्यो नैषादम् ।’’ [ ३२ ]</p>
+<p>( ऋक्षिकाभ्यः ) जंगली कूर पद्मओंके लिये ( नै-षदं )जंगली मनुष्यको रखो । वह उनका इंतजाम अच्छी प्रकार करे ।</p>
+<p>१५३</p>
+<p>“( ४५ ) बीभत्सायै पौल्कसम् ।” [ १२३ ]</p>
+<p>(बीभत्साये) कर कर्मोंके लिये (पौल्कसं) अनाडी वन्य मनुष्यको रखो। इस मंत्रके अर्थके विषयमें अधिक विचार की आवश्यकता है।</p>
+<p>नगर-पालना-विभाग।</p>
+<p>“(४६) द्वार्भ्यः स्नामम् । [५३]</p>
+<p>( ४७ ) गेहाय उप-पतिम् । [ ४२ ]</p>
+<p>( ४८) भद्राय गृह-पम् ।" [ ६८ ]</p>
+<p>(द्वार्भ्यः) दरवाजोंके लिये (स्नामं-श्रामं) परिश्रमी पुरुषको रखो। ताकि वह दरवाजोंका अच्छी प्रकार संरक्षण कर सके। ( गेहाय ) घरके लिये ( उपपतिं-उपपालकं ) सहायक संरक्षक (assistant guard ) रखो। बडे महलोंमें द्वारके संरक्षणके लिये अलग तथा सब मंदिरके संर- क्षणके छिये अलग मनुष्य हुआ करते हैं। ( भद्राय ) कल्याणके छिये (गृह-पं) घरोंका रक्षण करनेके लिये संरक्षक रखो। 'गृहान् पाति रक्षति इति गृह-पः' जो अनेक घरोंका संरक्षण करता है, अर्थात् महलेका संरक्षण करता है उसको ‘गृह-प’ कहते हैं।</p>
+<p>सब महलेका एक संरक्षक हो, उसके आधीन घरोंके रक्षक काम करें तथा उनके नीचे द्वारोंके रक्षक अपना रखवालीका काम करें।</p>
+<p>चार-विभाग।</p>
+<p>(Intelligence department.)</p>
+<p>“( ४९ ) आत्यें परि-वित्तिम् । .... [ ४३ ]</p>
+<p>( ५० ) निक्रत्यै परि-विविदानम् । [ ४४ ]</p>
+<p>( ५१ ) अराध्ये एदिधिषुः पतिम् । [ ४५ ]</p>
+<p>यजुर्वेद्का स्वाध्याय । 848</p>
+<p>( आत्यें ) कष्टके समयके लिये ( परि-वित्तिम् ) सब प्रकारसे ज्ञान प्राप्त करनेवालेको रखो। 'परितः सर्वतः विन्दृति वेत्ति वा स परिवित्तिः ।' जो अनेक प्रकारसे सचा ज्ञान प्राप्त कर सकता है उसको ‘परिवित्ति’ कहते हैं। सब प्रकारका सचा ज्ञान (True information) प्राप्त करके कष्टके समय पर उसका उपयोग करके लोकोंका कष्टोंसे संरक्षण करना इसका काम होगा॥ ( निर्-ऋत्ये ) अवनतिके लिये ( परि-वि- विदानं ) सब प्रकारके विशेष ज्ञानको पास रखनेवालेको रखो। 'परितः सर्वतः विशेषेण विन्दति' जो सबसे पहले सब प्रकारका विशेष ज्ञान प्राप्त कर सकता है। अवनतिको हटानेके लिये इस प्रकार विशेष ज्ञानीकी योजना करनी चाहिए । (अ-राध्यै) असिद्धिके लिये (एदिधिपुः पतिम् ) सबसे पहले धारक और पालकको रखो। 'अम्रे पूर्वमेव दिधि- पति धारयितु पायितुं वा इच्छति एदिधिषुः’ जो सबसे पूर्व धारण पाल- नकी इच्छा करता है वह एदिधिषु कहलाता है। इस प्रकारके पालकको जलदी सिद्ध न होनेवाले कमोंके लिये रखो, ताकि सबसे पहले हि वह धारण पोषणके कार्य उत्तमतासे करके सब कार्य सिद्ध कर सके।</p>
+<p>ये तीनहि मंत्र विशेष विचार करने योग्य हैं। ( 3) 'परिवित्ति (२) परिविविदान तथा (३) एदिधिपुः पति' ये तीनों शब्द सबसे पहिलेहि भोग माप्त करनेकी प्रबल इच्छाका भाव बताते हैं। इसलिये इन शब्दोंका लौकिक संस्कृतमें निम्न प्रकार उपयोग होता है। पहिले दो शब्दोंका लौकिक अर्थ---बडा भाई विवाहित होनेसे पूर्वहि अपना विवाह करनेवाला छोटा भाई । तीसरे शब्दका लौकिक अर्थ-बडे बहिनका विवाह होनेसे पूर्वहि छोटी बहिनका विवाह जिस पतिके साथ होता है उस पतिका नाम ‘एदिधिषुः पतिः’ है।</p>
+<p>'परि-विद' धातुका अर्थ-To find out ढूंडकर निकालना; ascertain निश्चय करना, जांचना; to twine, twist round लपेटना, डोरीसे बांधना। इन मूल अर्थोंके पश्चात इस धातुका लाक्षणिक अर्थ निम्न प्रकार हुआ है-To marry before an elder brother बडे भाईसे पूर्व हि अपनी शादी करना ॥</p>
+<p>244</p>
+<p>इस 'परि-विद्' धातुसे 'परिवित्ति और परि-विविदान' शब्द हुए हैं। इसलिये यहां मूल अर्थ लेना उचित है।</p>
+<p>'एदिधिषु:--अग्रे-दिधिषु:' में 'दिधिषु' का अर्थ---Wishing to gain or obtain प्राप्त करनेकी इच्छा; striving after उन्नतिका परिश्रम करना; seeking खोज करना ये मूल अर्थ पहिले थे परंतु इसका छौकिक में अर्थ-पति, द्वितीयपति, पुनर्विवाहित पति आदि अर्थ हुए हैं। ‘एदिधिपु’ का अर्थ ‘अग्रे-दिधिपु’ अर्थात् पहिले ‘दिधिपु’ होना। यद्यपि इसका लौकिकमें अर्थ बडी बहिनके पूर्व पति प्राप्त करना ऐसा हुआ है तथापि यहां मूल अर्थहि अभीष्ट है ऐसा प्रतीत होता है ।</p>
+<p>तात्पर्य मूलतः इन तीनोंके अर्थोंका मूल भाव इतनाहि है कि 'अन्योंकी उन्नति होनेसे पूर्वहि अपनी उन्नति करना' । इसी अर्थका शादीमें विप- रिणाम होकर विवाहवाचक अर्थ बन गये हैं। वेदोंका अर्थ देखनेके लिये मूल अधोंको लेना, यौगिक अथोंका स्वीकार करनाही सर्वथा उचित है। आशा है कि पाठक इसका अधिक विचार करेंगे।</p>
+<p>उपसेचन-विभाग।</p>
+<p>( Department of progress. )</p>
+<p>“( ५२ ) वर्णाय अनुरुधम्।” [ ४९ ]</p>
+<p>(वर्णाय) वर्णके लिये (अनु-रुधं) अनुकूल काम करनेवालेको रखो। जिस वर्णका जो कार्य होगा वैसा कार्य उससे कराना चाहिए। इसलिये लोकोंसे वर्णोंके अनुसार काम लेनेवाले योग्य मनुष्यको रखो। लोकोंको अपने वर्णके अनुकूल शिक्षण देनेकी व्यवस्था करो। अर्थात जिसकी जो योग्यता हो उसीके अनुसार उससे कार्य लिया जावे अथवा उनको कार्य सोंपा जावे।</p>
+<p>“(५३) मनुष्य-लोकाय प्रकरितारम् । [७६]</p>
+<p>(५४) सर्वेभ्यो लोकेभ्य उपसेक्तारम्।” [७७]</p>
+<p>( मनुष्य-लोकाय ) मनुष्यमात्रके लिये ( प्र-करितारं ) फैलानेवालेको 248 रखो। सब मनुष्योंका हित करनेके छिये ऐसे मनुष्यको प्रयुक्त करो कि जिसका काम ज्ञान-शौर्य-धन-हुन्नर आदिका विस्तार करनेका हो। वह उक्त गुणोंका विस्तार करके सबकी उन्नति करे ॥ ( सर्वेभ्यः छोकेभ्यः ) सब लोकोंके लिये ( उप-सेकारं ) सिंचन करनेवालेको रखो। उपसिंच- नका तात्पर्य वृक्षोंको पानी डालकर उनको हरेभरे करना, मनुप्योंमें जीवनका उत्साह उत्पन्न करके उनको प्रकुछित करना, ज्ञानादि गुणोंका ( Infusion ) अंदरतक परिणाम पहुंचा कर मनुष्यजातीको उत्साहयुक्त करना ।</p>
+<p>'उपसेचन' का ताल्पर्य ( To introduce special principles and qualities among the people ) सब मनुष्योंमें विशेष तत्वों और गुणोंका संचार करना। 'प्रकरितृ' का तात्पर्य ( one who issues, publishes, promulgates, spreads, expands vigorous ideas among the people ) जो मनुष्योंमें उत्साही विचारोंका फैलाव करता है।</p>
+<p>“( ५५ ) प्रकामोद्याय उप-सदम्।” [ ४८ ]</p>
+<p>(प्रकाम-उद्याय) विशेष कार्य उपस्थित होनेपर ( उप-सदं) जो पास हो उसीको रखो । अर्थात् विशेष अवस्थामें विशेष प्रकारका कार्य अचानक उपस्थित होनेपर, जो उस समय पास रहनेवाले मनुष्योंमें योग्य होगा, उसीको प्रयुक्त करो । योग्यको ढूंढनेमें देरी होगी और देरीसेहि कार्य बिघड जायगा, ऐसी अवस्थामें इस आज्ञाके अनुसार कार्य करना चाहिए।</p>
+<p>संधि-विभाग।</p>
+<p>“(५६) संधये जारम्।” [ ४१ ]</p>
+<p>(संधये) सुलह करनेके लिये (जारं) वृद्धको रखो। (For alliance, friendship, peace or treaty appoint aged persons)</p>
+<p>‘जु-चयोहानो । जीर्यति इति जारः ।’ जिसकी बहुत आयु व्यतीत हो चुकी हो उसको 'जार' कहत हैं। 'जार' का अर्थ-Becoming old वृद्ध होना । इसीका 'व्यभिचारी' ऐसा अर्थ लैकिकमें प्रचलित है । वह यहां अभीष्ट नहीं। व्यभिचारसे वीर्य नाश होनेके कारण आयुका भी नाश होता है इसलिये व्यभिचारीका नाम 'जार' हुआ है। परंतु पहिला मूल अर्थ ‘वृद्ध’ ऐसाहि है।</p>
+<p>सुलहके समय वृद्धोंको इसलिये रखना चाहिए कि वे अपने दीर्घ आयु- ष्यके अनुभवका लाभ दोनों पक्षोंको दे सकेंगे। यदि सुलहकी मंडलीमें पक्षाभिमानी तरुणहि रहेंगे तो सुलह करते करते फिर युद्धहि भडक उठेगा । इसलिये निःपक्षपाती वृद्धोंकी मंडलीद्वारा सुलह करनी उचित है।</p>
+<p>राष्ट्र-भृत्य-विभाग।</p>
+<p>( Department of National volunteers )</p>
+<p>“( ५७) अक्ष-राजाय कितवम्।” [ १३३ ]</p>
+<p>( अक्ष-राजाय ) राष्ट्रभृत्योंके प्रधानपदके लिये ( कित-वं ) विशेष ज्ञानीको रखो। 'कित-व' शब्दका अर्थ पहिले आ चुका है, 'कित्-संज्ञाने' इस धातुसे यह बनता है। 'अक्ष' शब्दके अर्थके लिये निम्न मंत्र देखने योग्य हैः---</p>
+<p>सं बसव इति वो नामधेयमुग्रंपदया राष्ट्रभृतो ह्यक्षाः॥</p>
+<p>तेभ्यो व इन्दवो हविपा विधेम वयं स्याम पतयो रयीणाम् ॥</p>
+<p>अधर्च. ७।१०९।६</p>
+<p>“(वः नामधेयं) आपका नाम (सं-वसवः इति) उत्तम वसु ऐसा है। ( जो मनुष्योंके निवासका उत्तम साधन होता है वह हि 'सं-वसु'<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">1</a></sup> कहलाता है।) आपका ( उग्रं-पश्याः) स्वरूप क्षात्रतेजसे युक्त है तथा आप ( राष्ट्र-भृतः ) राष्ट्रका भरण पोषण करनेवाले अतएव राष्ट्रके (अक्षाः) आंख हैं। ( तेभ्यः वः ) उन आप राष्ट्र-भृत्योंके लिये ( हविषा ) अर्पण- द्वारा (इन्द्वः) शांतिसुख (विधेम) हम सब करेंगे। देगें। जिससे ( वयं ) हम सब ( रयीणां पतयः ) धनोंके स्वामी ( स्याम ) होवेगे ।”</p>
+<p>इस मंत्रसे राष्ट्र-भृत्य ( Public-servants, national volunteers ) हि अक्ष हैं यह बात सिद्ध होती है, क्यों कि इनहीके कारण लोकोंका धन सुरक्षित रहता है। इन राष्ट्रभृत्योंके प्रधानपदके लिये विशेष ज्ञानीको हि रखना चाहिए । क्योंकि इसके ज्ञानपर सब राष्ट्रभटलोंका व्यवहार होना है। इनमें 'कृत, त्रेत, द्वापार और कछि' ऐसे चार भेद होते हैं। उनका लक्षणः-</p>
+<p>कलिः शयानो भवति संजिहानस्तु द्वापरः ॥</p>
+<p>उत्तिष्टंस्रेता भवति कृतं संपद्यते चरन् ॥</p>
+<p>ऐत० ज्ञा. ७१५</p>
+<p>(१) सोनेवाला आलसी 'कली' होता है। (२) आलस छोडकर अयल करनेके लिये जो उद्यत होता है उसको ‘द्वापर’ कहते हैं। (३) जो पुरुषार्थ करनेके लिये लगता है वह 'त्रेता' कहलाता है तथा ( ) जो पुरुषार्थमें सदा मझ रहता है उसको 'कृत' कहते हैं । ये चार प्रकार- रके राष्ट्रभूख होते हैं।</p>
+<p>“( ५८ ) कृताय आदिनव-दर्शम् । .... [ १३४ ]</p>
+<p>(५९) त्रेताये कल्पिनम् । ......[१३५]</p>
+<p>( ६० ) द्वापाराय अधिकल्पिनम् ।'' [ १३६ ]</p>
+<p>(कृताय) कृत अर्थात् कर्तव्य पुरुषार्थके लिये (आदिनव-दर्श) अपने दोष देखनेवालेको रखो। अपने दोषोंका पता लग जानेसे वह पुरुषार्थी अपने उन दोषोंको दूर करके, अपनी उन्नतिका साधन करके,</p>
+<p>849 श्रेष्ठ पुरुषार्थ कर सकेगा ॥ ( त्रेताये ) जो पुरुषार्थ करनेके विचारमें होता हे उसके लिये ( कल्पिनं ) विशेष कल्पना ( Mental creation ) करनेवालेको रखो । अर्थात् उन कल्पनाओंका ग्रहण करके वह पुरुषार्थ करनेसें अच्छी प्रकार योग्य होगा। जिसके पास कोई कल्पना नहीं वह अच्छा पुरुषार्थ नहीं कर सकेगा। इसलिये पुरुषार्थ करनेका विचार मनमें आते हि विशेष उच्च कल्पनाओं द्वारा उनको उत्साहित करना चाहिए॥ (द्वापाराय) आलस छोडनेवालेके लिये (अधि-कल्पिनं) विशेष ख्याल करनेवालेको रखो। ताकि उनके विचारोंसे स्फुरित होकर वह आलस छोडनेवाला मनुष्य पुरुषार्थको प्रारंभ करके अपना कार्य अच्छी प्रकार निभा सकेगा। तात्पर्य मानसिक सुविचारोंका पुरुपार्थके साथ विशेष संबंध है। इन राष्ट्रभृत्योंमें श्रेष्ठ पुरुपार्थका जीवन स्थिर रहनेके लिये सुविचारी लोकोंके साथ उनका मेलमिलाफ होना चाहिए तथा उनका अध्यक्ष बडा विचारी विद्वान रखना चाहिए।</p>
+<p>“( ६१ ) अम्नये पीवानम् । .....[ १६३ ]</p>
+<p>( ६२ ) पृथिव्ये पीठ-सर्पिणम् । [ १६४ ]</p>
+<p>( ६३ ) वायवे चांडालम् ।..... [ १६५ ]</p>
+<p>( ६४ ) अंतरिक्षाय वंशवर्तिनम् ।” [ १६६ ]</p>
+<p>अग्निके साथ काम करनेके लिये ( पीवानं Stout ) बलवान मनु- प्यको रखो। पृथिवीके साथ साथ चलनेके लिये ( पीठ-सर्पिणं ) पीठसे चलनेवालेको रखो। वायुके जोरमें कर्म करनेके लिये ( चंड-अलं ) प्रचंड शक्तिवालेको रखो। अंतरिक्षमें कार्य करनेके लिये ( वंश-वर्तिनं ) बांसके साथ चलनेवालेको रखो।</p>
+<p>“(६५) अहे शुरुं पिंगाक्षम् । [१७१]</p>
+<p>( ६६ ) राच्ये कृष्णं पिंगाक्षम् । [ १७२ ]</p>
+<p>दिनके कार्यके लिये गोरे रंगके आदमीको रखो जिसके भूरे आंख हों। तथा गात्रीके कार्यके लिये काले रंगके मनुष्यको रखो जिसके भूरे आंख हों॥</p>
+<p>दिनके समय गोरा मनुष्य अधिकारमें रहे तथा रात्रीके समय काला रखा जाय। इस आज्ञाका हेतु विचार करने योग्य है।</p>
+<p>(३) वैश्य-वर्ण-विभाग।</p>
+<p>( Commercial department.)</p>
+<p>“(१) मरुद्धचो वैक्यम्।” [३]</p>
+<p>( मरुचाः ) मनुष्योंके लिये ( वैश्यं ) वैश्यको नियुक्त करो ।</p>
+<p>'मरुत्' शब्द मरणधर्मा मनुष्यका बोधक है। मरुत् शब्द यहां बहुव- चनमें होनेसे सब मनुष्य जातिका बोधक होता है। सब मनुष्योंके लिये सबसे पहिले दुकानदारोंकी आवश्यकता होती है। जहां मनुष्य एकत्रित होते हैं, और जहां बहुत दिनतक स्थिरतासे रहने होते हैं, वहां दुका- नोंका प्रबंध अवश्य करना पडता है। जहां ग्राम हो वहां दुकानका प्रवंध होना चाहिए। ( सरुत्, मर्त, मर्स, मर्थ, Mortal.)</p>
+<p>वैइयोंका धर्म यही है, कि चारों देशोंमें जो पदार्थ मिल सकते हों, उनको लाकर बेचें। वैश्योंके कारणहि नाना देशोंके नाना प्रकारके पदार्थ सब मनुप्योंको घर बैठे बैठे मिल सकते हैं। जिस ग्राममें दुकान रखनेसे लाभ नहीं होता, वहां वैश्य लोक अपनी दुकान नहीं खोल सकते । इस- लिये राजकीय प्रबंधसे वहां दुकान खोली जाती है, अथवा किसी वैश्यको वहां दुकान खोलनेके लिये उत्साह देकर यथोचित सहायता दे कर प्रबंध किया जाता है। जिससे वैश्यका भी नुकसान न हो और वहांकी जन- ताको भी छाभ हो सके। तात्पर्य सब जनताके लामके लिये वैइयोंको नियुक्त करना चाहिए।</p>
+<p>“(२) आक्रयायै अ-योगुम्।” [८]</p>
+<p>( आ-क़याये ) क्रय विक्रयके छिये ( अ-योगुं ) जो विशेष प्रयत करने-</p>
+<p><em>Scan pages 139–161 of the <a href="https://archive.org/details/wg232">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p158-1">
+<p>अक्ष ‘शब्दका जूआ अर्थ यहां इष्ट नही क्योंकि ‘अक्षेमीदीव्यः ।’ ऐसा देवने जुवेबाजिका निपेधहि किया है।&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. मंत्र ५ से २२ तक वसु-वि-भाग।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. मंत्र ५ से २२ तक वसु-वि-भाग।
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. वैश्य-वर्ण-विभाग।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. वैश्य-वर्ण-विभाग।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

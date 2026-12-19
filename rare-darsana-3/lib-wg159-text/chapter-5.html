@@ -1,0 +1,814 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg159-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. श्रीरामतत्त्व - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1935 Tatva Vichar Ishwar Tantra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रसंख्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. तत्त्वविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 श्रीरामतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. नाममहिमातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भक्तभावतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भगवद्भजनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. साधनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. सुखदुःखतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शरणागतितत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्मतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 श्रीरामतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: श्रीरामतत्त्व<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 श्रीरामतत्त्व<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>तत्त्वविचार अति हर्प प्रकट किया एवं समी महाराज दशरथसे अनुरोध करने लगे कि श्रीरामको शीघ्र ही युवराजपद दिया जाना चाहिये । इस समय राजा दशरय प्रजाका भाव जाननेके उद्देश्यसे अवधवासी प्रजा तथा अन्यान्य राजाओंसे प्रश्न करते हें—</p>
+<p>'आप लोग मेरे कहनेसे ही श्रीरामको क्यों राजा वनाना चाहते हैं ? जव मैं धर्मानुसार राज्यशासन कर रहा हूँ तव आप लोग श्रीरामको क्यों राजा देखना चाहते हैं ? मुझे सन्देह हो रहा है, इसे आप दूर कांजिये ।' उत्तरमें लोगोंने कहा-‘ह राजन् ! आपके पुत्र श्रीराममें अनन्त गुण हैं, उन गुणोंके कारण ही हम सव लोग उनपर मुग्ध हैं और इसीलिये हम श्रीरामको अपना राजा देखना चाहते हैं।'</p>
+<p>‘श्रीराम सत्य व्यवहारके कारण सत्पुरुप कहटाते हैं। धर्मकी शोभा श्रीरामसे ही है, श्रीरामके विना सभी अशोभन है। जिस प्रकार चन्द्रमा सब प्राणियोंको आनन्द देनेवाला है उसी</p>
+<p>प्रकार श्रीराम सत्र प्रजाको आनन्द देनेवाले हैं। क्षमामें श्रीराम</p>
+<p>प्रथ्वीके समान हैं । वुद्धिमें श्रीराम वृहस्पतिके समान हैं । वीर्यमें</p>
+<p>अरिाम साक्षात् इन्द्रके समान हैं। श्रीराम धर्मज्ञ, सत्यप्रतिज्ञ और</p>
+<p>शोल्वान् हैं। श्रीराम किसीकी निन्दा नहीं करते। श्रीराम सव</p>
+<p>प्राणियोंसे सत्य और प्रिय त्रोलनेवाले हैं । श्रीराम समझानेवाले,</p>
+<p>चतुर, कृतज्ञ और जितेन्द्रिय हैं । श्रीराम वहुश्रुत, वृद्ध-त्राह्मणोंकी</p>
+<p>सेवा करनेवाले हैं। श्रीराम देवता, मनुष्य और असुरोंके सव</p>
+<p>अम्रोंमें निपुण हैं । श्रीरामने समस्त विद्याओंको नियमित व्रह्मचर्य-</p>
+<p>श्रीरामतत्त्व के साथ अध्ययन करके वृतस्नान किया है। श्रीराम वेदोंको अंग और उपांगोंसहित अच्छी प्रकार जाननेवाले हैं । श्रीराम गन्धर्व- शास्त्रोंके जाननेवाले हैं । श्रीराम कल्याणके आश्रय हैं । श्रीराम परम विनयी हैं । श्रीराम संग्राममें जाकर विना विजय पाये नहीं लौटते । श्रीराम संग्रामते छौटकर सत्र पुरवासियोंसे अपने परिवारके छोगोंके समान पुत्र, स्नी, शिष्य, भृत्य और अग्निहोत्र आदिका कुशल- समाचार पूछते हैं । श्रीराम ब्राह्मणोंसे पूछते रहते हैं कि आपके छात्र-शिष्य आपकी सेवा तो करते हैं ? श्रीराम जब किसीपर आपत्ति देखते हैं तो दुखी होते हैं और उसको दूर करते हैं। श्रीराम बुद्धोंकी सेवा करनेवाले हैं। श्रीराम सत्यवादी वीरोंकी उन्नति देखकर पिताके समान प्रसन्न होते हैं। श्रीराम धर्मका पालन करने- वाले हैं। श्रीराम मुस्कुराकर वोल्नेवाले हैं और सदा प्रसन रहते हैं। श्रीरामकी किसीके साथ लड़ाई-झगड़ा करनेकी रुचि नहीं होती । श्रीराम किसी भी विपयमें आसक्त नहीं हैं । श्रीराम व्यर्थ कोघ या हर्प नहीं दिखाते । श्रीराम योड़े भी उपकारसे प्रसन हो जाते हैं और अनेक अपकार करनेपर भी किसीसे द्वेप नहीं करते और श्रीराम प्रमादविहीन, आलस्परान्य हैं।’</p>
+<p>‘ऐसे सत्यपराक्रमी लोकपालके सदश महान् गुणी श्रीरामको समग्र पृथ्वी अपना खामी वनाना चाहती है।'</p>
+<p>वास्तवमें रामराज्यमें प्रजाको जितना सुख था, उतना सुख और किसीके राज्यमें नहीं हुआ । निःसन्देह यह अति सौमाग्यकी वात हो, यदि हमें श्रीरघुनायजी-जैसे राजाकी प्राप्ति हो । श्रीरामके बाल्यावस्थाके ही खामाविक गुणोंसे प्रजा अत्यन्त मुग्ध थी, राज्या-</p>
+<p>तत्त्वविचार मिषेकके पूर्वसे ही वालक श्रीरामने अवधवासियोंके मनको चुरा लिया था । गोखामीजी महाराज दिखाते हें---- अनुज सखा सँग भोजन करहीं। मातु पिता आग्या अनुसरहीं 🎚 जेहि विधि सुखी होंहि पुर-लोगा। कर्राहे कपानिधि सोइ संजोगा।</p>
+<p>(रामावण वाल०)</p>
+<p>महाराज दशरयके मुखसे राम-राज्याभिपेककी वात सुनकर प्रजाके हर्पका पार नहीं रहा ।</p>
+<p>राम-राज-अभिपेक सुनि हिय हरपे नरनारि।</p>
+<p>लगे सुमंगल सजन सव विधि अनुकूल विचारि॥</p>
+<p>रामावण वाल०)</p>
+<p>इधर श्रीरामके राज्याभिषेककी तैयारियाँ हो रही हैं, उधर प्रभुको इच्छा कुछ और ही यी और हुआ भी वही । अवधके राज्य- शासनके स्थानमें वनका शासन और रक्षण श्रीरामको मिला। श्रीरामकी वनयात्राके समय प्रजाकी व्याकुल्ता देखिये----</p>
+<p>सजि वन-साज-समाज सव वनिता वंधु समेत।</p>
+<p>वंदि विप्र-गुर-चरन प्रभु चले करि सवहि अचेत ॥ चढ़ि रथ सीयसहित दोड भाई। चले हरपि अवधहि सिर नाई ॥ चलत राम लेखि अवध अनाथा। विकल लोग सच लागे साथा॥ क्रपासिंधु वहुविधि समुझावहिं।फिरहिं प्रेमवस पुनि फिरि आवहिं सहि न सके रघुवर विरहागी । चले लोग सव व्याकुलभागी ॥</p>
+<p>सर्वाहे विचार कीन्ह मनमाहीं। राम छपन सिय विनु सुख नाहीं॥</p>
+<p>जहाँ राम तहँ सब सुख-साजू। विनु रघुवीर अवघ नहि काजू ॥</p>
+<p>वालक वृद्ध विहाइ गृह लगे लोग सव साथ ॥</p>
+<p>तमसा तीर निवास किअ प्रथम दिवस रघुनाथ ॥</p>
+<p>( श्रीरामचरितमानस अयोध्या० )</p>
+<p>613</p>
+<p>इस प्रकार सव प्रजा श्रीरघुवंशभूपणके साथ वनगमनके लिये तैयार हो गर्या । पर अपनी प्रजाको सुख देनेवाले प्रजावत्सल राम सोचते हैं कि वनमें प्रजाको अनेक दुःख भोगने पड़ेंगे, वहाँ अवथके समान आराम नहीं है: अतः आप प्रजाको अनेक प्रकारसे समझाते हैं---- रघ्पति प्रजा प्रेमवस देखी । सदय हृदय दुख भयेड विसेपी ॥ कहि सप्रेम मृदु वचन सुहाए। वहुविधि राम लोग समुझाए॥ किए घरमउपटेस घनेरे। लोग प्रेमवस फिरहिं न फेरे॥</p>
+<p>( श्रीरामचरितमानस अयोध्या० )</p>
+<p>जत्र इस प्रकार वहुत समझानेपर भी अवधवासी प्रजा श्रीराम- का संग नहीं छोड़ती, तब श्रीरामको वाष्य होकर रात्रिके समय प्रजाको सोई हुई छोड़कर वनगमन करना पड़ता है।</p>
+<p>तदनन्तर जव श्रीभरतजी श्रीरामसे मिलनेको जानेकी इच्छा प्रकट करते हैं, उस समय पुरवासियोंके आनन्द और उत्साहको देखिये---- भरतवचन सव कहँ प्रिय लागे। रामसनेह-सुधा जनु पागे॥</p>
+<p>अवसि चलिअ वन रामपहँ, भरत मंत्र भल कीन्ह ।</p>
+<p>सोकसिंधु वृढ़त सवहि तुम अवलंबन दीन्ह॥ कहर्दि परसपर भा वड़ काजू। सकल चलह कर साजहिं साजू॥ जेहि राखहि घर, रहु रखवारी। सो जानइ जनु गरदनि मारी॥ कोउ कह रहन कहिअ नहि काहू। को न चहइ जग जीवनलाहू ॥ नगर लोग सब सजि सजि जाना। चित्रकूट कहँ कीन्ह पयाना 🛚</p>
+<p>( श्रीरामचरितमानस अयोध्या० )</p>
+<p>इस प्रकार सत्र प्रजा श्रीरामसे मिल्नेको व्याकुल होकर चित्रकूट जाती है और वहाँ प्रमुके दर्शन करती है।</p>
+<p>जव रघुनायजीके वनवासकी अवधि समाप्त हो गयी और वे अवध लौटकर आते हैं, उस कालमें प्रजाकी उत्सुकता देखिये---</p>
+<p>रहा एक दिन अवधि कर, अति आरत पुरलोग।</p>
+<p>जहँ तहँ सोर्चाई नारिनर कुलतनु रामवियोग॥ समाचार पुरवासिन्ह पाये । नर अरु नारि हरपि उठि धाये ॥ जो जैसेहि तैसेहि उठि घावहि। वाल वृद्ध कोउ संग न लावहि॥ पक एक सन वृहाईि धाई। तुम्ह देखे दयाछ रघराई॥</p>
+<p>( श्रीरामचरितमानस उत्तर )</p>
+<p>श्रीराम इस प्रकार लोगोंके हृदयके आकर्पणके हेतु अवधनगरी- में पधारते हैं। श्रीरामका वनसे लौटकर अयोध्यामें आना राज्यके लिये नहीं था, वह था प्यारे माई भरतके लिये और अवधवासी प्रजाके प्रेमके लिये। और फिर उनकी तीव्र प्रीतिके कारण ही आप राजसिंहासनपर वैठे थे।</p>
+<p>दयाछ श्रीरामका खभाव था कि वे दूसरेके दुःखको सहन नहीं कर सकते थे और इसी खमावक्श भाई भरत और प्रजाके दुःखको मिटानेके लिये आपने राज्यशासन खीकार किया था।</p>
+<p>अव श्रीरामके प्रजापालन-कालकी अवस्थाका कुछ वर्णन करते हैं । महामुनि वाल्मीकिजी कहते हैं----</p>
+<p>श्रीरामके राज्य-शासनकालमें स्नियोंको वैधव्य-दुःख नहीं था। सर्पभय और व्यावियोंका भय नहीं था। संसार डाकुओंसे शून्य हो गया था। कोई अनर्ध नहीं करता या। वड़ोंको अपनेसे छोटों- का प्रेतकार्य नहीं करना पड़ता था अर्थात् वाल या युवा-मृत्यु कमी नहीं होती थी, सव प्राणी प्रसन्न और धर्मपरायण रहते थे । रांगकी वृत्तिको देखकर कोई किसीकी हिंसा नहीं करता था, प्रजा रोग तथा शोकरहित थी, दीर्घायु भोगती और अनेक सन्ततियुक्त होती थी। सब वृक्ष पुष्प तथा फल-फूल प्रदान करते। प्रजाको आवस्यकतानुसार वर्षाद्वारा जल्की प्राप्ति होती । सुखदायक वाय वहती, मनुष्य अपने-अपने कमोंमें सन्तुष्ट रह उसीमें प्रवृत्त रहते । और प्रजा सत्यपरायण रहती । सारांश यह कि प्रजा सर्वसुलक्षण- सम्पन्न थी । गोखामीजी महाराज रामराज्यका वर्णन करते हैं---- राम राज वैठे जयलोका। हरषित भए गए सब सोका॥ वैर न कर काह सन कोई। रामप्रताप विषमता खोई॥</p>
+<p>वरनाश्रम निज निज घरम, निरत बेदपथ लोग।</p>
+<p>चलहिं सदा पावहिं सुख, नहिं भय सोक न रोग॥ दैहिंक दैविक भौतिक तापा। रामराज नहि काहुहि व्यापा॥ सव नर करहिं परसपर प्रीती। चलहिं खधरम निरत श्रुतिरीती॥ चारिहु वरनधरम जगमाहीं। पूरि रहा सपनेहुँ अघ नाहीं॥ रामभगतिरत नर अरु नारी। सकल परम गतिके अधिकारी॥ अलप मृत्यु नहि कवनिउँ पीरा। सब सुंदर सब निरुज सरीरा॥ नहि द्रिद्र कोड दुखी न दीना। नहि कोड अबुघ न छच्छनहीना॥ सव निरद्भ घरमरत धुनी। नर अरु नारि चतुर सुभगुनी॥ स्व गुनग्य पंडित सव ग्यानी। सब इतग्य नहि कपट सयानी ॥</p>
+<p>( श्रीरामचरितमानस उत्तर० )</p>
+<p>प्रजावत्सल श्रीरामकी अवध और अवधवासियोंपर कितनी कृपा थी, इसका भगवान्की अपनी उक्तिसे ही पता लग जायगा। श्रीराम अयोध्या पहुँचनेपर पुष्पक-विमानमें बैठे हुए अपने मित्र विभीषण और सुग्रीवादिसे कहते हैं--- and and a second second second second second second second second second second second second second second se</p>
+<p>तन्वविकार 100 ख़ुनु कपीस अंगद् लंकेला। पावन पुरी रुचिर यह देसा॥ जद्यपि सब वैक्डेंठ वखाना । वेद-प्रान-विदित जग जाना ॥ अवधसरिस प्रिय मोहि न सोऊ। यह प्रसंग जाने कोउ कोऊ ॥ जनमभूमि मम पुरी सुहावनि । उत्तर दिसि वह सरजू पावनि॥ अति प्रिय मोहि इहाँके वासी। सम धामदा पूरी सुखरासी॥</p>
+<p>( श्रीरामचरितमानस उत्तर ० )</p>
+<p>दीनवत्सल श्रीरास</p>
+<p>द्याछ दानि, दूसरो न कोऊ।</p>
+<p>दीनको</p>
+<p>जाहि दीनता कहौं, हों देखों दीन सोऊ॥</p>
+<p>(वित्तयपत्रिका ७८)</p>
+<p>जगत्में दोन-दुखी और अनाथोंके सचे हितैषी और मित्र अधिक नहीं मिलते । साधारणतः लोग धनवान्, सम्पन्न, सत्रल और सुखी लोगोंकी ओर ही दौड़ते हैं। ऐसे सत्पुरुष कोई-कोई ही मिलते हैं जो दीन और आर्तके दुःखोंसे दुखी होते हों । हमारे चरित्रनायक श्रीरामका सम्पूर्ण हृदय केवल दोन, दुखी, अनाथोंके लिये ही था । इसीलिये दयालु राम आदर्श दीनवत्सल माने जाते हैं और उनका चरित्र सत्पुरुषोंके लिये मार्गप्रदर्शक समझा जाता है। बाल्यावस्थासे ही श्रीरामका हृदय खभावतः दयाछ और पर- दुःखमातर रहा। शास्नोंमें श्रीरामके हृदयको कठोर-से-कठोर और कोमलसे भी कोमल बतलाया है----</p>
+<p>कुलिसहुँ चाहि कठोर अति कोमल कुखुमहि चाहि ।</p>
+<p>चित खगेस रघुनाथ अस समुझि परइ कहु काहि॥</p>
+<p>( स्रीरामचरितमानस उत्तर० )</p>
+<p>जो धन-जन-वलके मदसे गर्वित हैं, उनके लिये उनका</p>
+<p>श्रीरामतत्त्व हृदय 'वजादपि कठोर' हैं; पर दोन-अनाय-आतोंके लिये तो वह नवनीतसे भी अधिक कोमल है । बाल्यावस्थामें भी श्रीरामका यही खभाव था, वे किसी भी वालकको न तो कभी अप्रसन्न देख सकते ये और न किसाको रोने देते थे। जिस किसी प्रकारसे सवको प्रसन रखते और हुँसाया करते । खेळमें स्वयं स्वेच्छासे हारकर दूसरे वालकोंको जिता देते और उन्हें वख-भूपण तथा अपना स्वादिष्ट भाजन-पदार्थ देकर प्रसन्न रखते । अवधके भाग्यवान् वालकोंकी भी ऐसी ही दशा थी, उनका चित्त भी जनमनमोहन श्रीरामके विना क्षणभर नहीं लगता । पृज्यपाद गोस्वामीजी गाते हैं-</p>
+<p>सुनि सीतापति-सील-सुभाउ।</p>
+<p>मोद् न मन, तन पुलक, नयन जल, सीनर खेहर खाउ ॥</p>
+<p>सिखुपनतें पितु मातु वंधु गुरु सेवक सचिव सखाड।</p>
+<p>कहत राम विधु वदन रिसोहें सुपनेहुँ लख्यो न काउ ॥</p>
+<p>खेलत संग अनुज वालक नित, जोगचत अनट अपाउ ।</p>
+<p>जीति हारि चुचुकारि दुलारत, देत दिवावत दाउ॥</p>
+<p>( दिनयपत्रिका १०० )</p>
+<p>‘जानकीवल्लभ श्रीरामका शील-खभाव सुनकर जिस पुरुपका मन प्रसन्न नहीं होता, शरीर पुलकित नहीं होता और नेत्रोंमें प्रेमाश्रु नहीं आते, उसका इधर-उधर घूल फॉकते भटकना ही अच्छा है । वचपनसे ही पिता, माता, भाई, गुरु, दास, मन्त्री और सखा, कमी किसीने श्रीरामके मुखचन्द्रको खप्रमें भी कुपित होते नहीं देखा । वे सदा ही प्रसन्नमुख रहते थे । भाई और दूसरे वालक जो उनके साथ खेलते, उनकी हार और अन्याय श्रीराम सदा</p>
+<p>तन्वविचार देखते रहते थे । परन्तु अपनी जीतपर भी ( उनको प्रसन्न करनेके लिये ) हार जाते थे । उन लोगोंको पुचकार-पुचकारकर प्रेमसे दाँव देते और दूसरोंसे भी दिलाते थे।'</p>
+<p>दशरयनन्दन श्रीरामकी दीनवत्सलता सार्वमौम है । वह न तो देश और काल्से परिच्छिन है और न व्यवहार और व्यक्तिसे ही। उनका सब काल तथा सब देशमें और समीके साथ समान वात्सल्य- भाव है । उनके शत्र-मित्र, उच-नीच या धनी-दरिद्र-भावसे कुछ भी व्यवहारभेद नहीं हैं। आवस्यकना है केवलदीन और आर्तभावकी।</p>
+<p>कोसलकुमार रघुनायजीकी दीनवत्सलताके कुछ उदाहरण पाठकोंके सम्मुख संक्षेपमें उपस्थित किये जाते हैं । देखिये-</p>
+<p>दीनभावापन्न राजा जनकको श्रीरामने कैसा सम्हाला। जनकने अपनी अयोनिजा कन्या श्रीसीताजीका खयंवर रचा और निश्चय किया कि सीताको वही ग्रहण कर सकेगा जो वल्न-वीर्य और पराक्रमसे सम्पन्न होगा, उसपर निर्वल और अशक्तका अधिकार नहीं होगा । इस वल-वीर्य और पराक्रमकी परीक्षा होगी विशाल</p>
+<p>शम्भुचापकी प्रत्यश्चा चढ़ानेसे । महाराज जनकके इस प्रकारके</p>
+<p>प्रणकों घोषणा सुनकर जनकपुरमें अनेक राजा आये, परन्तु कोई</p>
+<p>भी इस परीक्षामें उत्तीर्ण नहीं हो सके; यहाँतक कि----</p>
+<p>न रोकुर्ग्रहणे तस्य घनुपस्तोलनेऽपि वा।</p>
+<p>(वा० रामा० १। इइ। १९)</p>
+<p>उस वनुषको कोई न तो उठा सका और न हिला ही सका।</p>
+<p>तमकि तमकि तकि सिवचनु घरहीं। उठइ न कोटि भाँति वल करहीं</p>
+<p>जिन्हके कछु विचार मनमाहीं। चाप समीप महीप न जाहीं॥</p>
+<p>603</p>
+<p>तमकि घरहिं घनु सूढ़ नृप, उठह न, चलहिं लजाह ।</p>
+<p>मनहुँ पाइ भट-वाहवल अधिक अधिक गरुआइ॥ डिगइ न संभुसरासन कैसे। कामीवचन सतीमन जैसे॥ सव नृप भए जोग उपहासी। जैसे वित्र विराग संन्यासी ॥</p>
+<p>( श्रीरामचरितमानस वाछ० )</p>
+<p>इस अवस्थामें मिथिलापतिकी कैसी दीन और म्रान्त दशाः हो गयी थी, तनिक उसका चित्र अवलोकन कोजिये---- चृपन्ह विलोकि जनक अकुलाने। वोले वचन रोष जनु साने॥ अव जनि कोड माखे भट मानी। वीरविहीन मही मैं जानी ॥ तजहु आस निज निज गृह जाहू। लिखा न विघि वैदेहि विआहू ॥ सुरुत जाइ जो पन परिहरऊँ। कुअँरि कुआँरि रहइ का करऊँ॥ जो जनतेउँ विद्य भट महि भाई। तो पन करि करतेउँ न हँसाई॥</p>
+<p>( श्रीरामचरितमानस वाल० )</p>
+<p>जनक महाराजकी ऐसी दीनताको भला दीनवत्सल कब सहन करनेवाळे थे ?</p>
+<p>सोचमगन काढ़गो सही साहिव मिथिलाको। तौ सिवधन सनालकी नाईं। तोरहिं राम गनेस गोसाईं॥</p>
+<p>( श्रीराम० वाल० )</p>
+<p>इस प्रकार श्रीरामने दीन हुए जनक महाराजके शोकको दूरकर शम्भुचाप तोड़ सीताको वरण कर लिया।</p>
+<p>दूसरी झाँकी देखिये ! निषाद दरिद्र है, नीचजाति है; परन्तु भगवान् उसे अभिमानरहित और दीनमावयुक्त देखकर अपना सखा बना छेते हैं एवं उसका बड़ा ही मान तथा आदर करते हैं।</p>
+<p>तत्त्वविचार</p>
+<p>ण्ल राम दीन-हितकारी। हिंसारत निपाद तामसवपु पगु नमान वनचारी । भेंट्यो हहयँ लगाइ प्रेमयस नहि कुल जाति थियारी ॥</p>
+<p>(fannafana 182)</p>
+<p>र्धारधुत्रीरकी यह बानि ।</p>
+<p>नीचहुसाँ करत नेह, जुप्रीति नन अनुमानि ॥</p>
+<p>परम अधम निपाद पाँवर, कौन ताकी कानि ।</p>
+<p>लियो सी उर ठाइ सुत ज्यां, प्रमछी पहिचानि ॥</p>
+<p>( the sector sec.)</p>
+<p>निपादको अपना सन्त्रा वनावर धौरागमें इतना अधिक आदर दिया कि परम हानां श्रीवक्षिप्ट-सहज्ञ मुनि भी उसको गले लगाकर मिलने लगे--- प्रम पुलकि केवट कहि नामू । कीन्ह वृरित दंटप्रनामू ॥ रामसखा रिपि वरवल भेंटे। जनु महि लुटत लनेह समेटे॥</p>
+<p>( गीतम० अयोभ्या० )</p>
+<p>मनुष्योंको अपनानेकी तो वात ही कौन-सी है। श्रीराम- ने पामर पशु-पश्चियोंको भी अपना लिया और ऐसा अपना लिया कि जिसकी कहीं तुल्ना नहीं है। रामके लिय प्राणांकी बलि चढ़ानेवाले भक्तराज गौधके दर्शन कांजिये ! जगजनना सांताको रावण हरकर हे जा रहा है। गांधराज जटायु जन्न यह जुनते हैं तो चटपट दौड़कर सीताको रावणके हायसे छुड़ानेके ढिये मार्गमें ही उसके रथको रोक टेते हैं। रावणके साथ जटायुका युद्ध होता है। 'रामकाज' लड़ते हुए जटायुके दोनों पंख रावण काट डाल्ता है और इससे घायल होकर लाचार जटायु जमीनपर गिर पड़ते हैं। जटायुकी असमर्थताके अवसरमें रावण सीताजीको लेकर चला जाता है। इधर रघुकुलभूपण श्रीराम लक्ष्मणसहित सीताकी</p>
+<p>श्रीरामतत्त्व</p>
+<p>194 खोजं करते-करते जटायुके पास पहुँचते हैं । यहाँ जटायुके साथ श्रीरामके व्यवहारको देखिये- दीन मलीन दयालु विहुंग परवो महि सोचत खिन्न दुखारी। राघव दीनदयालु कृपालुको देख दुखी करुना भइ भारी॥ गीधको गोदम राखि छपानिधि नैनसरोजनमें भरि वारी। वारहिं वार सुधारहिं पंख जटायुकी धूरि जटानसों झारी ॥</p>
+<p>दयाछ राम गीधकी दीन दशा देख दुःखित हो गये और उसको अपनी गोदमें टेकर कुछ दिन जीवन धारण करनेके लिये प्रार्थना करने लगे।</p>
+<p>परन्तु उसने जीना खीकार नहीं किया और करता भी कैसे ? वह कहने लगा--- जाकर नाम मरत मुख आवा । अधमड मुकुत होइ श्रुति गावा 🛚 सो मम लोचनगोचर आगे। राखउँ देह नाथ ! केहि लागे ॥</p>
+<p>मरनेका इससे अधिक अच्छा अवसर फिर कव मिल्नेको था ? अन्तमें जटायु श्रीरामको मुनिदुर्छम सुकोमल गोदमें ही सदा- के लिये ज्ञान्त हो जाते हैं।</p>
+<p>श्रीराम कहते हैं---- परहित वस जिनके मनमाहीं। तिन्ह कहँ जग दुरलम कछु नाहीं॥ तजु तजि तात जाहु मम धामा। देउँ कहा तुम पूरनकामा॥</p>
+<p>इसके वाद जटायुकी क्रिया भगवान् खयं अपने हाथसे करते हैं—</p>
+<p>अविरल भगति माँगि वर गीघ गयउ हरिघाम।</p>
+<p>तेहिकी; क्रिया जथोचित निज कर कीन्ही राम ॥</p>
+<p>( श्रीरामचरितमानस अरण्य० )</p>
+<p>तच्चविचार पितु ज्यां गीध-क्रिया करि रघुपति अपने घाम पठायो। येसो प्रभु विसारि तुलसी, सठ, तू चाहत सुख पायी ॥</p>
+<p>इससे भी आगे बढ़िये-हमारे दीनवत्सल श्रीरामके दरवारमें चेतन मनुष्य और पञ्जपक्षी ही नहीं, जड़ पापाणको भी वही स्थान मिलता है । देखिये-</p>
+<p>गोतमपत्नी अहल्या पतिके शापसे पापाण होकर गौतम- आश्रममें स्थित है । उसमें न सेवाकी योग्यता है और न श्रीरामको वुलानेका सामर्थ्य ही है । है केवल दीनता और जड़ता । दयाल रामने इस जड़की उपेक्षा नहीं की । मिथिलापुरी जाते समय मार्गमें जनगून्य गौतम-आश्रममें उस पापाणको देखकर प्रभु श्रीराम- जी विश्वामित्र मुनिसे पृछने लगे- वेद पढ़े न कहूँ द्विज्ञचुंद, वनी यह कैसी वढ़ावत भे-सी। सुखे रसाल-तमालनके तरु, जानि परे कछु वाति अनेसी॥ कुजैं नहीं खग, गूँजैं न भौंर, लखी ललिते नहिं आजु लौं पेसी। कीजै रूपा, कहिए मुनिनाथ जू, मारग माँझ सिला यह कैसी ?</p>
+<p>विक्वामित्र मुनि उत्तर देते हैं---</p>
+<p>गौतमनारी शापवस उपल्देह धरि घीर।</p>
+<p>चरनकमल-रज चाहती, कृपा करहु रघुवीर ॥</p>
+<p>अनाथनाथ दयामय दीनवन्धु दयाके वरा हो शिलाको चरणसे छूते हैं और उनके चरणका स्पर्श पाते ही अहल्या उसी क्षण अपने खरूपको प्राप्त हो जाती है---- परसत पद पावन लोकनसावन प्रगट भई तपणुंज सही। देखत रघुनायक जनसुखदायक लनमुख होइ कर जोरि रही ॥</p>
+<p>( श्रीराम॰ वाल॰ )</p>
+<p>श्रीरामकी दयाऌताका कहाँतक वर्णन किया जाय? दण्डक- वनमें विचरते हुए श्रीराम एक जगह हडि़योंका ढेर देखकर मुनियोंसे पूछते हैं कि ‘यह क्या है ?'--- मस्थिसमृह देखि रघुराया। पूछा मुनिन्ह लागि अति दाया॥</p>
+<p>मनियोंने उत्तर दिया- निसिचरनिकर लकल मुनि खाये। सुनि रघुनाथ नयन जल छाये॥</p>
+<p>मुनियोंके दुःखको देखकर खामी रघनायजीके नेत्रोंमें जल आ गया, भगवान्ने उनके दुःख दूर करनेकी उसी क्षण अतिज्ञा की—</p>
+<p>निसिचरहीन करों महि, अुज उठाय पन कीन्ह।</p>
+<p>सकल मनिन्हके आश्रमन्हि, जाइ जाइ सुख दीन्ह ॥</p>
+<p>(श्रीराम० अरण्य०)</p>
+<p>इस प्रकार श्रीरामके प्रतिज्ञा करनेके वाद एक समय श्रीमती सीता प्रमुको राक्षसोंके वधरूप हिंसात्मक कर्मसे विरत करनेके उद्देश्यसे प्रभुसे कहने लगीं--- 'खामिन् ! इस संसारमें कामजन्य व्यसन तीन प्रकारके होते हैं---एक मिथ्या मापण, दूसरा पर-स्नी- सेवन और तीसरा शत्रुताके विना हिंसा करना। हे राघव ! आपने न तो कभी आजतक मिध्या शब्द उच्चारण किया है और न कभी भविष्यमें आप कर ही सकते हैं। अधर्मदायक परस्रीगमनरूप व्यसन भी आपमें नहीं है । आपको खप्नमें भी परखीकी अभिलाषा नहीं होती । आप पिताकी आज्ञाका पालन करनेवाले, धार्मिक और सत्यपरायण हैं । आपमें धर्म और सत्य पूर्णरूपसे विराजमान हैं । आप इन्द्रियविजयी हैं, यह वात सभी जानते हैं; परन्तु</p>
+<p>तत्त्वविचार 192 आप रात्रुता न होनेपर भी राक्षसोंके वधरूप हिंसाकर्मको क्यों करना चाहते हैं ?' इस प्रकार भगवान्के प्रति श्रीसीताजीने प्रेम और नम्रतासे अनेक वातें कहीं, तव रघुकुल्मणि श्रीरामने उत्तर दिया- ‘हे धर्मज्ञे जनकात्मजे ! तुमने सभी हितकर और प्रिय वातें कही हैं। तुमने खयं यह वात भी खीकार की है कि क्षत्रिय- को धनुप इसलिये धारण करना चाहिये जिससे किसी भी आर्तका शब्द कभी सुनायी न दे। हे सीते ! इस दण्डकारण्यवासी तीक्ष्ण व्रतोंके पालन करनेवाले मुनिगण मुझे अपना रक्षक मानकर मेरी शरण हो गये हैं। वे क्रूर कर्म करनेवाले राक्षसोंसे उत्पीड़ित हो रहे हैं, अत्यन्त दुखी हैं। ये सत्र वातें मुनियोंने मुझसे कही हैं। मैंने उनसे पूछा, 'क्या करना चाहिये'---तव मुनियोंने कहा कि थे राक्षस सदा ही हमलोगोंके यज्ञ, व्रत, तपादि अनुष्टानमें विघ्न करते हैं और विना ही कारण हमलोगोंको सताते हैं। यद्यपि हमलोग तपके वलसे इन राक्षसोंको नप्ट कर सकते हैं, किन्तु ऐसा करनेसे हम अपने तप और साधनसे गिरते हैं। अतएव हे राम ! आप हमारी रक्षा कीजिये।' हे सीते ! इस प्रकार उनके दीन वचनोंको सुनकर मैंने प्रतिज्ञा कर ली है और अव मैं प्राण रहते कभी प्रतिज्ञाके प्रतिकूल नहीं चल सकता । मैं चिरकालसे सत्यको अपना इष्ट समझता हूँ।' इसीलिये श्रीतुल्सीदासजीने कहा है----</p>
+<p>अस प्रभु दीनदयाळ हरि कारन रहित कुपाल ।</p>
+<p>तुल्लिदास सठ ताहि अजु छाडु कपटजंजाल ॥</p>
+<p>(रामा० वाल०)</p>
+<p>प्रभुकी दयाछताका दूसरा उदाहरण देखिये ! सुम्रीव अपने</p>
+<p>102 ज्येष्ठ म्राता वालिके द्वारा निगृहीत हो, घरसे निकल पड़ता है और वालिके भयसे कहीं भी आश्रय न पाकर ऋष्यमुकपर्वतपर आश्रय लेता है। इस पहाड़पर वालि शापके भयसे नहीं जा सकता था। वालिने सुग्रीवकी सम्पत्ति तथा उसकी खीको हर लिया था। ऐसी दीन दशामें पड़ा हुआ सुप्रीव जव भगवान् श्रीरामका आश्रय प्रहण करता है, तत्र वे उसके दुःखोंको सुनकर प्रतिज्ञा करते हैं-</p>
+<p>सुन सुग्रीव में मारिहों वालिहि एकहिं वान।</p>
+<p>गए न उवरहिं</p>
+<p>ब्रह्न-रुट्र-सरनागत</p>
+<p>प्रात ॥</p>
+<p>सुग्रीवके दुःखसे श्रीराम यहाँतक व्यथित होते हैं कि उस दुर्दशाग्रस्त दीनको अपना मित्र मानकर उसके सारे दुःखोंको अपने जपर छे छेते हैं। मित्रधर्मका निरूपण करते हुए आप कहते हैं--- जेन मित्रदुख होंहि दुखारी। तिन्हहिं विलोकत पातक भारी॥ निजटुख गिरिसम रज करि जाना। मित्रके टुख-रज मेरुसमाना॥ देत-लेत मन संक न धरई। वल अनुमान सदा हित करई॥ विपतिकाल कर सतगुन नेहा। श्रुति कह संत मित्र गुन एहा॥ सखा सोच त्यागहु वल मोरे। सब विघि करव काज मैं तोरे॥</p>
+<p>( श्रोराम॰ किष्किन्धा० )</p>
+<p>कितनी दयालुता है ! श्रीराम वलगविंत वालिका वध करते हैं, उसके अपराधका यथोचित दण्ड देते हैं; परन्तु जब बालिके वल और गर्वका नाश हो जाता है, तव तुरन्त ही उसी दीन कातर वालिके प्रति ऐसी दयालता दिखाते हैं जिसकी कोई सीमा नहीं---- सुनत राम अति कोमल बानी। वालि-सीस परसेड निज पानी॥</p>
+<p>तन्वविद्यार</p>
+<p>(रागा० फिण्किन्धा०)</p>
+<p>अचल करडें तन राखह प्राना।</p>
+<p>मित्रके प्रति जैसी द्याछता है, वैसी हो रात्रुके प्रति भी है। श्रीरामकी दृष्टिमें कोई भी राजु नहीं, वे सभीक निज जन हैं। हाँ, अभिमानां, गवीं, दुराचारीके लिये वे साक्षात् कालसदृश हैं: परन्तु दीनके लिये तो वे परम मधुर, रमगीय, मनमाहन और अति घनिए आत्मीय हैं।</p>
+<p>जगतमें सचा दीनवत्सल एक पतितपावन श्रीरामके सिवा और कौन हो सकता है ? प्राकृत मनुष्य कैंसा भी क्यों न हो- राजा हो या अति वलवान्, साधु हो या विद्यान्, क्षमाशील हो या दयाबान, कोई कितना भी ऊँचा क्यों न हो, फिर भी उसकी शक्ति और सामर्थ्य परिमित ही है । कहा हे---</p>
+<p>पके दानिसिरोमनि साँचो। जेइ जाच्यो सोइ जासकतायस फिरि यहु नास न नाच्यो॥</p>
+<p>( विनय० १६३ )</p>
+<p>इसके सिवा यह वात भी है कि प्राकृत जीवकी दया भी तभी प्राप्त होती है, जब उसपर जगत्पतिको दया होती है। कहा है—</p>
+<p>सुनि सुर नर नाग असुर लाहेव तो घनेरे।</p>
+<p>पै तौलां जोलां रावरे न नेकु नयन फेरे॥ (विनय॰ )</p>
+<p>इसके अतिरिक्त जगत्में प्राकृत जनकी उदारता किसी-न-</p>
+<p>किसी खार्यको ठेकर ही होती है। गोखामीजी कहते हैं----</p>
+<p>ऐसी को उदार जग माहीं।</p>
+<p>विनु सेवा जो द्वै दीनपर, राम छरिस कोड नाहीं॥</p>
+<p>(विनय० १६२)</p>
+<p>श्रीरामतत्त्व</p>
+<p>ऐसे राम दीन हितकारी। अति कोमल करुनानिधान, विन् कारन पर-उपकारी॥</p>
+<p>(विनय० १६६)</p>
+<p>एक चात और है, यदि दूसरे किसीसे मीख मिल भी गयी तो उससे सदाके लिये भिखमंगापन नहीं मिटता । उससे एक काल या कुछ काल्के लिये क्षणिक सुख होता है, दुःखका आत्यन्तिक नाश नहीं होता । पर श्रीरामका दान तो कुछ विलक्षण ही है ।</p>
+<p>और काहि माँगिए, को माँगिवो निवारे ?</p>
+<p>अभिमतदातार कौन दुख-दरिद्र दारे ? (विनय०)</p>
+<p>इन सबके अतिरिक्त एक बात और भी है, स्वामीको छोड़कर अन्य किसीके भी सामने हाथ फैलाना वड़े कलंककी बात है। परन्तु अपने खामीसे माँगनेमें आपत्ति नहीं। यहाँ तो अपना वैसा ही अधिकार है जैसा पिताकी सम्पत्तिपर पुत्रका और खामोकी सम्पत्तिपर स्रोंका अधिकार होता है। गोस्वामीजी महाराजने कहा है—</p>
+<p>'तोहि माँगि माँगनो न साँगनो कहायो।'</p>
+<p>‘जे जे तें निहाल किए,फूले फिरत पाये।’ (विनय॰)</p>
+<p>यह वात अवस्य है कि प्रमुकी छपासे प्रमुकी ही शक्तिको प्राप्तकर प्रभुके दास चाहे जैसे दयाछ वन जाते हैं। उन दासोंमें उनका अपना कोई प्रमाव और वल नहीं रहता। जो कुछ है, सब प्रभुका है। प्रभु जो चाहें वही कार्य उनसे करा सकते हैं और उनका चाहे जितना गौरव भी बढ़ा सकते हैं। यह सब प्रभुकी इच्छा है। अतएव छल-कपट त्यागकर अद्वितीय दीनवत्सल जानकीवछम श्रीरामके चरणोंमें दीन होकर उपस्थित होनेसे सदाके लिये दीनताका नाश हो सकता है--- कोमलचित अति दीनदयाला। फारन विज़ रघुनाथ रुपाला ॥</p>
+<p>भक्तवत्सल श्रीरास</p>
+<p>नान्या स्पृहा रघुपते हृद्ये सदीये</p>
+<p>जत्यं वदामि च भवानखिलान्तरात्मा।</p>
+<p>भक्ति प्रयच्छ रघुपुङ्गव निर्भरां मे</p>
+<p>कामादिदोपरहितं कुरु सानसं च॥</p>
+<p>( श्रीरामन० सुन्दर० )</p>
+<p>अखिलमुवनपति भगवान् जव अपने भक्तोंके हृद्यमें मिलने- की उत्कट उत्कण्ठा देखते हैं, अथवा जव अपने भक्तोंको विपत्ति- प्रस्त समझते हैं, तव भक्तोंकी प्रांति और सुखके लिये वे खयं इस धराधाममें पधारते हैं--</p>
+<p>फिरत धाम वैकुंठ तजि, भक्तजननके काज।</p>
+<p>जोइ जोइ जन मन भावई, घारत सोइ तन साज ॥</p>
+<p>यद्यपि भगवान्ने श्रीगीतामें अपने अवतरणका कारण यह बतलाया है कि—</p>
+<p>यदा यदा हि धर्मस ग्लानिर्भवति भारत।</p>
+<p>अभ्युत्थानमघर्मस्य तदात्मानं सुजाम्यहम्॥</p>
+<p>परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।</p>
+<p>घर्मसंस्थापनार्थाय संभवामि युगे युगे॥</p>
+<p>(810-6)</p>
+<p>‘हे भारत ! जब-जब धर्मकी हानि और ‘अधर्मकी वृद्धि होती है, तब-तब ही मैं अपने रूपको प्रकट करता हूँ । साध-</p>
+<p>श्रीरामनन्व पुरुपोंका उद्धार करनेके लिये और दूषित कर्म करनेवालेंका नाश करनेके लिये तथा धर्मकी स्थापनाके लिये मैं युग-युगमें प्रकट होता हूँ।'</p>
+<p>तथापि अधिक विचारनेसे भगवान्के अवतरणका मुख्य कारण यही प्रतीत होता है कि वे अपने प्रिय भक्तोंसे साक्षात मिलनेके लिये और अपनी रमणीय लीलामें उन्हें सम्मिलित करके उनकी मनोकामना पूर्ण करनेके लिये ही प्रकट होते हैं । यदि कहें कि फिर अन्यान्य कारण क्यों बतलाये गये हैं ?---तो इसके उत्तरमें यह निवेदन है कि अन्यान्य कारण भी होते हैं, पर वे सब गौण होते हैं । मुख्य कारण उसे समझना चाहिये जिसके लिये स्वयं अवतार धारण करनेके अतिरिक्त दूसरे उपायोंसे काम ही नहीं चल्ठ सकता और गौण कारण वह है जिसमें इच्छा हो तो भले ही खयं पघारें अन्यथा अन्यान्य उपायोंसेभी काम चल सकता है। यदि हम 'अधर्मको दूर करके धर्मकी स्थापना' को ही मुख्य कारण मानें तो यह असङ्गत है, क्योंकि धर्मस्थापनके अन्य उपाय भी हैं। मगवान् अपने भक्त और साघुओंके द्वारा भी यह कार्य करवा सकते हैं । दुष्टोंके विनाशको मुख्य कारण मानें तो यह भी ठीक नहीं, क्योंकि अपने भक्तोंको शक्ति देकर सहज ही भगवान् यह कार्य भी करा सकते हैं । इस खल्में इस शङ्काको स्थान नहीं है कि भगवद्भक्त भगवान्की शक्ति पाकर उपर्युक्त कार्य नहीं कर सकेंगे, भगवत्-शक्तिसे तुच्छ-से-तुच्छ जीव भी महान्-से-महान् बनकर सब कुछ कर सकता है और अत्यन्त समर्थ भी तुच्छ बन जा.सकता है---</p>
+<p>जो चेतन कहूँ जुढ़ करे, जुड़हि करें चैतन्य।</p>
+<p>अस समरथ रघुनाथ कहूँ भजहिं जीव ते घन्य ॥</p>
+<p>(रामा० उत्तर०)</p>
+<p>ताकहँ जग कछु अगम नहि, जापर हरि अनुकृल ।</p>
+<p>तेहि प्रताप बढ़वानलहि जारि सकै खल तल॥</p>
+<p>मसकहि करहि विरंचि सम, अजहि मसक तें हीन।</p>
+<p>भगवत्क्रपासे सव कुछ सम्भव है, इसमें कुछ भी आश्चर्यकी वात नहीं । यह सब होते हुए जब भक्तके हृद्यमें अपने प्रभुसे मिलनेको चाह जागृत होती है और जव उस चाहका खरूप ऐसा उत्कट वन जाता है कि-</p>
+<p>देह-गेहकी सुघि नहीं, हूट गयी जग-प्रीत।</p>
+<p>‘नारायण’ गावत फिरे प्रेम-भरे रस-गीत॥</p>
+<p>प्रेमसहित गदगद गिरा, कढ़त न मुखसां वात।</p>
+<p>'नारायण' महवूव विन और न कछ सुहात ॥</p>
+<p>मनमें लागी चटपटी, कव निरखूँ श्रीराम।</p>
+<p>'नारायण' भूल्यो सभी खान पान विश्राम॥</p>
+<p>इस प्रकारकी अवस्थामें जब वह मिलनाकांक्षी भक्त परम व्याकुल होकर हृदयेशको पुकारता है, तव उसके पास किसी प्रतिनिधिको भेजनेसे काम नहीं चल्न सकता । इस अवस्थामें भगवान्को खयं भक्तोंके इच्छानुरूप खरूपमें आना पड़ता है; क्योंकि अनन्य भक्तोंकी यह भी एक विचित्रता है कि वे भगवान्के जिस एक रूपके उपासक होते हैं उसके सिवा उसी भगवान्के अन्य<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">1</a></sup> मुनिको पता लगता है कि श्रीराम यहाँ आये हैं, तब वे उनके दंर्शनार्थ व्याकुल हो उठते हैं । सुतीक्ष्णजीं अवधेशकुमारके उपासक थे और उनसे मिलनेके लिये श्रीरामको उनके आश्रममें जाना भी था, परन्तु श्रीरामके आगमनकी खवर पाते ही मुनिकी क्या दशा होती है----जरा ध्यानसे देखिये ! प्रभु वागमन श्रवन सुनि पावा । करत मनोरथ आतुर धावा ॥ हे विधि दीनवंधु रघुराया। मोसे सठपर करिहर्हि दाया॥ सहित अनुज मोहि राम गोसाई । मिलिहहिं निज सेवककी नाई ॥ एक यानि करुनानिधानकी । सो प्रिय जाके गति न आनकी ॥</p>
+<p>( श्रीरामः अरण्यः )</p>
+<p>सुतीक्ष्ण मुनि भगवान्के प्रेममें इतने विह्वल हो गये कि उनको अपने तन-मनकों और मार्गकी भी सुध-बुध नहीं रही---- निरभर प्रेम मगन मुनि ग्यानी। कहिन जाइ सो दसा भवानी॥ दिसि अह विदिसि पंथ नहि सुझा। को मैं चलेउ कहाँ नहि बुझा॥ कवहुँक फिरि पाछे पुनि जाई । कवहुँक नृत्य करइ गुन गाई ॥</p>
+<p>सुतीक्ष्ण मुनिकी यह दशा थी। इतनेमें ही रघुकुलभूषण श्रीरामजी वहाँ पहुँच गये और अपने प्यारे भक्तकी प्रेमदशा पेडकी ओटसे देखने लगे- अविरल प्रेम भगति मुनि पाई। प्रभु देखहिं तरु ओट लुकाई ॥</p>
+<p>भक्तवत्सल श्रीराम अब अपने भक्तसे दूर नहीं रह सके--- अतिसय प्रीति देखि रघुवीरा। प्रगटे हृद्यँ हरन भवभीरा॥</p>
+<p>प्रभुको अपने भक्तके हृदयमें प्रकट होकर भी सन्तोष नहीं हुआ, अतः भगवान् अपने भक्तको ध्यानसे जगानेके लिये आगे मुनि मग माँझ बचल होइ वैसा। पुलक सरीर पनस-फल जैसा॥ तव रघुनाथ निकट चलिआए। देखिद्सा निज जन मन भाए॥</p>
+<p>कमललोचन श्रीराम सुतीलणके पास आकर मुनिको घ्यानसे जगाने लगे। मनिहि राम बह भाँति जगावा। जाग न ध्यानजनित सुख पावा॥ भूपरूप तव राम दुरावा। हद्यँ चतुर्भुज रूप दिखावा॥</p>
+<p>मुनिके हृदयसे अवधेशकुमार श्रीराम-म्हपको हटाकर आप चतुर्भुज श्रीविष्णुरूपमें प्रकट हो गये, तव---- मुनि अकुलाइ उठा तव कैसे । विकल दीन फनि मनि वितु जैसे ॥</p>
+<p>यहाँ श्रीरामोपासक सुतीक्ष्णजी त्रिष्णुरूपसे सन्तुष्ट नहीं हैं: यद्यपि श्रीराम और विष्णुमें भेद नहीं है तथापि भक्तको तो अपने ईप्सित रूपकी ही चाह रहती है---</p>
+<p>सुतीक्ष्ण मुनिका ध्यान ट्ट जाता है और वे सामने प्रत्यक्ष श्रीसीतारामको देखकर प्रणाम करने लगते हैं----- थागे देखि रामतनु स्यामा । सीताअनुज सहित सुखघामा ॥ परेड लकुट इव चरनन्हि लागी। प्रेममगन मुनिवर वड्भागी॥</p>
+<p>( श्रीराम० अरण्य० )</p>
+<p>यहाँ सुतीक्णके लिये भगवान्को श्रीरामरूपसे खयं आना ही पड़ता है; प्रतिनिधिकी वात तो दूर रही, अपने ही अन्य रूप-</p>
+<p>से भी काम नहीं चलता ।</p>
+<p>यदि यह कहा जाय कि भगवान् भक्तोंको ज्ञान प्रदानकर</p>
+<p>ऐसी चाहसे मुक्त क्यों नहीं कर देते अथवा मुक्ति प्रदान करके</p>
+<p>उन्हें सन्तोष क्यों नहीं करा देते ?</p>
+<p>श्रीरामतत्त्व</p>
+<p>219</p>
+<p>इसका उत्तर यह है कि ऐसे रूप, धाम और लीलाके उपासक भक्त आरम्भसे मोक्षकी चाह न रखकर ही साधन करते हैं। उन्हें मुक्तिकी परवा ही नहीं होती, वे तो केवल अपने उपास्यको ही चाहते हैं। ऐसे भक्तोंके भावको खयं भगवान् इस प्रकार वतलाते हैं----</p>
+<p>न पारमेष्ठ्यं न महेन्दधिण्ण्यं</p>
+<p>न सार्वभौमं न रसाधिपत्यम ।</p>
+<p>न योगसिद्धीरपुनर्भवं वा</p>
+<p>मर्यापंतात्मेच्छति महिनान्यत ॥</p>
+<p>(श्रीमद्धा० ११।१४।१४)</p>
+<p>मझमें आत्मसमर्पण करनेवाळा भक्त एक मेरे सिवा ब्रह्माके पदको, इन्द्रके पदको, सार्वभौम राज्यको, पातालके राज्यको, योगसिदिको अयवा मोक्षको भी नहीं चाहता । अनन्य भक्त वे ही होते हैं जो मुक्तिमें भी स्पृहारहित हैं--- 'ये मुक्तावपि निस्पृहाः' और जिनको भगवान्के सिवा अन्य कोई भी अभिलाषा नहीं है- ‘अन्याभिलाषिताशून्यम् ।’ भक्त तो चाहते हैं केवल एक अपने प्यारे प्रमुको, जो सनका आधार और सब कुछ देनेवाला है। पर वे भक्त उससे किसी अन्य दानको न चाहकर खयं दाताको ही चाहते हैं । अन्य पदार्थोकी तो बात ही क्या है---</p>
+<p>त्रिभवनविभवहेतवेऽप्यकुण्ठ-</p>
+<p>स्मृतिरजितात्मसुरादिभिर्विसृग्यात् ।</p>
+<p>चलति भगवत्पदारविन्दा-</p>
+<p>त्र</p>
+<p>छवनिमिषार्धमपि यः स बैष्णवाग्रवः ॥</p>
+<p>( श्रीमद्भा० ११।२।५३)</p>
+<p>आधे निमेषके लिये भगवचिन्तन छोडनेसे यदि त्रिलोकी- का समस्त ऐश्वर्य भी प्राप्त होता हो तो भी भगवच्चरणकमलोंका प्रेमी भगवचिन्तनका त्याग नहीं करता ।</p>
+<p>यामाखाय समस्तमस्तकर्मणि कुर्वन्ति यं स्वे वशे।</p>
+<p>इसी भक्तिका आश्रय छेकर भक्त सारे ब्रह्माण्डके शिरोमणि भगवान्को अपने वशमें कर लेते हैं।</p>
+<p>वतलाइये, इस भावके भक्तोंको भगवान् मुक्ति या ज्ञान देकर उनसे कैसे छूट सकते हैं ? ऐसे मानुकोंकी इच्छापृत्तिके लिये ही तो उन्हें खयं इस मर्त्यछोकमें आना पड़ता है। यहाँ प्रतिनिधि- द्वारा काम नहीं चलता । यदि कोई कहे कि ऐसे भक्तोंको तो कुछ भी इच्छा नहीं रखनी चाहिये? इतनी इच्छा भी उनमें क्यों होती है ? हाँ, ठीक है, उन्हें और कुछ मी इच्छा नहीं होती; परन्तु वे अपनी प्रमुसेवाकी चाह नहीं छोड़ सकते । इसीसे वे----</p>
+<p>मुकुति निरादरि भगति लुभाने। (रामा० उत्तर०)</p>
+<p>अतएव भगवान्के अपने नित्य शाश्वत अमृतघामसे आकर</p>
+<p>यहाँ अवतीर्ण होनेका मुख्य कारण भक्तोंका आनन्दवर्द्धन, उनसे प्रत्यक्ष</p>
+<p>मिलन तथा उनका सेवाग्रहण ही होता है। यह अवज्य है कि</p>
+<p>अवतार ग्रहण करनेपर भगवान् लोकहितकर अनेक कार्य करते</p>
+<p>हैं, बहुत-से जीवोंका उद्धार कर देते हैं और रोषके लिये तथा</p>
+<p>भविष्यत्में होनेवालोंके लिये अपने धामका मार्ग प्रशस्त कर जाते हैं।</p>
+<p>यदि कोई यह कहे कि भगवान्के अवतार न लेकर जब-जब</p>
+<p>भक्तोंकी इच्छा हो तब-तव उन्हें दर्शन देकर अन्तर्धान हो जानेसे</p>
+<p>भी तो काम चल सकता है। इसका उत्तर यह है कि कहीं-कहीं</p>
+<p>श्रीरामतत्त्व ऐसा भो होता है, भक्त ध्रुवजीके लिये यही हुआ था । परन्तु वात यह है कि भगवानूके भक्तगण अनोखे और विचित्र भाववाठे होते हैं। मनु-शतरूपाने उनको पुत्ररूपसे ही प्राप्त करना चाहा। भगवान्के साथ मनुजीका वात्तीलाप सुनिये ! मनुजी कहते हैं---</p>
+<p>दानिसिरोमनि कुपानिधि, नाथ कहौं सतिमाउ ।</p>
+<p>चाहउँ तुम्हर्दि समान सुत, प्रभुसन कवन हुराउ॥ देखि प्रोति सुनि वचन अमोले। एवमस्तु करुनानिधि वोले॥ आपु सरिस खोजउँ कहँ जाई। नृप तव तनय होव मैं आई ॥</p>
+<p>( श्रीराम० वाल० )</p>
+<p>जत्र भगवान् कौशल्याजीके यहाँ चतुर्भुजरूपसे प्रकट हुए, तव भी माता कौशल्या भगवान्से प्रार्थना करती है---</p>
+<p>माता पुनि वोली, सो मति डोली, तजहु, तात ! यह रूपा ।</p>
+<p>कीजै सिसुलीला अति प्रियसीला, यह सुख परम अनूपा 🛚</p>
+<p>सुनि वचन सुजाना रोदन ठाना, है वालक सुरभूपा।</p>
+<p>(रामा० वाल०)</p>
+<p>भक्त कागभुञुण्डिजीकी चाह देखिये---- खव जव राम मनुजतनु घरहीं । भगतहेतु लीला चहु करहीं ॥ तव तच अवघपुरी में जाऊँ। वालचरित विलोकि हरपाऊँ॥ जनममद्दोत्सव देखउँ जाई। वरप पाँच तहँ रहउँ छुभाई॥ इष्टदेव मम वालक रामा। सोमा वपुष कोटि सत कामा॥ निज प्रभु वदन निहारि निहारी। लोचन सफल करउँ उरगारी 🎚 लघु वायस वपु धरि हरिसंगा । देखउँ वालचरित वहुरंगा ॥</p>
+<p>लरिकाई जहँ जहँ फिर्राई, तहँ तहँ संग उड़ाउँ।</p>
+<p>जूठन परइ अजिरमहँ, सोइ उठाइ पुनि खाउँ ॥</p>
+<p>( रामा॰ उत्तर॰ )</p>
+<p>भक्तिमयी शवरीजीकी आशाका आनन्द ऌटिये-</p>
+<p>जब भगवान् श्रीशवरीके आश्रममें आते हैं तत्र शबरी कहती है, मेरे गुरु मतंग ऋषि कह गये थे कि---</p>
+<p>रामो दाजरथिर्जातः परमात्मा खनातनः।</p>
+<p>आगमिष्यति सैकायध्याननिप्रा स्थिरा भव।</p>
+<p>(अध्यात्मरा० ३।१०।१३-१४)</p>
+<p>'सनातन परमात्मा दशरथके पुत्र राम यहाँ आवेंगे, त् एकाग्र चित्तसे ध्यानपरायण होकर यहाँ स्थिर रह ।'</p>
+<p>शवरीजीको अनेक कालसे श्रीरामदर्शनकी लालसा लगी थी, वह प्रभु श्रीरामको खिलानेके लिये नित्य खादिए फलोंका संग्रह किया करती थी—आज वही खादमरे सरस संगृहीत फल श्रीरामके मेंट करती है---</p>
+<p>कंद मूल फल सरस अति दिए रामकहँ आनि।</p>
+<p>प्रेमसहित प्रभु खायऊ बारहि वार वखानि॥</p>
+<p>भगवान्ने श्रीशवरीके दिये हुए फलोंको निःसंकोच प्रेमसे खाया और फलोंकी बड़ाई करते-करते नहीं थके। अन्तमें शबरीने श्रीरामके सम्मुख अपने प्राण त्याग दिये, तब श्रीरामने अपने हायसे माताकी भाँति रावरीका अन्त्येष्टिसंस्कार और उसकी ऊर्ध्वक्रिया की । श्रीरामकी भक्तवत्सलताका कहाँतक वर्णन किया जाय ?</p>
+<p>इस प्रकार उनके भक्त अनेक प्रकारकी आशा लगाये रहंते हैं-कोई सख्यरसके आखादनकी इच्छा करते हैं, तो कोई दास्य- रसकी; कोई माधुर्यरसकी, तो कोई वात्सल्यरसकी और कोई</p>
+<p>शान्तरसकी । ऐसे सभी भक्तोंके मनोरथ पूर्ण करनेके लिये भक्त-</p>
+<p>ਸ਼ੀਰਾਸ਼ਰਵਕ वग्सल भगवान् श्रारघुनायजीका अवतार है । प्रभुके साथ सम्बन्ध केवल भक्तिद्वारा ही होता है, चाहे वह किसी भी भाववाली हो । भगवान् श्रीशवरीके प्रति कहते हैं--- कह रघपति खन भामिनि वाता। सानउँ एक भगतिकर नाता॥ जाति पाँति कुल घरम वड़ाई। घन वल परिजन गुन चतुराई॥ भगतिहीन नर सोहइ कैसें। विनुजलवारिद्देखिव जैसें॥</p>
+<p>(रामा० आरण्य०)</p>
+<p>भक्तिद्वारा मनुष्य भगवान् श्रीरामका आत्मीय वन जाता हैं । देखिये, बनवासी पञ्जजाति वानरोंने अपने भक्तिवरुसे श्रीरामके हदयपर कैसा अधिकार कर लिया। गुरु वशिष्ठके प्रति खयं श्रीराम अपने चानर मक्तोंके लिये कहते हैं- प सव सखा सुनिव मुनि मेरे। भए समरसागर कहँ वेरे॥ मम हित लागि जनम इन्ह हारे। भरतहु तें मोहि अधिक पिआरे॥</p>
+<p>(रामा० उत्तर०)</p>
+<p>पूज्यपाद गोस्तामोजी महाराजने कहा है-</p>
+<p>प्रभु तरुतर कपि डारपर, ते किए आपू समान।</p>
+<p>तुलसी कहूँ न रामसो साहेव सीलनिधान॥ जे ग्यान-मान-विमत्त तव भवहरनि भगति न आदरी। ते पाइ सुरदुरलभ पदादपि परत हम देखत हरी॥ विखास करि, सव आस परिहरि,दास तव जे होइ रहे। जपिनाम तव वितु श्रम तर्राई भव, नाथ सो समरामहे॥</p>
+<p>(रामा॰ उत्तर॰)</p>
+<p>शरणागतवत्सल श्रीराम</p>
+<p>श्रीरामचन्द्रचरणौ मनसा स्मरामि</p>
+<p>श्रीरामचन्द्रचरणौवचसा गृणामि।</p>
+<p>श्रीरामचन्द्रचरणौ शिरला नमामि</p>
+<p>श्रीरामचन्द्रजरणी शरणं प्रपग्ने॥</p>
+<p>( च) अर्चाटकस्य रामस्थाकोत्राय २९ )</p>
+<p>शरणागति समन्त साथनोंकी प्रायतहा है, सुवका फुछ है और इस शरणागतिका फल है पम्म ध्वयर्क्त प्राप्ति । वाम्नवमें शरणागतिका पढ अवर्णनीय है । पट कहनेमें तो झरणागति- भावकी लघुता होती है । अवधेशजुमार भगवान् श्रीरामचन्द्रजीकी शरणागतवत्सल्ता भुवनविख्यात हैं: जिस समय रायणसे तिगृहीत होकर विमीपण श्रीरामके शरण आता है, उस समयका श्रीरामका भाव देखिये-</p>
+<p>विमोपण अपने चार अनुचरोंसहित श्रीरामके शिविरमें आकाशमार्गसे आता है और सुग्रीवादि वानरोंको अपना परिचय देकर सर्वलोकशरण्य श्रीरामके आश्रयमें हे चलनेके लिये अनुरोध करता है। वह कहता है---</p>
+<p>निचेदयत मां क्षिप्रं</p>
+<p>राधवाय महात्मने।</p>
+<p>सर्वलोकशरण्याय</p>
+<p>विभीषणमुपस्थितम् ॥</p>
+<p>( वा० रा० ६ । १७ । १७)</p>
+<p>‘सर्व लोकोंको शरण देनेवाले महात्मा श्रीरामचन्द्रजीको मेरे आनेकी सूचना आप दे दें।'</p>
+<p>विभीषणके वचनोंको सुन और उसको वहीं छोड्कर सुप्रीवादि वानर श्रीरघुनाथजीको उसके आगमनकी सूचना देते हैं। श्रीराम सत्र वानरोंकी सम्मति चाहते हैं, इसपर सुग्रीव कहता है---- 'मगवन् ! शत्रुसेनासे अकस्मात् यह शत्रु विभीपण अपनी सेनामें आया है, मौका पाकर अपनी सेनाका नाश वैसे ही कर देगा</p>
+<p>श्रीरामतत्त्व जैसे उल्छ कौवोंका नाश कर देता है । यह राक्षस शूरवीर और कपटी है, अन्तर्धान हो सकता है और इच्छानुरूप खरूप भी धारण कर सकता है । इसका विख्वास नहीं करना चाहिये । यह रावणके गुप्तचररूपसे हमारा भेद हेने आया है। जानि न जाइ निसाचरमाया। कामरूप केहि कारन आया॥ भेद लेन हमार सठ आवा। राखिअ वाँधि मोहि अस भावा॥</p>
+<p>(रामा० सन्दर०)</p>
+<p>‘इसको रावणका भेजा हुआ समझिये। इसका विश्वास कमी नहीं करना चाहिये। यह पहले विश्वस्तभाव दिखाकर पीछेसे मौका पाकर घोखा देगा। अतः इसे मन्त्रियोंसमेत मार ही डालना चाहिये।'</p>
+<p>अङ्गद कहता है----‘विमीषण शत्रुके यहाँसे आता है, उसपर सन्देह अवस्य करना चाहिये। अवसर पाकर वह प्रहार कर सकता है। हित-अहितका विवेचन करके बल्संग्रह करना चाहिये । जिसमें अधिक दोष हो, उसको त्यागना चाहिये और जिसमें अधिक गुण हो उसीका संग्रह करना चाहिये। यदि आपको विभीषणमें अधिक दोष प्रतीत हों तो त्याग दें और अधिक गुण प्रतीत हों तो ग्रहण करें।'</p>
+<p>जाम्बवान् कहता है--- ‘जब यह युद्धके समय आया है, तन अवस्य ही रावणका मेजा हुआ है।'</p>
+<p>मैन्द वानर कहता है--- ‘यह रावणका छोटा भाई है । मधुर वचनोंसे इससे सब समाचार पूछने चाहिये। फिर यह सद्बुद्धि है या असद्बुद्धि, इसका भी ययोचित विचार करना चाहिये'।</p>
+<p>तन्वविचार</p>
+<p>पवनकुमार श्रीहनूमान्जी कहते हैं---‘हे प्रभो ! आप सत्र शास्त्रोंके ज्ञाता हैं; शक्तिशाली, सर्वसमर्थ हैं । आपको मैं क्या मन्त्रणा दुँ ? आपके विचारके सामने साक्षात् वृहस्पतिकी भी मन्त्रणा तुच्छ है; मैं स्वेच्छासे, आसक्तिसे या तर्कसे कुछ भी नहीं कहता । केवल आज्ञानुरोधसे अपना विचार आपके चरणोंमें निवेदन करता हूँ । विभीपणको यहाँ वुलाकर उससे सत्र वृत्तान्त जानना चाहिये । सहसा यहाँ बुखाना भी अनुचित है, पर दूत भेजकर सब वातें जानना भी ठीक नहीं जँचता । विभीपण यदि आपको रावणसे अधिक पराक्रमी और गुणवान् समझकर आया है तो उसने बड़ी बुद्धिमानीका काम किया है। यदि दत भेजकर परीक्षा की जायगी तो वह शंका करेगा और दुखी भी होगा । उसकी बोलचालमें कोई दुष्ट भाव नहीं दीखता । उसका सुख प्रसन है, इसलिये विमीषणपर सन्देह नहीं होता । यदि वह धूर्त होता, तो शंकाशून्य खस्थचित्तसे आपके पास नहीं आ सकता । रावणको वलगर्वित, पापपरायण देखकर उसका नाइा करानेके लिये तथा राज्यकी कामनासे वह यहाँ आया है। अतः आपको विभीषणका संग्रह करना चाहिये।'</p>
+<p>हनूमान्के इन नीति, धर्म, भक्ति और रहस्ययुक्त अपने मनके-से वचन सुनकर जानकीवछम श्रीरामने कहा------------------------------------ आप सबने मेरे हितके लिये ही परामर्श दिया।' अब मेरी इच्छा सुनिये----</p>
+<p>मित्रभावेन सम्प्राप्तं न त्यजेयं कथञ्चन।</p>
+<p>दोषो यद्यपि तस्य स्यात् सतामेतदगर्हितम्॥</p>
+<p>(वा० रा० ६। १८ । ३)</p>
+<p>श्रीरामतत्त्व</p>
+<p>‘गित्रभावसे आये हुए विभोपणको मैं कभी नहीं त्याग सकता । यदि कुछ दोप भी हो तो भी ऐसे आगत जनको नहीं त्यागना चाहिये। यही संपुरुपोंकी स्तुत्य सम्मति है।'</p>
+<p>तदनन्तर सुग्रीवने फिर कहा--- 'श्रीराम ! विभीषण दुष्ट हो या शिष्ट, पर वह राक्षस तो है ही । आपत्तिके समय जन्न उसने अपने भाईको त्याग दिया है तो फिर वह किसका त्याग नहीं कर सकेगा ! जातिवाले और समीपवर्त्ती लोग कमी-कमी शत्रुओंकी सहायता किया करते हैं; परन्तु जब आपत्ति आती है तब उनपर हीं प्रहार करने लगते हैं, यह भी इन्हीं सब कारणोंसे आया होगा। इसके सिवा शास्तोंमें भी शत्रुके वल्का ग्रहण करना दोषयुक्त वतत्यया है, क्योंकि इसमें धोखा ही होता है।’ इस प्रकार सुग्रीवने भगवान् श्रीरामके सामने अनेक युक्तियुक्त तर्क उपस्थित किये। श्रीरामने इन विचारयुक्त तर्कोंको सुन, प्रसन्न हो सुग्रीवकी वड़ी प्रशंसा की और कहा, 'मित्र ! यह राक्षस दुष्ट हो या शिष्ट, मेरा कुछ भी अपकार नहीं कर सकता; क्योंकि मैं चाहूँ तो पृथ्वीपर .जितने राक्षस, पिशाच, दानव और यक्ष हैं, सनका अँगुलीके अग्रभागसे ही विनाश कर दूँ। जब कपोत-सरीखे पक्षीने भी शरण आये शत्रुका अपना मांस देकर सत्कार किया था, तब मला, मैं इनका कैसे त्याग कर सकता हूँ ?</p>
+<p>वद्धाक्षलिपुरं दीनं याचन्तं शरणागतम् ।</p>
+<p>न हन्यादानृशंस्यार्थमपि शत्रं परंतप॥</p>
+<p>आर्ता वा यदि वा दत्तः परेषां ज्ञरणं गतः।</p>
+<p>अरिः प्राणान् परित्यज्य रक्षितव्यः कृतात्मना ॥</p>
+<p>स चेन्द्रयाद्वा सोहाद्वा कामाद्वापिन रक्षति।</p>
+<p>खया शक्त्या यथान्यायं तत्पापं ळोकगहितम् ॥</p>
+<p>विनष्टः पच्यतस्तस्य रक्षिणः शरणं गतः।</p>
+<p>आदाय सुकृतं तस्य सर्वं गच्छेदरक्षितः ॥</p>
+<p>प्रपन्नानासरक्षणे ।</p>
+<p>दोषो महानत्र</p>
+<p>अखग्यें चायरास्यं च बळवीयेविनारानम् ॥</p>
+<p>(वा० रा० ६।१८। २७--३१)</p>
+<p>'हे परंतप ! जब रात्रु दीनतासे हाथ जोड़कर शरणकी याचना करता हुआ प्रणाम करने लगे तो अपने जपर क्रूरतारूप दोष न आने देनेके लिये भी उसको न मारे। शत्रु दुःखमें पड़ा हो, गर्वसे भरा हो अथवा दूसरोंके भयसे शरणमें आया हो, तब भी कृतात्मा पुरुष प्राणोंकी कुछ भी परवा न कर उसकी रक्षा करे । जो पुरुष भय, मोह या कामसे शरण आये हुए शत्रुकी अपनी शक्तिके अनुसार न्यायपूर्वक रक्षा नहीं करता, वह पापका मागी होता है और संसारमें उसकी निन्दा होती है। रक्षा चाहनेवाला पुरुष यदि रक्षा न पाकर रक्षककी आँखोंके सामने मारा जाता है तो रक्षकके सब पुण्य मरनेवालेको मिलते हैं और वह खर्गको चला जाता है। इस प्रकार शरणागतकी रक्षा न करनेमें वड़ा भारी दोष है और उनकी रक्षा न करना खर्गसे अष्ट करनेवाला, अपयश देनेवाला और वल्वीयको नष्ट करनेवाला है।'</p>
+<p>सरनागत कहूँ जे तर्जाहे, निज अनहित अनुमानि।</p>
+<p>ते नर पाँचर पापमय, तिन्हर्हि विलोकत हानि॥</p>
+<p>र्श्वामतत्त्व</p>
+<p>सत्पुरुपोंके व्यवहारको दिखाकर शरणागतवत्सल भगवान्</p>
+<p>श्रीराम अपने व्रतको अर्थात् नियमको घोपणा करते हैं----</p>
+<p>सरुदेव प्रपन्नाय तवास्मीति च याचते।</p>
+<p>अभयं सर्वभूतेभ्यो ददाम्येतद् वतं मम॥</p>
+<p>(बा॰ रा॰ ६।१८।३३)</p>
+<p>'यह मेरा वत है कि जो एक बार भी मेरी शरणमें आकर, 'में तुग्हारा हूं' ऐसा कह मुझसे शरणकी याचना करता है, मैं उसको सर्व प्राणियोंसे निर्भय कर देता हूँ ।'</p>
+<p>मम पन सरनागत-भय-हारी॥ कोटि विप्रवध लागहि जाहू। आए सरन तजडँ नहि ताहू॥ सनमुख होइ जीव मोहि जवहाँ। जनम कोटि अघ नासहिं तवहाँ॥</p>
+<p>(रामा० सन्दर०)</p>
+<p>तदनन्तर भगवान् आज्ञा देते हैं कि-‘हे सुग्रीव !</p>
+<p>वानयैनं हरिश्रेष्ठ दत्तमस्याभयं भया।</p>
+<p>विभीपणो वा सुत्रीव यदि वा रावणः स्वयम्॥</p>
+<p>(वा० रा० ६ । १८ । ३४)</p>
+<p>यह व्यक्ति विभीषण हो चाहे स्वयं रावण हो, तम उसको ढिवा टाओ, मैंने उसे अभय दान दे दिया।' जो सभीत आवा सरनाई। रखिइउँ ताहि प्रानकी नाई ॥</p>
+<p>प्रभुकी इस प्रकारकी वोषणाको जो पुरुष जानता है और जो उसपर विश्वास करता है वह अन्य समस्त आश्रयोंको त्यागकर एकमात्र शरणागतभयहारी भगवान्के ही शरण चला जाता है, वह कभी इधर-उधर नहीं भटकता । भगवान्की शरणागतिसे वह</p>
+<p>तन्वविचार सदाके लिये निर्भय हो जाता है। भक्त भर्तृहरिजी महाराज अपने चित्तको उपदेश देते हए कहते हैं----</p>
+<p>नायं ते समयो रहस्यमधुना निद्राति नाथो यदि</p>
+<p>श्चित्वा द्रक्ष्यति क्रुप्यति प्रभुरिति द्वारेपु येपां वचः ।</p>
+<p>चेतस्तानपहाय याहि भवनं देवस्य विज्वेशित-</p>
+<p>निंदींवारिकनिर्दयोक्स्यपरुपं निःसीमरामप्रदम् ॥</p>
+<p>( सर्त० वैराग्यझतके १४४ )</p>
+<p>रे चित्त ! देख, यदि त् किसी साधारण राजा या धनीके दरवारमें जाता है तो उनके दरवाजेपर पहुँचते ही द्वारपाछ तुझसे कहता है-'अमी मिलनेका समय नहीं है, खामी एकान्तमें हैं।' फिर दूसरे समय जाता है तो कहता है कि 'स्वामी सोते हैं। मुलाकात न होगी।' यदि भिक्षुक वहीं द्वारपर वैठ रहता है तो वह कहता है ‘यहाँ मत वैठो, स्वामी देखेंगे तो नाराज होंगे।’ अतएव रे चित्त ! अब भी सावधान हो और सांसारिक छोगोंके आश्रयकी आशा त्यागकर उस जगत्पति प्रमुके दरवारकी शरण ले, जहाँ न तो द्वारपर रोकनेवाला द्वारपाल है और न कोई कठोर वचन ही सुनानेवाला है, प्रत्युत जो उसी क्षण अनन्त आनन्दको देनेवाला है।'</p>
+<p>भगवान् श्रीरामकी आज्ञा पाकर सुग्रीव और हनुमदादि अनुचर त्रिमापणको प्रमुके सम्मुख छे आते हैं और विभीपण जव भगवान्के सम्मुख आता है तो भगवान्की रूपमाधुरी देखकर वह चित्रवत् हो जाता है---</p>
+<p>श्रीरायतत्त्व बहुरि राम छविधाम विलोकी। रहेउ ठठुकि एकटक पल रोकी॥</p>
+<p>और यह कहता हुआ प्रमुके चरणोंमें छिन्नमूल वृक्षकी भाँति गिर पडता हे---</p>
+<p>श्रवन सुजस सुनि आयडँ, प्रमु भंजन भवभीर।</p>
+<p>त्राहि त्राहि आरतिहरन, सरनसुखद रघुवीर॥</p>
+<p>(रामा० सन्दर०)</p>
+<p>भगवान् श्रीरामकी शरणागतवत्सलता अनुपमेय है। प्रभुपाद श्रीगोस्वामीजी कहते हैं---</p>
+<p>नाहिन और कोऊ सरनलायक दुजी</p>
+<p>श्रीरघुपतिसम विपतिनिवारन।</p>
+<p>काको सहज समाउ सेवकवस,</p>
+<p>काहि प्रनतपर प्रीति अकारन॥</p>
+<p>जनगुन अलप गनत सुमेरु करि</p>
+<p>अवगुन कोटि विलोकि बिसारन।</p>
+<p>परम क्रुपालु भगतचिंतामनि</p>
+<p>बिरद पुनीत पतित-जन-तारन॥</p>
+<p>(वित्तयपत्रिका २०६)</p>
+<p><em>Scan pages 69–104 of the <a href="https://archive.org/details/wg159">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p89-1">
+<p>रूपके दर्शनसे उन्हें तृप्ति नहीं होती, यद्यपि वे उनमें कोई भेद नहीं मानते । जब श्रीराम दण्डकारण्यमें पधारते हैं और सुतीक्ष्ण&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. श्रीकृष्णभक्ति-रस-तत्त्व">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. श्रीशिवतत्त्व">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,566 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg159-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. योगतत्त्व - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1935 Tatva Vichar Ishwar Tantra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रसंख्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. तत्त्वविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 योगतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. नाममहिमातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भक्तभावतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भगवद्भजनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. साधनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. सुखदुःखतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शरणागतितत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्मतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 योगतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: योगतत्त्व<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 योगतत्त्व<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>ख्फेशलच्च c. Attage</p>
+<p>ग' शब्दका अनेक प्रकारके उद्देश्यों और भावोंमें प्रयोग</p>
+<p>किया जाता है। इस ज्ञान्दके आदिमें यदि कोई</p>
+<p>विशेषण आ जाय ता उस विशेषणके अनुसार</p>
+<p>इसका अर्थ होता है, जैसे श्रीमहमगवद्गीतामें ‘योग’</p>
+<p>शब्दसे कई प्रकारके विषयोंका वर्णन किया गया है।</p>
+<p>यथा--सांख्ययोग. कर्मयोग, भक्तियोग, ध्यानयोग, अष्टाङ्गयोग, ऐश्वरयोग आदि । दुःखोंकी आत्यन्तिक निवृत्तिको भी योग कहा है।</p>
+<p>(क) सांख्ययोग-अहंता-ममताका नाश करके सचिदानन्द- घन सर्वव्यापी परमात्मामें एकीभावसे स्थित होना ।</p>
+<p>( ख ) कर्मयोग-फल और आसक्तिको त्यागकर ईग्रार-अर्थ या कर्तव्यबुद्धिसे, समन्व भाव रखते हुए विहित कर्मोको करना अर्थात् निष्काम कर्म ।</p>
+<p>(ग) भक्तियोग-साकार भगवान्को खामी समझकर अनन्य श्रद्धासे युक्त होकर चित्तको तन्मय करना ।</p>
+<p>(घ) ध्यानयोग-एकाग्र चित्तद्वारा शुद्ध, पवित्र और एकान्त स्थानमें योग्य आसनपर वैठकर संसारके चिन्तनका सर्वथा अमाव करके एक ईश्वरका ही चिन्तन करना।</p>
+<p>(ङ) अष्टांगयोग-गीता अ० ८, रलेक १२ अर्थात् इन्द्रियोंको रोककर मनको हृदयमें स्थिर करके, प्राणोंको मस्तकमें स्यापन करके योगधारणामें स्थित होना इत्यादि तथा अध्याय ४, रलोक २९ में 'अपानवायुमें प्राणवायुको हवन करते हैं तथा अन्य योगीजन प्राणवायुमें अपानवायुको हवन करते हैं तथा अन्य योगी- जन प्राण और अपानकी गतिको रोककर प्राणायाममें परायण होते हैं' इत्यादि वचनोंसे अष्टाङ्मयोगका वर्णन आया है ।</p>
+<p>(च) ऐश्वरयोग-गीता अ० ९ इलो० ५ में दिखलाया है- ‘परय मे योगमैश्वरम्’ तथा अ० १० इलो० ७ में----</p>
+<p>पतां विभूति योगं च मम यो धेत्ति तत्त्वतः।</p>
+<p>(छ) आत्यन्तिक दुःखोंकी निवृत्तिरूप योग-गीता अ० ६ श्लोक २३—</p>
+<p>तं विद्याद् दुःखसंयोगवियोगं योगसंक्षितम्।</p>
+<p>अर्थात् दुःखके संयोगते जो रहित है उसकी योगसंज्ञा है, उसको जानना चाहिये।</p>
+<p>योगके कई ग्रन्थोंमें 'योग' शब्दसे मन्त्रयोग, हठयोग, राज- योग, लययोगका भी वर्णन है।</p>
+<p>मन्त्रयोग-'मन्त्रजपान्मनोल्यो मन्त्रयोगः'---मन्त्रजापसे जो मनका लय करना है उसको मन्त्रयोग कहते हैं ।</p>
+<p>हठयोग-'ह' से सूर्य, 'ठ' से चन्द्र अर्थात् इडा, पिङ्गला नाडी । इनके संयोगसे सुषुम्नाके उत्यानका साधन, तथा म्लाधार, साधिष्ठान, मणिपूर, अनाहत, विशुद्ध, आज्ञा आदि षट्चक भेद करनेको हठयोग कहते हैं ।</p>
+<p>राजयोग-किसी स्थिर आसनसे और ज्ञाम्भवी आदि किसी मुद्राद्वारा चित्त एकाम्र हो जानेपर सुखपूर्वक आत्मसत्ताका अभाव होकर एक परमात्मभावके रह जाने तथा इसी अभ्यासने अर्थात् मनोनिरोवसे प्राणोंके निरोध होनेको राजयांग कहते हैं ।</p>
+<p>लययोग--यह अनेक प्रकारका है । स्थिर आसनसे वठकर मनको अनहद शब्द, दिव्य प्रकाश या मुर्तिविशेषमें लय करनेका नाम लययोग है।</p>
+<p>और भी अनेक प्रकारके योग तन्त्रज्ञाल और योगप्रन्थोंमें मिलते हैं। पातञ्चल्योगदर्शन, जो योगशास्त्रोंमें प्रधान मान्य प्रन्य है, उसके मतानुसार योगशब्दकी परिभाषा है---'योगश्चित्तवृत्ति- निरोधः’ (योगसूत्र १ । २) । अर्यात् चित्तवृत्तिके निरोधका नाम योग है। यहाँ ‘निरोध’ शब्दको समझनेके ढिये चित्तकां पाँच अवस्थाओंका जानना आवर्यक है, क्योंकि योगशालकार चित्तकी निरुद्धावस्था- को ही योग मानते हैं। अन्य अवस्थाओंको योगभूमिमें नहीं अङ्गीकार करते, पर योगके साधनयोग्य जो चतुर्थावस्था अर्थात् एकाग्र अवस्था है उसको लिया है । शेप तीनों अवस्थाएँ साधनके योग्य भी नहीं हैं ।</p>
+<p>चित्तवृत्तिकी पाँच अवस्थाओंके नाम-नृढु, क्षिप्त, विक्षिप्त, एकाग्र और निरुद्ध ।</p>
+<p>मूढ अवस्थाका स्वरूप-तमे,गुणप्रधान, पूर्वापर तथा हानि-रामके विचारसे रहित, अपने तुच्छ भोगके लिये परपीड़न और हिंसापरायण काम, क्रोध आदि दुराचारसे पूर्ण वृत्ति । यह खरूप नीच पापी पुरुषोंका होता है ।</p>
+<p>योगतत्त्व</p>
+<p>824</p>
+<p>क्षिम अवस्था-रज और तमप्रधान केवल खार्थ-भोगकी वृत्ति, जैसे साणरण नोगी संसारी पुरुपोंकी होती है।</p>
+<p>विक्षिप्त अवस्था-रजोगुगप्रधान संसारी पुरुषोंका चित्त कभी त्रिपयोंकी तरफ दौड़ता हैं तो कमी परमार्थकी तरफ. तथा अन्यवस्थित और चलल रहता है । यह अवस्था जिज्ञासुओंकी होती है ।</p>
+<p>एकाय अवस्था-सत्त्वगुणप्रधान साधक पुरुषोंकी होती है, जिनको चजल्ता नष्ट हो गर्या है, साध्यविषयमें चित्त लगा हुआ है।</p>
+<p>निरुद्धावस्था-सम्पूर्ग चित्तवृत्तियोंका पूर्णतया शान्त हो जाना. इस प्रकारको निरुद्धावस्थाको योग कहते हैं ।</p>
+<p>'योग' शब्द से लोग मेल या सम्मिश्रण अर्थात् दो या अधिक पदार्थों या जीवोंका मिलनरूप अर्थ ही प्रहण करते हैं। पर 'योगदर्शनमें चित्तवृत्तिके निरोधको योग कहा है और श्रीमद्भगवद्गीता- में 'दुःखोंके संयोगके वियोग' का नाम 'योग' है। इस प्रकार साधारण प्रचलित अर्थमें और गीता तया योगदर्शनके पारिभाषिक अर्थमें विपरांतता प्रतीत होती है, परन्तु विचारपूर्वक देखा जाय तो वास्तवमें ऐसा नहीं है । शब्दोंका प्रयोग कहीं वाच्यार्थमें और कहीं लक्यार्थमें होता है, समी स्थलोंमें वाच्यार्थ नहीं लिया जाता। जैसे कोई दुःखसे पुकारता है कि 'मैं मारा गया', तो इसका अर्थ यह नहीं कि वह सचमुच मर गया, वल्कि इतना ही अमिप्राय होता है कि उस पुरुषको अर्थ, पुत्र या अन्य किसी प्रकारकी ऐसी हानि हुई है ज़िसे वह मृत्युतुल्य मानता है।</p>
+<p>गीता अ० ५, श्लोक १८ में लिखा है---</p>
+<p>विद्याविनयसम्पन्ने त्राह्मणे नवि हस्तिनि।</p>
+<p>शुनि चैव श्वपाके च पण्डिताः समद्शिनः॥</p>
+<p>‘ज्ञानीजन विद्याविनययुक्त ब्राह्मणमें, गाँ, हाथी, कुत्ते और चाण्डालमें समदर्शी होते हैं।' यदि कोई इस श्लोकके अनुसार दूधके लिये गौ न लाकर कुनिया लाता है और सवारीके लिये हायीके वदले विद्वान् ब्राह्मणको जोतता है तो वह ज्ञानी नहीं, उन्मादी है । तात्पर्य, ख्व्यार्थ ही मुख्यतः देखना होता है । योग- शब्दकी परिभापा गीता और योगदर्शनके मतसे उसी प्रकार व्यन्- से सम्वन्ध रखनेवाली है। योग-शब्दके सरलार्थके अनुसार देखें तो यही अर्थ निकल्ता है कि जीव और ईखरका संयोग वा मिलन ही योग है । परन्तु ईखरके संयोगके अनेक प्रकार हैं । जैसे कहीं तो एकीभावसे सम्मेल्न है, अर्थात् आत्मसत्ता परमात्मामें लय होकर केवछ परमात्मा ही अवरोप रह जाता है। जैसे गीता अ० ६, श्लोक ३१—</p>
+<p>सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः।</p>
+<p>सर्वथा वर्तमानोऽपि स योगी मयि वर्तते॥</p>
+<p>‘जो पुरुप एकीभावमें स्थित हुआ सम्पूर्ण भूतोंमें आत्मरूप- से स्थित मुझ ( परमात्मा ) को भजता है वह योगी सव प्रकारसे वर्तता हुआ मी मेरेमें ही वर्तता है।' यही संयोग कहीं खामी- सेवकमावका, कहीं सखामावका, कहीं पुत्रमावका योग हैं । कहीं</p>
+<p>सर्वत्र आत्मभावसे परमात्मप्राप्तिरूप संयोग भी योग है। जैसे----</p>
+<p>सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।</p>
+<p>ईश्रते योगयुकात्मा सर्वत्र समद्र्शनः ॥ (गीता ६।२९)</p>
+<p>योगतन्व</p>
+<p>220</p>
+<p>'योगने युक्त, सर्वत्र समदर्शी पुरुष आत्माको सम्पूर्ण भूतोंमें अनन्यरूपसे सित देखता है और सम्पूर्ण भूतोंको आत्मामें देखता है। कही अत्यन्त सुराकी प्राप्ति अर्थात् नित्य शाश्वत, अखण्ड खुलका संयोग भी योग है ।</p>
+<p>प्रशान्तमनसं होनं योगिनं सुखमुत्तमम्।</p>
+<p>उपैति शान्तरजसं व्रह्मभूतमकरमपम्॥</p>
+<p>युझन्नेवं सदात्मानं योगी विंगतकत्मपः।</p>
+<p>सुग्वेन व्रससंस्पर्शमत्यन्तं सुखमइनुते ॥ (गीता ६। २७-२८)</p>
+<p>'जिसका मन अच्छी तरह शान्त है और जो पापसे रहित है और जिलका रजोगुण शान्त हो गया है ऐसे इस सचिदानन्द- घन व्रह्ममें एकीभूत हुए योगीको अति उत्तम आनन्द प्राप्त होता है। और वह पापरहित योगी इस प्रकार निरन्तर आत्माको परमात्मामें लगाता हुआ सुखपूर्वक परव्रसप्राप्तिरूप अनन्त आनन्द- को अनुमव करता है।'</p>
+<p>--- इत्यादि प्रमाणोंसे 'योग' शब्दसे ईखरप्राप्ति या मिलन किसी भी रूपमें समझ हैं तो 'योग' राब्दकी परिमापा ठीक समझमें आ जाती है।</p>
+<p>योगदर्शनके अनुसार मां 'योग' शब्दका रुक्यार्थ देखिये----</p>
+<p>‘तदा इण्टुः खरूपेऽवस्थानम्’-तव द्रष्टाकी खरूपस्थिति ਸੀ होती है।</p>
+<p>ततः प्रत्यक् चेतनाधिगमोऽप्यन्तरायाभावश्च। (योग॰ १।२९)</p>
+<p>उससे खरूपज्ञान और विग्नोंका नाश होता है।</p>
+<p>योगाङ्गानुष्टानाद्युद्धिक्षये ज्ञानदीप्तिरा विवेकख्यातेः।(२१२८)</p>
+<p>तत्त्वविचार १२८</p>
+<p>योगके अङ्गोंके अनुष्टानसे अग्रुद्विका क्षय होनेपर आत्म- ज्ञानतक ज्ञानकी दीप्ति होती है।</p>
+<p>सत्त्वपुरुपयोः द्युद्धिसास्ये कैवल्यम् । (३।५५)</p>
+<p>वुद्धि और पुरुपकी जुद्धिकी समता होनेपर अर्यात् खच्छता होनेपर कैवल्यावस्या होती हैं।</p>
+<p>अतएव 'योग' शब्दके सरलार्थ और लक्ष्यार्थमें भेद नहीं रहता । इस दृष्टिको सामने रखकर जव हम पूर्वोक्त परिभाषाका विचार करेंगे तो पता लगेगा कि योग अर्थात् परमात्माका संयोग ही सब दुःखोंके संयोगका अभाव करनेवाला है ।</p>
+<p>दुःखोंकी आत्यन्निक निवृत्ति और परमात्माकी प्राप्ति दोनों ही अन्योन्य सम्वन्ध रखनेवाली हैं । इसलिये इसको योग कहा है । चित्तवृत्तिनिरोध अर्थात् चित्तकी सम्पूर्ण वृत्तियोंका निरोध होनेसे शान्तरूप, आनन्दरूप, ज्ञानरूप परमात्माका संयोग होता हैं: चित्तमें जवतक विजातीय वृत्तिका प्रवाह होता है और जवतक किसी भी प्रकारकी वृत्ति रहती हैं तवतक खरूपमें स्थिति नहीं</p>
+<p>होती । यहाँतक कहा है कि---</p>
+<p>तस्यापि निरोधे सर्वनिरोधान्निर्वीजः समाधिः । (११५१)</p>
+<p>उस साधनवृत्तिका भी निरोध होनेपर अर्थात् सव वृत्तियों-</p>
+<p>निरोध होनेपर निर्वाज समाधि अर्धात् कैवल्यस्थिति</p>
+<p>होती है।</p>
+<p>गीतामें दिखलाया है---</p>
+<p>सङ्कल्पप्रभवान् कामांस्त्यकृत्वा सर्वानरोषतः ।</p>
+<p>मनसैवेन्द्रियग्रामं विनियम्य समन्ततः॥</p>
+<p>योगतन्व</p>
+<p>१२९</p>
+<p>शनैः शनैरुपरमेद् वुद्धया धृतिगृहीतया।</p>
+<p>आत्मसंस्थं मनः कृत्वा न किञ्चिद्पि चिन्तयेत् ॥(६।२४-२५)</p>
+<p>'सङ्गल्पसे उत्पन्न होनेवाली संग्पूर्ण कामनाओंको पूर्णतासे त्यागकर मनके द्वारा सत्र इन्द्रियोंको सत्र ओरसे अच्छी प्रकार वरामें करके शनैः-शनैः ( अभ्यास करता हुआ ) उपरामताको प्राप्त हो और धैर्ययुक्त बुद्धिद्वारा मनको परमात्मामें स्थिर करके क्तछ भी चिन्तन न करे।'</p>
+<p>न हासंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥ (६।२)</p>
+<p>‘सग्छल्पोंको न त्यागनेवालाकोई भी पुरुप योगी नहीं होता।’ 'योगारूदत्य तत्यैव शमः कारणमुच्यते'—उस योगमें आरूढ़ हुए पुरुपके लिये सर्व सङ्कल्पोंका अभाव ही कल्याणमें हेतु है ।</p>
+<p>सर्वसङ्ख्यसंन्यासी योगारूढस्तदोच्यते ॥ (६ /४)</p>
+<p>'सर्व सद्धल्पोंका त्यागी पुरुष योगारूढ़ कहलाता है।' और भगवान् श्रीकृष्णने यह भी कहा है कि चित्तवृत्तिके निरोधके विना योगकी प्राप्ति नहीं हो सकती । जैसे----</p>
+<p>असंयतात्मना योगो दुष्प्राप इति मे मतिः ।</p>
+<p>वद्यात्मना तु यतता शफ्योऽवाष्तुमुपायतः॥ (६ १३६)</p>
+<p>‘मनको वरामें न करनेवाले पुरुपद्वारा योग दुष्प्राप्य है अर्थात् प्राप्त होना कठिन है और खार्घान मनवाले प्रयत्नशील पुरुपद्वारा साधन करनेसे प्राप्त होना सहज है, यह मेरा मत है।' इन्हीं सत्र हेतुओंको लेकर योगका लक्षण चित्तवृत्तियोंका निरोध कहा है।</p>
+<p>योगशास्त्रमें वृत्तिके पाँच भेद कहे हैं---</p>
+<p>‘वृत्तयः पञ्चतय्यः क्रिप्रक्तिष्टाः’। (योग० ११५) क्रिष्ट-अक्रिष्ट भेदवाली पाँच प्रकारकी वृत्तियाँ होती हैं---प्रमाण, विपर्यय, विकल्प, निदा और स्मृति। ये पाँचों नृत्तियाँ क्षिप्ट भी होती हैं और अक्षिप्ट भी। अनुमान, आगम ( शास्त ) । जव चित्तवृत्ति सांसारिक विपयोंको प्रत्यक्ष, अनुमान अथवा शास्तजन्य प्रमाणोंद्वारा अपना विपय करती है तव इस चित्तवृत्तिको क्रिप्टप्रमाणवृत्ति कहा है और जव चित्तवृत्ति पारमार्थिक-कल्याणसम्वन्वी विपयोंका प्रत्यक्ष, अनुमान या शास्त्रजन्य प्रमाणोंद्वारा चिन्तन करती है तव उस वृत्तिको अक्तिष्टप्रमाणवृत्ति कहा है; क्योंकि यह कल्याणमें सहायक है ।</p>
+<p>विपर्यय-</p>
+<p>विपर्यंयो मिथ्याज्ञानमतद्रूपप्रतिष्ठम् । ( योगदर्शन १ । ८ )</p>
+<p>विपर्यय मिथ्याज्ञानको कहते हैं, जो उसके रूपमें प्रतिष्ठित नहीं है—जैसे रञ्जुमें सर्प, सीवमें रजत और स्थाणुमें मनुष्यका ज्ञान विपर्ययज्ञान है।</p>
+<p>‘सर्च खल्विदं ब्रह्म’ (छान्दोग्य॰ ३।१४।१)</p>
+<p>भत्तः परतरं नान्यत् किझिदस्ति' (गीता ७।७)</p>
+<p>---इत्यादि श्रुति-स्मृति-वचनोंसे जव एक ईश्वरके सिवा कुछ भी नहीं है, जो कुछ भासता है और जिसको भासता है वह सब कुछ ईश्वर ही है, तव ऐसी अवस्थामें ईश्वरमय चराचरके स्थानमें अन्य मायिक पदार्थोकी सत्य भावनाकी जो वृत्ति है वह . क्लिप्ट- विपर्ययदृत्ति है । और जव किसी एक स्थानमें, एक देशमात्रमें</p>
+<p>838 ईखरभावनासे जो उपासना है और अन्यत्र ईखरवुद्धि नहीं है, यह यद्यपि चिपर्ययवृत्ति है तथापि अक्तिप्टविपर्यय है । कालान्तरमें एक- देशीय ईखरमावना सर्वदेशीय ईखरमावमें परिणत हो जायगी। इसलिये यह अक्तिप्रविपर्यय है ।</p>
+<p>विकल्प---‘शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः’ (योग० १। है, उसका नाम विकल्प है। समोपमें प्रत्यक्ष वस्तु नहीं है, पर शब्दों- को खनकर उससे मनःकल्पित वस्तुका ज्ञान जिस वृत्तिसे होता है उसको विकल्पवृत्ति कहते हैं---जैसे मनोराज्य । यह वृत्ति जव सांसारिक खी-पुत्रादि पदार्थोंको विषय करती है तब क्रिप्टविकल्प- वृत्ति कहलाती है । और जब ईश्वरके खरूपको, चाहे वह साकार हो या निराकार, वेद या शास्रोंके शब्दोंके आधारसे मनमें भावना- द्वारा अनुभव किया जाता है तव उस वृत्तिको अझिष्टविकल्पवृत्ति कहते हैं।</p>
+<p>निद्रा-सांसारिक विपयोंका चिन्तन करते-करते जव निदा आ जाती है तव उसको क्रिप्टनिदावृत्ति कहते हैं और जव ईश्वरका ध्यान करते-करते अथवा योगाम्यासमें निद्रा आ जाती है तव वह अक्रिप्टनिद्रावृत्ति है।</p>
+<p>स्माती----जब चित्तवृत्ति सांसारिक अतीत विपयोंका चिन्तन करती है तव वह क्रिप्टस्मृतिवृत्ति है और जव भगवद्विषयको स्मरण करती है तत्र वही वृत्ति अक्तिष्टस्मृतिवृत्ति है । इस प्रकार चित्तवृत्ति क्रिप्ट-अक्रिप्टके भेदसे पाँच प्रकारकी वर्णित हुई।</p>
+<p>योगकी प्राप्तिमें योगशाखानुसार आठ सोपान वर्णन किये गये हैं----यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि ।</p>
+<p>योग वास्तवमें निर्वाज समाधिको ही कहते हैं. और सत्र अङ्ग उस चरम पदको प्राप्त करनेके साधन हैं।</p>
+<p>यम-नियमके. योगी याज्ञवल्क्यके मतानुसार, दस-दस भेद किये गये हैं । पर पतछलि ऋपिके अनुसार पाँच-पाँच भेद हैं । अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य और अपरिग्रह यम हैं । शौच, सन्तोप, तप, खाध्याय और ईश्वरप्रणिधान नियम हैं ।</p>
+<p>आसन---सिद्धासन, पद्मासन, खस्तिकासन आदि भेदसे चौरासी आसन कहे गये हैं। जिसको जो आसन अनुकूल हो उसी आसनसे वह अभ्यास करे।</p>
+<p>प्राणायाम-----</p>
+<p>वाह्याभ्यन्तरस्तम्भदृत्तिर्देशकालसंख्याभिः</p>
+<p>परिहष्टी दीर्घसूक्ष्मः । (योगदर्शन २ । ५०)</p>
+<p>यहींसे खास योगसावनका कार्य आरम्भ होता है---इस विषयको छेखके द्वारा पूरा समझाना कठिन है। पर संक्षेपमें कुछ समझानेकी कोशिश की जाती है। जो सज्जन इस विपयको अभिज्ञ योगोद्वारा समझकर प्राणायामका अभ्यास करते हों वे सुगमतासे समझ सकेंगे। ‘प्राणायाम’ शब्दका अर्थ है—–‘प्राणस्य आयामो गति- रोघः’ इति ‘। प्राण प्राणवायु या खास-प्रखासको कहते हैं; उसकी गतिको रोकना, उसका नियमन करना प्राणायाम है । कहा है---</p>
+<p>तस्मिन् सति श्वासप्रश्वासयोर्गतिविच्छेदः प्राणायासः ।(२।४९)</p>
+<p>योगतन्व</p>
+<p>833</p>
+<p>'आसन सिद्ध होनेपर खास-प्रश्वासकी गतिको रोकनेका नाम प्राणायाम है।' गतिको रोकनेका विधान साधनपादके पचासने सत्रमें कहा है ।</p>
+<p>प्राणायामके चार अङ्ग हैं-पुरक, रेचक, आन्तर कुम्भक और वाह्य कुम्भक । वायु वाहरसे खींचने अर्थात् खास ढेनेका नाम पुरक है । वायु त्यागना अर्थात् प्रखासका नाम रेचक है । वायुको भीतर खींचकर रोकनेका नाम आन्तर कुम्भक है। वायुको बाहर त्यागकर स्वास न टेने अर्थात ठहरनेको वाह्य कुम्भक कहा जाता हैं । मूल सूत्रमें ‘वाह्याभ्यन्तरस्तम्भवृत्ति’ वाला प्राणायाम कहा है । यहाँपर 'वाह्य' शब्दसे रेचक, 'आम्यन्तर' शब्दसे पूरक और 'त्तम्भ' शब्दसे कुम्भकका अभिप्राय है। इस प्रकारका प्राणायाम देश, काल, संख्याके अनुसार दीर्घ और सूक्ष्म होता है । यहाँ देशसे अभिप्राय यह है कि खासके टेने और त्यागनेमें खास जितना रुंवा भीतर जाय उतना ही लंबा बाहर जाय। इस दीर्घताको देश कहते हैं। अभ्याससे खासकी दीर्घता क्रमसे बढ़ती है । काल्से यहाँ यह उद्देश्य है कि पूरकमें जितना समय लगे उससे चतुर्गुण समयतक कुम्मक करना चाहिये । फिर रेचकके लिये पूरकसे द्विगुण समय लगाना चाहिये, अर्यात् यदि १५ सेकंड पूरकमें लगें तो ६० सेकंड कुम्मक और ३० सेकंड रेचकमें ल्गाना चाहिये। इस प्रकारसे १०५ सेकंडमें एक प्राणायाम हुआ । यह १०५ सेकंड प्राणायामके लिये कोई निर्दिष्ट काल नहीं है । नियमको समझानेके लिये उदाहरणसे समयका विभाग दिखाया गया है। प्रारम्भिक अम्यासमें १५ सेकंडसे कममें भी पूरकका अभ्यास आरम्भ किया जा सकता है और अभ्यासके वाद १५ सेकंडसे अधिक समय पृरकमें लग जाता है। पर विधि यह है कि पूरकसे चौगुना कुम्भकका और दृगुना रेचकका काल होना चाहिये । 'संख्या' शब्दसे यहाँ यह अभिप्राय है कि पूरकमें जितनी संख्या नामजपकी हो उससे चतुर्गुण संख्या नामजपकी क़म्भकमें होनी चाहिये और द्विगुण संख्या रंचकमें। उदाहरणतः यदि सोलह प्रणवमन्त्रसे पूरक हो तो चौंसठ प्रणवमन्त्रसे कुम्भक और वत्तीस प्रणवमन्त्रसे रेचक होना चाहिये। प्राणायामके अभ्यासीको यह ध्यान अवस्य रखना चाहिये कि देश-काल- संख्याका उपर्युक्त नियम ठोक रखते हुए प्राणायामका अभ्यास करे । सत्र प्राणायाम एक समान होने चाहिये, अर्थात् यदि प्रतिदिन पचास प्राणायामका अम्यास कोई करता हो तो सभी प्राणायाम समान होने चाहिये । कोई भी प्राणायाम छोटे-वड़े, अल्प-अधिक काल या संख्याके न हों । प्राणायाम प्रारम्भमें सूक्ष्म होते हैं, आगे चलकर दीर्घ हो जाते हैं। नियमानुसार प्राणायाम करनेसे क्रमशः श्वास-प्रश्वासके रोकनेको शक्ति वढ़ती है। पारमार्थिक लाभके अतिरिक्त स्वास्थ्यसम्बन्वी लाभ भी अनेक प्रकारका इससे होता है ।</p>
+<p>योगाभ्यासी जन कुम्भकके दो भेद मानते हैं और दोनों ही करनेयोग्य हैं । एक वाह्य कुम्भक, दूसरा आभ्यन्तर कुम्भक । जिस प्रकार आन्तर कुम्मककी विधि ऊपर वर्णन की गयी है उसी प्रकार और उन्हीं नियमोंके अनुसार काल और संख्याका ध्यान रखते हुए बाह्य कुम्भक भी किया जा सकता है । अवस्य प्रारम्भमें</p>
+<p>234</p>
+<p>इसके अन्यासमें कुछ कठिनना माहम होती है, पर प्राणायामका</p>
+<p>वुल्ड अभ्यास हो। जानेके बाद बाग कुम्भकको भी साथमें जोड़</p>
+<p>सकते हैं । यह वाग ज़म्भक रेचकके बाद किया जाता है और इसके</p>
+<p>त्राद पिर पूरक आरम्भ हो जाता है अर्थात् प्राणायामका इस प्रकार</p>
+<p>एक चक बन जाता है। पूरक, फिर आन्तर कुम्भक, फिर रेचक,</p>
+<p>फिर वा । कुम्भक, फिर पुरक, क्रमशः इसी प्रकार चक्रवत् चळता रएता है। अनियमित प्राणायामके अभ्याससे लाभ नहीं होता और हानिकी भी नग्भावना है । पातञ्चल योगदर्शनमें चतुर्थ प्राणायामके नामसे एक और प्राणायामका वर्णन किया गया है।</p>
+<p>'तानाम्यन्तरविपयाक्षेपी चतुर्थः' (यांग०२१५१)-अर्थात वाहा, आन्यन्तर आदि विषयोंके नियमका उर्छंघन करके एक चौथा प्राणायाम है।ता है। यहाँ मनके निरोधसे प्राणोंका निरोध है। प्राणायाम- के और भी अनेक प्रकार हैं, जिनका वर्णन विस्तारमयसे नहीं किया जाता । प्राणायाममें वायु खींचनेकी और त्यागनेकी विधि साधारण आस-प्रश्वासको विधिसे कुछ भिन्न है और नाक दवाकर रोकना भी युक्त विधि नहीं है। वन्धद्वारा वायुको रोकना चाहिये। यह सत्र किया समझनेकी है, लिखकर प्रकट करना कठिन है।</p>
+<p>वहुत-से सज्जन योगकी महिमाको देखकर योगाभ्यासी वनना चाहते हैं और योगसाधनके प्रथम सोपान प्राणायामसे आरम्भ करते हैं । उसका परिणाम, मेरा जहाँतक अनुभव है, यही होता है कि थोड़े काल वाद वें लोग अभ्यास छोड़ देते हैं और साधनसे उनकी रुचि हट जाती है । इसका कारण मेरी समझसे यही है</p>
+<p>तन्त्रविचार 358 कि जो होग यम. नियम और आसनके अम्यासको अच्छी प्रकार किये विना ही प्राणायामकी तरफ दौड़ते हैं उन्हें प्राणायाममें मकलना मिलनी कठिन है। क्येंकि जिसका आसन सिद नहीं हुआ वह प्राणायामके लिये बैठनेपर चच्चल ही रहेगा. स्थिर होकर सुख-शान्तिसे अन्यास नहीं कर सकेगा । और जिन्होंने यम- नियमका साधन नहीं किया उनका चित्त सांसारिक विपयोंमें विक्षिप्त रहेगा । सांसारिक चिन्तन और काम, क्रोध, लोभादिसे जो विक्षिप्तचित्त है वह प्राणायामकाल्में देश, काल, संख्याके नियमोंको ठीक लक्ष्यमें रखकर तन्मय होकर अभ्यास नहीं कर सकता, यह स्पष्ट है । अभ्यासकाल्में विजातीय किसी प्रकारका चिन्तन आनेके साथ ही देश, काल, संख्याका नियम गड़वड़ हो जाता है। और भी कारण हैं, जपर कुछ एकका दिग्दर्शन करा दिया गया है। आहार, विहार, शयन आदिके नियमनकी भी आवश्यकता रहती है। प्राणायामके वाद प्रत्याहार, धारणा, ध्यान, समाधिका विपय आता है। ये सब विपय गहन हैं, लिखनेसे वित्तार अधिक हो जाता है। इसलिये लेख यहीं समाप्त किया जाता है। जो कुछ टेखमें त्रुटि हो उसे पाठकगण क्षमा करें।</p>
+<p>नाममहिमातत्व</p>
+<p><em>Scan pages 127–141 of the <a href="https://archive.org/details/wg159">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. श्रीशक्ति-उपासना-तत्त्व">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. नाममहिमातत्त्व">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. नाममहिमातत्त्व
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

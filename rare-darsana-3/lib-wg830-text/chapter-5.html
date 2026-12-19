@@ -1,0 +1,676 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg830-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. तैत्तिरीयसंहिता के भाष्यकार - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1931 -Vaidik Vangmaya Ka Itihas Part 1 Vol 2 Of 2 Vedon Ke Bhashykar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास / (प्रथम भाग - द्वितीय खण्ड : वेदों के भाष्यकार)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आचार्य स्कन्द्स्वामी
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ग्रहम ग्रध्याय / निरुक्त के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+मन्त्र-प्रतीक-सूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: तैत्तिरीयसंहिता के भाष्यकार<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 तैत्तिरीयसंहिता के भाष्यकार<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>तैत्तिरीयसंहिता के भाष्यकार</p>
+<p>(१) कुरिडन ( पांचवीं शताब्दी विकम से पूर्व )</p>
+<p>काराडानुक्रमणी नाम का एक प्राचीन प्रन्थ है। उस का सम्बन्ध तैत्तिरीय- संहिता से है। उस में लिखा है----</p>
+<p>यस्याः पदकृदात्रेयो वृत्तिकारस्तु कुणिडनः ।</p>
+<p>श्वर्थात् - जिस शाखा का पदकार आत्रेय है, और जिस का वृत्तिकार कुरिडन है।</p>
+<p>काराडानुकमर्गी में जिस प्रकार यह लेख आया है, उस से प्रतीत होता है कि कुरिडन बहुत प्राचीन काल का व्यक्ति है । काल की दृष्टि से उस का षदपाठकार से थोड़ा सा ही अन्तर होगा।</p>
+<p>पदपाठकार का काल भी नया नहीं है । प्रायः सोरे ही पदपाठकार महाभारत-काल के एक दो शताब्दी पश्चात् हो चुके थे । तभी यह वृत्तिकार कुरिडन भी हुआ होगा । फिर भी सावधानता के तौर पर हम ने इस का काल कम से कम पांचवीं शताब्दी विक्रम से पूर्व का माना है।</p>
+<p>बोधायनगृह्यसूत्र ३।६।६॥ में लिखा है---</p>
+<p>कौएिडन्याय वृत्तिकाराय</p>
+<p>इस से ज्ञात होता है कि वृत्तिकार का नाम कांगिडन्य था । कुणिडन और कौएिडन्य में बड़ा भेद है। इत्तिकार के इस नामभेद का कारण हम अभी नहीं कह सकते ।</p>
+<p>(२) भवस्वामी (म्राठवीं शताब्दी विक्रम से पूर्व)</p>
+<p>हम ने इस इतिहास के भाग द्वितीय के पृ० ४२ पर लिखा था---</p>
+<p>त्रिकाएडमएडन १।१०१॥ में केशवस्वामी का नाम मिलता है । त्रिकाराडमराडन लगभग ११वीं शताब्दी का प्रन्थ है। केशवस्वामी इस से कुछ पूर्व हुआ होगा । यह केशवस्वामी अपने बौधायनप्रयोगसार के आरम्भ में लिखता है---</p>
+<p>नारायणादिभिः प्रयोगकारैरेकं पत्तमाश्चित्य दर्शपूर्णमासा- दीनां प्रयोग उक्तः । श्राचार्यपादैः द्वैधे पत्तान्तराण्युक्तानि । भवस्वा- मिमतानुसारिएा मया तु उभयमप्यक्कीकृत्य प्रयोगसारः क्रियते।</p>
+<p>अर्थात्---नारायगादि प्रयोगकारों ने एक पत्त का आश्रय लेकर प्रयोग कहा है। आचार्यपाद ने द्वैध में पत्तान्तर भी कहे हैं। भवस्वामी मतानुसारी में दोनों को आज्ञीकार कर के प्रयोगसार लिखता हूं।</p>
+<p>जिस नारायगा को केशवस्वामी उद्धृत करता है, वह बौधायनसूत्र का प्रयोगकार है। वह अपने प्रयोग में एक गोपाल को उद्धृत करता है---</p>
+<p>पश्चार्धात् पूर्वार्धात्वदायेति गोपालः ।*</p>
+<p>सम्भवतः यही गोपाल है जो अपनी बौधायन-कारिकाश्चों में भवस्वामी का स्मरण इस प्रकार करता है---</p>
+<p>इति द्वैधोदिताः पत्ता भवस्वामिमतानुगाः ।</p>
+<p>इस सारे विचार से निश्चित होता है कि भवस्वामी नवम शताब्दी से पहले का प्रन्थकार है। भट्टभास्करादि भाष्यकार भी भवस्वामी का स्मरण करते हैं, यह हम दूसरे भाग में लिख चुके हैं । ये प्रन्थकार जिस प्रकार से भवस्वामी का कथन करते हैं, उस से प्रतीत होता है कि भवस्वामी पर्याप्त प्राचीन प्रन्थकार है। कम से कम वह आठवीं शताब्दी विकम से अवश्य षहले हुन्द्रा होगा। १----पाण्डुरंग वामन काणे का भी यही मत है । वह अपने धर्मशास्त्र के</p>
+<p>इतिहास पू० २४१ पर लिखते हैं---</p>
+<p>Trikanda Mandana (who flourished before 1100 A.D.) २-स्चीपत्र, रायल एशियाटिक सोसाइटी, मुम्बई शाखा भाग दो, सन् १६२८,</p>
+<p>पु० ४८२, १८४।</p>
+<p>भंवस्वामी का तैत्तिरीयसंहिताभाष्य अब भी प्राप्त हो जायगा, ऐसी सुमे दद आशा है।</p>
+<p>(३) गृहदेव ( आठवीं शताब्दी विकम से पूर्व )</p>
+<p>देवराजयंज्वा श्रपने निघरटुभाष्य की भूमिका में लिखता है कि गुहदेव का कोई वेदभाष्य था। यह भाष्य किस वेद पर था ? निघरादु १।३।१४॥ पर भाष्य करते हुए वह पुनः लिखता है---</p>
+<p>तथा च-रश्मयश्च देवा गरगिरः-इत्यत्र गुहृदेवः-</p>
+<p>गरमुदकं गिरन्ति पिबन्तीति गरगिरः-इति भाष्यं कृतवान्।</p>
+<p>रशमयश्च देवा गरगिरः यह मन्त्र तैत्तिरीय आरएयक में आता है। इस से प्रतीत होता है कि गुहदेव का भाष्य तैत्तिरीय संहिता पर था।</p>
+<p>काल</p>
+<p>श्राचार्य रामानुज अपने वेदार्थसंप्रह में लिखता है---</p>
+<p>यथोदितकमपरिणतभक्त येकलभ्य एव भगवद्बोधायन-टङ्ग- द्रमिड-गुह्रदेव-कपार्दि-भारुचि-प्रभृत्यविगीत-शिष्टपरिगृहीत-पुरातन- वेद-वेदान्तव्याख्यान-सुव्यक्तार्थ-श्रुतिनिकरनिदर्शितो ऽयं पन्धाः ।*</p>
+<p>इस वाक्य में रामानुज वेद और वेदान्त के पुरातन व्याख्यानों का वर्णन करता है । जिन अन्थकारों को रामानुज पुरातन अन्थकार कहता है, वे उस से ४०० वर्ष से भी कहीं पूर्व के होंगे। रामानुज के स्मरण किए हुए उन्हीं पुरातन जन्थकारों में से गुहदेव भी एक है । रामानुज गुहदेव के तैत्तिरीयसंहिता भाष्य से अवश्य परिचित था । उस के लेख से यह भी प्रतीत होता है कि गुहदेव के भाष्य का मुकाव अध्यात्मपत्त की की स्रोर था।</p>
+<p>गुहदेव का भाष्य त्राठवीं शताब्दी विकम से कहीं पहले का होगा वह भवस्वामी से पहले था, या पीछे, इस विषय में हम अभी तक कुछ नहीं कह सकते । हमारा अनुमान है कि भट्टभास्करमिश्र अपने तैत्तिरीयसंहिता भाष्य</p>
+<p>१- यह पाठ हम ने शोध कर लिखा हैं।</p>
+<p>२----काशीसंस्करण, संवत् १९५२, १० १४= । भाष्यकारों का भी स्मरण कर रहा है।</p>
+<p>मेरा विश्वास है कि यत्न करने पर गुहदेव का भाष्य श्रव भी मिल सकता है।</p>
+<p>(४) कौशिक भट्टभास्करमिश्र (११वीं शताब्दी विकम)</p>
+<p>इस इतिहास के दूसेर भाग के पृ० ४२-४७ तक भट्टभास्करमिश्र के विषय म बहुत कुछ लिखा जा चुका है। उस लेख का सार यही है कि सायग और देवराजयज्वा भट्टभास्करमिश्र के भाष्य से अनेक प्रमार्ग उद्धृत करते हैं । अब इस विषय में श्रीर श्रधिक लिखा जाता है।</p>
+<p>काल</p>
+<p>(१) संवत् १४२० के समीप का विश्वेश्वरभट्ट या मान्धाता अपने महार्श्वव में भट्टभास्कर को उद्धृत करता है---</p>
+<p>इति तैत्तिरीयशाखानुसारेण चमकानुवाकाः ॥ छ ॥ अथ नमकैरवांतरवाक्यानां प्रयोगः । भारकरादिविनिार्देष्टभाष्यदृष्टः ।</p>
+<p>(२) सायण भट्टभास्करमिश्र को उद्धृत करता है ।</p>
+<p>(३) देवराजयज्वा भट्टभास्करमिश्र को उद्धृत करता है।</p>
+<p>(४) सायण का समकालीन वेदान्तदेशिक अपनी न्यायपरिशुद्धि द्वितीय त्रान्हिक पृ० ५७ पर वेदाचार्य को उद्धृत करता है। यह वेदाचार्य श्रपरनाम लच्मण सुदर्शनमीमांसा का कर्ता है । वेदाचार्य का काल संवत् १३०० से कुछ पहले का है। वह वस्नाल-नामक राजा का समकालीन था। वह सुदर्शन- मीमांसा के पू० ४ न्त्रीर = पर कमशः लिखता है-</p>
+<p>तथा भाष्यकृता भट्टभास्करमिश्रेण झानयझाख्ये भाष्ये पत- त्प्रमाण्डयाख्यानसमये चरणमिति देवताधिशेष इति तद्वुगुणमेव व्याख्यातम् ।</p>
+<p>पवं यजुर्वेदभाष्येषु कदैवत्यत्वं प्रवर्ग्योत्तरशान्त्यनुवादकत्वं ज्ञानयज्ञादिषु होतुराज्ये विनियोगादग्निदैवत्यत्वम् ।</p>
+<p>इन दोनों प्रमाणों से पता लगता है कि वेदाचार्य भट्टभास्करमिश्र के ज्ञानयज्ञभाष्य से सुपरिचित था।</p>
+<p>(१) मद्रास विश्वविद्यालय के प्रोफेसर सूर्यनारायण शास्त्री का मत है कि वेदान्तसूत्र का शैव भाष्यकार श्रीकएठ सम्भवतः भट्टभास्कर के तैत्तिरीय आरएयकभाष्य से परिचित था। तै० आ० ४। १४॥ के भाष्य में भट्टभास्कर लिखता है—</p>
+<p>सैषा मुक्तानामीश्वरस्य च सात्तादर्थकियाहेतुः परम्परया त्वन्येषाम् ।</p>
+<p>वेदान्तसूत्र ४।४।१४॥ के भाष्य में श्रीकराठ लिखता है---</p>
+<p>परशक्तिहिं ब्रह्मगुः स्वरूपतया परमाकाश उच्यते या मुक्तानां परमेश्वरस्य च सात्तादर्थकियाहेतुः परम्परयान्येषाम् ।</p>
+<p>इस स्थान में और अन्य स्थानों में भी इन दोनों अन्थकारों के वाक्यों में इतनी समानता है कि एक दूसरे से भाव प्रहण करता हुआ प्रतीत होता है। इस से प्रो० सूर्यनारायण का श्रनुमान है कि श्रीकराठ जो रामानुज का समकालीन ज्ञात होता है, भट्टभास्कर को जानता है। परन्तु उक्त प्रोफेसर भी इस विषय में निश्चित नहीं हैं। श्रस्तु, इन दोनों प्रन्थकारों की सदशता ध्यान में रखने योग्य है।</p>
+<p>(६) भट्टभास्करमिश्र ऋार्यभट्टीय२, ऋमरकोश3 श्रीर काशिका४ को उद्धत करता है। इस से इतना निश्चित होता हैं कि वह सातवीं शताब्दी ईसा से पश्चात् हुन्ना है।</p>
+<p>(७) भट्टभारकर ने एकाग्निकाराड मन्त्रों पर आपना भाष्य लिखा था। त• सं॰ भाष्य की भूमिका में वह एकाग्निकाएड को तैत्तिरीयों के अन्तर्गत</p>
+<p>१---श्रीकण्ठ का शिवाद्वैत । ए० ७२, ७३।</p>
+<p>२-तै० सं० माध्य माग ४ १० १८६<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">1</a></sup> निम्नलिखित वाक्य में हरदत्त का संकेत है-</p>
+<p>तत्र वैश्वदेवे सोमाय स्वाहेति द्विनीयाहुतिरिनि मन्त्रच्या- ख्याकारे गोक्तम् । आपस्तम्बगृह्य भाष्य ३।७।२६ ॥</p>
+<p>श्रापस्तम्बगृह्यभाष्कार हरदत्त का काल १२वीं शताब्दी विक्रम के समीप ही है। और यदि उस का पूर्वोंक संकेत भट्टभास्कर मिश्र की त्रोर है, तो भास्कर का काल जानने के लिए यह एक और निश्चित प्रमाख हो जायगा।</p>
+<p>हरदत्त भाष्य सहित एकाग्निकाएड के सम्पादक श्रीनिवासाचार्य का भी यही मत है कि एकाग्निकाएड ा भाष्य करने में हरदत्त ने भट्टभास्कर के एकाग्नि- काएडभाष्य से बड़ी सहायता ली है। अपनी भूमिका के पृ० ३, ४ पर श्रीनिवा- साचार्य ने इस विषय पर विस्तार से लिखा है ।</p>
+<p>इतना लिखने के अनन्तर हमारा अभी तक यही विचार है कि भट्टभास्कर का काल विक्रम की ११वीं शताब्दी ही मानना चाहिए । डाक्टर बर्नल ने भी प्राचीन मौखिक परंपरा के अनुन र ऐना ही स्वीकार किया है, यह हम दूसरे भाग में लिख चुके हैं।</p>
+<p>भाष्य</p>
+<p>(१) भटमास्कर के भाष्य का नाम झानयझ भाष्य है।</p>
+<p>(२) भट्टभास्कर केचित् ' और श्रन्ये ' लिख कर प्राचीन भाष्यकारों के मत उपस्थित करता है। प्रतीत होता है आचार्य शब्द लिख कर भी वह कि री बहुत प्राचीन भाष्यकार को उद्धृत करता है । कहीं २ आचार्य शब्द किसी और के लिए भी प्रयुक्त हुआ प्रतीत होता है।</p>
+<p>(३) यास्कीय निरुक्त, निघएड, शाखान्तरपाठ, एक गएाकार, भारद्वाज, आर्यभट, सौगत आदि अनेक प्रन्थ वा प्रन्थकार इस भाष्य में उद्धृत है ।</p>
+<p>१---भाग प्रथम पूर १०,१३,१७,५४,७०,२२५।</p>
+<p>माग दूसरा पृ० २२ इत्यादि ।</p>
+<p>२----माग प्रथम पू॰ १९७,२१७,२२९।</p>
+<p>३--भाग पांचवां पू० ३,४७,४८,४१ । गएकार कोई वैदिक पदों का ही एकत्र करने वाला प्रतीत होता है। भगवान् लिख कर वह आपस्तम्ब श्रौत के प्रमाश देता है---</p>
+<p>(४) भट्टभास्कर लुप्त निघराटु ग्रन्थों से भी अनेक प्रमारा देता है---</p>
+<p>विव इति धननाम।</p>
+<p>श्रोम्, स्वाहा, स्वधा, वषएएएम इति पञ्च ब्रह्म एो नामानि ।</p>
+<p>मतिरिति स्तुतिनाम । ४</p>
+<p>गर्तमिति रथनाम । *</p>
+<p>लेकतिर्दर्शनकर्मा । ६</p>
+<p>सम्भव है यह सामग्री उस ने प्राचीन भाष्यों से ली हो या उस के पास कई और वैदिक निघराटु हों।</p>
+<p>(४) भटटभास्कर एक एक शब्द के अपनेक अर्थ लिखता है । ये भिन भिन्न अर्थ वह प्राचीन भाष्यकारों से ले रहा है। एक ही मन्त्र के भी वह कई श्चर्थ करता है । हंसः शुचिषत् मन्त्र के सम्बन्ध में वह लिखता है---</p>
+<p>श्वध्यात्ममधिदैवमधियन्नं चाधिकृत्य त्रेधेमं मन्त्रं व्याचत्तते । तत्र प्रकरणानुरूपो ऽर्थविशेषो ग्रहीतव्यः । श्रध्यात्मे तावत्-हंसः न्नात्मा। ....... न्न्रथाधिदैवे--हंस न्नादित्यः । ......... म्रथाधियन्ने-हंसो रथः । हन्ति पृथिवीमिति ।</p>
+<p>नमुचिः शब्द का वह निम्नलिखित अर्थ करता है--</p>
+<p>न मुश्चति पुरुषमिति नमुचिः श्रधर्मः ।</p>
+<p>भाग दूसरा पृ० १८४ पर कद्तीवन्तं य आौशजम् का व्याख्यान भी देखने योग्य है।</p>
+<p>१---भाग दूसरा पृ० ६९, ३८४।</p>
+<p>२--- भाग दूसरा पू० ६४।</p>
+<p>३--- रुद्र १० ४।</p>
+<p>४- रुद्र पु० ६२।</p>
+<p>४--- रुद्र पृ० १०१ । तुलना करो यास्कीय-निरुक्त ३१४॥</p>
+<p>६ --- भाग दूसरा पू० १४४।</p>
+<p>श्रत्र केचित्-उद्भूतादिभूतमध्यस्थ-शक्तितया धर्मपा- शानां जैविध्यमाहुः । उत्तमाधममध्यमदेहप्रभवतया त्वन्ये । ऊर्ध्वाधो- मध्यमगतिहेतृत्वेनापरे।</p>
+<p>यहां भी प्रत्वीन भाष्यकारों का तीन प्रकार का मत दिया गया है।</p>
+<p>चतुर्थ काएड का भाष्य</p>
+<p>भटमास्करभाष्य का संस्करण मैसूर से ही निकला है । उस में चतुर्थ काएड नहीं छुपा रुद्राध्याय चतुर्थकाएड का एक घ्रंश है । यह रुद्राध्याय भटमास्करभाष्य सहित आनन्दाश्रम में मुद्रित हो चुका है । इस रुद्रभाष्य के सम्बन्ध में श्रीराम अनन्तकृष्ण शास्त्री ने मुम से कहा था कि ‘‘यह भाष्य तैत्तिरीय संहिता भाष्यकार भट्टभास्करमिश्र का नहीं है । इस रुद्रभाष्य का श्राधार शिवरहस्य का द्वादशांश है। उस शिवरहस्य के स्थल के स्थल यह उद्धृत हैं। शिवरहस्य के उस अंश का नाम भी रुद्रभाष्य है। यह शिवरहस्य बहुत नवीन ग्रन्थ है और इस का स्कन्दपुराण के शिवरहस्य खराड से कोई सम्बन्ध नहीं है।"</p>
+<p>इस विषय में इतना तो सत्य हो सकता है कि भट्टभास्कर शिव- रहस्य से श्रपने रुद्रभाष्य में बड़ी सहायता लेता है, परन्तु शिवरहस्य बड़ा नवीन प्रन्थ है, यह बात ठीक प्रतीत नहीं होती । रुद्राध्याय का भट्टभास्करभाष्य उसी भट्टभास्कर का है जिस ने तैत्तिरीयसंहिता आदि पर भाष्य किया है। इस का प्रमारा मान्धाता के महार्गव में भी है । वहां लिखा है---</p>
+<p>द्वितीयादिनवान्तेष्वनुवाकेषु नमस्कारादिनमस्कारान्तमेकं यजुरिति शाकपूणिः । नमस्काराद्येकं यजुर्नमस्कारान्तमेकं यजुरिति यास्कः । श्रष्टावनुवाकावष्टौ यजूंषीति काशकृत्स्नः ।</p>
+<p>इन तीन पत्तों का विस्तृत विचार कर के महार्णवकार विश्वेश्वरभट्ट श्रागे लिखता ह---- १ - यह पाठ हम ने शोध कर दिया है। हमारा कोश सं० ३३२६, पत्र ४४,४४।</p>
+<p>अन्यान्यपि अवान्तरमहावाक्यानि वेदभाष्ये भट्टभारूकरेग प्रदार्शतानि।</p>
+<p>महार्णव की शाकपूणि आदि के मत की पंक्तियां इस प्रस्तुत रुद्रभाष्य में ठीक वैसी ही मिलती हैं। आर आगे चलकर महार्गव में लिखा ही है कि भटनास्कर ने ही यह वदमाष्य में कहीं हैं। भट्टमास्कर का समग्र वेदमाष्य यही तैत्तिरीयसंहिता भाष्य है। अतः जिस भास्कर ने तै॰ सं॰ भाष्य किया था, उस का यह रुद्रभाष्य है, किसी अन्य का नहीं।</p>
+<p>इस विषय में यह बात भी ध्यान रखने योग्य है कि रुद्राध्याय के मुद्रित मास्करभाष्य का आरम्भ निम्नलिखित प्रकार से है---</p>
+<p>श्वतः परमग्निकागडमेवाग्न्यार्षेयम्।</p>
+<p>इस से स्पष्ट प्रतीत होता है कि इस पंक्ति का लिखने वाला इस से पहले भागों पर भाष्य कर चुका है।</p>
+<p>इस विषय में एक और भी प्रमाण है। तज्जोर पुस्तकालय में इस रुद्र- भाष्य के कई हस्तलेख ऐसे हैं जिन के अन्त में इस भाष्य को ज्ञानयज्ञभाष्य लिखा है। तजोर श्रींर दूसरे पुस्तकालयों रेमें रुद्राध्याय के सिवा चतुर्थ काराड के अन्य भागों पर भी भट्टमास्कर का भाष्य मिलता है। यदि यह्न किया जाए, तो चतुर्थ काएड पर भी समय भाष्य मिल सकता है।</p>
+<p>झानयझभाष्य के नूतन संस्करण की आवश्यकता</p>
+<p>श्रनेक वेदभाष्यों में से इस समय तक सायगा के ऋग्वेदभाष्य श्रौर त्रार्थवेवेदभाष्य ही सुसम्पादित हुए हैं । भट्टनास्करमिश्र का यह भाष्य सायगा के भाष्यों की अपेत्ता अत्यधिक उपयोगी है। इस का बहुत ही श्रन्छा संस्करण निकलना चाहिए । इसके लिए लाहौर में भी बहुत सी कोश सामग्री है ।</p>
+<p>भटटमास्कर शैव सिद्धान्त का मानने वाला प्रतीत होता है । वह श्रपने मङ्गलश्लोक में शिव को नमस्कार करता है। उस का भाष्य मध्यम-कालीन भाष्यों में बहुत उच्च स्थान रखता है।</p>
+<p>१---तओर नवीन सचीपत्र, सन् १९२०, भाग १ ५० ४७१-४७३।</p>
+<p>A Descriptive Catalogue of Sanskrit Mss. Vol. I.</p>
+<p>second part. 1904, P. 178.</p>
+<p>सायण श्रपनी धातुवृत्ति भ्वादिगण धातु २५ की वृत्ति में लिखता है---</p>
+<p>त्रहोरात्राणि मरुतो विलिप्टं सूरयन्तु९ — इत्यत्राह भट्टभास्करः</p>
+<p>। चुरेग तु तव विलिष्टं न्यूनं पूर्यन्त्वति ।</p>
+<p>वही पुनः भ्वादिगएा धातु १६५ की वृत्ति में लिखता है---</p>
+<p>त्रय पनां महिमानः सचन्ते ---इत्यत्र ज़ुरभट्टभास्करीययोः सचन्ते सेवन्त इति।</p>
+<p>वही पुनरपि भ्वादिगगा धातु ६३५ की वृत्ति में लिखता है---</p>
+<p>जेहतिर्गत्यर्थोऽपि--- उक्तं च--- अरेणुभिर्जेहमानं 3--- इत्यत्र चुरभट्टभास्करीययोः ।</p>
+<p>वही फिर भ्वान्गिए धातु ५४६ की वृत्ति में लिखता है---</p>
+<p>त्रपप्रोथ दुन्दुभे दुच्छुनान्* । ज़ुरे तु ग्रपप्रोथनं इंकरएमिति ।</p>
+<p>वही पुनः चुरादिगएा धातु ३३६ की वृत्ति में लिखता है --</p>
+<p>म्रत्र केित्-िपितेव पुत्रं दसये वचोभिः४ - इत्यत्र चुरे- पितेव पुत्रं दसये निरवसाययामि स्तुतिभिः इति व्याख्यानात् ।</p>
+<p>इन पांच स्थलों पर तैत्तिरीयसंहितास्थ पांच मन्त्रों के भट्टभास्कर श्रौर चुरभाष्य को सायगा उद्धृत करता है। ये पांचों मन्त्र तैत्तिरीय संहिता के चौथे और पांचवे कांड में आते हैं । इस से प्रतीत होता है कि चुर ने समस्त तैत्तिरीय संहिता पर भाष्य किया होगा। यह चुर कौन था, अथवा उस का भाष्य कैसा था, इस विषय में और कुछ नहीं जाना जा सका ।</p>
+<p>१----ते० सं० ४/२/११</p>
+<p>२--तै० सं० ४/२/११</p>
+<p>३--तैं० सं० ४ ६ ७॥</p>
+<p>४---तै॰ सं॰ ४।६।६॥</p>
+<p>४-तै० सं० ४ १ १ ४॥</p>
+<p>सायग-( संवत् १३७२-१४४४)</p>
+<p>ऐसा प्रतीत होता है कि सायगा का तैत्तिरीय-संहिता ं भाष्य उस के वैदिक भाष्यों में सब से पहले लिखा गया था। इस का लेखन-काल महाराज बुक्क प्रथम का राजत्व-काल है।</p>
+<p>काएवसंहिता भाष्य के समान इस में भी सूत्र का श्रभिप्राय साथ साथ जोड़ा गया है। पहले कल्प से सारा विनियोग स्पष्ट कर के पुनः सायरा श्रापना भाष्य लिखता ह । इस बात को सायण स्वयं भी अपने मंगल श्लोकों में स्पष्ट करता है---</p>
+<p>ब्राह्मणं कल्पसूत्रे दे मीमांसां व्याकृति तथा।</p>
+<p>उदाहृत्याथ तैः सर्वैर्वेदार्थः स्पष्टमीर्यते ।</p>
+<p>अर्थात्--ते० बाह्यण, आपस्तम्ब और बौधायन दोनों कल्पसूत्र, मीमांसा और व्याकरण इन सब के उदाहरणों सहित वेदार्थ स्पष्ट कहा जाता है। इस भाष्य में प्राचीन भाष्यों का नाम बहुत कम लिया गया है । कहीं कहीं ही आन्ये आपरे आदि शब्द लिखकर सायण दूसरों का मत देता है। ४१४ १३॥ से लेकर त्रगली करिडकात्रों में भट्टभास्कर और उवट के समान वह एके त्रादि कह कर दूसरों का मत बहुधा उद्वृत करता है। पुनः २/२/११॥ के भाष्य में वह लिखता है---</p>
+<p>सूर्यरश्मय एव जलमयेन चन्द्रमएडलेन व्यवहिताः शीत- स्पर्शा म्रभिभूतोष्णुस्पर्शा ज्योत्स्नारूपेणावभासन्त इति केषांचि- न्मतम्।</p>
+<p>इसी प्रकार २।४।३॥ में वह संप्रदाय विदों का मत देता है।</p>
+<p>भट्टभास्कर के भाष्य से तुलना करने पर प्रतीत होता है कि सायगा अनेक स्थलों पर उस की नकल कर रहा है, यद्यपि वह उस का नाम नहीं लेता ।</p>
+<p>तैत्तिरीय संहिता ४।३।२॥ में निम्नलिखित वचन है---</p>
+<p>मयं पुरो भुवस्तस्य प्राणो भौवायनो वसन्तः प्राणायनः ।</p>
+<p>इस पर भाष्य करते हुए सायगा लिखता है---</p>
+<p>तस्य भुवःशव्दाभिधेयस्य प्रजापतेः संबन्धी प्राणः । अतः</p>
+<p>श्वर्थात् --- भुव शब्द वाची जो प्रजापति है उसी का पुत्रवत् प्राण है, त्रतः वही भौवायन कहा जाता है।</p>
+<p>इस से प्रतीत होता है कि सायगादि आचार्य मानते थे कि जड़ पदार्थें। में भी त्रापत्यप्रत्यय के श्रौपचारिक प्रयोगों से श्रनेक शब्द बने हैं ।</p>
+<p>तै० सं० १ द। १२॥ का भाष्य करते हुए सायरा नरसिंहवर्मा और उस के पुत्र वा पौत्र राजेन्द्रवर्मा का उल्लेख करता है । सम्भवतः सायग इन नामों को भट्टभास्कर या उस से प्राचीन भाष्यकारों से ले रहा है।</p>
+<p>इस भाष्य में कोई त्रौर विशेष बात वर्णनीय नहीं है।</p>
+<p>(७) वेङ्कटेश</p>
+<p>शान्तिनिकेतन बोलपुर में वेङ्कटेश के तैत्तिरीयसंहिता भाष्य का एक हस्त- लेख है। वह प्रन्थाचरों में है। उस की प्रतिलिपि देवनागरी श्वचरों में हमारे पुस्तकालय में है । यह अन्तिम तीन कारडों का भाष्य है । इस में पहले चार काएड नहीं हैं। भाष्य के अन्त में निम्नलिखित लेख है-</p>
+<p>इति नैध्रववेङ्कटेशविरचिते यजुर्वेदभाष्यसङ्ग्रहसारे सप्तमे कारखे पञ्चमप्रश्ने पञ्चविंशोऽनुवाकः ॥ पञ्चमकार्राडप्रभृति सप्तम- काएडपर्यन्तं यजुर्वेदभाष्यसंग्रहं श्रीपदपूर्वनिवासेन लिखितं ॥</p>
+<p>काराडों के मध्य में प्रपाठकों की समाप्ति पर भी कहीं कहीं ऐसा ही लेख मिलता है। कतिपय स्थानों में भाष्यकार का नाम वेइटेश्वर भी लिखा है। एक स्थान में वेदभाष्यसंग्रहसार के स्थान में वेदार्धसंग्रह लिखा है।</p>
+<p>यह भाष्य कई स्थानों में भट्टभास्कर के भाष्य से ऋत्तरशः मिलता है। सायग के समान कल्प और सूत्रादि इस ने नहीं दिए। केचित् आदि कह कर दूसरों के मत का अल्पलप निदर्शन है।</p>
+<p>यह वेङ्कटेश कौन था, अथवा कब हुआ, इस सम्बन्ध में अभी तक उछ ज्ञात नहीं हो सका । आपे रुद्रभाष्यकार एक वेङ्कटनाथ का वर्एन किया जाएगा क्या ये दोनों एक ही हैं ?</p>
+<p>(८) बालकृष्ण</p>
+<p>सन् १८३८ में कलकत्ता से एक सूचीपत्र प्रकाशित हुआ था। उस में फोर्ट विलियम आदि स्थानों के संस्कृत हस्तलिखित पुस्तकों की नामायली छपी थी। उस में पृ० ४६ पर एक तैत्तिरीयसंहिताभाष्य सन्निविष्ट है। उस का कर्ता बालकृष्ण नामक कोई व्यक्ति है।</p>
+<p>हरदत्तमिश्र</p>
+<p>श्रापस्तम्बमन्त्रपाठ का दूसरा नाम एकाप्रिकाएड भी है। उस एकाप्रि- काराड पर हरदत्त ने भाष्य रचा है। यह बात हम इस भाग के पृ० ७१ पर लिख चुके हैं हरदत्त शैव था । उस की टीकाओं के मङ्गलश्लोकों में शिव को नमस्कार किया गया है। एकाम्रिकारण्डभाष्य का मङ्गलश्लोक निम्नलिखित है---</p>
+<p>प्रणिपत्य महादेवं हरद्त्तेन धीमता ।</p>
+<p>एकान्निकाएडमन्त्राणां व्याख्या सम्यग्विधीयते ॥</p>
+<p>श्चर्थत्-महादेव को नमस्कार कर के बुद्धिमान् हरदत्त एकामिकाराड मन्तों की युक्त व्याख्या करता है।</p>
+<p>भाष्य</p>
+<p>हरदत्त की व्याख्या वस्तुत: ही श्रच्छी है। उस का श्रपने श्राप को बुद्धिमान् लिखना श्रनुचित नहीं है। उस की व्याख्या मैसूर में सन् १६०२ में वपी थी। उस के पृ॰ म पर वह आपाला का इतिहास लिखता है। पृ॰ ६ पर वह एक पद का किसी लुप्त शाखा का एक अप्रसिद्ध पाठ देता है। हरदत्त निघरटु को बहुत उद्धृत करता है । बहुवृत्तों का पाठान्तर भी वह स्थान स्थान पर देता है। ए० ४४ और १३४ पर वह ऐतिहासिकों का मत देता है। ए० ७७ पर अन्धे कह कर वह किसी पुरातन भाष्यकार का मत देता हैं। पृ० ५४ पर शाबरगृह्य का पाठ मिलता है। यह सम्भवतः शाम्बव्यगृह्य का पाठ है।</p>
+<p>एकामिकाएडमन्त व्याख्या के अन्त में निम्नलिखित लेख है---</p>
+<p>इति श्रीपदवाक्यप्रमाखहमहामहोपाध्यायहरदत्तमिश्रविर- चितायां एकाग्निकाएडमन्त्रव्याख्यायां द्वितीयप्रश्ने द्वाविशः सएडः। मक्रस समाप्तः ॥</p>
+<p>हरदत्त को सायगा अपनी माधवीया धातुवृत्ति में और देवराज अपने निषरदुभाष्य में उद्धृत करते हैं । इस से निश्चित होता है कि वह १३वीं शताब्दी श्रयवा इस से पहले का होगा।</p>
+<p>যাসুম</p>
+<p>रात्रप्न के प्रन्थ का नाम मन्त्रार्थदीपिका है। जिन प्रन्थों के आश्रय से उन्न ने इस की रचना की, उन का जाम वह घ्रगले श्लोक में लिखता है-</p>
+<p>उवटे मन्त्रव्याख्या गुएविष्णौ ब्राह्मणीयसर्वस्वे ।</p>
+<p>वेदविलासिन्यामपि कौशलमीच्य तथापि मे सद्भिः ॥१॥</p>
+<p>श्चर्थात----- उवट भाष्य में जो मन्तव्याख्या है, तथा गुराविष्णु के भाष्य में श्रीर बाह्य एसर्वस्व में, वेदविलासिनी टीका में भी कौशल देख कर मैं यह दीपिका लिखता हूं।</p>
+<p>इस से प्रतीत होता है कि रात्रुघ ने उवट का यजुर्वेद भाष्य, गुराविष्णु का छन्दोगमन्तभाष्य, हलायुध का बाह्य शास्वस्व त्र्यार गौरधर की वेदविलासिनी टीका देखी थीं । गौरधर के इस भाष्य का वर्णन हम पहले पृ॰ ६१ पर कर चुके हैं।</p>
+<p>शत्रुघ अपने दराम, एकादश और द्वादश मङ्गलक्षोकों में लिखिता है कि -- पूर्वप्रन्थों में जो व्याख्या है, वही मैं ने यहां लिखी है, किन्तु जो उन में कठिन स्थल थे, उन्हें यहां ऋति विशद कर दिया है। स्नानमन्त्र, सन्ध्यामन्त्र, देवार्चनमन्त्र, श्राद्धमन्त्र, षडङ्गशतरुद्र, विवाहादिमन्त्र यहां कमशः व्याख्यान किए वए हैं, इत्यादि ।</p>
+<p>शत्रुघ्न की मन्त्रार्थदीपिका काशी में मुद्रित हो चुकी है । शत्रुष्न सन् १ १२ = या संवत् १ ४ = ४ में जीवित था । उस के काल के विषय में हम इस इतिहास के दूसरे भाग के १० ४० पर लिख चुके हैं।</p>
+<p>शत्रुष्न का भाष्य उवट आदि के अनुसार है और बदा सरल है। शत्रुघन के षडङ्गरातरुद्रीयभाष्य का वर्शन करते हुए महामहोपाध्याय हरप्रसाद शास्त्री ने लिखा है '---</p>
+<p>It seems Satrughna was a commentator of the whole of the Yajurveda, of which this is only a part.</p>
+<p>श्वर्थात्-प्रतीत होता है कि शत्रुषा समग्र यजुर्वेद का भाष्यकार था, उसी भाष्य का यह एक भाग प्रतीत होता है ।</p>
+<p>यह बात ठीक नहीं है। रुद्रभाष्य मन्त्रार्थदीपिका का ही भाग है। यह मन्त्रार्थदीपिका समग्र यजुर्वेद का भाष्य नहीं है।</p>
+<p>1-A Descriptive Catalogue of Sanskrit Mss.</p>
+<p>Asiatic</p>
+<p>Soc. of Bengal, Vedic Mss. 1923 Vol. II p. 428.</p>
+<p>रुद्राध्याय के भाष्यकार</p>
+<p>रुद्राध्याय याजुष संहिताओं का एक भाग है। सामसंहिताओं में भी कुछ रुद्र सम्बन्धी मन्त्र हैं, परन्तु उन ना वर्णन यहां नहीं किया जायगा । याजुष रुद्राध्याय के अनेक भाष्य इस समय मिलत हें । उन में से कई तो ऐसे हैं, जो समग्र यजुर्वेद भाष्यों में से पृथक् किए गए हैं, यथा भट्टभास्कर, उवट. सायए। स्रादि के भाष्य । उनका उल्लेख यहां नहीं होगा । यहां तो उन्हीं भाष्यों का संचिप्त वर्णन होगा, जो रुद्राध्याय पर ही स्वतंत्र रूग से लिखे गए हैं</p>
+<p>(१) श्रभिनव शङ्कर अथवा वङ्कटनाथ</p>
+<p>इस प्रन्थकार का रुद्रभाष्य वासीविलास प्रेस में सन् १९१२ में छपा था। उस के अन्त में लिख। है--</p>
+<p>श्रीमत्परमहंसपरिवाजकसार्वभौमश्रीमदद्वैतविद्या-</p>
+<p>इति प्रतिष्टापकश्रीमद्भिनवशङ्करभगवाता कृतं श्रीरुद्रभाष्यं संपूर्णम् ॥</p>
+<p>त्रार्थात्----यह रुद्रभाष्य अभिनव शङ्कर की कृति है।</p>
+<p>इस रुद्रभाष्य के हस्तलेख बड़ोदा और मैसूर में भी हैं । उन के अन्त का लेख निम्नलिखित प्रकार का है-</p>
+<p>श्रीपरमहंसपरिवाजकसार्वभौमश्रीमदद्वैतविद्याप्रति-</p>
+<p>इति ष्ठापकाभिनवशङ्कराचार्यसंचतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्द्रभगवत्पू- ज्यपादानां शिष्येण श्रीवेङ्कटनाथन विरचिते यजुर्वेदभाष्ये श्रीमदुद्रोपनिषद्भाष्यं संपूर्णम् ॥ '</p>
+<p>श्वर्थात्---श्री श्वभिनव शङ्कर-शिष्य वेङ्कटनाथ का रचा हुन्ना यजुर्वेदभाष्य में रुद्रोपनिषद् भाष्य समाप्त हुन्त्रा ।</p>
+<p>इस लख से संदेह होता है कि यह रुद्रभाष्य भी कभी किसी बृहद्</p>
+<p>५---देखो बड़ोटा का स्चीपत्र, ५० १२३ । कर चुके हैं। क्या यह वेङ्कटनाथ वही वेंकटरा तो नहीं है ? यदि किसी इस्तलेख में रुद्रभाष्यकार वेंकटनाथ का गोत्र मिल जाता तो इस प्रश्न का शीघ्र ही उत्तर मिल सकता था, परन्तु अभी तक यह बात मिली नहीं । इतना तो प्रतीत होता है कि यह भाष्य वेंकटनाथ का है आभिनव शंकर का नहीं ! मैसूर संख्या १८१७ और बडोदा ६४८१ में इस प्रन्थ का कर्ता वेंकटनाथ ही कहा गया है।</p>
+<p>काल</p>
+<p>यह वेंकटनाथ अपने भाष्य के अन्त ने लिखता है-</p>
+<p>जातिस्मरत्वादिफलप्रभेदाश्च रुद्रकल्पार्श्ववादिषु प्रपञ्चिताः द्रष्टव्याः ।</p>
+<p>श्रर्थात् --- जातिस्मरत्वादि फलभेद इद्रकल्प श्रौर महार्गवादि में कहे गए देखने चाहिएं</p>
+<p>यह महार्गाव विश्वेश्वर के महार्गाव के सिवा दूसरा नहीं है। विश्वेश्वर का काल संवत् १४२० के समीप है । श्वतः उसे उद्धृत करने वाला वेंकटनाथ संवत् १४५० के पश्चात् ही हुन्ना होगा</p>
+<p>भाष्य</p>
+<p>इस भाष्य में रुद्रमन्त्रों का भाष्य करने से पहले प्रन्थकार ने एक लम्बा उपोद्धात लिखा है। उस में भट्टभास्कर का प्रमाश भी दिया गया है। र</p>
+<p>दूसरे ग्रनुवाक के भाष्य में लिखा है---</p>
+<p>इति प्राचीनव्याख्यानमनेन निरस्तम्-</p>
+<p>श्वर्थात्---इस से प्राचीन व्याख्यान का खराडन हो गया है । यह प्राचीन व्याख्यान कोन सा है?</p>
+<p>वेंकटनाथ इस भाष्य में कई स्थानों पर सामवेद की श्रुतियों को उद्धत बरता है। मुद्रित संस्करण के पृ० ७६ पर वह लिखता है---<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">2</a></sup></p>
+<p>साम रेदे-विरूपात्तोऽसि दन्ताञ्जिः-इति प्रस्तुत्य-त्वं देवेषु बाह्य गोऽसि श्रद्दं मनुष्येषु । ब्राह्य गो वै ब्राह्य गमुपधावति उप त्वा घाव।नि इति प्रपदबाह्यगुश्रुतेः ।</p>
+<p>यह प्रपद ब्राह्मण स्वल्प पाठान्तर से मन्त्रबाह्मण २ ४ ६॥ का पाठ है ।</p>
+<p>मुद्रित संस्करएा के उपोद्घात में बाल-सुब्रह्मएय ने लिखा है कि यह भाष्य रुदार्थ को साय ए से अधिक खोलता है और कई स्थानों पर इस में सायएा का खराडन भी है।</p>
+<p>हम निश्चय से नहीं कह सकते कि वेंकटनाथ अमुक स्थान में सायग का ही खरडन करता है।</p>
+<p>(२) श्रहोबल</p>
+<p>इस भाष्य के हस्तलेख तजार, एशियाटिक सोसायटी कलकत्ता आरे बड़ोदा में हैं । बड़ोदा के कोश में इस टीका का नाम कल्पलता लिखा है । तजोर के कोश से निम्नलिखित बातों का ज्ञान होता है---</p>
+<p>त्रहोबल महामहोपाध्याय नृसिंह का पुत्र था। वह भास्करवंशी था। उस ने रुद्राध्याय का श्राधिक विस्तृत व्याख्यान श्रापनी न्यायमहामणि में किया है। यह भाष्य श्लोकरूप है।</p>
+<p>सम्भव है कि श्रहोबल ने एक गद्यरूपभाष्य भी लिखा था। कलकत्ता का हस्तलेख उसी का प्रतीत होता है।</p>
+<p>(३) हरिदत्त मिश्र</p>
+<p>इस भाष्य का एक हस्तलेख एशियाटिक सोसायटी कलकत्ता में श्रीर दूसरा केम्बिज यूनिवार्सेटी के पुस्तकालय में है। यह कठ या चारायणीय संहितास्व इंद्र का भाष्य प्रतीत होता है।</p>
+<p>(४) बेखोराय = सामराज</p>
+<p>वेगोराय कारवशाखाध्यायी था। उस के पिता का नाम नरहरि था। उस के प्रन्थ का एक हस्तलेख पूना में है। वह संवत् १७२३ का लिखा हुन्ना है।</p>
+<p>(४) मयूरेश</p>
+<p>मयूरेश के प्रन्थ का एक हस्तलंख हमारे पुस्तकालय में है और दूसरा पूना में । पूना के सन् १९१६ के सूची के पृ० ३७० पर इस का कर्ता कैवल्येन्द्र का शिष्य लिखा गया है। हमारे कोश पत्र मक पर लिखा हैं-</p>
+<p>युगगुगुरसभूमिभूषिते शालिवाहे</p>
+<p>विकृति शरदि चैत्रे शुक्लपत्ते चतुर्थ्याम् ।</p>
+<p>मुनिमुनिकुलजातश्रीमयूरेशनामा-</p>
+<p>लिखदिदमतिगूढं रुद्रभाष्यं समीच्य ॥</p>
+<p>अर्थात्--- शक १६३४ में मयूरेश ने यह आतिग्रूढ रुद्रभाष्य रचा ।</p>
+<p>(६) राजहंस सरस्वती</p>
+<p>यह भाष्य शक १६६३ में लिखा गया था। इस का एक कोश बड़ोदा में है। राजहंस सरस्वती महीघरमाध्य से सहायता लता है।</p>
+<p>पक त्रज्ञात रुद्रभाष्यकार</p>
+<p>एशियाटिक सोसायटी कलकत्ता के नवीन सूचीपत्र पृ० ४२६ पर रुद्रभाष्य का एक कोश सचिविष्ट है। उस कोश में उस के कर्ता का नाम नहीं लिखा। ऐसा ही एक कोश पूना के सन् १९१६ के सूची पृ० ३७६ पर दर्ज है। नई संख्या उस की ४३० हैं। इसी प्रन्थ का एक तीसरा कोश तजोर के नये सूचीगत्र के पृ० ४६१ पर दर्ज है। बड़ोदा और तज़ोर के सुचीपत्रों में भी इस के कर्ता का नाम नहीं दिया गया।</p>
+<p>इन के अतिरिक्त भवानीश क्कर के भाष्य का एक हस्तलेख बड़ोदा में है। तखोर में भी एक दो और भाष्य हैं जिन के कर्ताओं का नाम अज्ञात है।</p>
+<p>अनन्त के कारवभाष्य का उन्नेख पृ० १००-१०२ तक हो चुका है । उसी श्रानन्त ने कात्यायन के स्मार्तसूत्रान्तर्गत मन्त्रों का भाध्य भी किया है । इस का एक कोश एशियाटिक सोसायटी के पुस्तकालय में है। वह संवत् १७२१ का लिखा हुआ है। अनन्तकृत प्र-थों का यही सब से पुराना कोश अभी तक मेरी दृष्टि में आया है। यह २६० वर्ष पुराना है। इस कोश के अन्त में इस की निर्माण तिथि दी हुई है। परन्तु है वह अत्यन्त अस्त व्यस्त दशा में---</p>
+<p>शाके [ वसु ] वसुषद्क प्रथमाङ्कपरामिते १६== ।</p>
+<p>ग्रन्थोऽयं निर्म्मितः काश्यामनन्ताचार्यधीमता ॥</p>
+<p>इस श्लोक में यदि १६८८ शक माना जाए, तो यह श्रर्थ हास्यजनक प्रतीत होगा। संवत् १७२१ में जिस प्रन्थ की प्रतिलिपि की गई हो, उसका मूल राक १६८८ में नहीं लिखा जा सकता। क्या १६८८ से विकम संवत् का महण करना चाहिए ? यदि ऐसा हो तो सम्भवतः यह कुछ संगत हो सकता है । अनन्त-रचित करावकराठाभरण का एक हस्तलंख कवीन्द्राचार्य की सूची में है। उसकी संख्या ५३२ है। कवीन्द्र लगभग ३०० वर्ष पुराना है। इससे प्रतीत होता है कि अनन्त ३०० वर्ष का अथवा इस से कुछ पूर्व का हैं। स्मार्तमन्त्रार्थदीपिका में कई शाखाओं के मन्त्र होंगे।</p>
+<p>हररात की कूष्माराडप्रदीपिका</p>
+<p>इस के दो कोश पंजाब-यूनिवर्सिटी के पुस्तकालय में हैं। एक की संख्या है ६५ और दूसरे की ७१५। यह व्याख्या उवट के आधार पर लिखी गई है। इसका प्रथम श्लोक निम्नलिखित है---</p>
+<p>उवटादीन् मन्त्रभाष्यान् परीदय च पुनः पुनः ।</p>
+<p>प्रथ्यते हररातेन कृष्माएडस्य प्रदीपिका ॥१॥</p>
+<p>संख्या ७१४ के कोश का अन्तिम भाग त्रुटित है। संख्या ६४ का</p>
+<p>२ - सं० ६४ के कोश का पाठ यहां पापशमनी है। कोश संवत् १९०६ का लिखा हुआ है। उस के पत्र १क पर कातन्त्रवृत्तिभाष्य, पत्र ७ख और १०ख पर रायमुकुटी [ अमरकोशटीका ] और पत्र ६ख पर तनादिवृत्ति उद्धृत हैं । रायमुकुट आदि को उद्धृत करने से इस प्रन्थ का कर्ता संवत् १५०० के पश्चात् का है।</p>
+<p>भवदेव</p>
+<p>भवदेव नामक एक ग्रन्थकार ने भी षडङ्गरुद्र की व्याख्या की है। इस का एक हस्तलेख पंजाब यूनिवर्सिटी लाहौर के पुस्तकालय में है। तीसरा स्त्रीर चौथा श्लोक नीचे लिखे जाते हैं---</p>
+<p>भवदेवगुरोर्नत्वा पदपंकेरुहद्वयम् ।</p>
+<p>भवदेवः षडंगस्य व्याख्यां प्रकुरुतेऽधुना ॥३॥</p>
+<p>उवटादिभिरुत्कृष्टैः परिडतैः स्वगुरुक्रमात् ।</p>
+<p>या व्याख्या कल्पिता प्रायस्तामेव कल्पयाम्यहम् ॥४॥</p>
+<p>श्रर्थात्-भवदेव गुरु के चरणकमलों को नमस्कार कर के श्रब भवदेव षडङ्ग की व्याख्या करता है। उवट आदि पुराने आचार्यों ने गुरुपरम्परा से जो व्याख्या लिखी है, प्रायः उसी के अनुसार यह व्याख्या है।</p>
+<p>इसी भवदेव ने शुक्ल-यजुर्वेद पर एक भाष्य रचा था। उस का एक त्रुटित प्रन्थ कीन्स कालेज काशी के पुस्तकालय में है। २ उस के सम्बन्ध में हमारे मित्र पं॰ मङ्गलदेव शास्त्री अ।ने २१ मार्च सन् १९३० के पत्र में लिखते हैं---</p>
+<p>‘‘शुक्त यजुर्वेद पर भवदेवमिश्र का भाष्य अमंपूर्ण है। आरम्भ और अन्त के अनेक पत्रे नहीं हैं। ये भवदेवमिश्र मैथिल थे। कृष्णदेव के पुत्र और भवदेव ठक्कुर के शिष्य थे। आफ़ेल्ट के अनुसार सन् १६४६ के लगभग हुए थे। 3 उदाहरणार्थ ७म अध्याय के अन्त में लिखा है---</p>
+<p>१---संख्या ४४७१।</p>
+<p>इति मैथिलसन्मिश्रश्रीकृष्ण्देवतनयमहामहोपाध्यायसट्रक्कुर- श्रीभवदेवप्रियशिष्यमहामहोपाध्यायाभिनवाचार्यसन्मिश्रश्रीभवदेव- कृतायां संहिताव्याख्यारलमालायां सप्तमाध्यायव्याख्यारलं ।</p>
+<p>२ १वें ऋध्याय के आरम्भ में वह यह भी कहता है --- एष श्रीभवदेवपंडितकविर्गंगातीरे पट्टने व्याख्यानं कुरते .....</p>
+<p>इस लेख से ज्ञात होता है कि भवदेव के गुरु का नाम भी भवदेव था। वह गङ्गातटवर्ती पट्टन नगर में रहता था । उस की टीका का नाम रत्नमाला है। आफेख्ट उस के रेच हुए कई अन्य प्रन्थों का भी नाम लिखता है ।</p>
+<p>षडङ्ग भाष्य भी इसी भवदेव का है जसा भवदेव स्वयं स्वीकार करता है, यह भाष्य उवट भाष्यानुसारी है</p>
+<p><em>Scan pages 121–142 of the <a href="https://archive.org/details/wg830">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p125-1">
+<p>३--- रुद्रमाष्य ५० ५४।</p>
+<p>४---- रुद्र साध्य पृ० ७३ ।&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>१----यइ पाठ बड़ोदा के कोश का है । मुद्रित पाठ इस से कुछ मिन्न है ।&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. आचार्य स्कन्द्स्वामी">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. आचार्य स्कन्द्स्वामी
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. तृतीय अध्याय / सामवेद के भाष्यकार">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

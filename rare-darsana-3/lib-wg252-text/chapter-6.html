@@ -1,0 +1,548 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg252-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. पञ्चमोऽध्यायः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1936 -Panchbhoot Vigyanam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+पञ्चभूत-विज्ञाने
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. पञ्चमोऽध्यायः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. षष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. त्रयोदशाऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: पञ्चमोऽध्यायः<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 पञ्चमोऽध्यायः<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>६ तत्त्वं हि जनयेत कार्यं स्वयं न जन्यतेऽन्यतः ॥</p>
+<p>तत्त्वं कुर्वत स्वकं कार्यं स्वस्वरूपं न मुञ्चति ॥</p>
+<p>आयतनादिकं कार्यों विभिन्नं कारणीद् ध्र वस् । ७ नियतेनानुपातेन तत्त्रसंश्लेपणं सदा ॥</p>
+<p>एतेषां लत्त्रणानां युकायुक्तत्वं विचार्यः युक्तिसिद्धानि लच्चगान्येलिमेण्टसंज्ञकेष्वपि घटन्ते नवेति विचारयामः ।</p>
+<p>(४) एक तत्त्य का स्वभाव, गुए, धर्मादि दूसरे तत्त्व के गुए धर्मादि से सर्वदा भिन्न होंगे।</p>
+<p>(४) प्रवत्त शक्ति की सहायता को छोड़कर तत्त्व के सूदमांश को काई भी नहीं तोड़ सकता। ः (१) तत्त्व दूसरें यो सिकों को उत्पन्न करता है किन्तु स्वयं किसी से उत्पन्न नहीं होता एजव कोई तत्त्व किसी कार्य को उत्पन्न करता है तब भी वह तत्त्व अपने स्वरूप को नहीं छोड़ता किन्तु कारण में विद्यमान आयतन, गुरुत्व आदि की अपेता कार्यु में विभिन्न प्रकार के आयतन गुरुत्व आदि उत्पन्न होते हैं।</p>
+<p>(७) तत्त्वों का संश्लेषण ( रासायनिक मिलन ) किसी निश्चित \: अनुपात में ही हो सकता है। 😁<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">1</a></sup></p>
+<p>तत्राद्ये लत्त्राणे यथाशक्तिपदमेव तत्त्वज्ञानवाधक प्रयुक्तं, तथाहि-यस्य यौगिकत्वं युक्रितर्कसिद्धं तस्य विरले- पणे येषां सामर्थ्यं नास्ति तेपामेव अल्पसामध्य सिध्यति नैतावता यौगिकस्य मूलभूततेति । तथोत्तरार्धमपि लच्च एस्य व्यर्थमेव । तथाहि-विश्लेपणात् सजातीयो विजातीयो वा सारो निर्शच्छतु नास्ति तत्र वैशिष्टचम् । यस्य विभागो विश्ले- पर्णं वा सम्भवति तस्य अनेकावयवत्वाजन्यत्वं, जन्यं च ञादिकारणमिति युक्तितर्कादिविरुद्धमेव । तस्मात्-</p>
+<p>“विश्लेपणं विभागो वा पुनय स्य न जायते । एता-</p>
+<p>प्रथमलत्त्रण में यथाशक्ति पद का प्रयोग सत्यज्ञान का वाधक है; क्योंकि जो द्रव्य युक्ति-तर्फादि से यौगिक सिद्ध होता है उलका विश्लेपण करनेमें सामर्थ्यहीन, स्वयं शक्तिहीन सिद्ध होता है किन्तु इससे यौगिक द्रव्य मूल भूत नहीं मन सकता। लन्गा का उत्तरार्ध भी निरर्थक है क्योंकि विभाग या विश्रे पण से विजातीय या सजातोय सार निकलने में कुछ वैशिष्टय नहीं है। जिसका विभाग वा विश्लेपण हो सकता है वह अपने अवयवों से वना होने से जन्य ( उत्पत्तिशील ) है। जन्य</p>
+<p>आदिकारण कहना युक्तितर्क-विरुद्ध है। अतः द्रव्य को जिसका फिर विभाग या विश्हे पए नहीं हो सकता इतना ही लज्ञण पर्याप्त है। प्रत्यचमात्र के ऊपर विश्वास करने वाले जब वन्मात्रमेव लच्चणं पर्याप्तमासीत् । प्रत्यच्चमात्रविश्वासिनो यावन्न पश्यन्ति तावद् युक्तिंतर्कादिसिद्धमपि सिद्धान्तं न विश्वसन्ति तस्मादेषां परिकल्पना अति चंचला नैव विश्वसनीया । तथा चोक्रस्-</p>
+<p>स्वशक्तिगर्वितानां हि युक्तितर्कावमानिनाध् ।</p>
+<p>कल्पनां विश्वसेन्नैव सर्वदेवातिचञ्चलास् ॥</p>
+<p>द्वितीयलत्त्रणे—स एव परमः सूच्मः परमाणुर्यास्य पुनर्विभेदः कथमपि न सस्भवति यस्य विभागी विश्लेषणं वा सम्भवति जन्यं तत्, न मूलकारणं, तक अपनी आंखसे नहीं देखते तब तक युक्ति-तर्क-सिद्ध-सिद्धांत को भो विश्वास नहीं करते अत: इनकी परिकल्पना ( Theory ) छत्यन्त चंचल होने से विश्वास योग्य नहीं होतो छतः कहा गया है कि जो लोग युक्ति तर्क की अवमानना करके केवल अपनी शक्ति से गवित होते हैं उनकी कल्पना भी सर्वदा अत्यन्त चंचल होती है अतः उस पर विश्वास नहीं करना चाहिये।</p>
+<p>द्वितीय लत्त्रण में--जिसका विभाग या विश्ठेषण किसी प्रकार से न हो सके उस परमसूदम द्रव्य को परमागु कहते हैं। जिसका विभाग या विश्लेषण हो सके वह जन्य द्रव्य है अतः वह मूल कारण नहीं वन सकता । मूल कारण उसको कहते हैं जिसकी स्रलकारणं हि तटुच्यते यस्योत्पत्तिरेव न सम्भवति तस्मादत्र लच्च तत्त्वानामिति मेदवोधिका पष्ठी न युज्यते किन्तु ‘‘तत्त्रं तु परमः सूच्मो हाणुरेव भवेद्ध्र वम्” इत्येवं लच्चरामुक्त्वा परमारारेव मूलकारणं तजानि मौलिकानि विजातीयमेलिकजानि यौगिकानिइति वाच्यमासीत्।</p>
+<p>तृतीये लच्चे -- परमाण्रनामेकावयवानामदृश्यानां धिभिन्नायतनत्वे प्रमार्गं किंचिन्नोपलभ्यते, परमाणुद्रय-</p>
+<p>हचगुकेषु हचगुक-त्रयजातेषु तद्धिकद्रचणुक जातेषु उत्पत्ति नहीं हो सकती उनतः इस लत्त्रण में "तत्त्वोंका" इस प्रकार अन् वोधिका पट्टी विभक्ति प्रयुक्त नहीं हो सकती अर्थात् 'तत्त्रों का परम सूर्म अगु होगा' यह न कह कर 'परम सूर्म अगु ही तत्त्व है' ऐसा कहना चाहिए। इस प्रकार परमाणु ही भूत होने से सूल ट्रव्य सिद्ध होते हैं और सजातीय परमाणु से उत्पन्न ट्रव्य को मौलिक और विजातीय मौलिक या यौगिक से उताझ द्रव्य को यौगिक या पांचभौतिक कहना चाहिये।</p>
+<p>तृतीय लत्त्रण सं—सव ही परमाणु एकावयवविशिष्ट श्रीर छादृश्य हैं इसलिये जनके आयतनों की विभिन्नता अथवा समानता में कोई प्रमाश नहीं मित्तता किन्तु दो परमाशुत्रों से उतान द्रय- गुक में, तीन या अधिक द्वखणुकों से उत्पन्न त्रसरेणु में तथा इससे भी स्थूल पांचभातिक द्रव्यों में आयतन भेर होता ही है जातेषु च त्रसरेगुपु ततोऽपि स्थूलेषु च पांचभौति- केषु भवत्येवायतनभेदः किल्त्वायतनभेदस्य भौतिकधर्मस्य भूतलत्त्रणे समावेशों न युज्यते ।</p>
+<p>एवं गुरुत्वस्य स्वरूपं विचार्यते चैद्रगगम्यते महा- प्रलये सर्वेपामेव जन्यानां विनाशे संजाते नित्याः परमार्गव एवावशिष्यन्ते, तदानीं कस्यचिद् गुरुत्वं लघुत्वं वा निश्चेतुं - न शक्यते । सृष्टिदशायामधुना पृथिव्या माध्या- कर्षेणवशाद् गुरुत्वलघुत्वे आपेत्तिके परिगएयेते । तथाहि-यस्मिन् वह्वयवे जन्ये द्रव्ये नियतपरिमिते स्थाने द्विशतसंख्यका अवयवाः घनसन्निविष्टास्तिष्ठन्ति क्योंकि आयतन मेद भौतिक का धर्म है, भूत का धर्म नहीं, घ्यतः भूत के लत्त्रण में उसका समावेश नहीं हो सकता ।</p>
+<p>इस प्रकार गुरुत्व के स्वरूप पर विचार करने से माऌम पड़ेगा कि महाप्रलय में सब ही जन्य द्रव्य नष्ट हो जाते हैं केवल नित्य परमाणु अवझिष्ट रह जाते हैं। उस समय फिसी के गुरुत्व या लघुत्व का निश्चय नहीं हो सकता । श्चब सृष्टि काल में पृथिवी के माध्याकर्षण द्वारा आपेत्तिक गुरुत्व और लघुत्व की कल्पना की जाती है। गुरूत्व की कल्पना इस प्रकार से की जाती है कि जिस बहु-ग्रवयव-विशिष्ट जन्य द्रव्य में नियत परिमित स्थान में</p>
+<p>यदि तावत्परिमिते स्थाने शतसंख्यका अवयवा</p>
+<p>विरलसन्निविष्टास्तिष्टन्तीति । तत्रापि यस्य यावत् सूच्म-</p>
+<p>द्रव्यतोलने शक्तिरस्ति सं तथेव सूच्मं द्रव्यमेककं</p>
+<p>कृत्वाऽन्येपासापेत्तिकं गुरुत्वं वर्श्यति । अधुना तु</p>
+<p>परीच्कैः हाईड्रोजन्संज्ञकस्य अपवनयवमेटमारख्यमेककं</p>
+<p>छत्वा आसाविकगुरुत्वं गएयते ततः सूच्मस्य तेजस</p>
+<p>ईथराख्यस्य व। गुरुत्वमिलेक्ट्रोन्संज्ञके च विद्य-</p>
+<p>दोशत व्यवयव वनसन्निविष्ट होकर रहते हैं उसका जितना</p>
+<p>गुरुत्व साना जाता है उससे छेवल आधा गुरुत्व होगा यदि उतने ही</p>
+<p>स्थान में केवल सौ अवयव विरलसनिविष्ट होकर रहे। इसमें भी</p>
+<p>देखा जाता है कि जो जितन सूचम द्रव्य को तौलने की शक्ति रखता</p>
+<p>है वह उतने ही सूदन हुटन को एकक (Unit) मान कर अन्य द्रव्यों के आपेचिन गुरुत्व का निर्णय करता है। आधुनिक वैज्ञानिक हाईड्रोजन् के एटम् ( Atom ) नामक अगु- अवयव को एकक सान कर जागाविकगुरुत्व (Atomic Weight) की गराना करते हैं इसलिये उससे सूदम, तेज, ईथर आदि के गुरुत्व को तोल नहीं सकते और इलेक्ट्रोन् (Electron) में गुरुत्व सानने पर भी उसकी गराना नहीं कर सकते । यदि मानमपि कदाचित् सन्तोलनयन्त्रस्येतोऽप्युकतिः स्यात्तदा तेजः- कण ईथराख्यस्य इलेक्ट्रोन्संज्ञकस्य कणोवाधिकरिष्यत्ये ककस्थानमिति नैतावता भौतिकधर्मेश भूतलचर्ग दूषयितु युज्यते ।</p>
+<p>एवं घनत्वमपि बह्ववयवेषु स्थूलेष्ववयविष्ववयवा- नां घनसन्तिवेशं विरलसन्तिवेशं वा प्रकाशयति । तस्मादेषो- ऽपि भौतिकधर्मो भूतलचर्ण दूपयितुं न शक्नोतीति ।</p>
+<p>यत्तु सर्वेपामेव तत्त्वानां रूपवत्त्वमिहोच्यते, तद्प्ययुक्तमेव। तथाहि-सर्वतत्त्वानां रूपवत्त्वं तदारव्धैः पंचभिरेवेन्द्रियैः कभी सन्तोलनयन्त्र ( Scale ) की इससे भी उन्नति हो जाय तो तेज के कण, ईथर के कण या इलेक्ट्रोन् एकक के खान को अधिकृत करेंगे। ऐसे भौतिक द्रव्य के धर्म से भूत लच्चा को दुष्ट करना ठीक नहीं है ।</p>
+<p>इस प्रकार चनत्व भी वहु-स्वयव-विशिष्ट द्रव्य के अवयवों के घनसचिवेश अथवा विरत-सचिवेश को बताने वाला है।</p>
+<p>त्रातः बह भी भौतिक का धर्म है इससे भूत के लच्गा को दुष्ट</p>
+<p>करना ठीक नहीं है।</p>
+<p>सब ही तत्त्वों में रूप को मानना भी युक्ति विरुद्ध है क्योंकि</p>
+<p>'तत्त्वमेकं सदाभिज' स्वभावगुरातोऽन्यत' इति वच्यमार्ग</p>
+<p>लच्यां तच्यानां न घटते, सर्वेपां रूपवच्वेनैकगुरात्वात्</p>
+<p>हक्तपीतनीलाद्यो रूपमेदा एव गुरामेदास्त शब्दस्पर्श-</p>
+<p>रूपाद्य इति । तस्माचजुपः प्रधानोपादाने तेजसि एव</p>
+<p>रूषसन्वेषु अतेषु शब्दादयो गुर्णास्तिषठन्तीति वोध्यम्।</p>
+<p>तथा चोक्तम्—</p>
+<p>परयतां नेत्रसात्रेण अस एवंविधो भवेत्।</p>
+<p>सब ही तत्त्वां से रूप होता तो तत्त्वों से उत्पन्न पांचों इन्द्रियों से</p>
+<p>रूप दिखाई क्यों नहीं देता ? यह तो पहिली विप्रतिपत्ति है।</p>
+<p>दूसरी विप्रतिपत्ति यह है कि “एक तत्त्वके गुराधर्म दूसरे तत्त्वके</p>
+<p>गुण्धर्भ से सबदा सिन्न हैं” यह आमिम लन्गा भी ठीक नहीं होगा</p>
+<p>क्योंकि सब ही तत्त्वों से इप होने पर सब एक गुरा वाले हो जाते हैं। लग्ल, मीला, रंगा आदि रूप के भेद हैं गुए के भेद नहीं गुग के सेंद तो शब्द, रन्भ, रूप आदि हैं। इसलिये चक्षु के प्रधान उपादान तेझ में ही रूप है, अन्यात्य भूतों में शब्द, स्पर्श</p>
+<p>সাৱ হা आदि गुएए रहते हैं ऐसा सानना ठीक है। अतएव कहा गया है</p>
+<p>संयोग, कि केवल जुछ से देखन वाले की इस प्रकार अम होता ही है,</p>
+<p>इन्ट्रियों से किंड पांचों इन्द्रियों से प्रत्यक्त करने वालों को ऐसा अम नहीं हो</p>
+<p>मादि गुए</p>
+<p>शाहर स्वर्गाहि सकता ।</p>
+<p>श्रवान्तर जाति</p>
+<p>जाता है कि रा</p>
+<p>आयतः</p>
+<p>न त्वसौ सम्भवेन्नूनं पंचेन्द्रियावलोकिनाम् ॥</p>
+<p>चतुर्थे लत्त्रणे-गुणशब्देन बहिरिन्द्रियग्राह्याः विशेषगुणाः शब्दस्पर्शरूपरसगन्धा एवावगन्तव्याः । साधारणगुणानां संयोगविभागगुरुत्वपरिमाणादीना अनेक- भूतनिष्ठत्वात् । शुक्लादयो न गुगामेदा रूपमेदा एव ते । गुणत्वजातिमत्त्रं शब्दोदीनां शुक्कादीनां च गुणत्वावान्तरजाति मन्त्रसिति ध्येयस् । उक्तं हि-</p>
+<p>पंचैत्रायतनान्येवं शब्दादीनां प्रथक् पृथक् ।</p>
+<p>शुक्लाद्यायतनानां तु संख्यता न हि दृश्यते ॥ इति । पंचमे लत्तगो-</p>
+<p>च रुर्थलव्या में-गुग शब्द से श्रोत्रत्वगादिवहिरिन्द्रय से आहा शब्द, स्पर्श, रूप, रस और गन्ध को समझना चाहिए। संयोग, विभाग, गुरुत्व, प'रमाण आदि साधारण गुए जो अनेक इन्द्रियों से जाने जाते हैं वे अनेक भूतों में रहते हैं। शुक्त, नील छादि गुगा के भेद नहीं हैं किन्तु रूप के भेद हैं। गुगात्व जाति शव्द स्पर्शादि में है और शुक्लत्व नीलत्वादि जाति रूपत्व की अवान्तर जाति हैं इस पर ध्योन देना चाहिए। इसलिए कहा जाता है कि शब्दोदि पांच गुर्गों के आकाशादि पृथक् २ पांच श्रायतन हैं किन्तु शुक्लादि के आयतन असंख्य हैं।</p>
+<p>वलवत्या हि शक्त्यापि यस्य भेदो भवेत् पुनः ।</p>
+<p>जन्यं तदेव विज्ञेयं न मूलं हि मनीपिभिः॥</p>
+<p>तस्माद्विश्लेपणं यस्य केनापि न भवेत् पुनः ।</p>
+<p>तस्य मुलत्वमारव्यातं तत्तत्त्वं भूतमेव तत् ॥</p>
+<p>पण्ठलच्राणे-जन्यद्रव्यं सूत्रवेत्रादिवत् कथंचित् कारणमपि न भूत भवितुमईति । उत्पत्तिविनाशरहित- सेव सूलकारणं अवेदिति प्राक् प्रतिपादितमेव । मूल- कारणस्य नित्यत्वाद् यथा तस्योत्पत्तिर्न कुतोऽपि तथैव</p>
+<p>पंचमलन्ए में-प्रवत शक्ति से भी जिसका विभाग वा विश्लेपण हो सके वह पदार्थ जन्य ही होगा मूल ट्रव्य नहीं हो सकता, छतः कहना पड़ेगा कि जिसका विभाग वा विश्लेपण किसी प्रकार से नहीं हो सकता वही मूल है, वही तत्त्व है और वही भूत है।</p>
+<p>पण्ठलन्गा सें-जन्य द्रत्र्य सूत्र चेत्रादिवत् कभी किसी का कारण हो सकता है किन्तु भूत नहीं हो सकता। यह तो पहिले ही सिद्ध किया जा चुका है कि उत्पत्ति-विनाश रहित द्रव्य ही मूल कारण हो सकता है। मूल कारण नित्य है इसलिए जैसे किसी से उसकी उत्पत्ति नहीं हो सकती ऐसे ही कार्य को उत्पंत्र करते हुए भी नित्य द्रव्य का नाश नहीं हो सकता । इस लच्च ग कार्यं जनयते। नित्यस्य मूलकोरणस्य स्वरूपनाशोऽपि नैव सम्भवति । एतल्लच्छास्योत्तरांशवर्शितोऽर्थो भौतिकाझौति- कोत्पत्तावेव सम्भवति न भूताङ्गौतिकोत्पत्तौ । यतो विशि- प्टायतनादयो यौगिकानां धर्माः भूतलत्त्रणे न प्रवेशमई- न्तीति प्रागेव प्रतिपादितम् ।</p>
+<p>सप्तमे लच्च न्यादिकारणस्यैव तत्त्रसंज्ञा भूत संज्ञा च वाच्येति प्राक् प्रतिपादितम् । तत्रादिकारणं- नित्यमतः परमागुरूपमपि वाच्यमेव मध्यमपरिमा- णानि जन्यानि नित्यानि इति युक्तितर्कादिविरुद्धमेव। परमार्ग्युनामेव तत्त्वत्वे विजातीयद्वचग्रुकादिकमेग्णैव के उत्तरार्ध में वर्णित अर्थ, भौतिक से भौतिक की उत्पत्ति में ही लागू हो सकता है किन्तु भूत से भौतिक की उत्पत्ति से यह अंश संगत नहीं होता है। क्योंकि विशिष्ट आयतन आदि भौतिक ट्रव्य के धर्म हैं इसलिए भूत लत्त्रण में उसका समावेश नहीं हो सकता है इसका वर्णन पहिले ही किया है।</p>
+<p>सप्तम लत्तण में---आदिकारण की ही तत्त्वसंज्ञा और भूतसंज्ञा होनी चाहिये यह पहिले ही लिखा है। आदि कारण को नित्य</p>
+<p>श्रतएव परमाखु स्वरूप ही कहना पड़ेगा क्योंकि मध्यम परिसाख द्रव्य जन्य और अनित्य हैं यह तो युक्ति तर्क से सिद्ध हुआ है । संश्लेपगां युक्तिसिद्धं भवितुमईति । विजातीयेन संश्लेपगां तु स्थूलानामेव यतो विजातीयपरमाखवारब्धे स्थूलेऽपि शन्धादीनामुत्पत्तिर्न सम्भवतीत्यादि प्रागेव युक्तया प्रतिपा- दितम्। तस्मात्तत्वलत्त्रणे ‘‘नियतेनानुपातेन संरलेपणं भवेत् सदेति" नियमो न वक्तुं शक्यते । स्थूलानां केपांचिद् भौतिकानां कदाचिन्नियतानुपातेन संरलेपणं ट्रयते कदा- चिच अनियतानुपातेन यथा कजल्यादाविति। अतरचोक्रम् ।</p>
+<p>नियतेनानुपोतेन स्थूलसंश्लेपणं कचित । यदि केवल परमाखु को ही तत्त्व साना जावे तो स्वजातीय इ.च.छ- कादि कम से ही उलका संश्लेपए (मिलन) युक्ति सिद्ध हो सकता है विजातीय के साथ संश्लेपण केवल खूब ट्रव्य का ही हो सकता है क्योंकि विजातीय परमाखुओं से उत्पन्न स्थूल द्रव्य सें भी गन्धादि की उत्पत्ति नहीं हो सकती इसको पहिले ही युक्ति से सिद्ध किया है। इसलिए तत्त्व के लत्त्रण में नियत अनुपात से तत्त्वों का संश्लेपए होगा ऐसा नियम नहीं कर सकते हैं। इछ स्थूल भौतिक द्रव्यों का संश्लेषण कभी तो नियत अनुपात से होता है ऐमा देखा जाता है कहीं अनियत अनुपातसे भी संश्लेषण देखा जाना है जैसे पारा श्रीर गन्धक के संश्लेषण में कुछ अनु- पातका नियम नहीं है। अतएव कहा गया है कि स्थूल द्रव्यों का</p>
+<p>संश्लेपे परमाखनां द्रचगुकादिकमों मतः ॥ इति</p>
+<p>एषु सप्तषु लत्त्रगोप्वेकमपि वैज्ञानिकपरिकल्पितानामे- लिमेएटसंज्ञकानामव्याप्त्यतिव्याप्तिरहितं लत्त्रणं न भवि- तुमईति । तथाहि-हाईडोजनाख्यस्य सूचमांऽशो सालिकुला- भिधो द्वाभ्यामेटम्संज्ञकाभ्यामारभ्यते । एटमाख्योऽएवव- यवोऽपि विरुद्धगुर्णादियुक्ताभ्यामिलेक्टोन</p>
+<p>प्रोटोन् संज्ञकाभ्यां विजातीयाभ्यामेवारम्यते । न्यूंट्रीन् प्रसृतयो-</p>
+<p>सूच्मतमाः पदार्था उपादानेषूपलभ्यन्त इति डन्रोडपि संश्लेषण कहीं २ नियत अनुपात से होता है किंनु परमाखुओं का संश्लेषण तो द्वन्वगुकादि कम से ही होता है।</p>
+<p>इन सात लज्ञ मों में से एक भो वैज्ञानिक परिकल्पित ऐलीमेण्ट का अव्याप्ति और अतिव्याप्ति रहित लन्ए नहीं हो सकता । क्योंकि हाईडोजन (Hydrogen) संज्ञक का मोलिकुल (Molecule) नामक सूद्रम अंश भो दो एटंम (Atom) नामक</p>
+<p>अवयव से बनता है और वह एटम भो इलेक- क्षद्र ट्रोन ( Electron ) और प्रोटोन ( Proton ) नामक विरुद्ध गुए धर्म विशिष्ट दो विजातीय सूद्रमतर अवयवों से उत्पन्न होता है। एटम्के अन्दर न्यूट्रोन (Neutron) पोजीट्रोन (Positron) आदि और भी सूदम सूदम अवयव हैं यह तो बैज्ञानिकों ने ही वैज्ञानिकैरेव प्रतिपादितम् । एवं सर्वेपामेवैलिमेण्टसं ज्ञ- कानासेटमारूयस्याखुतरावयवस्य यौगिकत्वं प्रतिपादितम् । तस्मात् प्रथमलत्त्रणमेलिमेखटसं ज़केषु न घटते,</p>
+<p>घटते त्वस्मद्वर्शितेषु पंचसु भूतेष्विति ।</p>
+<p>एलिमेएटसंज्ञकस्य परमागुत्वेनाभिमतस्यैटमाख्यस्य परमसूच्मत्वं तावदेव अमकल्पितमासीत् यावदिलेक्टोनादि सं ज्ञकानामाविष्कारो नाभूदधुनात्वेटमार्ख्यस्यैलेक्ट्रोनादि सं ज्ञकापेत्त्वया स्थूलत्वसेव वैज्ञानिकैः प्रतिपादितम्, तस्माद् द्वितीयमपि लच्चासेलिमेएटसं ज्ञकेषु न घटते, घटते तु पंचभूतोष्विति । सिद्ध कर दिया है। इसलिए सब ही एलिसेएट और एटम् यौगिक द्रव्य हैं यह सिद्ध हो चुका है। इसलिए प्रथम लत्त्रण एलिमेण्ट में तो लोगू नहीं हो सकता है किन्तु हमारे वर्णित पांचों भूतों में ही प्रथम लत्त्रण ठीक लगता है।</p>
+<p>जिस एटम् को एलीमेएट का परमाखु कहा जाता है वह ही परम सूत्त द्रव्य है, ऐसा भ्रम तब तक था जब तक इलेकटोन् आदि का अविष्कार नहीं हुआ था । अव तो वैज्ञानिकों ने सिद्ध किया है कि इत्तेकटोन आदि से एटम स्थूल है इसलिए द्वितीय लत्त्रण भी एलिमेएट में ठीक नहीं लगता</p>
+<p>तृतीयं लच्तगां भूतानां लच्तगामेव न भवितुमहंतीति प्राक्प्रतिपादितम्, तथाण्येलिमेण्टसं ज्ञकस्यैतदपि निर्दोपं लच्तरां न भवति जन्यानां स्थूलानां सर्वेपामेव यौगिकानां मंचादीनामप्यायतनगुरुत्वघनत्वरूपशालित्वादतिव्याप्तं तत्र लच्चणमिति । एलिमेण्टसंज्ञकानां सर्वेषामेव रूपशा- लित्वाचतुर्थमपि लत्त्रगमेलिमेण्टसंज्ञकेषु न घटते, घटते तु शब्दाधेकैकगुरावत्सु परमारात्वरूपेषु पंचसु भृतेष्विति । पश्चमलचर्णमंपि भूतस्य न युज्यत इति प्रागुक्तमेव। है किन्तु पांच भूतों में ठीक २ लग सकता है।</p>
+<p>तृतीय लच्च भूत का लच्च तो नहीं हो सकता यह तो पहिले ही दिखाया है फिर भी एलिसेएट के लिए यह भी निर्दोष लच्तएा नहीं हो सकता क्योंकि सब ही जन्य स्थूल द्रञ्य जो यौगिक द्रव्य हैं यहां तक कि मंच आदिके भी आयतन, गुरुत्व, धनत्व और रूप हैं अत: उन सब में लच्या की म्रतिव्याप्ति हो जातो है। सब ही एलिमेएटों में रूप है तो चौथा लच्तएा भी एलिमेएट में नहीं लगता है किन्तु शब्द, स्पर्शादि एक एक गुर्ग विशिष्ट परमाखु में चतुर्थ लत्त्रग भी ठीक लगता है। तत्त्व का पंचम लत्त्रण भी मूल तत्त्वों में नहीं लग सकता यह तो पहिले सिद्ध किया है और यह भी बात है कि शक्ति की प्रवलता का भी निर्णय नहीं होता है। जिसको प्रवल शक्ति करके किंच शक्तेः प्रावल्यसपि न निर्णीयते । यामेकः प्रवलां शक्तिं मन्यते तामेवापरः साधारणीमिति सर्वत्र दृश्यते। प्रवल्लशक्तिमन्तरेण शर्करालवणादीनां सूच्मांशोऽपि न सिद्यते । ततोऽतिव्याण्तिदुष्टं हि लच्चर्णं पंचमं मतम् ।</p>
+<p>इलेक्टोनादिसंज्ञानामाविष्कारकैवेंज्ञानिकैरेवैलिमेएट संज्ञकानां जन्यत्वं प्रमागीकुतमिति पण्ठमपि लच्चग- सेलीमेण्टसंज्ञकेषु न घटते, घटते तु परमागुस्वरूपेषु पंचसु भूतेष्विति। अनादितत्त्वेषु परमागुस्वरूपेषु सप्तमं लच्चणं न घटत इति प्रागुक्तमेलिमेण्टसंज्ञकेष्वपि नैतल्लचगां सर्वत्र एक व्यक्ति मानता है उसी शक्ति को दूसरा कोई साधारण शक्ति समभता है, ऐसा सव जगह में देखा जाता है। प्रवल शक्ति के सिवा शर्करा लवण त्रादि के सूदमांश को भी तोड़ नहीं सकते हैं इसलिए पंचम लत्तरण भी अतिव्याप्ति दोष दुष्ट है।</p>
+<p>इलेकटोन् आदि के आविष्कारकर्ता वैज्ञानिकों ने ही एलि- सेंगट को जन्य ( उत्पत्ति झोल ) श्रीर विनाशी सिद्ध कर दिया है, इसलिए षण्ठ लत्त्रण भी एलिमेएट में नहीं लगता है किन्तु परमाणु स्वरूप पांचों भूनों में ठीक २ लगता है। अनादि तत्त्व परमाणु स्वरूप हैं उनमें सप्तम लज्ञण नहीं लग सकता है। एलि- मैं थर में भी यह लच्च सब जगह में नहीं लग सकता है क्योंकि घटते । तथाहि-पारदगन्धकयोः संश्लेपणमनियतेनैव मानेन भवितमर्हतीति प्रत्यच्चसिद्धमेव । तथा ताम्रवंगरजतादि धातूनां संश्लेषग्रेऽपि माननियमो नास्तीति सप्तममपि लत्त्तगामव्याप्तिदोषढुष्टमेव । वैज्ञानिकपरिकल्पितैरेव लच्रणैरेलिमेण्टसंज्ञकानां भूतत्वमपास्य यौगिकत्वं निर्णी- यते । वस्तुतस्तु पंचेन्द्रियग्राह्यत्वाच्छव्दादिपंचेन्द्रियार्था- श्रयत्वाच पांचभौतिकत्वमेवैलिमेण्ट संज्ञकानामिति बोद्ध- व्यम् ।</p>
+<p>एलिमेण्टसंज्ञकानि पंचेन्द्रियार्थाधिष्ठाना-</p>
+<p>ननु पारद और गन्धक का संश्लेषण अनिश्चित परिमाण में भी होता है यह तो प्रत्यन्त सिद्ध ही है। ताम्र,वंग, रौप्य आदि धातु के संश्लेषण में भी परिमाण का कुछ नियम नहीं; इसलिए सप्तम लत्त्रण भी अव्याप्ति दोप दुष्ट है। वैज्ञानिकों के परिकल्पित लत्त्रण से ही एलिमेण्ट का भूतत्व खरिडत होकर यौगिकत्व सिद्घ हो जाता है। वास्तव में सब ही एलिमें एटों में शब्द स्पर्शादि पांच इन्द्रिय प्राह्य गुएए हैं और सब ही पांचों इन्द्रियों से जानने के योग्य हैं, इसलिए सब ही एलिमेंएट पांच भौतिक हैं।</p>
+<p>प्रश्न होता है कि 'सब ही ऐलिमेण्ट में पांच गुए हैं श्रीर सब को पांच इन्द्रियों से जाना जाता है इस बात को कैसे i[ पञ्चभूत-विज्ञाने 908 ] नीति कर्थ कथयितुं शक्यते । दश्यते हि हाईडोजनसंइकं गन्धरूपरसरहितमिति तथाऽन्येपामपि वहूनामेव पंचेन्द्रिया- र्थाश्रयता न दृश्यते इति चेत् । उच्यते-ये यत्रानभिव्यक्ता- स्तिष्ठन्ति त एव तत्राविर्भवन्तो दृश्यन्ते । डाईडोजनसंज्ञकस्य वायवीयावस्थायां रूपरसगन्धहीनत्वेऽपि तरलावस्थायां कठिनावस्थायां च रूपं दृश्यते । शर्कराम्लादीनामुपादा- नावस्थायां रसोऽभिव्यज्यते। घृतादिस्नेहानामुपादानावस्थायां च गन्धोऽभिव्यज्यते । कारगे विद्यमानानामनभिव्यक्ता- स्वीकार कर सकते हैं ? देखा जाता है कि हाईड्रोजन में गन्ध, रूप और रस नहीं हैं ऐसे ही और भी बहुत एलिमेएट होंगे जिन में शब्दांदि पांच गुएा न हों । इस प्रश्न का उत्तर यह है कि ‘सब ही ऐलिसैंग्टों में सबदा पांचों गुण अभिव्यक्त रहते हैं’ यह हमारा कहना नहीं किन्तु जिसमें जो गुए। अन्यक्त रहता है उसमें ही वह गुगा व्यक्त हो सकता है ऐसा देखा जाता है। हाईड्रोजन जब वायवीय ( Gaseous ) अवस्था में रहता है तब उसमें रूप, रस और गन्ध नहीं रहते किन्तु जब वह तरल या कठिन ( ठोस ) म्प्रवस्था सें हो जाता है तब उसमें रूप भी देखा जाता है। वह जब शर्करा, अम्ल आदि का उपादान बनता है तब उसमें रस भी श्रभिव्यक्त होता है। जव यह धृतादि स्तेह का उपादान बनता है तव इसमें गन्ध व्यक्त होता है। कारण में जो गुरा विद्यमान नामेव गुणानामभिव्यक्तिः सम्भवति कारणव्यापारेण न तु कारगी सर्वथाऽविद्यमानानामपि कारगुव्यापारेगाप्यभिव्यक्तिः सम्भवति । तथासति कारगण्यवस्थैव व्याहन्यते । सर्वमेव सर्वस्य कारणं भवितुमईतीति । एवं सर्वेष्वेवैलिमेण्टसंज्ञकेषु व्यक्ताव्यक्तरूपेश शब्दादीनां पञ्चानामेवेन्द्रियार्थानाम- वस्थानात तेषां पांचभौतिकतैव न मूलानि न वा भूतानि ऐलिमेएटसंज्ञकानि इति सिद्धम् । उक्तं च---</p>
+<p>- शब्दादिविषयाः पश्च यत्र सिध्यन्ति युक्तितः । हैं अथच अव्यक्त हैं कारण के व्यापार से वही गुए कार्य में श्रभिव्यक्त हो मकते हैं किन्तु कारण में जो गुए श्रव्यक्तावस्था में भी नहीं है उनकी अभिव्यक्ति कारणव्यापार से भी नहीं हो सकती। ऐसा होता तो कार गुन्व्यवस्था न रहती झौर सब ही सब के कारण हो सकते।</p>
+<p>इस प्रकार सब ही ऐलिमेंएटों में कहीं व्यक्त, कहीं अव्यक्त रूप से शब्द आदि पांचों इन्द्रियार्थ रहते हैं, अतएव ये सब हो ऐलिमेण्ट पांचभौतिक हैं, न मल हैं, न भूत ही हैं। कहा भी जाता है कि-</p>
+<p>युक्ति से जिसमें शब्दादि ुपांच विषय सिद्ध होते हैं वह</p>
+<p>पांचभौतिकता तस्य सिध्यत्येवं न संशयः ॥ इति । इत्याधुनिकवर्णितानामेलिमेण्ट संज्ञानां पांचभौतिकत्व</p>
+<p>निरूपणाख्यः पञ्चमोऽध्यायः । द्रव्य भी पांचभौतिक है इसमें कुछ संशय ही नहीं है।</p>
+<p>आधुनिक वैज्ञानिक वर्षित ऐलिमेरटों का पांचभौतिकत्व</p>
+<p>निरूपण नामक पंचम अध्याय समाप्त।</p>
+<p>पण्डो ऽहयायः इत्तेक्टोन् प्रोटन्सं झकयोभू तत्वं नवा ?</p>
+<p>एलिमेएटस ज़कानि यौगिकानि इति प्रामाणिकमभवत्त- स्तानि न मूलानि नवा भूतोनीति स्वीक्रियते, किंतु एलिमेण्ट संज्ञकानामएववयवानामेटमाख्यानां घटका ये खल्वि- लेक्ट्रोन्-प्रोटोनादिसंज्ञाभाजः सूच्माः पदार्था आवि- ष्कृतास्तेषां मूलत्वं भूतत्त्वं च युक्तिसिद्धं भवितुमर्हति । सर्वे खल्विलेक्ट्रोन्संज्ञका एकविधाः शब्दादिगुराश्रन्या इलेकट्रोन, प्रोटोन आदि भूत हैं या नहीं ?</p>
+<p>ऐलिमेण्ट यो गक है यह प्रमाणित हो गया है इसलिए वह मूलभूत नहीं है यह भी खीकार करना चाहिए किन्तु एलिमेंएट के सूच्म अवयव एटम् के उपादान इलेकटोन, प्रोटोन आदि नाम से प्रसिद्ध जो सूच्म पदार्थ आविष्कृत हुए हैं उनको मूलभूत कहना युक्ति-सिद्ध हो सकता है ? सब ही इलेकटोन एक प्रकार के हैं इनमें शब्द-स्पर्शादि इन्द्रियमाह्य गुण नहीं हैं, सब हो वियोगात्मक (Negative) विद्युत् ( Electricity ) के वियोगात्मकविद्युद्धिकरणाः प्रोटोन्संज्ञकापेत्त्याऽतिल- घवोऽथ च तुल्यशक्तिका अवगन्तव्याः। तथा सर्वे एव प्रोटन्सं ज़को एकविधाः संयोगात्मकविद्यद्धिकर- खाः शब्दादिगुराहीनाः अविभाज्या इलेक्टोन्संज्ञकापे- चयाऽतिगुरगः ( १८७३ गुणगुरगः ) अथं च तुल्य- शक्तिका अवगन्तव्याः । तत्र हाईडोजन्सं ज्ञकस्याएव- वयव एटमाख्ये प्रोटोन्स ज्ञकस्य एकोऽणुतरावयवः केन्द्रा- वस्थितः केन्द्रकः कथ्यते तस्य समन्तात् वृत्ताकारेण परिभ्रमन्नेकः इलैक्टोनारव्योऽणुतरावयवः क्रियाशीलः परिकथ्यते । येषां खल्वराववयव एटमाररूघे बहुसंख्यका आधार हैं। प्रोटोन की अपेत्ता से अत्यन्त लघु ( १८७३ माग लघु) अथच उसके समान शक्तिशाली हैं। इस प्रकार सब ही प्रोटोन एक प्रकार के हैं उनमें संयोगात्मक ( Positive ) विद्युत् रहता है। उनमें शब्दादिगुए नहीं हैं, वे अविभाज्य हैं और इलेकटोन की अपेचा से अत्यन्त गुरु (१८७३ गुए। भारी) हें अथच उसके समान शक्तिवाले हैं। हाईडोजन के एटम् नामक सूदम अवयव में एक ही प्रोटोन् किन्द्र में रहकर केन्द्रक ( nudei'l) कहलाता है। उसके चारों तरफ वृत्ताकार में अमग करने वाला इलेकटोन् नामक सूद्रमतरत्र्यवयव, क्रियाशील</p>
+<p><em>Scan pages 159–180 of the <a href="https://archive.org/details/wg252">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p159-1">
+<p>ः इन लच्नणों में युक्तायुक्त का विचार करके युक्तिसिद्ध लच्चण . एलिमेंट में लागू हो सकता है या नहीं इसका विचार करेंगे।&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. चतुर्थोऽध्यायः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. चतुर्थोऽध्यायः
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. षष्ठोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. षष्ठोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

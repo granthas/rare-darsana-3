@@ -1,0 +1,741 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg232-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. मंत्र ५ से २२ तक वसु-वि-भाग। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. मंत्र ५ से २२ तक वसु-वि-भाग।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1919 -Yajurved Adhyay 30 Ke Narmedh Prakaran (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+यजुर्वेदका ख. गाय। अध्याय ३० के ‘नरमेध प्रकरण।’
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+यजुर्वेद अध्याय ३० के ‘नरमेध प्रकरण’का थोडासा परिचय।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. यजुर्वेदका स्वाध्याय पुरुष-मेध-प्रकरण-पूर्वार्ध
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. पुरुषमेध प्रकरण १. (पूर्वार्ध)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. मंत्र ५ से २२ तक वसु-वि-भाग।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. मंत्र ५ से २२ तक वसु-वि-भाग।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 मंत्र ५ से २२ तक वसु-वि-भाग।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. क्षत्रिय-वर्ण-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. वैश्य-वर्ण-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. शुद्र-वर्ण-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. चारौं वर्णींके लिये सामान्य उपदेश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. प्राजापत्य-विभाग।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. मृत्युका दंड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+यजु० अध्याय ३० के मंत्रोंके अन्य ग्रंथोंमें स्थान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक सुभाषित भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+मंत्र-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 मंत्र ५ से २२ तक वसु-वि-भाग।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-">Chapter 3: मंत्र ५ से २२ तक वसु-वि-भाग।<a class="headerlink" href="#chapter-3-" title="Permanent link">&para;</a></h1>
+<h2 id="31-">3.1 मंत्र ५ से २२ तक वसु-वि-भाग।<a class="headerlink" href="#31-" title="Permanent link">&para;</a></h2>
+<p>रका विपमताका क्षुद्र भाव जहां होगा वहां अवश्य झगडा रहेगा। सब लोकोंक अधिकार समान चाहिए तथा उन्नत होनेके लिये सबको एक जैसी सुभिता होनी चाहिए। अर्थात् सबके अंदर ‘बह समं’ अर्थात् ‘बहुत समता' चाहिए । समतासे सब झगडे मिटजाते हैं । विषमतासे सब झग- डोंकी उत्पत्ति है।</p>
+<p>अस्तु । इस प्रकार अधिकार-विभागका महत्व तथा समभावकी योग्य- ता इस मंत्रसे जाननेके पश्चात् ‘वसु-विभाग’ का विचार अगले मंत्रसे करेंगे:---</p>
+<p>मंत्र ५ से २२ तक</p>
+<p>“वसु-वि-भाग।”</p>
+<p>(१) ब्राह्मण-वर्ण-विभाग।</p>
+<p>ज्ञानका प्रचार-</p>
+<p>(Educational department)</p>
+<p>मंत्र ५ सं मंत्र २२ तक अर्थात् अध्याय समाप्तितक ‘वसु-विभाग’ का वर्णन किया जाता है । मंत्रमें जो इसका कम रखा है, वह किसी अन्य तत्वपर होगा, उसके विपयमें सबकोहि विचार करना चाहिए । यहां वेहि विभाग चार वर्णोंमें बांट कर बताये जाते हैं, जिससे उन विभागोंकी पर- स्पर संगांत निश्चित रातीसं समझी जायगी । सबसे प्रथम 'व्राह्मणवर्ग' का विचार करेंगें, क्येंकि 'व्राह्मणो अस्य मुखं' बाह्मण इसका मुख है' ऐसा. अ. ३१।११ में कहा है। इस वसु विभागको प्रारंभ करनेसे पूर्व ‘आलभते’ इस कियाके अर्थका विचार करना चाहिए। क्योंकि यद्यपि यह किया मंत्र २२ में आती है, तथापि इसका संबंध पांचवे मंत्रसे अंततक प्रत्येक वाक्यके साथ होता है। आ लभ्=To touch स्पर्श करना; to get प्राप्त करना; to attain to पाना, पहुंचाना, पूरा करना, सिद्ध करना; to take hold of आश्रय करना; to handle उपयोग करना, सऌक करना; to gain लाभ उठाना, to win प्राप्त करना; to commence आरंभ करना; to under-take अपने ऊपर लेना, स्वीकार करना; to reach पहुं- चना; to obtain प्राप्त करना; to conciliate प्रसन्न करना, सुलह करना;to sacrifice अप्ण करना; to kill हनन करना; to approach पास होना।</p>
+<p>आ-लम्बू=To lay hold आश्रय करना; to rest upon विश्राम करना; to support सहायता करना, पालना करना; to appropriate अपना करना, उपयोग करना: to bring near, to get पास होना, प्राप्त करना; to give one's self to अपने आपको समर्पित करना; to depend अवलंबन करना।</p>
+<p>लभू=-( डु-लभ-प् )=प्राप्ता । ( पाणिनीये धानुपाठे भ्वादिः )</p>
+<p>लम्वू=( लबि )=शब्देऽवसंसने च। ( "</p>
+<p>धातुके उक्त अर्थ देखनेसे उनमें केवल चार भाव प्रतीत होते हैं। (१) प्राप्ति, ( २ ) आश्रय, ( २ ) सहाय्य, और ( ४ ) हनन । ये चार अर्थ 'आलभने' कियामें मुख्य हैं। इन अधौंको मनमें धारण करके मंत्र ५ के प्रथम अंशका विचार करेंगे:---</p>
+<p>(१) "न्रह्मणे ब्राह्मणं आलभते" [१]</p>
+<p>“( ब्रह्मणे ) ज्ञानके लिये ( ब्राह्मणं ) ज्ञानीको ( आलभते ) प्राप्त करता है।” ज्ञानके लिये बाह्यणके पास पहुंचता है, बाह्यणका आश्रय करता है, बाह्यणसे उपयोग लेता है, बाह्यणसे सऌक करता है, बाह्यणसे लाभ उठाता है, बाह्यणका स्वीकार करता है, अथवा बाह्यणको अपने ऊपर मानता है अर्थात् बाह्यणको गुरु मानकर उसका शिष्य बनता है, बाह्यणके पास पहुंचता है, ब्राह्मणको प्रसन्न करता है, ब्राह्मणके साथ सुलह अर्थात् मित्रता करता है, ज्ञानप्रसारके लिये बाह्यणको अर्पण करता है, वाह्मणको सहाय्यता देता है।</p>
+<p>‘हनन’ का अर्थ यहां नहीं लगता, क्योंकि ‘ज्ञानप्रसारके लिये बाह्य- णका-अर्थात् ज्ञानीका-हनन करता है ।' यह अर्थ स्वयं अपने मंतव्य- काहि खंडन करनेवाला होता है। ज्ञानी जीता रहेगा तबतकहि ज्ञानका प्रसार होना संभवनीय है, ज्ञानी पुरुपका हनन करनेसे ज्ञानके प्रसा- रका कार्य बंद होगा । इसलिये ऐसे स्थानोंपर 'आलभू' का 'हनन' अर्थ नहीं लिया जा सकता । किन किन स्थानोंपर लेना उचित होगा, उसका, जहां वैसा प्रसंग आवेगा वहां विचार किया जायगा । अब 'ब्रह्म' शब्दका अर्थ देखना चाहिए। 'ब्रह्म' शब्द 'बृह्, बृंहू' इन दो धातुओंसे बनता है। जिनके अर्थ निम्न प्रकार हैं:---</p>
+<p>चृहू=To grow बढना, अभ्युदयको प्राप्त होना; to increase वृद्धि करना; to expand फेलना, व्यापना; to grow great, strong बडा होना, बलवान् होना; to promote उच करना; to nourish ype करना।</p>
+<p>इंइ=To grow बढना; to nourish पुष्ट करना; to speak बोलना, उपदेश करना; to shine तेजस्वी होना, प्रकाशना।</p>
+<p>बुह=वृद्धौ । ( पाणिनीये धानुपाठे भ्वादिः )=बढना ।</p>
+<p>ब्रह=वृद्धौ शब्दे च। ( " ")=बढना, बोछना।</p>
+<p>बह=उद्यमने । ( " तुदादिः )=To work उद्योग करना, उक्त अर्थोंको मनमें धारण करके 'ब्रह्मनू' का अर्थ देखना चाहिए । 'ब्रह्मनू' शटदका यांगिक अर्थ--- 'बडा, महान्, अभ्युदय-संपन्न, व्यापक, फैला हुआ, बलवान्, उच्च, पुष्ट, उपदेशकर्ता, तेजस्वी, उद्यमशील' इतना है । अर्थात् ‘ब्रह्मणे ब्राह्मणं आलमेत।’का अर्थ-“बडा होनेके लिये, महत्व प्राप्त करनेके लिये, अभ्युदय प्राप्तिके लिये, बलवान बननेके लिये, उच्च होनेके लिये, यश फैलानेके लिये, पुष्ट होनेके लिये, उपदेश करने और सुननेके लिये, तेजस्वी होनेके लिये, प्रयत्नशील-पुरुषार्थी-बननेके लिये ज्ञानी मनुष्यको प्राप्त करो, ज्ञानी मनुष्यका शिष्य बनो । अथवा उक्त कार्य कर- नेके लिये ज्ञानीको नियुक्त करो, ज्ञानीको सहायता दो इ०।” हो सकता है। इस विषयमें पाठकोंको अधिक विचार करके बोध लेना चाहिए। (for knowledge appoach or appoint a learned man)</p>
+<p>राष्ट्रमें अज्ञानी, लोक ज्ञानी मनुष्यके पास चले जाय और ज्ञान प्राप्त करें; तथा धनिक और राजा, राजपुरुप आदि लोक ज्ञानीको सहायता करके उनसे ज्ञान प्रचार करनेका यल करावें । इस प्रकार दोनों प्रकारके लोकोंद्वारा ज्ञानप्रचारके लिये सहायता होनी चाहिएः---</p>
+<p>तेजस्वि नावधीतमस्तु मा विद्विपावहे ॥</p>
+<p>तैत्ति. आर. ८१९१९॥</p>
+<p>“( नाँ ) हम दोनों द्वारा ( अधीतं ) पढा हुआ ज्ञान ( तेजस्व ) तेजस्वि रहे । और हम सब आपसमें विद्वेप अर्थात् विरोधी झगडा न करें ।” उच्च नीच, श्रीमान् गरीब, धनिक निर्धन, अधिकारी अधिकृत, राजपुरुप प्रजापुरुप आदि द्विविध जनोंको अर्थात् सब लोकोंको ज्ञान प्राप्त करनाही चाहिए। मंत्र ४ के 'नृ-चक्षस्' शब्दसे 'मनुप्यमात्रोंको ज्ञान दुना' यह उपदेश ध्वनित हुआ था। वहीं भाव यहां अव बिलकुल स्पष्ट हुआ है।</p>
+<p>‘मनुष्यः व्रह्मणे ब्राह्मणं आलभेत।’ प्रत्येक मनुष्य ज्ञानप्राप्तिके लियेब्राह्मणके पास पहुंच जावे। अर्थात् (१) ज्ञान लेनेका हरएक मननशील मनुष्यको जन्मसिद्ध अधिकार है, ( २ ) तथा जो मनुष्य ज्ञानीके पास शिष्य बनकर आ जायगा, उसको निष्कपट भावसे बाह्यणने पढानाहि चाहिए। कोई जातिनिर्देश यहां नहीं। तथा राजाको उचित है, कि बाह्य- णको अर्थात् ज्ञानीको नियुक्त करके, किसी प्रकारकी रुकावट न रखता हुआ, सबको ज्ञानसे युक्त करे। जिनके पास मन और बुद्धि है उनको ज्ञान ग्रहण करनेका अधिकार है । वेदमें किसी स्थानपर देखनेमें नहीं आता कि, किसी मनुष्यको भी जाति, रंग, स्थान आदि क्षुद्र कारणोंके कारण, ज्ञानसे वंचित रखनेका अंशमात्र भी ध्वनि निकलता हो । अस्तु । इस प्रकार इस मंत्रका भाव स्पष्ट हुआ । अब बाह्यणोंके गुणधर्म देखेंगेः---</p>
+<p>बाह्यणके कर्तव्य ।</p>
+<p>तीक्ष्णेषवो ब्राह्मणा हेतिमन्तो यामस्यन्ति शरव्यां न</p>
+<p>सा मृपा ॥ अनुहाय तपसा मन्युना चोत दूरादव</p>
+<p>सिन्दन्त्येनम् ॥</p>
+<p>अथर्व, ५११८१९</p>
+<p>‘( तीक्षण-इपवः ) जिनके बाण तीखे हैं, और जो ( हेति-मंतः ) हथियार धारण करने हैं, ऐसे (ब्राह्मणाः ) ब्राह्मण ( यां शरव्यां ) जिन शस्त्रोंको (अस्यन्ति) फेंकने हैं; (सा न मृपा) वे शस्त्र व्यर्थ नहीं जाते । वे (मन्युना) तेजस्वि बलके साथ ( तपसा ) तपके अर्थात् कष्ट सहन करके (अनु-हाय) शत्रुका पीछा करके ( उत ) निश्चयसे ( एनं ) इस शत्रूको (दुरात् अव भिन्दन्ति ) दूरसेहि भेदन करते हैं ।'' इससे स्पष्ट है कि वाह्यणोंको भी जस्त्रास्त्रोंमें प्रवीण होना चाहिए । ज्ञानमें प्रवीण रहना उनका कतेव्य हेहि है।</p>
+<p>नास्य धेनुः कल्याणी नानड्वान्त्सहते धुरम् ॥</p>
+<p>वि-जानिर्यत्र ब्राह्मणो रात्रि वसति पापया॥</p>
+<p>अथर्व. ५११७११८</p>
+<p>“इस राष्ट्रमें (धेनुः) गाय (न कल्याणी) हितकारक दूध नहीं देनी तथा (अनड्वान्) बल गाडीकी धुराको ओढनेके लिये समर्थ नहीं होता, कि जिस राष्ट्रमें ( वि-जानिः ) अपनी पत्नीको छोडकर ( वाह्मणः ) वाह्मण (पापया) पापी स्त्रीके साथ (रात्रिं वसति) रात्रीमें रहता है ।'' इस मंत्रमें कहा है, कि बाह्यणके दुष्कृत्योंका परिणाम पशुपक्षियोंपर भी होता है, फिर मनुष्योंपर होगाहि। अर्थात् बाह्यणोंके नीतिअष्ट और अधार्मिक होनेसे सब राष्ट्रकी अवनति होती है। इसलिये बाह्यणोंको उचित है कि वह अपने धर्मनियमोंपर स्थिर रहे । तथा-</p>
+<p>उम्रो राजा मन्यमानो ब्राह्मणं यो जिघित्सति ॥</p>
+<p>परा तत्सिच्यते राष्ट्रं ब्राह्मणो यत्र जीयते ॥</p>
+<p>अथर्व, ५19९1६॥</p>
+<p>“जो राजा अपने आपको ( उग्रः ) शक्तिमान समझकर बाह्यणको कष्ट देता है, (तत् राष्ट्रं) उसका वह राज्य (परा सिच्यते) दूरतक गिर जाता है, जहां ( वाह्यणः जीयते ) वाह्यणको कष्ट पहुंचते हैं । जिस राष्ट्रमें ज्ञानीको कप्ट पहुंचते हैं, ज्ञानीका कोई उपदेश नहीं सुनता, ज्ञानीके उपदेशोंको द्वानेका यत किया जाता है, वह राष्ट्र अवनत होता है, क्योंकि ज्ञानसेहि सबकी उन्नति होनी है। तथा---</p>
+<p>संवत्सरं शशयाना ब्राह्मणा वतचारिणः॥</p>
+<p>वाचं पर्जन्य-जिन्वितां प्र मण्डूका अवादिषुः ॥ १ ॥</p>
+<p>死. ७१०३।१॥ अथर्व. ४।१५।१३॥</p>
+<p>“(सं वत्सरं शशयानाः) वर्षकी अवधीतक समाधिकी शांत वृत्ति ( Tranquility ) में रहते हुए (वत-चारिणः ) नियमोंके अनुमार आच- रण करनेवाले तथा ( मण्डूकाः=मण्डति भूपयति विभाजयति वा । भूप- यिता विभाजयिता वा मंडूकः ) मंडन और खंडन करनेवाले ( बाह्यणाः ) विद्वान् लोक ( पर्-जन्य-जिन्वितां वाचं ) पूर्तिकारक प्रेरणासे वाणीको ( प्र अवादिपुः ) विशेष प्रकार बोलते हैं।”</p>
+<p>‘मंडूक, मंडन, मंडप, मंडल' इत्यादि शब्द 'मंडू' धानुसे बने हैं जिसका अर्थ 'भूषित करना, शोभायुक्त बनाना, मंडन करना' ऐसा होता है । ‘मंडू’ धातुका दृसरा अर्थ ‘विभाजन’ अर्थात् ‘मेदन, छेदन, खंडन’ करना है। अर्थात् ‘सत्यका मंडन और असत्यका खंडन’ करनेका भाव ‘मंडूक’ में है। जो ‘धर्मका मंडन और अधर्मका खंडन करता है’ उसकी पदवी मंडूक होती है। लौकिक संस्कृतमें 'मेंडक' ऐसा इसका अर्थ है, उसीको मनमं धरकर और उक्त यौगिक मूल धात्वर्धको छोडकर डा. मूर साहब आदि यूरोपीयनोंने अपनी पुस्तकोमें यह मंत्र 'बाह्यणोंकी निंदा करनेके छिये बनाया गया है' ऐसा लिखा है। वह उनके अज्ञानका द्योतक है।</p>
+<p>'पर्जन्य' शब्दका अर्थ 'पूर्ति-जन्य, पूर्ति-जनक, पूर्णत्वका उत्पादक' है। पूर्णता ( Perfection ) करनेका गुण विद्वानोंकी प्रभावयुक्त वाणीमेंहि हुआ करता है। 'पर्-जन्य-जिन्वितां वाचं' का अर्थ पूर्णता उत्पन्न करनेकी इच्छासे कही हुई वाणी अथवा वक्तृता' ऐसा है। यही बाह्यणोंका काम है कि वे अपनी वक्तृतासे राष्ट्रमें ज्ञानके विषयमें पूर्णता उत्पन्न करें और किसी स्थानपर न्यूनता न रखें । उक्त सूक्तका और एक मंत्र देखीएः---</p>
+<p>ब्राह्मणासः सोमिनो वाचमकत ब्रह्म रुण्वन्तः परि-</p>
+<p>वत्सरीणम् ॥ अध्वर्यवो धर्मिणः सिष्विदाना आवि-</p>
+<p>र्भवन्ति गुद्धा न केचित्॥</p>
+<p>死. 19031611</p>
+<p>“( सोमिनः ) साम्य, शांत, ( अ-ध्वर्यवः ) अहिंसायुक्त कर्म करने- वाले, ( सिष्विदाना घर्मिणः ) तपनेवाले, तपस्वी ( वाह्यणासः ) विद्वान् लोक (परि-वत्सरीणं ब्रह्म कृण्वन्तः) एक वर्षकी अवधीतक ज्ञानका उपदेश करनेवाले, ( गुह्या न केचित् ) किसी प्रकार गुप्तता न रखते हुए ( आविर्भवन्ति ) बाहर आते हैं और ( वाचं अक्रत ) वक्तृता करते हैं।” अर्थात् एक वर्षपर्यंत सतत पढाईका कार्य करनेवाले विद्वान् शांत अहिंसा- शील तपस्वी बाह्यण बाहर आकर उपदेश करते हैं, पक्षपातको छोडकर, अंदुर एक और बाहर एक इस प्रकार न करतेहुए, ठीक सत्यका मंडन और असत्यका खडन करते हैं। तथाः---</p>
+<p>ब्राह्मणमद्य विन्देयं पितृमन्तं पैतृमत्यमृषिमार्थेयः</p>
+<p>सु-धातु-दक्षिणम् ॥ असद्वाता देवत्रा गच्छत प्रदा-</p>
+<p>तारमाविशत ॥</p>
+<p>यजु. ७/४६॥</p>
+<p>"( अद्य बाह्यणं विन्देयं ) हम सब आज विद्वानको प्राप्त करें, जो विद्वान् (१) ( पितृमंतं ) पितृमान् अर्थात् उत्तम पितासे उत्पन्न हुआ हो, (२) (पैनृमत्यं) जिसका पितामह अच्छा हो, (३) (आपेंयं) ऋषि- योंका सब ज्ञान जिसनें पढा हो, तथा ( ४) ( ऋषिं ) जो स्वयं दिव्य दृष्टिसे युक्त हो और (५) ( सु-धातु-दक्षिणं ) उत्तम वीर्य धारण करनेमें दक्ष हो अर्थात् इंद्रियनिग्रही ऊर्ध्वरेता हो । (असत्-दाता) हमारेसे प्रगतिको प्राप्त होकर (देव-त्रा) विद्वानोंमें जो ( प्र-दातारं ) विशेष</p>
+<p>मनु उन्न. ८</p>
+<p>यजुर्वेदका खाध्याय। 888 दानशील हों उनके पास ( गच्छत ) जाओ और उनमें ( आ-विशत ) प्रविष्ट होकर रहो।" इस मंत्रमें किस प्रकारका बाह्यण गुरु करना चाहिए, इसका उत्तम वर्णन हे ; इस प्रकार गुरु होंगे तो सबका सुधार हो सकता है। तथा---</p>
+<p>ब्राह्मणानभ्यावतें। ते मे द्रविणं यच्छन्तु ते मे ब्राह्म-</p>
+<p>णवर्चसम्॥</p>
+<p>अथर्व. १०।५।४१ ॥ "बाह्यणोंको में प्राप्त करता हूं। वे बाह्यण मुझे ज्ञानतेजरूपी धन देवें।" इसप्रकार बाह्यणोंके गुणवर्णन करनेवाले बहुत मंत्र हैं, परंतु यहां नमूनेके लिये थोडेसे रग्वे हैं। इन मंत्रोंसे ज्ञात हो सकता है, कि बाह्यणका ज्ञान- प्रसारका कार्य राष्ट्रमें कितना है, और जनताकी उन्नतिके साथ सचे उच बाह्यणका कितना संबंध है। अब हम अगला उपदेश देखेंगे:-</p>
+<p>(२) “तपसे कौलालम्।” [२१]</p>
+<p>इस वाक्यका अर्थ ठीक ध्यानमें आनेके लिये 'तपस्' और 'कौलाल' इन दोनों शब्दोंके अर्थ विस्तारपूर्वक देखने चाहिएः---</p>
+<p>तपस्का अर्थ=Heat उष्णता, गर्मा; voluntary suffering स्वकीय इंच्छासे कप्ट सहना, अच्छा कार्य करनेके समय होनेवाले कप्ट आनंदस सहना; severe meditation ध्यान, चित्तकी एकाम्रता; moral virtue धर्म-नीति-विषयक सद्घण; merit सद्घण; special duty विशेष कर्तव्य; जसा बाह्यणोंका तत्त्वज्ञानका विचार, क्षत्रियोंका राज्य-संरक्षण, वैश्योंका कृषि व्यापार और पशुसंरक्षण, तथा शुद्रोंका कारीगरी और इमानी नौकरी; ये चार वर्णोंके चार विशेष कर्तव्य तप कह- लाते हैं। तथा---</p>
+<p>ऋतं तपः सत्यं तपः श्रुतं तपः शान्तं तपो द्मस्तपः</p>
+<p>शमस्तपो दानं तपो यज्ञस्तपो भूर्भुवःसुवर्व्रह्मेतदुपा-</p>
+<p>स्वैतत्तपः ॥</p>
+<p>तै. आ. १०१८ ॥</p>
+<p>१ ब्राह्मण वर्ण विभाग।</p>
+<p>११५</p>
+<p>“( ऋतं ) अटल नियमोंका पालन ( सत्यं ) सत्यका पालन ( श्रुतं ) विद्याध्ययन, ( शान्तं ) चित्तकी शांति, ( दमः ) मनका दमन ( शमः ) इंदियोंका शमन, ( दानं ) परोपकार, ( यज्ञ ) सत्कार, संमति दानात्मक कर्म, ( भूः ) अस्तित्व रखना, ( भुवः ) मनन करना, ( सुवः ) आनंद प्राप्त करना, उच्च गति प्राप्त करना, ( ब्रह्म ) परमेश्वरकी उपासना करना ये सब तप हैं। तथाः---</p>
+<p>तपश्च स्वाध्याय-प्रवचने च ॥</p>
+<p>ते. आ. ७१९</p>
+<p>“( स्वाध्यायः ) अध्ययन और ( प्र-वचनं ) उपदेश ये तप हैं।” तथाः--</p>
+<p>पूर्वों जातो ब्रह्मणो ब्रह्मचारी घर्म वसानस्तपसो-</p>
+<p>द्तिष्ठत् ॥ तस्माज्ञातं ब्राह्मणं ब्रह्म ज्येष्ठं देवाश्च सर्वे</p>
+<p>अमृतेन साकम्॥</p>
+<p>अधर्व. १९१५।५</p>
+<p>“( ब्रह्मणः ब्रह्मचार्ग ) ज्ञानका ब्रह्मचारी अर्थात् ज्ञानार्जनमें अपना समय व्यतीत करनेवाला विद्यार्थी, ( धर्म वसानः ) श्रम करता हुआ जब ( पूर्वः जातः ) पूर्ण बन जाता है, तब वह ( तपसा उद्तिष्टन् ) तपके कारण उन्नत होता है। उसीसे श्रेष्ठ ब्रह्मका तत्त्व-ज्ञान प्रसिद्ध होता है, तथा ( अमृतेन साकं ) अमरपनके साथ ( सर्वे देवाः ) सब दिव्य गुण तथा दिव्य पदार्थ उसीके साथ रहते हैं।”</p>
+<p>ब्रह्मचयेंण तपसा राजा राष्ट्रं विरक्षति॥</p>
+<p>आचायों ब्रह्मचर्येण ब्रह्मचारिणमिच्छते॥</p>
+<p>अथवे. ११।५।१७</p>
+<p>‘‘( राजा ) राष्ट्रका अधिकारी, ( ब्रह्मचर्येंण तपसा ) ब्रह्मचर्य अर्थात् विद्याध्ययन और वीर्य संरक्षणरूप तपके द्वारा राष्ट्रका संरक्षण करता है। तथा (आचार्य:) अध्यापक ब्रह्मचर्यके साथहि रहनेवाले विद्यार्थीकी</p>
+<p>यजुर्वेदका खाध्याय । ११६ इच्छा करता है।” अर्थात् राष्ट्रके सब अधिकारी क्षत्रिय तथा सब अध्या- पक ब्राह्मण ब्रह्मचर्य आदि सुनियमोंका पालन करनेवाले होवें, तथा वे दोनों राष्ट्रके सब लडकोंसे ब्रह्मचर्य पालन और वीर्य रक्षण करावें। यह सब तप है। इतने विवरणसे 'तप' का निम्न अर्थ प्रतीत होता है:--''( १ ) जन- तामें गर्मी अर्थात् उत्साह रखना, (२) अच्छे कर्म करनेके समय होनेवाले ' सब कष्ट आनंदुसे सहना, ( ३ ) सब कर्म विशेष ध्यानपूर्वक करना, (४) धर्म नियमोंका उत्तम पालन करना, ( ५) सदुणोंका धारण करना, (६) अपने विशेष कर्तव्य पालन करना, (७) उन्नतिके नियमोंका पालन (८) सत्यका पालन, (९) विद्याका अध्ययन, (१०) चित्तकी शांति, ( ११ ) मनका दमन, ( १२ ) इंद्रियोंका संयम, ( १२ ) परोपकार, ( १४ ) योग्य सजनोंका सन्मान करना, ( १५ ) उत्तम सजनोंके साथ मित्रता करना, ( १६ ) दीनोंकी सहायता करना, ( १७ ) अपना अस्तित्व उत्तम प्रकारसे रखनेके लिये पुरुषार्थ करना, ( १८ ) उन्नांत प्राप्त करना, ( १९ ) ईश्वरकी भक्ति करना, ( २० ) सत्यधर्मका उपदेश करना, (२१) वीर्यका संरक्षण करके बलवान बनना, ये सब तप हैं।</p>
+<p>अब 'कोलाल' का अर्थ देखीए= 'कुले भवः कोलः ।' जो उत्तम कुलमें उरपन्न होता है उसको 'कोल' कहते हैं। Born of a noblefamily. well-born दुलीन; worshiper of power शक्तिका उपासक ॥</p>
+<p>‘कौलं अलति भूपयति पर्याप्तोति वा स कौलालः ।’ जो कुलीनताको भूषित करता है अथवा उसकी परिपूर्णता करता है वह कोलाल होता है। अर्थात् 'स्वयं कुलीन होकर कुलीनताके योग्य सब कार्य करता है' वह कौलाल है। कई पुरुष उत्तम कुलमें उत्पन्न होकर अधम कर्म करते हैं - उनका यहां इस भाब्दसे ग्रहण नहीं होता, परंतु जो स्वयं श्रेष्ठ कुलमें उत्पन्न होते हुए, उस श्रेष्ठ कुलका यश वृद्धिंगत करनेके लिये सर्वदा योग्य पुरुषार्थ करते हैं, उन पुरुपोंको तप शब्द ज्ञातसे होनेवाले उक्त कार्य करनेमें लगाना चाहिए। ( For special moral education ap. point a person who is well-born &amp; who adorns his family by his noble actions ) उत्तम धर्मनीतिके प्रचारके लिये कुलीन और कुछभूषण पुरुषको संयुक्त करो ।</p>
+<p>“( ३ ) अयेभ्यः कित-वम्।” [ ३७ ]</p>
+<p>'अयः' का अर्थ=A movement by right direction योग्य दिशासे प्रगति करना; उन्नतिकी ओर जाना, अभ्युदयके छिये पुरुषार्थ करना । Pro-gress प्र-गति ॥ ( अय-गतौ )</p>
+<p>'कित-वः' का अर्थ--- "कित संज्ञाने । चिकेत्ति जानाति । कितं ज्ञानं वर्नात संभजति इति कित-वः ज्ञानैकपरायणः ।" कित का अर्थ ज्ञान; तथा ज्ञानका सेवन करनेवाला होता है, वह 'कित-व' अर्थात् जो ज्ञानके छिये हि अपने आपको अर्थण करता है।</p>
+<p>'अभ्युदयके कार्योंके लिये ज्ञानके उपासकको प्राप्त अथवा प्रयुक्त करो I'( For pro-gress appoint men devoted to learning)</p>
+<p>“( ४ ) सं-ज्ञानाय स्मर-कारीम ।” [ ४७ ]</p>
+<p>‘(सर-कारीं) प्रीतिसे, प्रेमके साथ, कर्म करनेवालेको ( सं-ज्ञानाय ) उत्तम ज्ञानके लिये प्रयुक्त करो ।' ( For excellent information appoint or approach a man who is a lover of work.)</p>
+<p>“( ५ ) प्रयुग्भ्य उन्मत्तम् । ” [ ३५ ]</p>
+<p>'त्र-युज़, प्रयोग' का अर्थ=Experiment अनुभवके लिबे कार्य करके जांचना; a plan, scheme, तजवीज, मन्सूबा, कल्पना, पद्धति, व्यवस्था; application ध्यानसे काम करना; exhibition प्रदर्शन; practice कर्मका अनुष्टान ॥</p>
+<p>‘उन्मत्त’ उत्+मत्त’ का अर्थ=‘उद्गतः मदः यसात्।’ जिससे घमंड चली गई है अर्थात् जो घमंड नहीं करता ।</p>
+<p>‘विशेष महत्वकी व्यवस्थाके कार्यके लिये ऐसे मनुष्यको प्रयुक्त करो कि जो घमंडी न हों।' (For an experimental scheme appoint men free from pride)</p>
+<p>“(६) गंधर्वाप्सरोभ्यो वात्यम्।” [३४]</p>
+<p>‘वात्यः* '=वर्जात इति वात्यः ॥ जो उपदेश करनेकेलिये सदा अमण करता रहता है उसको वात्य कहते हैं।</p>
+<p>‘गंधवीः’=गां पृथिवीं धारयति इति गं-धर्वः ॥ जो भूमीका धारण ' करके अर्थात् अपनी जमीनके आश्रय पर हि रहता है वह गंधर्व अर्थात् किसान है। ( Farmers ) 'अप्-सरसः'=अप् अर्थात् कर्मोंकेलिये जो संचार करते हैं उन कर्म-चारियोंका यह नाम है। ( Labourers )</p>
+<p>'किसानों और कर्मचारियोंकेलिये अमण करनेवाले उपदेशक रखो। (For farmers and labourers appoint travelling preachers)</p>
+<p>गंधर्व तथा अप्सरस्के अन्य अर्थ यहां अभीष्ट नहीं ऐसा प्रतीत होता है। गंधर्व-गायक, गानेवाला, वक्ता । अप्सरः-नर्तकी, नाचनेवाली॥ इस विपयमें पाठकोंको विशेष सोचना चाहिए।</p>
+<p>वात्यके विषयमें अथर्ववेद्में बडा वर्णन देखने योग्य है।</p>
+<p>तद् यस्थैवं विद्वान् वात्योऽतिथिर्गृहानागच्छेत्</p>
+<p>॥ १ ॥ स्वयमेनमभ्युदेख ज्र्यात् वात्य काऽवात्सी-</p>
+<p>र्वात्योदकं वात्य तर्पयन्तु वात्य यथा ते प्रियं तथाऽ-</p>
+<p>स्तु वात्य यथा ते वशस्तथाऽस्तु वात्य यथा ते</p>
+<p>निकामस्तथाऽस्त्विति ॥ २ ॥</p>
+<p>अथवं. १५।११॥</p>
+<p>“इस प्रकारका अमण करनेवाला (वात्यः) उपदेशक जब अपने घर आ जायगा, तब स्वयं उसके सन्मुख जाकर पूछना चाहिए, कि हे ( वात्य ) उपदेशक ! आप इतने दिन कहां थे ? आपके लिये यह उदक है। आपको हम आनंदमें रखेंगे । जो आपके लिये प्रिय होगा वही किया जायगा। जो आपको अनुकूल होगा वही होगा। जो आपकी इच्छा होगी वैसाहि हम आचरण करेंगे ।”<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">1</a></sup></p>
+<p>इस प्रकार उपदेशक आने पर उसका स्वागत करना चाहिए । इस विषयसें अथर्ववेद कां० १५ देखने योग्य है । उपदेशकोंका योग्य सन्मान करना छोकोंका धर्म है।</p>
+<p>(७) ‘‘सर्प-देव-जनेभ्यो अ-प्रतिपद्म् । ” [ ३६ ]</p>
+<p>(सर्पाः-Barbarians) जंगली, अज्ञानी मनुष्य, (देवाः) विजयकी इच्छा करनेवाले मनुष्य, तथा ( जनाः ) इतर साधारण लोक इन तीन प्रकारके लोकोंके लिये ( अन्प्रतिपदं । न विद्यते प्रतिपद् अधिकं ज्ञानं यसात् ) जिससे अधिक ज्ञानी कोई नहीं, अर्थात् जिसका यथा- योग्य ज्ञान होता है ऐसे पुरुपको प्रयुक्त करो। " ( For barbarians, for ambitious people, and for ordinary people appoint suitable wise men)</p>
+<p>सर्पः-( सर्पति इति सर्पः ) जो केवल चलते फिरते हैं, परंतु जिनको मनुष्यत्वके विषयका ज्ञान प्राप्त नहीं ।</p>
+<p>जनः-( जनयति इति जनः ) जो केवल प्रजा उत्पन्न कर सकता है, परंतु मनुप्यताका उच्च ज्ञान जिसके पास नहीं।</p>
+<p>देवः-इस शब्दके अनेक अर्थ हैं:---</p>
+<p>( ) दीव्यति कीडति इति देवः ।-- ( One who sports )- जो मर्दानी खेल खेलते हैं। sports-man.</p>
+<p>( २ ) दीव्यति विजिगीपति इति देवः ।-- ( One who wishes to conquer)-विजयकी इच्छा और विजयके लिये प्रयत्न करनंवाले देव होते हैं।</p>
+<p>(३) दीव्यति व्यवहरति इनि देवः ।-- (One who transacts business )-जो व्यापारव्यवहार करता है वह देव कहलाता है।</p>
+<p>( ४) दीव्यति द्योतते इति देवः ।--( One who shines )-जो चमकता है वह देव होता है।</p>
+<p>( ५ ) दीव्यति स्तौति इति देवः ।--- ( One who praises )-जो ईश्वरकी स्तुति करता है। ईश्वरका उपासक देव कहलाता है। 220 ( ६ ) दीव्यति मोदते इति देवः ।-- ( One who is joyful )-जो सदा आनंद वृत्तिसे रहता है।</p>
+<p>( ७) दीव्यति माद्यति इति देवः ।--- ( One who delights )-जो सदा खुश रहता है।</p>
+<p>( ८ ) दीव्यति खपिति इति देवः I-( One who sleeps sound )- जिसको गाढ निद्रा आती है।</p>
+<p>(९) दीव्यति कामयते इति देवः ।-( One who loves )-जो श्रीति करता है।</p>
+<p>( 90) दीव्यति गच्छति इति देवः I-( One who moves or is active )-जो हलचल करता है।</p>
+<p>( ११ ) देवो दानात् I-( One who gives in charity )-जो दान देता है। इतने देवोंके लक्षण होते हैं। इस प्रकारके सब लोकोंको शिक्षण देनेके लिए ऐसे योग्य पुरुपोंको रखना चाहिए कि जो जहां उत्तम प्रकारसे योग्य हो।</p>
+<p>न्याय-विभाग।</p>
+<p>(Legal department)</p>
+<p>“( ८ ) आ-शिक्षायै प्रश्निनम् । ” [ ५८ ]</p>
+<p>‘( आशिक्षाये ) शिक्षणकी इच्छा-करनेवालेके लिये ( प्रक्षिनं ) प्रक्ष पूछनेवालेको प्रयुक्त करो ।'</p>
+<p>“( ९ ) उप-शिक्षायै अभि-प्रश्निनम्।” [ ५९ ]</p>
+<p>‘( उप-शिक्षाये ) अभ्यासके लिये ( अभि-प्रक्षिनं ) जिज्ञासूको नियुक्त करो। '</p>
+<p>“( १० ) मर्यादाये प्रश्न-विवाकम् ।” [ ६० ]</p>
+<p>‘मर्यादा---मर्थेः मनुष्येः आदीयते या सा मर्याऽऽदा । ’ जो सब मननशील मनुष्योंने अपनी खसंमतिसे निश्चित की होती है, उस नियम-व्यवस्थाको मर्यादा कहते हैं। ( Any rule, law or bond of morality fixed by the self-determination of the people)</p>
+<p>( मर्यादाये ) न्याय व्यवस्थाके लिये (प्रश्न-विवाकं-An arbitrator) पंचको नियुक्त करो ।' ( for legal questions appoint an arbitrator)</p>
+<p>'प्रश्निन्' का अर्थ-A plaintiff, a complainant वादी, सुदई, फिरयादी।</p>
+<p>'अभिप्रश्निन्' का अर्थ-A defendant, an accused प्रतिवादी मुद्दाअलह ।</p>
+<p>'प्रश्नविवाक' का अर्थ-An arbitrator पंच, न्यायाधीश।</p>
+<p>ये भी इनके अर्थ हैं। इन अर्थोंके अनुकृल 'आशिक्षा, उपशिक्षा' के अर्थ भी बदलने उचित होंगे। परंतु इन अर्थोंका आजकलके कोशोंसे कोई पता नहीं चलता। इस लिये इस वातको विद्वान् स्वाध्यायशील पुरुषोंको सोचना चाहिए।</p>
+<p>“ ( ११ ) धर्माय सभा-चरम् ।” [ १३ ]</p>
+<p>‘( धर्माय ) धर्मशास्त्रके लिये ( सभा-चरं ) धर्मसभाके सभासदको प्राप्त करो I' ( For law, practice, justice, equity, morality &amp; c. approach a member of the state-assembly)</p>
+<p>'धर्म' शब्दका अर्थ 'स्मृति शास्त्र' अर्थात् Law of the state राष्ट्र- का कानून है। राष्ट्रीय महासभाके सभासदोंसे राष्ट्रके कानूनके विषयमें अर्थात् राजनियमोंके विपयमें पूछना चाहिए।</p>
+<p>नि-यम विभाग।</p>
+<p>( Department of legislature )</p>
+<p>“(१२) यमाय अ-सम्।” [१०१]</p>
+<p>‘( यमाय ) नियमोंके छिये ( अ-सूं ) निःपक्षपाती को प्राप्त करो ।’ ( For knowledge of rules approach an impartial member)</p>
+<p>“( १३) यमाय यम-सूम्।” [ १०३ ]</p>
+<p>‘( यमाय ) उपनियमों के लिये ( यम-सूं ) नियम उपनियम बनाने- वालेके पास जाओ।' ( For regulations approach those who make rules and regulations)</p>
+<p>‘यम-सू' उन सभासदोंका नाम होता है, कि जो नियम उपनियम बनानेवाली सभाके सभासद होते हैं। तथा 'अ-सू' उन सभासदोंका नाम होता है कि, जो स्वयं नियम उपनियम नहीं बनाते, परंतु निःपक्षपातसे सब नियम उपनियमोंका लोकहितकी दृष्टिसे परीक्षण करते हैं।</p>
+<p>विवाद् ।</p>
+<p>( Debate )</p>
+<p>“(१४) अतिकुष्टाय मा-गधम्। [१०]</p>
+<p>‘मां-प्र-माणं गध्यति गृह्णति गध्यं गृह्णतेः । निरु. ४।२।५९॥’ जो योग्य प्रमाणोंका ग्रहण करता है, उसको मा-गध कहते हैं। ( One who uses authoritative evidence)</p>
+<p>(अति-कृष्टाय) महान वक्तृत्वके लिये (मा-गधं) योग्य प्रमाण देनेवालेको प्रयुक्त करो । ( For special oratory appoint such man as can give authoritative evidence)</p>
+<p>“(१५) घोषाय मपम्।” [१४४]</p>
+<p>( घोषाय ) बडे आवाजकी वक्तृताके लिये ( भपं ) बडी आवाजसे बोलनेवालेको रखो। (For a vehement speech appoint a thundering orator)</p>
+<p>“( १६ ) अन्ताय बहुवादिनम् ।” [ १४५ ]</p>
+<p>‘( अन्ताय ) समाप्तिके लिये ( बहु-वादिनं )बहुत वक्तृत्व करनेवाले को नियुक्त करो।' वाद विवाद समाप्त करना हो, तो उत्तम प्रभावशाली वक्ताको रखीए, जो बहुत और अच्छा बोल कर स्वपक्षका अच्छी प्रकार मंडन कर सकता हो ।</p>
+<p>“(१७) अनन्ताय मूकम्।” [१४६]</p>
+<p>‘जो वादविवाद ( अनन्ताय ) अन्त न होनेवाला हो, वहां ( मूफं ) कम बोलनेवालेको रखो।' कई वाद्विवाद, शास्त्रार्थ, बहस मुबाहिसे ऐसे हुआ करते हैं कि, जो समाप्त नहीं हो सकते, विपक्षी लोक वितंडवाद करते हुए बोलतेही जाते हैं, और किसी प्रकार भी नियमानुकूल नहीं चलते । ऐसी अवस्थामें बहुतही थोडा बोलनेवाला जो हो उसकोहि रखना उचित है, क्योंकि बोलने और न बोलनेका परिणाम चिपक्षी पर कुछ भी नहीं होना है। जो वाद्विवाद सत्यका ग्रहण और असत्यको छोड- नेके लिये नहीं होता, उसमें ज्ञानी मनुष्यको अधिक बोलना नहीं चाहिए।</p>
+<p>“(१८) आत्यें जन-वादिनम्।” [१३०]</p>
+<p>‘( आत्यें ) कठिन प्रसंगके लिये, विनाशकी अवस्थाके समय ( जन- वादिनं ) लोकोंके हितकी बात जो ठीक प्रकार कह सकता है उसको रखो।'</p>
+<p>योग-विभाग।</p>
+<p>(Department of physico-spiritual culture)</p>
+<p>“( १९ ) योगाय योक्तारम् । ” [ ९३ ]</p>
+<p>‘(योगाय) योगाभ्यासकेलिये (योक्तारं) योग करनेवालेको रखो। '( For physico-spiritual culture appoint one who is a physico-spiritual culturist)</p>
+<p>योगके आठ अंग हैं। (१) यम, (२) नियम, (३) आसन और ( 8 ) प्राणायाम, ये चार अंग शारीरिक स्वास्थ्य ( Physical culture ) के लिये हैं । अहिंसा, सल, अ-स्तेय, ब्रह्मचर्य, अपरिग्रह ये पांच यम हैं। शुद्धि, संतोष, तप, स्वाध्याय, ईश्वरभक्ति ये पांच नियम हैं। व्यायामके अनंत आसन हैं जिनके करनेसे शरीर निरोगी और सुद्दौल बनता है। प्राणायामके करनेसे रक्तयुद्धि, हृदय और 'फेंफडोंकी शुद्धि होकर सब प्रकारका आरोग्य प्राप्त हो सकता है। शरीरस्वास्थ्यके छिये इन चार अंगोंके पालनकी अत्यन्त आवश्यकता है। शरीरमें रोग इसलिये होते हैं, कि लोक इन चार अंगोंकी ओर ध्यान नहीं देते। जन्मसे दुर्बल मनुष्य इन चार अंगोंका अभ्यास करके जिस किसी आयुमें निरोगी बन सकते हैं।</p>
+<p>(५) प्रत्याहार, (६) ध्यान, (७) धारणा और (८) समाधि ये चार योगके उत्तर अंग हैं। इनसे आत्मिक बल ( Spiritual cultture )प्राप्त होता है। प्रलाहारसे इंद्रियोंके साथ मनका संयम करना अर्थात् उनको बुरे विचारोंसे हटाकर अच्छे विचारोंमेंहि प्रवृत्त करना । सद्वणोंका मनन ध्यान होता है। मनकी एकाम्रता धारणाका तात्पर्थ है तथा अपने आत्माके स्वरूपमें स्थिर होना, तथा विरुद्ध समयमें भी शांतवृत्ति रखना समाधिका साध्य है। यह चार अंग आत्मिक बल बढानेवाले हैं।</p>
+<p>इस प्रकार योग-साधनसे शारीरिक और आत्मिक बल बढता है। और योगी पूर्ण आरोग्यको प्राप्त होकर, पूर्ण आयु तक उत्तम प्रकारके पुरुपार्थ करनेके लिये योग्य होता है।</p>
+<p>“( २० ) अ-थर्वभ्यो अत्र-तोकाम् । ” [ १०२ ]</p>
+<p>'अ-धर्चन्' का अर्थ-'थर्वतिश्वरतिकर्मा तत्प्रतिपेधः । अ-धर्वाणो अ-थनवन्तः ॥'' निरु. ११।१९।१५॥ 'थर्व' का अर्थ 'चंचलता' है और 'अथर्वनू' का अर्थ 'अचंचल, स्थिर' है। जिस समय योगीका चित्त स्थिर होता है उस समय उसको 'अ थर्चा' कहते हैं। ( Steady-minded ) समाधिस्थित योगीका नाम अ-थर्वा होता है ।</p>
+<p>'अव-तोका'--- 'अवतुझति रक्षति इति अवतोका ।' संरक्षक मंडली का नाम अवतोका है। (Party of guards)</p>
+<p>समाधिमें रहनेवाले योगियोंके लिये संरक्षक मंडली रखो। ( For</p>
+<p>१२५ persons absorbed in meditation appoint a party of guards)</p>
+<p>समाधिमें रहनेवालोंका संरक्षण करना अन्य लोकोंका कर्तव्य है । उस अवस्थामें वे अपने आपका संरक्षण नहीं कर सकते । इस लिये दूसरों- पर उनके संरक्षणकी जिम्मेवारी है।</p>
+<p>“( २१ ) वपुपे मानस्कृतम् । ” [ ९७ ]</p>
+<p>‘( वपुपे ) शरीरकेछिये ( मानस्कृतं ) प्रमाणके अनुसार कर्म कर- नेवालेको प्राप्त करो ।' शरीरको आरोग्य संपन्न और सुडौल बनानेके लिये ऐसे मनुष्यको प्रयुक्त करो कि जो सब व्यवहार योग्य प्रमाणके अनुकूल करता है।</p>
+<p>“ ( २२ ) शीलाय आज्जनी-कारीम् । ” [ ९८ ]</p>
+<p>‘( शीलाय ) सुस्वभावके लिये ( आझनी-कारीं ) दृष्टिका शोधन करनेवालेको रखो।' अंजनसे दृष्टिकी शुद्धि होनी है। शुद्ध दृष्टि होनेसे उत्तम खभाव अर्थात् शील हो सकता है। युद्ध दृष्टिसे प्रति दिन अपने मन और इंद्रियोंक व्यवहारोंकी जांच करनेसे शील सुधरता है।</p>
+<p>“ ( २३ ) मेधायै वासः-पल्पूलीम् । ” [ ७९ ]</p>
+<p>‘( मेधाये ) बुद्धि और शक्तिकेलिये ( वासः-पल्पूलीं ) कपडे खच्छ धोनेकी व्यवस्थाको रखो।' स्वच्छ धोये हुए कपडोंको पहननेसेहि शारीरिक शक्ति और बाद्धिक शक्ति ठीक रहती है। मलीन कपडे पहन- नेसे शरीर भी रोगी हो सकता है और बुद्धि भी बिघड जाती है।<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">2</a></sup><sup id="fnref:p126-2"><a class="footnote-ref" href="#fn:p126-2">3</a></sup> उष्णदेश हों, वहां स्नानकी बहुत आवश्यकता होती है। गर्मीके दिनोंमें गर्म देशके लोक कई बार स्नान करते हैं, जिससे उनका आरोग्य अच्छा रहता है। जहां सूर्यके किरणोंकी उष्णता अधिक हो, उन स्थानोंमें स्नान करने करानेवालोंका हित होता है । उष्णताके लिये स्नानहि उपाय है।</p>
+<p>सूर्याघात, ऌ, सरसाम,लपट आदिकेलिये शीतोदकका स्नानहि दवा हो सकती है।</p>
+<p>द्युद्धोदक पान।</p>
+<p>“ ( २७ ) कीलालाय सुरा-कारम् । ” [ ६७ ]*</p>
+<p>'कीलाल' का अर्थ-A heavenly drink स्वर्गीय पान, अमृत; honey मध; drinkable water पीने योग्य पानी; food and drink of gods देवोंका अथवा श्रेष्टोंका अन्नपान। जिस युद्ध पानीमें साँगोंमें १ भाग नमक मिला हो, उसको 'अमृत- जल' कहते हैं, इसके पीनेसे अनेक व्याधियां दूर होतीं हैं । अमृतपान अथवा कीलालपान इसी प्रकारका शुद्ध जलपान प्रतीत होता है। इस विपयमें अधिक विचारकी आवश्यकता है। नारियलके अंदरके पानीको भी कीलाल कहते हैं।</p>
+<p>'सुरा' का अर्थ--निघण्टु नामक वैदिक कोशमें 'सुरा, सूरा, सिरा' ये शब्द उदक नामों में दिये हैं। जिससे उनका अर्थ जलहि है । आधुनिक कोशोंमें भी इसका अर्थ-Water पानी, a drinking vessel पानी पीनेके पात्र; distilled water भापसं शुद्ध किया हुआ पानी ।</p>
+<p>'सुरा-कार' का अर्थ-भापद्वारा पानीको शुद्ध</p>
+<p>करनेवाला । पानीकी भाप करके उस भापका फिर पानी बनानेसे शुद्ध पानी प्राप्त होता है। 'सुराकार' शब्दका अर्थ 'नारियलका वृक्ष' भी है, क्योंकि नारि- यलके अंदरके पानीका नाम ‘सुरा’ है।<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">4</a></sup></p>
+<p>'सुरा' शब्दका 'मद्य, शराब' ऐसा अर्थ है, तथा 'सुरा-कार' शब्दका ‘शराब बनानेवाला’ ऐसा भी दूसरा अर्थ है। ये अर्थ यहां अभीष्ट नहीं। क्योंकि चेदने मद्यपानकी निन्दा करके निषेध किया है:---</p>
+<p>हत्सु पीतासो युध्यन्ते दुर्मदासो न सुरायाम् ॥ ऊधर्न</p>
+<p>नया जरन्ते॥</p>
+<p>त्र. ८१२१३२ ॥</p>
+<p>‘(न) जैसे (सुरायां) शराब (हृत्सु पीतासः) दिल खोलकर पीनेवाले ( युध्यन्ते ) आपसमें लढते हैं, तथा (न) जैसे (नग्नाः ) नंगे होकर ( ऊधः ) रातभर ( जरन्ते ) बडबडते हैं, वे ( दुर्मदासः ) दुष्ट बुद्धि लोक होते हैं।' दुर्मदका अर्थ जिनका मद दुष्ट होता है, आनंद करनेकी रीति जिनकी बहुत बुरी होती है, जो शराब आदी पीकर नाचना हि खुर्शाका चिह्न समझते हैं वे ‘दुर्मद’ होते हैं। ‘सु मद’ ऐसे नहीं हुआ करते वे सभ्यतासे रहते हैं। 'सुमद' छोक नारियछका पानी तथा केवल युद्ध जल पीते हैं। तथा-</p>
+<p>सप्त मर्यादाः कवयस्ततक्षुस्तासामेकामिदभ्यंहुरो गात् ॥</p>
+<p>अयोई स्कंभ उपमस्य नीळे पथां विसर्गे धरुणेषु तस्थौ ॥</p>
+<p>元. 901416 11</p>
+<p>‘( कवयः ) ज्ञानी लोकोंनें ( सप्त मर्या-दाः ) सभ्यताकी सात मर्या- दाएं ( ततक्षुः ) बनाई हैं। ( तासां एकां ) उनमेंसे एक मर्यादाका भी जो ( अभि-गात् ) उछंघन करना है, वह ( अंहुरः ) बडा पनित होता है। परंनु जो ( धरुणेषु ) धारण शक्तियोंमें रहनवाले ( उप-मस standard) उपमा दुने योग्य ( नीडे-नीले-नी+इले Highest peace) उच शांतिमें, तथा ( पथां वि सर्गे ) अनेक मार्गोंका जहां उपसर्ग नहीं, ऐसे स्थानमें ( तस्था) स्थिर रहता है वह मानो ( ह ) निश्चयसे (अयोः) प्रगतिके ( स्कंभे ) संभ पर आरूढ हुआ है।”</p>
+<p>सात मर्यादा-( १) स्तेयं-चोरी। (२) तल्पारोहणं-पर- स्त्री गमन; व्यभिचार। ( ३) ब्रह्म-हत्या-ज्ञानीका वध करना; ज्ञानके प्रचारमें प्रतिबंध करना। ( ४) भ्रूण-हत्या-बालकका वध, गर्भका वध करना; 'ऋण' धातुका अर्थ-'आशा' ऐसा पाणिनीमुनीका दिया हुआ धातुपाठमें हैं । To hope, to trust आज्ञा करना, विश्वास करना ये अर्थ सब कोशोंमें हैं। इससे 'अूण' के अर्थ-hope आशा, trust विश्वास, confidence भरोसा इस प्रकार होते हैं । अर्थात् 'अण-हत्या' का अर्थ-breach of faith विश्वास-घात; treachery घोखेबाजी; perfidy बेइमानी; hope-less-ness निराशा</p>
+<p>ऐसा 🗸 भी हो सकता है। विश्वास-घात करना भी बडा पाप है। ( ५ ) सुरा-पानं--- शराब पीना। (६) दुष्कृतस्य कर्मणः पुनः पुनः सेवा-दुराचारको वारंवार करते जाना । किसी समय मनुष्यसे दुरा- चार होता है, परन्तु ज्ञानीके कहनेके पश्चात भी वारंवार दुराचार करते जाना, यह बहुत बुरा है। (७) पातके अनृतोद्य-पातक करने के पश्चात, उसको छिपानेक लिये, असल्य बोलकर अपने आपको बचानेका यत करना ॥ विद्वानोंकी मानी हुईं ये सात वैदिक मर्यादाएं हैं। इनमेंसे किसीका उल्लंघन करनेसे भी मनुष्य पतित होता है। इसका वर्णन निरुक्त ने. ६।२८ में देखने योग्य हे ॥</p>
+<p>जो धार्मिक मनुष्य अपने इंदियोंको शांत रखता है वह प्रगतिके दढ * भूमी पर स्थिर रहता है। 'धरुण' शब्दसे धारण और पोपणकारक धार्मिक शक्तियां समझी जाती हैं। 'उप म' का अर्थ उपमा देने योग्य, आदर्श जीवन। ‘नीड’ शब्द मूलतः ‘नील’ शब्द है। ‘इछ्’ धानुका अर्थ ‘शांन प्राप्त करना' है। निःशेष, संपूर्ण शांति प्राप्त करना 'नी+इल' का तात्पर्य है। 'नी+ईड' का अर्थ पूर्णतासे स्तुति करने योग्य, स्तुत्य ऐसा हो सकता है। 'सर्ग' का अर्थ Creation उत्पत्ति; 'वि-सर्ग' का अर्थ 'न-उत्पत्ति non-creation अनुत्पत्ति, उत्पत्तिकी विरोधी स्थिति । 'पथां वि-सर्ग' का अर्थ 'जहां अनेक मार्गोंका झगडा नहीं होता है' ( where there are not many ways to puzzle the confounded traveller ) धर्मका सीधा एक राजमार्ग होता है । मतमतांतरोंके अमजाल मचानेके कारण अनेक मार्ग होते हैं जिनमें मनुष्य आंत होकर फंस जाता है। जहां भिन्न मतोंके भिन्न मार्गोंका झंझटा नहीं हुआ उस मूल निश्चित धार्मिक अवस्था का नाम 'पथां वि-सर्ग' है । अस्त ।</p>
+<p>इन मंत्रोंसे पता लग जायगा कि 'मद्य-पान' वेदको संमत नहीं। मद्य- पान से अवनति होती है ऐसा स्पष्ट आदेश उक्त मंत्रोंमें है। वेदमें परस्पर विरोधी उपदेश नहीं है। इसलिये मद्यपानका निपेध होनेके पश्चात्</p>
+<p>परि- रोपसे 'शुद्ध-जल-पान; अथवा नारीकेल-जल-पान' हि 'सुरा' शब्दसे यहां अभीष्ट है, यह निश्चय समझना चाहिए। अमजालके वाक्योंसे कोई न फंस जाय, इसांलये यहां 'सुरा' शब्दके विषयमें इतना लिखना पडा है। 'सु' धानुसे 'सुरा' शब्द बनता है जिसका अर्थ ( to distil ) रसकी शुद्धि करना है।</p>
+<p>‘( कीलालाय ) उत्तम पेयके लिये ( सुरा-कारं ) शुद्ध जल बनानेवा- लेको प्राप्त करो।' ( For best drink, approach one who prepares distilled water.)</p>
+<p>स्वास्थ्य-विभाग</p>
+<p>(Department of public health.)</p>
+<p>शारीरिक स्वास्थ्य Bodily Health.</p>
+<p>“(२६) पवित्राय भिपजम्।” [ ५६ ]</p>
+<p>‘( पवित्राय ) युद्ताके लिये ( भिषत्रं ) वैद्यको प्राप्त करो ।' युद्धता रखने में गर्रारमं तथा नगरों में रोग नहीं होते । शुद्धता हि रोगोंको दुर करानेवाली है। जो रोगोंसे वचना चाहने हैं वे शर्गरके अंदर, शर्गरके बाहर तथा नगरोंके अंदर और बाहर अन्यंत स्वच्छता रखें। ऋतुओंके अनुकृल स्वच्छना करनेके नियम वैद्य जानते हैं। इसलिये शुद्धताके कायोंक लिय वंद्यांको प्रयुक्त करना चाहिए। ( For cleanliness, approach a Physician ) भिषक् उसको कहते हैं कि ('बिभेखसाद् ' रोगः इति भिषक्।') जिससे रोग डरते हैं, जिसके भयसे बीमारियां डरके मारे दूर भागती हैं; वह भिषक् होता है।</p>
+<p>आचार-स्वास्थ्य।</p>
+<p>(Health of character.)</p>
+<p>“( २७ ) दुष्कृताय चरकाऽऽचार्यम् ।” [ १ं४१ ] ‘( दुष्ऋताय ) दुराचार, पाप हटानेके लिये (चर-क-आचार्यं ) चाल-</p>
+<p>मनु उन्न. ९ 830 चलनके आचारोंकी शिक्षा देनेवालेको प्राप्त करो।' ( For curing wickedness appoint one who mends the character of the public.) भाषामें चतुर्थी विभक्तिका दो प्रकारसे उपयोग होता है। जैसा- 'ज्व- रके लिये औषध' अर्थात् 'ज्वरको हटानेवाला औषध'। तथा 'पुष्टिके लिये औषध' अर्थात् 'पुष्टिकारक औषध'। इसी प्रकार यहां 'दुष्कृताय' अर्थात् 'दुराचारोंको दूर करनेके लिये' ऐसा समझना चाहिए, तथा ‘पवित्राय’ का अर्थ ‘पवित्रता बढानेके लिये’ ऐसा मानना उचित है। इसी प्रकार विशेष स्थानोंपर आगे भी समझना ।</p>
+<p>आरोग्यके लिये शरीर तथा नगरमें अंदर बाहरकी झुद्धता चाहिए उसी प्रकार स्वभावकी भी गुद्धता चाहिए। बुरे स्वभाव ( Bad character ) के कारण भी नाना प्रकारके रोग होते हैं । बुरे स्वभावको ठीक करनेवाले आचार्यको ‘चरकाचार्यं’ कहते हैं। ‘चर, चल' का अर्थ चालचलन होता है। 'आचार्य' का अर्थ---( आचारं माहयति, आचिनोति अर्थान्, आचिनोति बुद्धिम्। निरु. १।४। )- जो लोकोंद्वारा सदाचारोंका महण कराता है, जो सत्य पुरुषार्थोंको प्रकाशित करता है, जो बुद्धिका विकास करता है, वह आचार्य कहलाता है। जनताके बुरे स्वभावको दूर करके, उनमें उत्तम शीलकी स्थापना करनेका इस आचार्यका कर्तव्य होता है।</p>
+<p>नागरिक-शासन-विभाग ।</p>
+<p>(Civil administration.)</p>
+<p>“( २८ ) क्षेमाय विमोक्तारम्।” [ ९५ ]</p>
+<p>'क्षेम' का अर्थ-Peace शांति, welfare सुख, safety, security संरक्षण, सुरक्षितता, protection संरक्षण, पालन।</p>
+<p>'विमोका' का अर्थ-Liberator स्वतंत्रता करनेवाला, स्वा- तझ्यका दाता, freedom-giver स्वाभीनताकी स्थापना करनेवाला।</p>
+<p>१३१</p>
+<p>‘( क्षेमाय ) शांति, सुरक्षितता तथा पाछनके छिये ( विमोक्तारं ) स्वतंत्रताकी स्थापना करनेवालेको प्राप्त करो।' (For peace, curity and protection appoint a liberator.)</p>
+<p>नागरिक शासनके लिये व्यक्तिकी स्वतंत्रता, व्यक्तिकी सुरक्षितता तथा व्यक्तिका पालन होनेकी आवश्यकता है । जहां इनकी स्थापना</p>
+<p>नहीं होगी वहांका शासन अभ्युदयकारक नहीं हो सकता। स्वतंत्रताके अभि- मानी पुरुषोंको इस कार्यके लिये चुनना चाहिए।</p>
+<p>“( २९ ) स्वर्गाय लोकाय भाग-दुघम् । ” [ ८९ ]</p>
+<p>‘( स्वगोय लोकाय ) उत्तम वर्गके लोकोंके लिये ( भाग-दुवं ) विभा- रके अनुसार बांटनेवालको प्राप्त करो।' 'स्वर्ग' का अर्थ 'सु-वर्ग' उत्तम वर्ग, उत्तम श्रेणी। 'स्वर्ग लोक' का अर्थ 'उतम श्रेणीके लोक, उत्तम श्रेणीके लोकोंका प्रदेश।' 'भाग-दुघ्' अपने भागकाहि दोहन करने- वाला। ‘दुह’ धातुका अर्थ दोहन करना, दूव निकालना। इससे ‘दुघ्’ बना है। गायके चार स्तन होते हैं उनमें दो बछडेकेलिये तथा दो मालि- कके होते हैं। दूध निकालनेवालेको उचित होता है कि बछडेका भाग बछडेके लिये रखकर अपनेहि भागका दूब निकाले । यही ‘भागका दोहन' है। राजाकी प्रजा गौँ है। राजा प्रजाका दोहन करता है। जितना भाग प्रजासे दोहना उचित है उतनाहि दोहना चाहिए । अपने भागके अनुकूलहि दोहता है वह 'भाग-दुघ्' कहलाता है। राज- पुरुपोंके विपयमें भी यही बात जाननी उचित है; वह देश स्वर्गधाम बनता है कि, जहां प्रजासे योग्य विभागकाहि दोहन किया जाता है। अर्थात् वह देश नरक बन सकता है, कि जहां योग्य विभागसे अधिक प्रजाका दोहन होता हो। (For better-ment of people appoint one who draws the due portion only.)</p>
+<p>“( ३० ) प्रतिश्चत्कायै अर्तनम् । ” [ १४३ ] ‘( प्रति-श्रुकायै ) प्रतिज्ञा, वादा, यकरार आदिके लिये (अर्तनं)</p>
+<p>यजुर्वेदका स्वाध्याय । १३२ सरल स्वभाववालेको रखो। (For promise, appoint a straight forward man.)</p>
+<p>‘ऋत्’ धानुसे ‘अर्तन’ शब्द बनता है। ‘ऋत्-जुगृप्सायां कृपायां च।’ बुराईकी निंदा और भलाई पर कृपा करनेवाला 'अर्तन' कहलाता है। जो ठीक है वही कहनेवाला, छोटे बडेका पक्षपात न करता हुआ, ठीक न्यायानुकूल चलनेवाला 'अर्तन' होता है। ( Righteous. )</p>
+<p>“( ३१ ) महसे ग्राम-ण्यम्।” [ १५६ ] ‘( महसे ) शक्तिके लिये ( ग्राम-ण्यं ) ग्रामके नेताको रखो ।’ ( For power, appoint one leader for every village. )</p>
+<p>झाम, नगर, पत्तन, पुरी आदिकी उत्तम व्यवस्था श्वनेके लिये तथा आमकी सामाजिक संघशक्ति बनानेके लिये प्रत्येक ग्रामके लिये एक एक मुखिया रखो।</p>
+<p>“( ३२ ) भूझे पहिण्कन्दम्।” [ ८६ ]</p>
+<p>‘प्रत्येक ( भू-म्ने ) भूमिके विभाग, प्रांत, जिला, तालुका आदिके लिये (परि-प्कंदं) एक एक अमण करनेवाला रक्षक रखी। ' ( For every district appoint one travelling officer. )</p>
+<p>'भू-मन्' का अर्थ-a territory देश, district प्रांत। 'परि' अर्थात् चारों ओर 'स्कंट' अर्थान असण करके निर्गक्षण करनेवाला। प्रत्येक प्रांतपर सवके कार्यका निरीक्षण करनेकेलिये एक अमण करने- वाला निरीक्षक रखना चाहिए।</p>
+<p>“(३३) महसे अभि-क्रोशकम् । ” [ १५८ ]</p>
+<p>(महसे) शक्तिकेलिये (अभिकोशकं) घोपणा करनेवालेको रखो। ( For power appoint a herald. )</p>
+<p>'अभि-कोशक' का यह कार्य होता है कि जनताको सबसे पहिले अपने कर्तव्यके लिये जगाना, सची बातकी सार्वजनिक घोपणा करना, शांतिकी स्थापना, युद्धकी तैयारी अथवा सुलह करना इ० ।</p>
+<p>“( ३४ ) क्रोधाय निसरम् ।” [ ९२ ]</p>
+<p>( कोधाय ) कोधको हटानेके लिये ( नि-सरं ) दान कर्ताको रखो ।</p>
+<p>कोधको शांत करनेके लिये दान, नजर, नजराणा दीजिए।</p>
+<p>“(३५) ज्ञोकाय अभिसर्तारम्।” [९४]</p>
+<p>( शोकाय ) तेजके लिये ( अभि-सर्तारं ) अग्रगामीको रखो। ( For heat-animation-appoint a progressive man.) यहां 'शोक'का अर्थ जनताके अंदरका तेज वीर्य उत्साह है। शोकका अर्थ रोना दुःख करना होता है परंनु यहां 'तेज' ऐसा ही अर्थ है। 'शोक' शब्दका यह अर्थ वेदमें कई स्थानोंमें है, देखिए:--</p>
+<p>यस्ते शोकाय तन्वं रिरेच क्षरद्विरण्यं शुचयो नु स्वाः॥</p>
+<p>अथर्व, ५।१।३</p>
+<p>( शोकाय ) तेजके लिये जो तेरे शरीरको प्राप्त होता है वह शरीर प्रवाही सुवर्णके समान अपने शुद्ध प्रकाशसे युक्त है।' इस प्रकार 'शोक' का अर्थ तेज, उष्णता, गर्मी हे।</p>
+<p>कोशविभाग।</p>
+<p>( Department of accounts and treasury. )</p>
+<p>“( ३६ ) निर्ऋत्य कोश-कारीम् ।” [ ९९ ]</p>
+<p>( निर्ऋसे ) आपत्तिके लिये ( कोश-कारीं ) धनकोशके व्यवस्थापकको रखो । ( For difficulty reserve the treasury ) राजाके पास स्थिर धनकोश सदा रहना चाहिए। जिस समय राष्ट्रपर आपत्ति आ जावे, विनाशका समय प्राप्त होवे, उस समय उस स्थिर धनकोशसे द्ववा का व्यय किया जावे। राजालोक अपने ऐपआरामके लिये राष्ट्रके धन- कोशसे जो खर्च करते हैं, वह ठीक नहीं, ऐसा इस आज्ञासे पता लगता है। राष्ट्रकी कठिनता दूर करके लोकोंको सुख पहुंचानेके लिये हि राष्ट्र- कोशका व्यय होना चाहिए।</p>
+<p>“( ३७ ) महसे गणकम्।” [ १५७ ]</p>
+<p>(महसे) शक्तिके लिये (गणकं) गिननेवालेको रखो ( For power appoint an accountant ) राष्ट्रनिधिकी गिनती करनेसे धनकी शक्तिका ज्ञान होता है। इसलिये अपनी शक्तिकी गिनती सदा रखनी चाहिए और इस कार्यके लिये एक गिनती करनेवाला निश्चित होना चाहिए। हर एक शक्तिके विषयमें यह आज्ञा लाभदायक हो सकती है। गिनती होनेसे प्रत्येक शक्तिका प्रमाण ध्यानमें आ सकता है । और जो न्यून हो उसको बढानेका प्रयत किया जा सकता है।</p>
+<p>ख-गोल-ज्योतिप-विभाग।</p>
+<p>“( ३८ )प्रज्ञानाय नक्षत्र-दर्शम् ।” [ ५७ ]</p>
+<p>(प्रज्ञानाय) विशेप ज्ञानके लिये (नक्षत्र-दर्श) नक्षत्रोंको देखनेवाले अर्थात् खगोल-ज्योतिप-विद्या जाननेवालेको रखो।</p>
+<p>“(३९) दिवे ख-लतिम् । [१६७]</p>
+<p>(४०) स्तर्याय हर्यक्षम् । [१६८]</p>
+<p>( ४१ ) नक्षत्रेभ्यः किमींरम् । [ १६९ ]</p>
+<p>( ४२ ) चन्द्रमसे कीलासम्।” [ १७० ]</p>
+<p>(दिवे) खगोलके लिये (ख-लतिं) आकाश-गति जाननेवालेको रखो। अर्थात् आकाशस्थ गोलोंकी गतिको अच्छीप्रकार जाननेवालेको घुलोकके निरीक्षणके लिये रखो। ( सूर्याय ) सूर्यके लिये ( हरि-अक्षं ) हरे रंगके आंखवाले को रखो । सूर्यका वेध करनेके लिये हरे रंगके आंख- वालेको रखो। हरे रंगके शीशेके साथ ( deep green glass ) सूर्यका वेध लेनेसे आंखको हानी नहीं होती। नक्षत्रोंके लिये ( किर्मीरं ) नारंगी रंगका धारण करनेवालेको रखो। ( orrange ) नारंगी रंगके शीशेके</p>
+<p>१३५ साथ नक्षत्रोंका वेध करना उचित होगा। चंद्रके लिये (कीलासं) श्वेत वर्णको प्रयुक्त करो ।</p>
+<p>ज्योतिप विद्या जाननेवालोंको उचित है कि वे इन मंत्रोंका विचार करें और इन संकेतांका स्पष्टीकरण करें। साधारण वाचककी मति इस विष- यमें नहीं चल सकती।</p>
+<p>“( ४३ ) नर्माय पूंथऌम् । [ १५३ ]*</p>
+<p>( ४४ ) नर्माय रेभम् ।" [ १५ ]*</p>
+<p>(नर्माय) मर्दानी खेलोंके लिये (पूं-चलं) लोकोंमें हलचल करने- वालेको रखो। तथा (रेभं) वक्ताको रखो (For manly sports, appoint one who agitates among the people and who is an orator.)</p>
+<p>‘नर्म’ शब्द ‘नृ-मनू’ से बनता है। जिसका अर्थ मर्दानी खेल ( manly sports ) है। 'पूंसः मनुष्यानि चालयति।' जो मनुष्योंको संचालित करता है। लोकोंमें व्याख्यानद्वारा जो विशेष प्रभाव और<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">5</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">6</a></sup></p>
+<p>( ४७ ) परिवत्सराय अ-विजाताम् । [ १०४ ]</p>
+<p>( ४८ ) इदावत्सराय अतीत्वरीम् । [ १०५ ]</p>
+<p>(४९) संवत्सराय पलिक्रीम्। [१०८]</p>
+<p>(५०) इद्वत्सराय अतिष्कद्वरीम्। [१०६]</p>
+<p>( वत्सराय ) पांच वर्षोंके एक युगके लिये ( वि-जर्जरां ) वृद्ध स्त्रीको रखो। (संवत्सराय) प्रथम वर्षके लिये (पर्यायिणीं) काल कम जाननेवाली स्त्रीको रखो। ( परिवत्सराय ) द्वितीय वर्षके लिये ( अ-विजातां )</p>
+<p>ब्रह्म- चारिणी कुमारी बिदुपीको रखो । (इदावत्सराय) तीसरे वर्षके लिये(अनी- त्वरीं) शीघ्र उन्नति करनेवाली विदुपीको रखो। (संवत्सराय=अनुवत्सराय) चतुर्थ वर्षके लिये ( पलिकीं ) सफेद बालोंवाली वृद्ध स्त्रीको रखो। ( इद्वत्सराय ) पंचम वर्षके लिये ( अति-प्कद्वरीं ) अत्यंत ज्ञानी स्तीको रखो ।</p>
+<p>पांच पांच वर्पोंका एक एक युग होता है। स्त्रियोंकी उन्नति स्त्रियोंको हि सोचनी चाहिए। इसलिये पांच वर्पोंके एक युगके लिये एक ज्ञानी क्तेच्याकर्तच्य जाननेवाली स्त्रीको अध्यक्ष निश्चित करके, उसके आधीन कार्य करनेके लिये प्रतिवर्प अलग अलग स्त्रीको रखना चाहिए। पहले वर्ष पूर्व कमको जाननेवाली, दूसरे वर्ष विदुपी कुमारिका, तीसरे वर्ष शीघ उन्नति करनेवाली, चौथे वर्ष वृद्धा, पांचवे वर्ष अत्यंत ज्ञानी स्त्रीको रखना। ये सब ऋमपूर्वक आकर अपने अपने वर्षका कार्य उस वृद्धा अध्यक्ष स्वीके नीचे करें। किसीसे मर्यादाका उहुंघन न कराना अध्यक्षाका कर्तव्य है तथा अपने अनुभवसे स्त्रीजातिकी उन्नति सोचना और अपने सहायक मंत्रियोंद्वारा उद्दिष्ट कार्य सिद्ध करना । सब प्रकारके स्त्रियोंको सब अधिकार पांच वपोंमें कमपूर्वक प्राप्त होनेके कारण किसी स्त्रीको यह दुःख न रहेगा कि, हमारे दुःख अपनी सभामें बतानेका अवसर न मिला। वृद्धा, तरुणी, मध्यम आयुवाली, शीघ्र प्रगति करनेवाली गरम खभाववाली, आहिस्ते आहिस्ते उन्नति चाहनेवाली नरम स्वभाववाली, ऐसे सब स्नियोंको क्रमशः</p>
+<p>230 प्रतिवर्ष अधिकार प्राप्त होने हैं। जिससे सबके प्रयतसे स्त्रीजातीकी उन्नति हो सकती है।</p>
+<p>पुरुपजातिके लिये भी इस तत्वपर एक संस्था स्थापन होनी उचित है। जहां पांच वपाँके लिये एक अध्यक्ष हो, तथा गरम, नरम, वृद्ध, तरुण, मध्यमवयवाले प्रतिवर्प कार्यभार चलानेके लिये उसको सहायता देते रहें। कल्पना अच्छी है। विचारी स्वाध्यायशील विद्वान इसको विशेष सोचें।</p>
+<p>ये छी-विभागके मंत्र सामान्य प्रकरणमें भी रखे जा सकते हैं। क्यों कि सब वर्णोंके खियोंकी उन्नति करनेके ये साधन हैं।</p>
+<p>इस विषयमें विचारी पाठक अधिक सोच सकते हैं ॥ (२) क्षत्रिय-वर्ण-विभाग।</p>
+<p><em>Scan pages 108–138 of the <a href="https://archive.org/details/wg232">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p119-1">
+<p>'वात'-का अर्थ 'समूह, संघ' है।। 'वाते भवः वात्यः ।' जो मनुष्य समुदायके भलाईके लिये होता है, उसको वाल कहते हैं।&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>जो धारणावाली बुद्धि होती है उसको मेधा कहते हैं।</p>
+<p>स्तान ।</p>
+<p>“( २४ ) ब्रझस विष्टपाय अभिषेनतारम्।” [७३]&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-2">
+<p>( ब्रास्य ) सूर्य, सूर्यके किरण, सूर्यकी उष्णताके, ( विष्टपाय ) स्थानकेलिये, (अभिषेक्तारं) स्नान करने करानेवालेको रखो।' जो&#160;<a class="footnote-backref" href="#fnref:p126-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>यह मंत्र शूद्र विभागमें रखना उचित है। परंतु स्वास्थ्यके साथ शुद्धोदक पानका संबंध होनेके कारण यहां रखा है। पाठक इस विषयमे अधिक विचार करें।&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>उत्साह उत्पन्न करता है।</p>
+<p>स्ती-विभाग।</p>
+<p>( Department of female-welfare. )</p>
+<p>“(४५) वत्सराय विजर्जराम् । [१०७]</p>
+<p>( ४६ ) संवत्सराय पर्यायिणीम् । [ १०३ ]&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>ये मंत्र क्षत्रिय विमागमें भी रखे जा सकते है। मदानी खेलोंकी सबको आवरयकता है। इसलिये सामान्य प्रकरणमें भी रखे जा सकते हैं। इलचल और वक्तुत्वका बाह्यणत्वके साथ विशेष संवंध दीखनेके कारण यहां रखे हैं। पंरंतु यह कोई प्रवल हेतु नही है।&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. पुरुषमेध प्रकरण १. (पूर्वार्ध)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. पुरुषमेध प्रकरण १. (पूर्वार्ध)
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. क्षत्रिय-वर्ण-विभाग।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. क्षत्रिय-वर्ण-विभाग।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

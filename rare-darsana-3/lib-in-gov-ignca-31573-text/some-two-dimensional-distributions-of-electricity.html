@@ -1,0 +1,743 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31573-text/some-two-dimensional-distributions-of-electricity.html">
+<link rel="prev" href="a-provisional-hypothesis-of-child-development.html">
+<link rel="next" href="tertiary-plants-from-brazil.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>25. SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#251-some-two-dimensional-distributions-of-electricity" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+25. SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="american-philosophical-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMERICAN PHILOSOPHICAL SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-disappearance-of-primary-caudal-bands-in-the-tail-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE DISAPPEARANCE OF PRIMARY CAUDAL BANDS IN THE TAIL OF FUNDULUS AND ITS RELATION TO THE NEUROHUMORAL HYPOTHESIS. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS. CRYPTASPIS AND OTHER LOWER DEVONIAN FOSSIL FISHES FROM BEARTOOTH BUTTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abstracts-from-the-minutes-of-the-meetings.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABSTRACTS FROM THE MINUTES OF THE MEETINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-disappearance-of-primary-caudal-bands-in-the-tail-of-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DISAPPEARANCE OF PRIMARY CAUDAL BANDS IN THE TAIL OF FUNDULUS AND ITS RELATION TO THE NEUROHUMORAL HYPOTHESIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="electrical-distributions-on-circular-cylinders.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proposed-reforms-of-the-gregorian-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PROPOSED REFORMS OF THE GREGORIAN CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cryptaspis-and-other-lower-devonian-fossil-fishes-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CRYPTASPIS AND OTHER LOWER DEVONIAN FOSSIL FISHES FROM BEARTOOTH BUTTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-the-eurypterids-of-beartooth-butte-wyoming.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. APPENDIX THE EURYPTERIDS OF BEARTOOTH BUTTE, WYOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-contribution-to-the-osteology-and-affinities-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND CONTRIBUTION TO THE OSTEOLOGY AND AFFINITIES OF THE PALEOCENE TITANOIDES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-some-notoungulates-from-the-casamayor.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DESCRIPTION OF SOME NOTOUNGULATES FROM THE CASAMAYOR (NOTOSTYLOPS) BEDS OF PATAGONIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penrose-memorial-lecture-is-the-universe-running-down.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PENROSE MEMORIAL LECTURE IS THE UNIVERSE RUNNING DOWN?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-composition-of-cosmic-rays.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE COMPOSITION OF COSMIC RAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revolt-against-taste.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE REVOLT AGAINST TASTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-furness-variorum-shakespeare.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FURNESS VARIORUM SHAKESPEARE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-paradox-of-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PARADOX OF SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-reflections-regarding-human-heredity.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SOME REFLECTIONS REGARDING HUMAN HEREDITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-fragments-of-the-oldest-beatty-papyrus-in-the-michigan.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SOME FRAGMENTS OF THE OLDEST BEATTY PAPYRUS IN THE MICHIGAN COLLECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituaries-william-henry-welch.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARIES WILLIAM HENRY WELCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cyto-taxonomic-studies-on-certain-oenotheras-from-california.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CYTO-TAXONOMIC STUDIES ON CERTAIN OENOTHERAS FROM CALIFORNIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-alps-in-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE ALPS IN HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="democracies-and-dictatorships-the-debit-side-of-their.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. DEMOCRACIES AND DICTATORSHIPS: THE DEBIT SIDE OF THEIR LEDGERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="problems-presented-by-a-study-of-fireballs-recently.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PROBLEMS PRESENTED BY A STUDY OF FIREBALLS RECENTLY OBSERVED IN AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="development-and-correlation-of-research-in-physical.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. DEVELOPMENT AND CORRELATION OF RESEARCH IN PHYSICAL ANTHROPOLOGY AT HARVARD UNIVERSITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="genic-balance-sex-determination-and-selective-fertilization.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. GENIC BALANCE, SEX-DETERMINATION AND SELECTIVE FERTILIZATION IN HYMENOPTERA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-and-implications-of-the-hormonal-control-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. ASPECTS AND IMPLICATIONS OF THE HORMONAL CONTROL OF THE MATERNAL INSTINCT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publication-as-a-scientific-problem.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. PUBLICATION AS A SCIENTIFIC PROBLEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-provisional-hypothesis-of-child-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. A PROVISIONAL HYPOTHESIS OF CHILD DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+25. SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="some-two-dimensional-distributions-of-electricity.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+25. SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#251-some-two-dimensional-distributions-of-electricity" class="md-nav__link">
+<span class="md-ellipsis">
+25.1 SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="tertiary-plants-from-brazil.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TERTIARY PLANTS FROM BRAZIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slavonic-loan-material-in-hungarian.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. SLAVONIC LOAN MATERIAL IN HUNGARIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="host-parasite-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. HOST-PARASITE RELATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-interpretation-and-dating-of-the-site-of-belo-brdo.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ON THE INTERPRETATION AND DATING OF THE SITE OF “BELO BRDO” AT VINCA IN YUGOSLAVIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="further-observations-on-the-pectoral-girdle-and-fin-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. FURTHER OBSERVATIONS ON THE PECTORAL GIRDLE AND FIN OF SAURIPTERUS TAYLORI HALL, A CROSSOPTERYGIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pedicellate-peppers-of-south-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE PEDICELLATE PEPPERS OF SOUTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spectrum-of-nova-herculis-in-the-visual-region.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE SPECTRUM OF NOVA HERCULIS IN THE VISUAL REGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-methods-in-mass-spectroscopy.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. NEW METHODS IN MASS SPECTROSCOPY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituaries-charles-e-st-john.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARIES CHARLES E. ST. JOHN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-volume-lxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO VOLUME LXXV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#251-some-two-dimensional-distributions-of-electricity" class="md-nav__link">
+<span class="md-ellipsis">
+25.1 SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-25-some-two-dimensional-distributions-of-electricity">Chapter 25: SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY<a class="headerlink" href="#chapter-25-some-two-dimensional-distributions-of-electricity" title="Permanent link">&para;</a></h1>
+<h2 id="251-some-two-dimensional-distributions-of-electricity">25.1 SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY<a class="headerlink" href="#251-some-two-dimensional-distributions-of-electricity" title="Permanent link">&para;</a></h2>
+<p>1. The number of exact solutions that have been obtained for the problem of the distribution of electricity on conductors is small. One problem that requires the use of elementary functions only is that of an infinitely long cylinder the cross-section of which is any sector of a circle. In order to solve this problem we shall use the method of conformal transformation described in a previous paper! and applied to two infinitely long circular cylinders.</p>
+<p>2. Let a be the radius of the sector and 2a its angle at the center of the circle of which it forms a part. Take the origin of coordinates in the z-plane at o, the center of the circle, and the x-axis passing through the center of the circular arc. The upper half of the s-plane, which, on account of symmetry, is all that we need to consider, is shown in Fig. 1.</p>
+<p>Fic. 1.</p>
+<p>The transformation w = log z/e, (1) where w = u + 10, gives u = log r/c, p= 6, where r and @ are the polar coordinates of any point in the plane. Along the x-axis, from — » to 0, » = 7, and wu decreases from + «© to — #. Along the radius OA, u increases<sup id="fnref:p640-1"><a class="footnote-ref" href="#fn:p640-1">1</a></sup> from — © tologa/e, and’ = a. Along the circular are 4B, au = log a/e and v decreases from a too. Finally, along the x-axis from B to «, u increases from log a/c to ®, and » = o. The w-plane is represented in Fig. 2, and is to be transformed a - ms ee =e</p>
+<p>Al 2 7</p>
+<p>Fro. 2. to the upper half of the #-plane so that the boundary of the w-plane becomes the real axis of the t-plane; points inside the boundary of the w-plane transform to the upper half of the t-plane. If we choose the real quantities m and n, the values of t that correspond to 4 and B, with o&gt;m&gt;n&gt;o&gt; — o, the Schwarz-Christoffel transformation gives the following differential equation for effecting this transformation:</p>
+<p>(t — nV</p>
+<p>Fe ES (2)</p>
+<p>ss mae</p>
+<p>We can choose one relation between m and n; it will be found convenient to take mn = I. (3) In going from t = + © to t = — « along a semi-circle of infinite radius, w increases by ix. By integration along this semi-circle we get 4 = 1. In passing along a semi-circle of infinitely small radius at ¢ = 0, from left to right along the real t-axis, w decreases by i(7 — a); so by integration we get</p>
+<p>The integral of (2) will be expressed in three forms, corresponding to the three ranges of ft: (1) » &gt;t &gt; m, (2) m&gt;t&gt;n, and (3) n&gt;t&gt;o. If these three integrals be denoted by w,, #2 and w3, we have 1100 = ging mt — m) |™ = 3 log; = sinh oF ere a co we Ee a ate 2) &gt; 3 loss = isin {ae = a Seer m — t ijt od eS pera ae ey (el 7 a gles ts = sink {=}</p>
+<p>2 [ee = mm sinh : ees —1) (7) These integrals satisfy the conditions, i=m, ww, = w, = log a/c, t= 4, We = Ww; = log a/e + ta.</p>
+<p>3. We shall need the relation between z and ¢ when both these variables approach infinity. The inverse hyperbolic functions in (5) may be expressed in terms of logarithmic functions; when this is done and we take the limiting values for large t, we find</p>
+<p>Mimi = (2 ae "= = (8)</p>
+<p>fee mwo— iI 4d</p>
+<p>We shall also need the relation between r and ¢ on the radius OA. Since ws = log r/c + ta on this radius, we get from (7) by turning to logarithms, if = ft(an — 1) j= a m—I</p>
+<p>I + m? — 2mt + 2{m(1 — mt)(m —f)}'"</p>
+<p>[am — mt —t + 2{m(1 — mt)(m — 1) pep When ¢ and r approach zero, near the origin 0, we get</p>
+<p>_ pin I (4m) Ijm</p>
+<p>Lint = 5 ee On the circular arc, wv, = log a/e + 78, and we get from (6)</p>
+<p>me, iff «i 12 \~6 = sin oe 2| _ = sin? ae + (11)</p>
+<p>4. We shall first suppose the cylinder to be freely charged, with @ as the charge on unit length. Referring to Fig. 1, we see that the x-axis from — ~ too is a line of force; we shall take this to be ¥ =o. If we take ¢ = 0 as the potential of the cylinder, ¢ will increase from — » to o along the x-axis from — « too. Along OAB, ¢ = 0, and ¥ increases from 0 at Oto2r@ at B. The x-axis from B to + is also a line of force; along it ¥ = 27 and ¢ decreases from 0 to — ™. The x-plane, where x = ¢ + iy, is represented in Fig. 3, and ra me iT</p>
+<p>Fic. 3. its transformation to the ¢-plane is given by dx _ C dt {t(t — m)}¥2" x2) Since x decreases by 2710 when ¢ describes a semi-circle of infinite radius from t = + © tof = — o, we get by integration</p>
+<p>C = — 20. The integral of (12) that satisfies the conditions, f= 0, x =o, i= mm, x = 2710),</p>
+<p>- as zt nm —} Lf x = — 4:0 sin” a + 2riQ. (13) From this we get the value of ¥ at 4, where t = 1/m,</p>
+<p>¥ = 270 — 40 sin (= = 3) 4 The charge on unit length of the curved portion of the cylinder, Q,, is given by the relation, and the charge on unit length of the plane portions of the cylinder Q., by So we get</p>
+<p>01 — 3 20 sin? = ) y a : i 1/2</p>
+<p>Q:= 02-0. For a semi-circular cylinder, with a = +/2, m = 2, we find that two-thirds of the whole charge is distributed over the curved portion of the cylinder and one-third over the base.</p>
+<p>The surface density, o, of the charge on the conductor is given by</p>
+<p>4mo = (14) Now dx _ dx dt dw i ado (15) and so by (12), (2), and (8), we have dy 20 mi dz mi — 1 From this we find the surface density on the curved portion of the cylinder to be given by</p>
+<p>Ina mt — I The values of ¢ in the range 1/m { t § m, corresponding to any values of @ in the range 0 &lt; 9 &lt; a, are given by (Ir).</p>
+<p>The surface density on the plane portions of the cylinder is given by 6 mt B where r is the distance of the given point from the centre, 0, of the circle. In this case? lies in the rangeo &lt; ¢ § 1/m, and corresponding values of t and r are given by (g). At the point © itself, where t= 0 and r = 0, we must evaluate t=/r, We find from (10) that ifa = x/2, the surface density at o is finite; it is zero if @ is greater than 7/2, but is infinite ‘tf @ is less than x/2. The surface density is infinite at 4, ~ where ¢ = 1/m, in every case.</p>
+<p>s. For a semi-circular cylinder, with m = 2, equation (11) reduces to cosa = {= (7 "Gr — 0). (18) The distribution of the charge on a semi-circular cylinder is shown in Figs. 4and 5. Figure 4 is plotted from (17) and (9); the abscissae are r, ranging from o to 1, and the ordinates are 2xca/Q. Figure 5 is plotted from (16) and (18); the abscissz are @, ranging from © to 7/2 and the ordinates are the same as in Fig. 4.</p>
+<p>6. We shall now determine the distribution of the induced charge on the cylinder when it is placed in a uniform electric field, taking first the case when the field is along the x-axis. The potential of the external field may be taken as Fx. . The x-plane for the uncharged cylinder is shown in Fig. 6. The whole x-axis outside the cylinder is a line of force, the potential increasing from — » to + « along it. The point S sepa-</p>
+<p>555 rn ola/o</p>
+<p>Aja</p>
+<p>I ua a. 7 E 3 i]</p>
+<p>Fic. 4.</p>
+<p>z na a/a ee al o 10 zo 40 50 60 a) ad a0*</p>
+<p>Fic. 5.</p>
+<p>Fic. 6 rates the negative induced charge to the right from the positive induced charge to the left. We shall take t = 5 as the real value of ¢ corresponding to this point. Then the transformation to the /-plane gives dx _ Clt — s)</p>
+<p>dt (et — mp? (19) The integral of (19) may be written in either of the forms x = Citt—m)|'*, t&gt;m, (20)</p>
+<p>x2 =i1C(t(m—t)}'*®, t&lt;m. (21) In order to satisfy the conditions</p>
+<p>X1=x2=0 when t=m and x2 =O when t=0, we must have</p>
+<p>5s = m/2. (22) This determines the position of the point of equilibrium. When ¢ approaches infinity, (20) gives xi = Ct, and as the real part of x, must approach the value Fx, we get from (8),</p>
+<p>= 4nraF a Gait sy —@ cs at (=) 27 — a? (23) where m has been expressed in terms of a by (4). The charge induced on unit length of the curved portion of the cylinder can be found from (21) and is There is an equal and opposite charge induced on the plane portions of the cylinder.</p>
+<p>The point of equilibrium, S, will coincide with the edge, A, of the cylinder if s = m/2 = 1/m, so that m = ¥2. This value of m corresponds to an angle a given by ial o fd ay = — (2 — V2) = 52° 43’. If « is greater than a the point of equilibrium lies on the curved portion of the cylinder, and it lies on the plane portion if w is less than this value. Its position in either case can be ° determined from (9) or (11).</p>
+<p>The surface density of the induced charge is found from (14) and (15), where (19) is used in the latter equation. We therefore get for the surface density on the curved portion of the cylinder</p>
+<p>= — aoe t hiss mi a )</p>
+<p>71 ~gea’ — 2) mi —1 (24 and on the plane portions of the cylinder, oe lie my oo Cony A eer (25 The constant C is given by (23). We must use (11) for the relation between ¢ and @ in (24), and (9) for the relation between r and ¢ in (25).</p>
+<p>If the uniform electric field is along the y-axis its potential will be Fy. The x-plane is now simply the t-plane turned through a right angle, so that we have x = — 1C1. The constant C has the value given in (23), and we find the charge induced on the curved portion of the upper half of the cylinder to be low — 1</p>
+<p>0O; = — a a The charge induced on the upper plane portion of the cylinder</p>
+<p>QO: = 4m The charges induced on the lower half of the cylinder are equal and opposite to Q, and QO.</p>
+<p>The surface density of the induced charge on the curved portion is</p>
+<p>Ct } a(n — t) it</p>
+<p>\~ 4a mi — I This vanishes at ¢ = m. On the plane portion the surface density is</p>
+<p>I =| mlm — ¢) ae</p>
+<p>4xr[ I — mt It may be shown by the use of (10) that «2. vanishes att = 0 where r = 0.</p>
+<p>By superposition of the results for fields along the x- and y-axes, the surface densities of the induced charge may be found for fields making any angle with the x-axis.</p>
+<p>7- In- his “Recent Researches in Electricity and Magnetism,” Articles 245-254, Sir J. J. Thomson solves a number of problems by the indirect method of assuming certain relations, expressed in terms of elliptic functions, between the variables s and the complex potential (denoted there by :), and then determining the problem to which any given relation applies. All of these problems may readily be solved by the direct method that has been used here. In order to show the application of this method to such condenser problems, two similar problems will be solved.</p>
+<p>Let CD and EF represent two infinite conducting plates at potential zero, and 4B an infinitely long conducting strip, of finite breadth, at potential V, placed midway between the infinite plates. By symmetry, we need consider only the region enclosed within the dotted lines in Fig. 7. The x-axis eZ = = Eee =D é © oo)</p>
+<p>Fig. 7. is taken as passing through 4B, with the origin at 4. Transforming this region to the upper half of the ¢-plane, we get i log t, (28) where 2h is the distance between the two infinite planes. We shall take ¥ = 0 for the line of force C4, and ¥ = 2x0 for the line of force BD, where Q is the charge on unit length of the strip 4B. The equipotential 4B is ¢ = V, and along DC, g =o. The x-plane is accordingly shown in Fig. 8. The</p>
+<p>) Senha B</p>
+<p>Fic. &amp;. values of ¢ at the four corners, C, 4, B and D are taken as 0,1,sand ©. The Schwarz-Christoffel transformation gives dx C a” ft—ne@—h)p 2 (29) To integrate, we put with the modulus, 4, given by</p>
+<p>P= 1s. and we get</p>
+<p>= — 2Ckr + D. (30) Corresponding values of #, }, and x are given in the scheme:</p>
+<p>t= oOo I s=1/k 0,</p>
+<p>= to K K + 1K’ LK", x= oO Fr VF + ari, 2n1Q. Substitution in (30) gives kC = — V/2K, K and K’ are the complete elliptic integrals of the first kind to the moduli &amp; and &amp;’. If a is the breadth of the strip, the modulus, &amp;, is found from (28) by putting s = aandt = 1/2*, with the result, k= eres, Having determined &amp;, the capacity of unit length of the condenser is</p>
+<p>1 a9Kk-</p>
+<p>The surface density at any point of the conductor is given Its value at a point distant x from the edge J of the strip 4B is found to be</p>
+<p>F erath ron 8Kh Cerzi* —= 1)(ertem2)4 = 1) 2"</p>
+<p>Let, now, the two infinite plates separate to an infinite distance. Then h = »,k =1, K = », K' =-x/z. VF, the difference of potential between the strip and the two infinite plates, approaches infinity in such a way that, by (31),</p>
+<p>VIK = 40. On going to the limit, the surface density on the strip is given</p>
+<p>OQ I</p>
+<p>\~ 29 (x(a — x)’ which is a known result for a freely charged infinite strip of breadth a, with a charge Q per unit length.</p>
+<p>8. We next take the case when the infinite strip is placed at right angles to the two parallel infinite planes, midway between them. The zplane is shown in Fig. 9. By symmetry, we need consider only the area inside the dotted lines. We shall take t = 0 at C,s at 4, and 1 at O and » at D.</p>
+<p>Chott oe</p>
+<p>Ays &gt;p</p>
+<p>Fie. 9. Then the transformation to the f-plane is given by dz A dt (tt —1)}?- (32) Since s jumps by ih at ©, 4 = h/x, and we find</p>
+<p>2 int a). When t = s,s = ib, if 2b is taken as the breadth of the strip. Therefore</p>
+<p>= cos* xb</p>
+<p>‘sa. 2h and t cos ae This gives the value of ¢ at any point of the strip determined by y.</p>
+<p>The x-plane is the same as in Fig. 8 except that s and 1 are interchanged. We find just as before x = —20A+ D, with b= s sn)</p>
+<p>D = 09,</p>
+<p>C = — F/2K,</p>
+<p>O = VK'/xK. The modulus, k, of the elliptic functions is given by and so k= cos oF</p>
+<p>The capacity of a unit length of the strip of breadth 26 is</p>
+<p>S. = K'jrK. We find the surface density on the strip just as in the previous case. The result is</p>
+<p>= RRR II wy xb 12?</p>
+<p>3 cos h — COs k where y is measured from the centre of the strip.</p>
+<p>When the two infinite plates separate to an infinite distance we get which agrees with the value found for the previous case when the strip was parallel to the infinite planes.</p>
+<p>When the ratio of the breadth of the strip to the distance apart of the two parallel planes is small, the capacities of unit lengths of the two condensers are nearly equal; their difference increases as this ratio increases. The capacity S, when the strip is perpendicular to the planes is always greater than the capacity S, when it is parallel to the planes. For example, for b/h = a/zh = 1/2,</p>
+<p>Si = 0.2985,</p>
+<p>So = 0.3183. While for b/h = a/zh = 3/4,</p>
+<p>Si = 0.3778,</p>
+<p>9. The problem of the distribution of electricity on a freely charged cylindrical shell, that is, an infinitely long cylinder the cross section of which is a circular arc, was solved by Bickley? All of his results may be obtained rather more easily by the method used in this paper; the transformation (1) is required. The components of force and the couple acting on the shell in a continuous flow of fluid may also be obtained; the latter problem requires the same analysis as that of finding the distribution of induced charges on the conductor when it is placed in a uniform electric field.</p>
+<p>Another problem that can readily be solved by this method is that of the distribution of electricity on two infinitely long strips of equal breadths meeting at any angle. The more general problem of strips of unequal breadths was solved by Morton? On account of the lack of symmetry when the breadths are not equal the method here used is not applicable.<sup id="fnref:p654-1"><a class="footnote-ref" href="#fn:p654-1">2</a></sup></p>
+<p>TERTIARY PLANTS FROM BRAZIL Tue onLy post-Paleozoic fossil plants from the over three</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0646.jpg" alt="Page 646 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="1037">
+<figcaption><strong>Scan page 646.</strong> Page 646 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0655.jpg" alt="Page 655 of the scan: a picture, a plate or a page with little text." loading="lazy" width="669" height="1037">
+<figcaption><strong>Scan page 655.</strong> Page 655 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 640–655 of the <a href="https://archive.org/details/in.gov.ignca.31573">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p640-1">
+<p>Proceedings American Philosophical Society, No. 1, Vol. [Skt.]</p>
+<p>549&#160;<a class="footnote-backref" href="#fnref:p640-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p654-1">
+<p>Phil. Mag., 35, 1918, p. 396.</p>
+<p>t Phil, Mag., 1, 1926, Pp. 337i 2, 1926, Pp. 909.</p>
+<p>Parxcetox, N. J.,</p>
+<p>March 6, 1935.&#160;<a class="footnote-backref" href="#fnref:p654-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-provisional-hypothesis-of-child-development.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 24. A PROVISIONAL HYPOTHESIS OF CHILD DEVELOPMENT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+24. A PROVISIONAL HYPOTHESIS OF CHILD DEVELOPMENT
+</div>
+</div>
+</a>
+<a href="tertiary-plants-from-brazil.html" class="md-footer__link md-footer__link--next" aria-label="Next: 26. TERTIARY PLANTS FROM BRAZIL">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+26. TERTIARY PLANTS FROM BRAZIL
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

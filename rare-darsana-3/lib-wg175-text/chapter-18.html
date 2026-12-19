@@ -1,0 +1,753 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-18.html">
+<link rel="prev" href="chapter-17.html">
+<link rel="next" href="chapter-19.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. चौदहवां अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-18.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 चौदहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 चौदहवां अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14">Chapter 14: चौदहवां अध्याय<a class="headerlink" href="#chapter-14" title="Permanent link">&para;</a></h1>
+<h2 id="141">14.1 चौदहवां अध्याय<a class="headerlink" href="#141" title="Permanent link">&para;</a></h2>
+<p>चौदहवां अध्याय</p>
+<p>मास और ऋत</p>
+<p>यदि वैदिक आर्थ्य कभी धव प्रदेश में रहते थे तो ऋग्वेद में उनके मास और ऋतु विषयक अनुभव भी मिलने चाहियें। जैसे, उदाहरण के लिये मान लीजिये कि कुछ लोग धवप्रदेश के ऐसे भाग में रहते थे जहाँ एक महीने तक सवेरा रहता था। उन लोगों ने ३० दिन के प्रभात के साथ साथ लगभग सात महीने तक लगातार दिन भी देखा होगा और इन दोनों दग्विपयों का ऊछ न ऊछ वर्शन कर गये होंगे। तिलक के अनुसार दोनों वातें ऋग्वेद में मिलती हैं। हम ३० दिन के प्रभात संबंधी प्रमाणों का तो अनुशीलन कर चुके हैं, अब दूसरी बातों के संबंध में जो प्रमाण दिये जाते हैं उनको भी देखना आवश्यक है।</p>
+<p>स्यर्थ को प्राचीन काल से ही सप्ताश्व (सात घोड़ों वाला ) मानते आये हैं। अथर्ववेद में सुर्य्य की सात चमकीली किर हों का जिम है। ऋग्वेद के प्रथम मंडल के ५०वें सक्त के ८ वें मंत्र में कहा है कि सूर्य्य के रथ में सात घोड़े हैं, इसके वाद के ९ वें मंत्र में कहा है कि सूर्य्य अपने रथ में सात घोड़ियों को जोत कर चल रहे हैं, पर इसी मंडल के १६४ वें सुक्त का २ रा मंत्र कहता है</p>
+<p>सप्त युज्जन्ति रथमेकचकमेको अश्वो वहति सप्तनामा</p>
+<p>एक पहिये का रथ है, उसमें सात घोड़े लगे हैं (या यों कहिये कि) सात नामो वाला एक घोड़ा जुता है।</p>
+<p>सूर्य्य के साथ इस सात की संख्या का कोई विशेष संबंध है। ऋकू ९-११४, ३ में कहा है कि सात सूर्य्य हैं। अदिति की कथा ने इस बात को श्रीर भी स्पष्ट कर दिया है। दशम मराडल के ७२ वें सूक्त में श्वदिति दान्नायग्री ने देवो के जन्म की कथा स्वयं कही है। यह कथा तो वहां से आरम्भ होती है जहां देवानां पूर्व्यं युगेऽसतः सदजायत-</p>
+<p>( 888 ) देवों के पूर्व युग में घ्रसत् से सत् उत्पन्न हुआ। चौथे मंत्र में कहा है कि अदिति से दत्त जत्पन्न हुए और फिर दत्त से अदिति जत्पन्न हुई। इसका चाहे जो छछ अर्थ हो, ५ वां मंत्र कहता है कि अदिति से देवगए उत्पन्न हुए । ८ वां और ९ वां मंत्र सुर्य्य का जिक्र करते हैं:---</p>
+<p>अप्टों पुत्रासो अदिते यें जाता स्तन्वस्परि।</p>
+<p>देवां उपप्रेत्सप्तभिः परा मार्ताग्रडमास्यत् ॥</p>
+<p>पुत्रैरदितिरुपप्रैत्पूर्व्यं</p>
+<p>सप्तमि:</p>
+<p>युगम ।</p>
+<p>प्रजाय मृत्यवे त्वत्पुनर्मातीं राडमामरत् ॥</p>
+<p>अदिति को जो आठ लड़के हुए उनमें से सात को लेकर वह देवों के पास गयी । आठवें मार्ताएड को उसने ऊपर फेक दिया ।</p>
+<p>सत लड़कों के साथ अदिति पूर्व युग में पास गयी। जन्म और मरण के लिये मार्ताग्रह को रक्खा ।</p>
+<p>अदिति के आठों लड़को के नाम तैत्तिरीय आरएयक में इस प्रकार वताये गये हैं : मित्र, वरुण, धाता, अर्ज्यमा, छांश, भग, इन्द्र और विवस्वान् । पहिले सात आदित्य कहलाते हैं, आठवें विवस्वान् का नाम मार्तण्ड भी है। इनके दूसरे नाम आरोग, आज, पटर, पतंग, स्वर्णार, ज्योतिषीमान्, विभास और कश्यप भी दिये गये हैं। तैत्तिरीय त्राह्मण मे वतलाया गया है कि आठवें लड़के का मार्ताएड नाम इस लिये पड़ा कि वह मरे ( कच्चे या विगड़े हुए) अपडे से उत्पन्न हुआ।</p>
+<p>साधारखतः वैदिक भाषा में मित्र, भग, अर्थ्यमा, आदित्य, सूर्य्य, विवस्वान् पर्य्यायवाची सममे जाते हैं। लौकिक संस्कृत में भी आदित्य, सूर्य्य, रवि, मात्तेरड, विवस्वान् का एक ही अर्थ लगाया जाता है। यदि यह व्याख्या वेद्सम्मत है तव तो ऋदिति के उपाख्यान का अर्थ थह हुआ कि अदिति के सन्तानों में आठ सूर्य्य हुए। उनमें सात तो<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">1</a></sup></p>
+<p>( १४२ ) रहता था। इसी लिये सात आदित्य-एक-एक महीने का एक-एक आदित्य-गिनाये गये है । यह महीने उँजाले थे, इनमें यज्ञयागादि होते थे, छतः इन आदित्यों को देवों के समीप पहुँचा वतलाया गया है। इनके बाद जो छँघेरा समय आता है उसका अधिष्ठाता आठवां सूर्य्य है, जो देव समाज से दूर रक्खा गया । इसी कारण सूर्य्य के सात घोड़े वतलाये गये है। न्यूटन ने सूर्य्य के प्रकाश का विश्लेषण करके यह सिद्ध किया कि श्वेत रंग सात रंगों के योग से वनता है परन्तु ऐसा मानने का कोई कारएए नहीं है कि प्राचीन ऋषि इस वात को जानते थे। सात आदित्य एक एक सहीने से लंबद्ध हैं, ऐसा सानने का यह भी कारण है कि आज कल द्वादश आदित्य साने जाते हैं, जो एक एक सास के अधिष्ठाता है। जैसा कि शवपथ ब्राह्मण (११, ६, ३, ८) में कहा है:</p>
+<p>कतम आदित्या इति । द्वादश मासा सवत्सरस्येत आदित्याः</p>
+<p>कितने आदित्य है ! वर्ष में वारह महीने होते हैं, यही आदित्य हैं ।</p>
+<p>यह जो कहा गया है कि 'पूर्व युग में ऐसा हुआ' इस मत को और भी पुष्ट करता है। नवें संडल के ६३ वे सूक्त के ९ वें संत्र मे सूर्य्य के दस घोड़ों का उल्लेख है। सम्भवतः यह किसी ऐसी जगह की स्पृति है जहां दस महीने तक लगातार उँजाला रहता था।</p>
+<p>पर यह तर्क इस आधार पर ही ठहरा हुआ है कि आदित्य और सूर्य्य एक ही वस्तु है । परन्तु ऋग्वेद से ऐसे प्रत्यच्च प्रमाण हैं जिनसे यह प्रतीत होता है कि दोनों में सेद है। जैसे सप्तदिशो नाना सूर्य्याः सप्त होतार ऋत्विजः। देवा आदित्या ये सत तेमिः सोमाभिरत्त न इन्द्रायेन्दो परिसव ॥</p>
+<p>( 現在 9--- 888, 3)</p>
+<p>सात दिशाये हैं, नाना सूर्य्य है, सात यज्ञ करने वाले हैं, सात त्रादित्य देव हैं, हे सोम इन सबके साथ हमारी रक्षा करो, हे इन्दु इन्द्र के लिये तुम टपको ( अर्थादि की वृष्टि करो )</p>
+<p>यहाँ सायग का कहना है कि दिशायें यों तो आठ हैं पर जिस</p>
+<p>( १४३ ) दिशा में सोम होता है उसको छोड़कर सात ही गिनायी गयी हैं और नाना ऋतुओं के अधिष्ठाता होने के कारण सूर्य्य को नाना कहा है। अस्त, पर यहाँ नाना सूर्य्य त्रोर सात आदित्य एक ही मंत्र में गिनाये गये हैं, इससे तो आदित्य और सृच्ये मे भेद जान पड़ता है !</p>
+<p>संध्या करने वाले नित्य ही इस मंत्र का पाठ करते हैं :---</p>
+<p>चित्र देगानामुदगादनीक चलुर्थित्रायनतम्हरमक्षेः।</p>
+<p>आप्रामागप्रिवीग्रन्तरिवं सूर्च्य पारमा जगतरतत्युपरव ॥</p>
+<p>देवों के तेज का समूह, मिन, वरुए और अभि की आँख, विचित्र रूप से उदय हुया, उसने थाकाश पृथिगी थौर प्रन्तरिक्ष को व्याप्त कर लिया, ख्य चराचर दोना का आत्मा है।</p>
+<p>इस मंत्र में सूर्य्य को भित्र वरुण चौर अग्नि की घॉख कहा है। मित्र और वरुए आदित्यों में हैं। अतः सूर्य आदित्यों से भिन्न माना गया। इसी के चार मंत्र आगे, पॉचर्वे मंत्र मे, कहा है ---</p>
+<p>तन्मितरा वहग्रस्याभिच ने सुरुपो रूप छ पुने बोर्यरथे ।</p>
+<p>मित्र और बच्च के सामने स्टर्न आकाश के सन्त में प्रकाशमान रूप दिखलाता है।</p>
+<p>यहाँ भी वही पार्थक्य वाली वात प्रकट होनी है। स्त्रीर भी ऐसे कई रंत्र है, यथा</p>
+<p>यद्यमर्थ्य नवोऽनामा उचनिगनान नच्छाय</p>
+<p>( 現 10- 40, ?)</p>
+<p>यदि हे सूर्य्य तुम उदय होकर मित्र श्रीर वरण से हमारे विषय मे कह दो कि यह लोग निग्पाप है।</p>
+<p>यहाँ भी वहीं सेद की बात स्पष्ट है। निम्न लिखित संग्र तो श्रीर भी स्पष्ट है :---</p>
+<p>उद्वां पुनासो मधुमन्तो यस्थुरा सूच्यों यरुइच्छुकमर्थाः ।</p>
+<p>यस्मा जादित्या यञ्ननो रदन्ति मित्रो अर्थ्यमा वरु 🤃 सजोगाः ॥</p>
+<p>( ऋक् ७-६०, ४)</p>
+<p>( 888 )</p>
+<p>हे मित्रावरुण, तुम्हारे लिये मधुमुक्त अन्नादि ( पुरोडाश ) तैयार है और स्टर्य प्रदीप्त अर्ग्यव ( यमुद्र-यहाँ अन्तरिक्ष ) पर चढ़ रहा है, जिसके चलने के लिये समान प्रेम करने वाले आदित्य, मिन अर्य्यमा और वर्ष. मार्ग खोदते हैं।</p>
+<p>इसके वाद आदित्य ओर सूर्य्य ये पृथकत्व में कोई सन्देह नहीं रह जाता ।</p>
+<p>सूर्य्य तो जगत का प्रकाशक है ही परन्तु आदित्यगए कैसे हैं, यह वात इन मंत्रों में वतलायी गयी है :---</p>
+<p>इमं स्तोमं सकतवो मे यद्य मित्रो यर्थमा वरुगो जुपन्त ।</p>
+<p>ग्रादित्यासः शुचयो धारपूता यव्जिना श्रनवद्या श्ररिष्टाः ॥</p>
+<p>( ऋक २--२७, २)</p>
+<p>त घादित्यास उरवो गभीरा घदच्धासो दिप्सन्तो भूर्यचाः।</p>
+<p>थ्रन्तः पश्यन्ति वृजिनोत साधु सर्वं राजभ्यः परमाचिदन्ति॥</p>
+<p>धारयन्त ग्रादित्यासो जगत्स्था देवा विश्वस्य भुवनस्य गोपाः।</p>
+<p>दीर्घाधियो रत्तमाणा श्रसुर्थमुतावानश्चयमाना ऋणानि ॥</p>
+<p>आज इस स्तोत्र को समान ऋतु ( प्रजा या कर्म्म वाले ) आदित्य मित्र श्रयीमा वरुण स्वीकार करें। वह पवित्र, निर्मेश, पापरहित, सब पर अनुम्रह करने वाले, श्रहिंसित हैं।</p>
+<p>वह श्रादित्य महान्, गम्भीर, शत्रुओं से अजित, शत्रुओं को जीतने वाले, भूरिअद्म ( बहुत सी आँख वाले या बहुत तेज वाले ) हैं। मनुष्यों के भीतर के पाप और पुरुष को देखते हैं, खब दूर से दूर की बातें इन राजों के लिये समीपवर्ती हैं।</p>
+<p>श्रादित्यगण स्थावर श्रीर जंगम जगत् को धारण करते हैं, सारे भुवन के रक्षक हैं। दीर्घधी ( दीर्घ ज्ञान अथवा कम्म वाले ), जीवों के प्राणों के हेतु- भूत, ऋतावान ( सत्यवान अथवा यज्ञवान ), ( उपासको के ) ऋणों को दूर करने वाले हैं।</p>
+<p>यह वातें भौतिक सूर्य्य के लिये नहीं कही जा सकतीं । अदिति के</p>
+<p>( १४५ ) सातों पुत्र छादित्य जिनको वह देवो के पास ले गयी अर्थात् जो देव- श्रेणी में हैं इस दृश्य सूर्य के प्रेरक हैं। उनसे ही इसको तेज प्राप्त होता है, उन्होंने ही इसका मार्ग निश्चित किया है। वह स्वयं ऋत-सना- तन विश्वनियम-के वशवर्ती है परन्तु इस इतने बन्धन को छोड़कर श्रन्य देवो की भांति स्वतन्र है। उनका आठवाँ भाई उनकी आज्ञा में रहता है। ए० सी० दास ने दिखलाया है कि पारसियों का भी छछ ऐसा ही विश्वास है कि सूर्याभिमानी देव मिथू ने प्रकाश के देव ( हरय सूर्य ) उर्मच्द और रात्रि के देव अहिमन की सृष्टि की ।</p>
+<p>अदिति का आठवाँ लड़का मातीएड जन्म और मरए-मूल मे, प्रजायं और मृत्यवे-के लिये छीड़ दिया गया, इसका क्या तात्पर्य्य है ? इसका दो प्रकार अर्थ लगाया जा सकता है। दृश्य सूर्य कभी छँघेरे से अभिभूत हो जाता है, नित्य ही कई घंटो तक दृष्टि से ओमल हो जाता है। ऋतुओं के क्रम से उसके ताप और प्रकाश मे ब्रद्धिहास होता रहता है, अतः वह अत्तय नहीं है, अदन्ध ( शत्रुओ से अहि- सित ) नही है, इसलिये देवश्रेणी में उसकी गिनती नहीं हो सकती । दूसरी वात और है। मृल में जो प्रजाय आया है उसका अर्थ हुआ सन्तान के लिये। इसी प्रकार मृत्यवं का छार्थ है मृत्यु के लिये। छादिति ने अपने आठवें लड़के मार्ताएड को सन्तति और मृत्यु के लिए छोड़ा। यहाँ यह स्मरए रखना चाहिये कि मार्ताएड का ही नाम विवस्वान है श्रौर विवस्वान के एक लड़के वैवस्वत मनु हुए जो मानव प्रजा के पिता- मह हुए, उनके एक और पुत्र यम हुए जो यमलोक के अधिष्ठाता हैं। यम के नाम काल, अन्तक, मृत्यु भी है। इन कारणो से भी मार्ताएड श्रपने और भाइयों से, जो दिव्य और आदश्य देहधारी हैं, पृथक हैं।</p>
+<p>जव त्रादित्यों का दृश्य सूर्य्य से प्रथक् होना सिद्ध है तब फिर सात श्रादित्यो से सात महीनों का अनुमान लगाना अनुचित है। अब यह प्रश्न हो सकता है कि आदित्य सात ही क्यों है ? सूर्य्स के लिये नाना सूर्य्याः प्रयोग क्यो आया ? सूर्य्य के सात किरणें या उनके रथ मे सात घोड़े क्यों वताये गये ? इन प्रश्नो पर यदि अधिदैव दृष्टि</p>
+<p>স্থাত १९ से विचार किया जाय तब तो यह उत्तर हो सकता है कि त्रादि्त्यों की संख्या सात इस लिये बतलायी गयी कि वस्तुतः वह सात हैं। इन्द्र एक है इसलिये एक ही बताया गया। जो योगी हो वह इस वात की जॉच करले कि सचमुच आदित्यवर्ग के देव हैं या नहीं और यदि हैं तो कितने हैं। यह भी हो सकता है कि एक एक आदित्य भूः सुवः, स्वः, महः जनः, तपः, सत्य इन सात लोकों में से एक एक का अधिष्ठाता हो । ऋक् २---२७, ८ में कहा है तिस्रो भूमीर्घारयन्त्रीं रुतवून--- ( आदित्य गए) तीनों भूमियों को और तीनों दीप्तिमान लोकों को धारण करते हैं। सायण तीनों भूमि से भूः आदि तीन नीचे के लोक और तीन दीप्तिमान लोकों से महरादि तीन लोकों को लेते हैं। यदि छः लोकों पर आदित्यों का अधिष्ठान है तो सातवें पर भी होगा ही । जैसे इसी सूक्त के पहिले मंत्र में सात में से छः आदित्यों के नाम गिनाये गये हैं परन्तु सारे सूक्त मे आदित्यों का ही स्तवगान है। कहीं कही केवल मित्र, वरुए और अर्थ्यमा के नाम आये है। इन सब स्थलों पर यह सममा जाता है कि जो नाम आये हैं वह उपलचग मात्र हैं, तालर्य्य सातों आदित्यों से है। इसी प्रकार यद्यपि यहां छः लोकों का ही उल्लेख आया है पर समझना चाहिये कि आदित्यों का सातों लोकों पर अधिकार है। एक लोक पर एक का विशेषाधिकार स्पष्टतया कहा नहीं गया है, यह एक अनुमान भर है। हम वह मंत्र ( ऋक् ९--११३,३) उद्धृत कर चुके हैं जिसमे कहा गया है कि दिशाएं सात हैं और आदित्य देव सात है। इससे यह घ्वनि निकलती है कि एक एक आदित्य का एक एक दिशा से सम्वन्ध है। ऋकु १-१६४,१५ में कहा है कि दो दो मास वाले छः ऋतु देवज है और सातवें ऋतु में जो एक महीने के अधिक मास में लगता है देवामाव है। परन्तु इन सातों ऋतुओं को साकज-एक ही साथ उत्पन्न हुए, एक ही देव आदित्य से का एक एक ऋत पर अधिकार है।</p>
+<p>सूर्य्य का नानात्व सममाना तो बहुत कठिन नहीं है। यह स्मरण</p>
+<p>( १४७ ) रखना चाहिये कि उस मंत्र मे दिशाओं को सात, ऋत्विजों को सात, श्रादित्यों को सात कहा पर सुर्य्य को सात न कह कर नाना कहा । इसका ञ्चभिप्राय यही विदित होता है कि वह एक होता हुन्जा भी न्नपनी गति के कारण हमको अनेक सा प्रतीत होता है। वारह महीनो या वारह राशियों मे घुमने के कारण उसकी संख्या १२ कही जा सकती है, साल भर में २७ नच्नत्रो में घूम आता है इस लिये २७ भी कह सकते हैं, प्रत्येक दिन को सामने रख कर ३६५ सुर्य्य कहना भी युक्त हो सकता है।</p>
+<p>खुय्यें किरणों के सात रंगों या सूय्य के सात घोड़ो के विषय मे दास तो कहते हैं कि इन्द्र धनुप मे, पानी के घुद्वुद में, या शीशे के हुकड़े मे सूर्य्य के प्रकाश के अंगभूत सात रंग देखे जा सकते हैं अतः प्राचीन आर्यों' को इस वात का न्यूटन के प्रयोग के पहिले ही पता रहा होगा। ऐसा होना श्रसम्भव नहीं है। हो सकता है कि वह लोग जानते रहे हो कि श्वेत रंग के विश्लेषण से सात रंग निकलते हैं और इनके पुनः मिलने से श्वेत रंग वन जाता है और इसी लिये सुय्य के साथ सात की संख्या वरावर जोड़ देते हो । पर ऐसा मानने मे एक आपत्ति है, हम इससे उन ऋषियों की महिमा वढ़ाते नहीं। न्यूटन ने जिन सात रंगो को गिनाया था वह हैं: वैंगनी, नील, श्याम (आत्मानी) हरा, पीला, नारंगी और लाल । परन्तु आज कल के विज्ञानवेत्ता ऐसा मानते हैं कि इस सूची में वेंगनी, नारंगी और नील मिश्रित रंग हैं, अतः ग्रुद्ध रंग श्याम, हरित, पीत और रक्त, चार ही हैं। सूर्य्य का प्रकाश भी ग्रुद्ध श्वेत नहीं वरन् किश्चित् पीला है । अतः यदि हमारे ऋषि वैज्ञानिक तथ्यों के ज्ञाता थे और उन्होंने वेद में अपने इस वैज्ञानिक ज्ञान का परि- चय दिया है तो यह तो कच्चा ज्ञान है जो आज कल के ज्ञान से कई सौ वर्ष पीछे है। मेरी समझ मे ऐसी व्याख्या करनी ही न चाहिये। सूर्य्य और सात के संबंध के दो कारए हो सकते हैं। एक तो यह कि सच्ये ही सातो दिशाओं में चमकते है और सातों ऋतुओं के प्रत्यच कारण है। दूसरी वात मुमे इसकी भी अपेच। अधिक ठीक जंचती है। आदित्य सात हैं, उन्हींने ने सूर्य्य के लिये आकाश में मार्ग वनाया है, वह सब सूर्य्य पर समान रूप से स्नेह करते हैं, उनको देख कर सूर्य्य चमक उठता है। यह वातें पहिले उद्धत किये मन्त्रों में आ चुकी हैं। इससे प्रतीत होता है कि यह सूर्य्य आदित्य देवों का दश्य प्रतीक है, उनके तेज से इसमें तेज आता है । प्रत्येक आदित्य की शक्ति इसमें जंशतःविद्यमान है। मुझे ऐसा प्रतीत होता है कि इसी लिये सूर्य्य के साथ सात की संख्या लगी है। इस दृश्य सूर्य्य के रूप में हम केवल उस ज्योतिः पिंड को नहीं देखते जिसके देवता- अधिष्ठाता - अदिति के आठवें पुत्र मार्तापड हैं प्रत्युत् अप्रत्यच्च रूप से सातों झादित्य देवो के दर्शन करते हैं।</p>
+<p>यदि एक जगह सूर्य्य के दस घोड़ों का उल्लेख आ गया है तो उससे दस महीने का दिन सिद्ध नही होता, यही अर्थ निकलता है कि सुर्य्य दशों दिशाओं को प्रकाशित करते हैं ।</p>
+<p>यज्ञयाग आय्यों की उपासना के स्तम्भ थे । उनका समस्त काल- विभाग, समूचा ज्योतिष, इन्हीं टैनिक, मासिक, वार्षिक सत्रों के चारों छोर गुँधा हुआ है। वहुत से यज्ञों का चलन अव उठ गया है, कभी कभी विशेष आयोजन करके कोई धनिक व्यक्ति कर लेता है परन्त आज से कई हजार वर्ष पहिले यह वात न थी। उस समय यज्ञ होते थे और बहुत होते थे। फिर भी ऐसा प्रतीत होता है कि उस समय भी छछ यज्ञों का व्यवहार बन्द हो गया था। उनकी स्पृति थी, सम्भवतः उनका विधान भी कुछ लोगों को याद होगा परन्तु सामान्यतः वह उठसे गये थे । ऋग्वेद में कई जगह ऐसा आता है कि अमुक यज्ञ को हमारे पूर्वजों ने ( गः पितरः ) किया था । इससे ध्वनि यही निकलती है कि जिस समय यह मंत्र लिखे गये उस समय स्यात् इन यज्ञो का उतना प्रचार न था। कही कहीं और भी पुराने समय का निर्देश करने के लिये नः पूर्वे पितर: ( हमारे पहिले के पूर्वज-पुराने पूर्वज ) कहा गया है। यह पुराने समय के यज्ञ पीछे के लिये आदर्श स्वरूप हो गये, जैसे</p>
+<p>( 285 )</p>
+<p>यना वियस्य मनुषो हविगिदेंनो प्रयजः कनिभिः यतिः सन ।</p>
+<p>एना होतः सत्यतर् त्रमचाग्ने मन्द्रमा</p>
+<p>ন্তদ্ধা যন্ধন ॥</p>
+<p>( ऋक् १-७६,५)</p>
+<p>हे श्रग्नि, जिस प्रकार तुमने गेधावी मनु के यहा में हवियों से देवों का यजन किया था उनी प्रकार पाज इस यज में करो।</p>
+<p>मनु के छतिरिक्त कई छन्य पितरा के नाम भी मिलते हैं। भिन्न- भिन्न मंत्रो में अंगिरा, ययाति, भृगु, अथर्वा, दृष्यध्य, अत्रि और कएव के नाम आते है। यह भी भूलना न चाहिये कि इनमे से कई नाम व्यक्तियों के नहीं घरन् गोत्रों या ऋषि-कुटुम्त्रों के हैं । अथवी, भुगु, बहुत से बेद मंत्र प्रकट हुए हैं, यजयागाटि की विधि ठीक की गयी है। इसीलिये इनके लिए स्थल स्थल पर वहुवचन का प्रयोग प्राया है :--</p>
+<p>श्वड्गिरने। नः पिनरो वगरा। श्रवर्यांगो मूमनः स्नम्यासाः ।</p>
+<p>तेपा वर्य सुमतौ चां गयानामपि गट्टे सीमनमे म्याम ॥</p>
+<p>( 現明 १०-१४,5 )</p>
+<p>हमारे पितर श्रणिरा, नवभ्वा, प्रथर्व श्रीर भृगु ( या राय शब्द वटुवचन में आये हैं) सोमपान के योग्य हैं। इम सवा रेन यशियों की सुमति में रहे, इमारा खदा ( इनकी कृपा ने ) कल्याग् हो।</p>
+<p>अपर जो नगन्व शब्द आया है उसकी व्याल्या ग्राग्वेद (१०-६२,६) में इस प्रकार की गयी है :---</p>
+<p>नयग्वो नु दशम्वा श्रङ्गग्तगः-श्रद्धिरो मे नवग्व श्रौर दशग्व मुख्य थे। सायण ने भाष्य में लिखा है कि जो लोग नौ महीने में यज्ञ समाप्त करके उठते थे वह नवग्व कहलाते थे और जो दूस महीने में उठते थे वह दशग्व कहलाते थे। इस व्यद्गिरा गोत्र मे सात महीने मे यहा समाप्त करने वाले होते थे, इसका भा प्रगाए गिलता है :--</p>
+<p>त्र सप्तगु मृतर्धाति सुमेधा वृत्तस्पति मतिरच्दा जिगाति ।</p>
+<p>य आङ्गिरमा नममापसद्योरमभ्य चित्र वृपण् रायदाः ॥</p>
+<p>( ऋक् १०-४७,६ )</p>
+<p>मैं सत्यकर्म्मा सुमेधा आङ्किरस ( अङ्किरा का पुत्र अथवा अङ्किरा गोत्र में उत्पन्न ) वृहस्पति सत्तगु ( सात महीने में यज्ञ समाप्त करने वाला ) हूँ । मुफाको ( देव स्तुति विषयक ) बुद्धि प्राप्त होती है। देवों का मुफा पर अनुग्रह होना चाहिये । मुफ्ते भाँति भाँति का धन दो ।</p>
+<p>अब यह तो निश्चित रूप से नहीं कहा जा सकता कि इन सब पितरों ने अपने अपने समय में कोई एक ही यहा किया था या अलग अलग प्रकार के यज्ञ किये थे। यह भी ठीक ठीक पता नहीं है कि इनके यहाों में कितना कितना समय लगा। फिर भी कुछ कुछ संकेत है। और इनमें से कुछ यज्ञ किस उद्देश्य से किये गये इसका भी संकेत है, यथा :---</p>
+<p>एहगमन्तृपयः सोमशिता श्रयास्यो श्रङ्गिरसो नवग्वाः ।</p>
+<p>त एतम्रवें विभजन्त गोनामथैतद्वनः पर्यायो वमन्नित् ।</p>
+<p>( ऋक् १०-१०८,८ )</p>
+<p>( पणियों के स्थान पर सरमा गयी थी । उससे उन्होंने कहा कि तू व्यर्थ आयी है। उसने उनको वताया कि ) यहाँ साम पीकर मत्त अङ्गिरस नवग्व आये थे, उन्होंने गउओं के समूह का विमाग कर डाला । इसलिये, हे पणियो, तमने जो यह कहा कि मैं व्यर्थ आयी इस वाक्य को थुक दो।</p>
+<p>सरवा ह यत्र सखिभिर्नवग्वैरभिझ्वा सत्वभिर्गा त्रजुग्मन् ।</p>
+<p>सत्यं तदिन्द्रो दशभिर्दशग्वैः सूर्यं विवेद तमसि जियन्तम् ॥</p>
+<p>(現有 3-39,4)</p>
+<p>जब मित्र इन्द्र ने अपने वलवान सखाओं नवग्वो के साथ घुटने के बल गउद्यों का पीछा किया तो उन्होंने दस दशग्वों के साथ ( मिल कर ) स्पर्य के। अधेरे में रहते देखा।</p>
+<p>ऋग्वेद के पॉचवें मंडल के ४५वें सूक्त के सातवें मंत्र में नवग्वों के दस महीने और ११वें मंत्र में दशग्वो के दस महीने का जिक श्राया है। दशम मंडल के ६२वें सूक्त में छंगिरसों से (जिनमें नवग्व और दशग्व सर्वश्रेष्ठ थे ) कई प्रार्थनायें की गयी है । यथा</p>
+<p>य उदाजन्पितरो गोमयं वस्वृते नामिन्दन्परिवत्सरे वलम् ।</p>
+<p>दीर्घायुत्वमङ्गिरसो वो श्रस्तु प्रतिगृग्ग्गीत माननं सुमेघसः॥ (२)</p>
+<p>( १५१ )</p>
+<p>ग ऋतेन सूर्यमारोहयन्दिच्य प्रथयन्पृथिवीं मातरं ५ ।</p>
+<p>न्द्रगजास्तमङ्गिरसो यो यस्तु प्रतिग्रम्ग्गीत मानव सुगेधसः ॥ (२)</p>
+<p>टे सुमेधा अज्ञिरस, हमारे पितर, जो गऊ रुपी सम्पत्ति को ( पर्शियां द्वारा अधिकृत पर्वत को तोट यर ) लाये और (जिन्होने) वल नामक (अगुर) के परिवत्तर में (साल के, अथवा सजके, अन्त में) मारा, आप दीर्घायु हो । मुक्त मानव, का झहरा कीजिये।</p>
+<p>हे सुनेधा श्वद्भिरस जिन्होंने झृत के द्वारा सूर्य्य को श्वाकाश में स्थापित किया, छोर माता पृथिवी रेा प्रथित ( वशस्वी ) किया, आप प्रजावान् हां। गफ मानव को ग्रट्य कीजिये।</p>
+<p>इन सव वातों को मिलाकर तिलक ने यह निष्कर्प निकाला है ( ? ) नवग्व और दराग्व अपने सत्रों को नौं या दस महीने में समाप्त करते थे (२) इन सत्रों का उपा के देख पड्ने-पौ फटने-से संबंध था (३) यहा करने वालों ने वर्ष के अन्त में इन्द्र को वल के हाथों गडछों के उद्घार करने में सहायता दी और (४) जिस जगह उन्द्र गउन्नों की खोज में गये, वहाँ उन्हे सूर्य्य श्रंधेरे मे रहते मिला। इन सव निष्कपौँ का परम निष्कर्प यह है कि यह यह ध्रुवप्रदेश में होते थे और उतने दिनों तक होते थे जितने दिनो तक दिन रहता था। कही सात महीने तक दिन रहता था, कहीं दस महीने तक, कहीं नौ महीने तक । इसीलिये कोई त्रापि सप्तरा था, कोई नवरा, कोई दशरा । अन्य स्थलो मे आठ या छः या अन्य अवधियो तक दिन रहता होगा, इसीलिये एकाध जगह श्रंगि- रसो को विरूप-नाना प्रकार के-कहा गया है। यह वातें उस वात को सिद्ध करती हैं कि आर्थ्य लोग कभी ध्रवप्रदेश में रहते थे।</p>
+<p>इन वातों पर विचार करने के पहिले यह देखना आवश्यक है कि वल कौन था, गउएं कौन थी, वह कहाँ रक्खी गयी थी और उनका उद्धार कैसे हुआ। निरुक्त के अनुसार वेदो में गऊ शब्द कही तो सूर्य्य की किरणों के लिये आया है और कहां जलधारा के लिये। यही अर्थ सायणादि भाष्यकारों ने भी माना है। जो वादल आकाश मे छा जाता है वह किरणो को भी छिपा देता है घ्यौर जव तक वरसता नहीं तव तक जलधारा को भी रोके रहता है। छतः इसमें दोनों प्रकार की गौएं झैद रहती हैं। इस अन्धकारमय मेघ को ही छत्र, वल, अहि आदि असुर नामों से पुकारते हैं। अपने वज्र के प्रहार से, जिससे महाराव, तुमुल घोष, गर्जन, घरघराहट का नाद होवा है, इन्द्र इस असुर को मारते हैं, इसके गढ़ को ढहा देते हैं। इससे गउन्त्रो का उद्धार हो जाता है अर्थात सर्य का प्रकाश फिर दीखने लगता है और वृष्टि होती है। यह ऐसी कुंजी है जिससे वेद के सैकड़ों मंत्रों का अर्थ लग सकता है। अव देखना यह है कि इन अंगिरसो के यह में इससे काम चलता है या नहीं। मैं सममता हूँ किसी को भी यह मानने में आपत्ति न होगी कि यहाँ पर भी वही प्रसंग है। वत्त ने गडग्रों को ( सूर्य्य की रश्मियों को तथा जलधाराओं को ) पकड़ कर क़ैद कर लिया है। हर साल ही ऐसा करता है। इसलिये पहिले से ही उपाय करना पड़ता है। दस महीने तक सत्र होता है। नवग्व, दशग्व तथा अन्य होता इसमें लगे रहते हैं। इस सज के प्रताप से इन्द्र को भी वल की प्राप्ति होती है। यही अंगि- रसों की सहायता है। इससे पुष्ट होकर इन्द्र वल को मारते हैं, गडवां को छडाते हैं। सुर्य्य भी वादलों के पीछे अंधेरे में उन्हें मिलते हैं। यज्ञ प्रतिवर्ष किया जाता था श्रीर वर्षा के पहिले समाप्त हो जाता था, इसी- लिये कहा गया है कि वल को परिवत्सर—सत्र के अथवा वर्ष के अन्त में---मारा गया। यहाँ ऐसी कोई बात नहीं है जो ध्रुवप्रदेश से विशेष संबंध रखती है। कहीं नौ दस महीने के दिन की कल्पना करने की आवश्यकता नहीं है। जिस मंत्र को तिलक उषा से विशेष संवन्ध दिखलाने के प्रमार में पेश करते हैं वह भी कोई ऐसी बात नहीं<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">2</a></sup></p>
+<p>( 843 ) उसी प्रकार वह सुर्य्य के ढंकने वाले गृत्रादि को हटाकर जगत् को प्रकाशमान करते हैं।</p>
+<p>इन सत्रों का संवंध किसी कई महीने लंबे दिन घोर उसके पीछे म्राने वाली रात से नहीं था वरन् वर्षों से था, यह वात निम्न-लिखित मंत्रों से भी प्रकट होती है। यह मंत्र ऋग्वेद के पॉचवे मंडल के ४% वें सूक्त से लिये गये हैं :--</p>
+<p>विदा दिवो विष्यन्नद्रिपुक्वैरायत्या उपसो श्रचिनो गुः ।</p>
+<p>अपावृत व्रजिनीरुत्स्वर्गाद्वि दुरोमानुषीर्देव श्रावः ॥ १</p>
+<p>ग्रंगिरों के स्तवपाठ पर इन्द्र ने वज्र मारकर गउत्रों को छड़ाया। उपा का प्रकाश चारों छोर छिटक गया। अँघेरा दर हुआ। स्पर्य ने मनुष्यों के द्वारों को खोल दिया।</p>
+<p>विसूर्य्यो ध्रमति न श्रियं सादोर्वांट्गवां माता जानती गात् ।</p>
+<p>धन्वर्ग्यसो नद्यः स्वादो अर्गाः स्थूग्रेव सुमिता इंहत द्यौः ॥ २</p>
+<p>सूर्य्य ने अपने प्रकाश को ( ठोस ) पदार्थ की भौति फैलाया है । प्रकाश के किरणों की माता ( उपा ), उस ( स्पर्य ) का आना जानकर थिस्तीर्ग अन्तरिक्ष से उदित होती है। नदियाँ अपने किनारों को तोड़ती हुई वहती हैं। आकाश खम्मे की भाँति इड है।</p>
+<p>घियं वो अप्म दधिपे स्वर्धा यया तरं दशमासो नवग्वाः ।</p>
+<p>श्रया घिया स्याम देवगोपा श्रया धिया तुतुर्यामात्यंहः ॥ ११</p>
+<p>हे देवगण. हम तुम्हारी वही खब कुछ देने वाली स्तूति जल के निमित्त करते हैं जिसे नवग्वों ने दस महीने तक किया था। इससे हम देवरक्षित होंगे श्रौर पाप को पार कर जाय गे।</p>
+<p>यह अन्तिम मंत्र तो नवग्वों के सत्र के तात्पर्य को बिलकुल ही खोल देता है। दीर्घतमा के आख्यान में भी तिलक को वही ध्रवप्रदेश निवास का संकेत मिलता है। दीर्घतमा की कथा महाभारत में भी दी हुई है। कहा जाता है कि उनके पिता का नाम उचध्य और साता का समता था । वह जन्म के अन्धे थे । उनकी पत्नी का नाम प्रद्वेषी था ।</p>
+<p>স্মা০ ২০ उनके कई लड़के हुए। उनको खिलाते खिलाते तंग आकर लड़कों ने गंगा में बाँस पर रखकर वहा दिया। वहते वहते वह बलि के हाथ लगे। बलि के यहाँ उनको एक दासी से तथा बलि की पत्नी से कई लड़के हुए । ऋग्वेद में इनकी कथा कई संत्रों में आयी है । ऐसा प्रतीत होता है कि यह अश्विनों के विशेष रूप से कुपापात्र थे । इनसे संबंध रखने वाले कुछ मत्र नीचे दिये जाते हैं :--</p>
+<p>उपस्उतिरौचथ्यमुरुप्येन्मामामिमे पतत्रिणी विदुग्धाम् ।</p>
+<p>मामामेघो दशतयश्चितोघाकू प्रयद्वां बद्धस्त्मनि खादतिज्ञाम् ।।</p>
+<p>- नमा गरत्रदयो मातृतमा दासायदी सुसमुव्धमवाधुः ।</p>
+<p>शिरोयदस्य त्रैतनो वितत्तृत्स्वयं दास उरो श्रंसावपिण्घ ॥</p>
+<p>दीर्घतमा मामतेयो जुजुर्वान्दशमे युगे।</p>
+<p>न्नपामर्थ यतीनां ब्रह्माभवति सारथिः ॥</p>
+<p>( ऋकु १-१५८, ६)</p>
+<p>[ जब श्रीचथ्य ( उचथ्य के लड़के ) के भरएा-पोषए के बोक से ऊब कर घरवालों ने उनको आग में कोंक दिया तब वह अश्विनों की कृपा से न जले. फिर जल में फेंक दिया उसमें भी वह न डूबे तब जैतन नाम के दास ने उनको घायल किया उसी की यह कथा है ] हे अश्विनो, यह चक्कर खाने वाले दिन रात मुझे दुःख न दे, यह दस बार जलायी हुई आग मुझे न जलाये, ऐसा न हो कि तुम्हारा सेवक ( तुमसे सबध रखनेवाला ) मैं उचय्य बंधा हुआ भूमि पर लोटता रहूँ।</p>
+<p>माता समान नदिया मुमे न हुवाये, जव कि दासों ने मुमे सिर श्रौंधा करके दकेल दिया। ( यह तुम्हारी महिमा है कि ) जैसे दास त्रैतन ने उसके ( अर्थात् औचय्य ) के सिर को घायल किया वैसे ही उसने स्वयं अपने वक्ष- स्थल और कधे में मार लिया।</p>
+<p>मामतेय ( ममता का पुत्र ) दीर्घतमा दखवे युग में बुड्ढा हो गया । तब वह जलों का, अयों के लिये यतियों का, ब्रह्मा सारयी हुआ।</p>
+<p>पहिले दो मंत्र तो सरल हैं। दूसरे मंत्र मे त्रैतनकानाम आया है। इसी से मिलता जुज़ता नाम त्रित है जो ऋग्वेद में कई जगह आया है। कथा यह है कि अग्नि ने यज्ञ में गिरे हुए हव्य को घोने के लिये जल से तीन देव एकत, द्वित और त्रित वनाये । जल से वनने के कारण यह आपय हए । आपय जल पीते समय छएं में गिर पड़े ! असरों को जब इसका पता चला तो उन्होंने कुएं का मुंह बन्द कर दिया पर त्रित किसी न किसी प्रकार निकल आये । इन्होंने और भी कौशल दिखलाया है, यथा :---</p>
+<p>संपित्र्याएयायुधानि विद्वानिन्द्रेषित आप्त्यो अभ्ययुध्यत् ।</p>
+<p>तिशीर्षां सप्तरश्मि जधन्तान्ताष्ट्रस्य चित्रिः सम्रजे त्रितो गाः ।</p>
+<p>( ऋक् १०-८,८)</p>
+<p>इन्द्र की प्रेरणा से आप्य पिता के शस्त्रों को लेकर लड़ा। फिर उसने सप्तरश्म ( सात किरण वाले ) त्रिशिरस्क ( तीन सिरवाले ) मुभा त्वाष्ट्र ( त्वष्टा के पत्र ) को मारा और गउए छुड़ा ले गया ।</p>
+<p>स इद्दासं तुवीरवं पतिर्दन्षळचं त्रिशीर्षीर्या दमन्यत् ।</p>
+<p>· अस्य त्रितोन्वोजस। वृधानो विपा वराहमयो अप्रया हन् ॥</p>
+<p>उन्हीं इन्द्र ने लड़ाई में भयकर शब्द करने वाले वृत्र को मारा। तीन सिर छः आँखवाले ल्वष्टा के पुत्र को मारने की इच्छा की किन्तु इन्द्र के श्रोज से वृद्धि को प्राप्त हुए त्रित ने लोहे के समान नख वाली अंगुली से बराह को ( जल पूर्यां मेघ को ) मार दिया।</p>
+<p>वहुत सम्भव है-कम से कम ए० सी० दास का ऐसा ही अनुमान है--कि त्रित का ही नाम त्रैतन हो । यद्यपि त्रित त्रग्निपुत्र देव हें झौर त्रैतन दास है, फिर भी दीर्घतमा की जीवन घटनाएं कुछ कुछ दोनों के जीवत से घटी थीं।</p>
+<p>पीछे दीर्घतमा विषयक तीसरा मंत्र दिया गया है उसकी व्याख्या के संवय में मतमेद है। पहिला मतमेद तो युग के अर्थ के विषय में है। साधारणतः लोग ५ वर्षं अर्थ लगाते हैं, जो वेदांग ज्योतिष के अनुकूल है। इस प्रकार इसका यह अर्थ हुआ कि दीर्घतमा ५० वर्ष में बुद्धा हो गया। उन दिनों के लिये ५० वर्ष कम अवश्य है परन्त जो व्यक्ति इस प्रकार सताया गया हो उसका ५० वर्ष में ही बुड्ढा हो जाना अखा- भाविक वात नहीं है। अग्तु, बुढ़े होकर उन्होंने क्या किया ? अन्तिम वाक्य वड़ा टेढ़ा है। सायण के अनुसार अप, जल, का अर्थ कर्म्स- वदिक यज्ञयागादि—है और यति का अर्थ है प्राप्त करने वाला। अतः कुल का तात्पर्य्य है, अपने फलों को प्राप्त करने वाले । कम्मों का ब्रह्मास- दृश सारथी हुआ--अर्थात् कम्माँ के फलों के पास पहुँचाने वाला हुआ अर्थात देवत्व को प्राप्त हुआ । यह अश्विनों का उसके लिये प्रसाद था।</p>
+<p>तिलक को यह अर्थ अभिमत नहीं है। वह युग का अर्थ मास करते हैं और इसके लिये वहुत से प्रमाण देते हैं। हम उस सारे शास्त्रार्थ को द्रहराना नहीं चाहते । तिलक के अनुसार इस मंत्र का यह अर्थ है: दीर्घतमा दसवें महीने मे बुड्ढा हो गया था और अपने गन्तव्यस्थान को जाने वाले जलों का ब्राह्मए सारथी हो गया अर्थात् जहां जलजा रहा था वहां उसके साथ गया। दीर्घतमा से सम्वन्ध रखने वाला एक मंत्र है जो ऋग्वेद में दो जगह आया है, प्रथम मण्डल के १४७ वें सूक्त में ३ रे स्थान पर तथा चौथे मण्डल के ४ थे सूक्त में १३ वें स्थान पर। वह मंत्र यह कहता है कि उन पर दया करके अग्नि ने उनके अन्धेपन को दूर कर दिया।</p>
+<p>अब इस आख्यान को एक तो किसी ऐतिहासिक व्यक्ति का इति- वत्त मान सकते हैं । हजारों वरसों में वहुत सी बातें जुड़ गयी होंगी पर यह हो सकता है कि उचथ्य और ममता को दीर्घतमा नाम का जन्मान्ध लड्का रहा हो । वह अश्विनों का उपासक होगा । अन्धा होने के कारण घरवालों ने उसे बहुत सताया होगा पर वह बचता गया होगा। इन्हीं सब विपत्तियों को झेलते फेलते वह ५० वर्ष में ही बुड्ढा हो गया। कर्म्मठ मनुष्य था, लोग उसका आदर करते थे, इसलिये देवतुल्य माना जाने लगा (या उसके मरने पर लोग उसकी देववत्</p>
+<p>( 846 ) प्रतिष्ठा करने लगे) । पर यह सी हो सकता है कि इस कथा में किसी प्राकृतिक दग्विषय का रूपक वांधा गया है। तिलक तो कहते हैं कि यहाँ सूर्य्य का नाम दीर्घतमा है। वह दस महीने तक चमकने के वाद बूढ़े हो गये। फिर जलों, अन्तरिचस्थित जलधाराओं, के साथ उनके गन्तव्यस्थान समुद्र को चले गये छार्थात चितिज के नीचे चले गये। उनके पुनः उदय होने को श्रप्रिद्वारा उनको दृष्टिदान कहकर वतलाया गया है। मेरो समम में यह कष्ट कल्पना है। दीर्घतमा सुरुव हों और युग का अर्थ मास हो तव भी इतनी ही वात आती है कि वर्षों में वह बादलों से छिप गये. फिर वर्षा के अन्त में उदय हुए ।</p>
+<p>त्रित की कथा भी इस बात का समर्थन करती है। त्रित को श्रमि ने बनाया। वह कुएं में, जहाँ अन्धकार रहा होगा, गिर गये पर बाहर निकल जाये । उन्होने पिता-ज्यमि-के तेजोमय या विद्यून्मय, विजली स्वरूपी, अस्त से काम लेकर असुर को मारा, जलपूर्ण वादल को नख से फाड़ डाला और गउन्रो का-सूर्य की किरणों या जलघाराओं का --- उद्धार किया। वृत्र वडा शोर करने वाला, गरजने वाला था। आसर ने सुर्य्य की सातो किरणो को चुरा लिया था, इसीलिये वह सप्तरश्मि कहलाया । सम्भवतः वर्षा के तीन महीनो की प्रचएडता के कारण उसे तीन सिर वाला कहा है। जब तीन सिर हुए तो छः अॉसें हुई ही या यह भी हो सकता है कि इन तीन महीनों में सूर्य्य के छः नज्ञ निकल जाते हैं, इसलिये उसे छ: ऋॉख वाला कहा हो। इससे तो यहा स्पष्ट होता है कि इस ज्याख्यान में ध्रवप्रदेश की कोई वात नहीं है। एक शंका फिर भी रह जाती है। यदि यहाँ केवल वर्षा के अन्ध कार का ही जिक है तो सुय्य को दीर्घतमा-गहिरे अधेरे में रहने वाला-क्यों कहा? यह उपाधि तो धुवप्रदेश में ही ठीक होती । अब ठीक लगने को तो चाहे जो ठीक लगे पर वेद मे अन्यकार और बुजादि असुरवाची शब्द मेघ के ही पर्य्याय होकर प्रयुक्त हुए हैं। ऐसे स्पष्ट प्रयोग के मिलते हुए तर्क लगाना अनावश्यक है। हम इस सम्बन्ध के दो एक प्रमाण देते हैं :---</p>
+<p>( 846 )</p>
+<p>न ये दिवः पृथिव्या अन्तमापुर्न मायाभिर्घनदां पर्यभूवन् ।</p>
+<p>युजं वज्रं वृषमश्चक इन्द्रो निर्ज्योतिपा तमसो गा अदुचत् ॥</p>
+<p>जव जल आकाश से पृथिवी पर नहीं गिरा और इस धनदा को अन्नादि से परिपूर्या नहीं किया, तत्र इन्द्र ने खपना वज्र उठाया श्रोर ज्योतिरहित अन्धकार ( वादलों ) से गऊ को दुहा ( जल गिराया )।</p>
+<p>श्रपामतिष्ठद्ररुग्रह्तरं तमोन्तर्वृत्रस्य जठरेपु पर्वतः ।</p>
+<p>अमीमिन्द्रो नद्यो वविणाहिता विश्वा श्रनुष्ठाः प्रवणेषु जिनते ॥</p>
+<p>( ऋक् १-48, १०)</p>
+<p>जल की घारा को अन्धकार ने रोक लिया था। वादल वृत्र के पेट में था। जल को इत्र ने ढंक लिया था, परन्तु इन्द्र ने इन विश्वव्यापी जलों को पृथ्वी के नीचे से नीचे भागों तक गिरा दिया।</p>
+<p>इस प्रकार के और पचासों मंत्र मिलेगे और ऐसा स्यात् एक भी स्थल नहीं मिलेगा, जहाँ सामान्य रात्रि का अन्धकार या वर्षो का अन्धकार अर्थ करने से काम न चल सकता हो । ऐसी दशा में खैंचा- तानी करके दूसरा अर्थ करने की आवश्यकता नहीं है।</p>
+<p>पहिले मंडल के १६४ वें सूक्त के १२ वें मंत्र में वर्ष का इस प्रकार वर्णन है :---</p>
+<p>पञ्चपादं पितरं हादशार्छात दिव याहुः परे अर्धे पुरीषिरणम् ।</p>
+<p>श्रथे ये अन्य उपरे विचक्तणं सप्तचके पळर आहुरपितम् ।।</p>
+<p>लोग कहते हैं कि आकाश के उधर वाले ( दूर वाले ) आघे में दादश आकृतिवाला पाँच पाँत वाला पुरीपी ( साप से ढंका हुआ ) पितर है। यह दूसरे कहते हैं कि इधर वाले आधे में सात पहिये और छः धुर वाले रथ में विचक्षण ( दूरदर्शी ) वैठा है।</p>
+<p>तिलक कहते हैं कि इस एक मंत्र में दो विभिन्न प्रकार के वर्षों का जिक है। पहिले आधे में ध्रुवप्रदेश का वर्ष है। है तो वह दादशाइति, बारह महीने वाला, परन्तु उसके पॉन पॉच है, अर्थात् ऋनु पॉच ही हैं। वह पुरीव से ढंक गया है, इसका भावार्थ यह है कि उस समय दस महीने तक ही व्यवहार दृष्टि से वर्ष की गएना होती थी और इंस म्रवधि में दो-दो महीने के पॉच ऋतु होते थे। इसके वाद सूर्य्य पुरीष से ढॅक जाता था, जल के साप से ढॅक जाता था, जल से ढंक जाता था अर्थात् चितिज के नीचे जाकर अदृश्य हो जाता था। दूसरे आघे में सप्तसिन्धव का वर्ष है। इसीलिये यह दूसरे-यह जो सामने है, अर्थात् इस काल के मनुष्य- कहते है, ऐसा प्रयोग है । यहाँ षडर-छः धुरे, छः ऋतुओ का जिक्र है। यह सूर्य्य विचच्च है, दूर- दर्शी है अर्थात् उस सूर्य्य की भांति अधेरे से ढंका नही है । वह सूर्य्य किसी पहिले युग की स्मृति मात्र रह गया है, इसलिये वह आकाश के उधर वाले-द्रवाले-आधे मे रहने वाला वताया गया है, यह सर्य्य प्रतिदिन देखा जाता है इसलिये इसका स्थान आकाश के इधर वाले आधे में वतलाया गया है।</p>
+<p>विचार करने से यह व्याख्या ठीक नही जेंचती। यह माना कि सूर्य्य दस महीन के वाद चितिज के नीचे चला गया पर सव मनुष्य तो दो सहीने तक वेहोश पड़े नही रहते थे। उनको तो जाड़ा गरमी का अनु- भव होता ही होगा, फिर इन अँधेरे दो महीनों में उन्होने ऋत क्यों नही माना ? ऋत रहा होगा और जनको भोगना पड़ा होगा। फिर पॉच ऋत गिनने का कोई कारए नहीं है। पुराने भाष्यकारों ने तो यह कहा है कि कभी कभी वर्षा और शरत कभी कभी हेमन्त और शिशिर, को एक गिन लेते थे। वर्षा और शरत के रूप से तो काफी भेद है पर हेमन्त और शिशिर का मिलाया जाना अत्याभाविक नही है। ऐतेरय ब्राह्मग्र और तैचिरीय संहिता भी इस मत का समर्थन करते है। इन वातो को ध्यान में रखते हुए दास यह अर्थ करते हैं कि साल के दो भाग थे। एक भाग वह था जिसमे वर्षा ऋतु अन्तर्भुत था, उस समय सुर्य्य पुरीषी था। दूसरे भाग मे वर्षा वीत चुका था अतः सूर्य्य विचत्त्रण था।</p>
+<p>यह मत सी मुफे समीचीन नहीं जॅचता। दो भाग तो हुए--मंत्र स्वय' दो अधों का उल्लेख करता है-परन्तु यदि संत्र की पहिली पंक्ति मे वर्षे के वर्षा वाले भाग का जिक्र था तो उस एक - आधे मे तो पॉच ऋतु हो नहीं जाते थे। इसी प्रकार वर्ष के दूसरे आधे में छः ऋतु नहीं होते थे। यह भी हो सकता है कि पहिली पंक्ति में वर्ष के पर्वार्ध का जिक है जो वर्षा ऋतु को लेकर ५ महीने का होता होगा श्रीर दूसरी पंक्ति में उत्तरार्ध का, जो सात महीने का होता होगा। पहिला आधा चैत्र से आवग्ग तक और दूसरा भाद्र से फागुन तक होता होगा। पहिले के अन्त में सूर्य्य पुरीषी और दूसरे में विचक्षण होगा । तब फिर मंत्र का अर्थ होगा : वर्ष द्वादशाक्वति (वारह महीनों वाला ) और पडर (छः ऋतुओं वाला) है। उसका पूर्वार्ध पंचपाद (पॉच महीनों वाला) श्रौर पुरीषी है तथा उत्तरार्ध सतवक ( सात महीनों वाला ) श्रौर विच- च्च है। सायण ने इसका भाष्य इस प्रकार किया है: छछ लोग कहते हैं कि सब को प्रसन्न करने वाला, अयच पितर, पाँच ऋतुओं ( हेमन्त शिशिर को एक मानकर) के कारण पंचपाद, वारह महीनों वाला द्वादशा- छति, दृष्टि से सबको तुष्ट करने वाला होने से पुरीषी, संवत्सरचक्र युलोक के उधर वाले अर्ध अर्थात अन्तरित्त के ऊपरी भाग में रहने वाले सूर्य्य के आधीन है; दूसरे लोग कहते हैं कि छ: ऋतु रूपी धुरों वाले श्रीर सात किरणों से या अयन ऋतु मास पत्त अहोरात्र गुहुर्त से सात पहियों वाले र्तवत्सर के अधीन विचत्त्रण अर्थात् विविध दर्शी सूर्य्य है। अर्थात् कुछ लोग कहते हैं कि काल की गति सूच्य के अधीन है और दूसरे लोग कहते हैं कि सुर्य्य काल गति के अधोन है।</p>
+<p>यह अर्थं भी विषय के अनुकूल है। इनमें से कोई भी अर्थ ऐसा नहीं है जिसमे विषय से वहुत दूर जाकर ऐसी कल्पना करनी पड़े जिसके लिये प्रत्यत्त समर्थन मिलना कठिन हो और इघर उधर के छिपे हुए संकेतो का आश्रय लेना पड़े। अतः इस मंत्र से ध्रुव प्रदेश निवास का कोई प्रमाख नहीं मिलता।</p>
+<p>म्राघोनोट</p>
+<p>जिस प्रकार नैदिक आर्य्य सात लोक और सात आदित्य मानते थे उसी प्रकार पारसियों के यहा भी सात कर्झरे और सात अधिष्ठाता माने जाते हैं। उनका ऐसा विश्वास है कि एक ही अहरसज्द सप्तथा होकर इन सात लोको का शासन करता है। इन सात ग्रसुरों को ग्रमेपस्पेन्त ( ग्रमर हितकारी ) कहते है। सातों कर्रावरों के नाम अर्जुहे-सवहे, प्रदधफुशु-विदयफुश, वौरुवरेहित-वृरुज़रेहित. ख्वनिरथ. हेतमन्त. अशि और चिस्त हैं और इनके सातों अमुरों के नाम बहुमनो, अशबहिस्त, चत्रवैर्य, स्पेन्त आमेंति, हीर्वताट और अमरताट हैं। भूलोंक का नाम ख्वनिरथ है। इसके स्वामी जनवैर्य हैं। जल और प्रकाश के लिये जैसा निरन्तर युद्ध वेदों मे दिखलाया गया है वैसा ही अवेस्ता में वर्णित है। कही तो ख्वरेनो के प्रकाश के लिये आतर ( अग्नि ) और अज़ि ( आहि ) दहाक में लंबाई होती है; कही अपौप वर्पा को रोक लेता है, तिस्त्र्य उससे लब्ते हैं। पहिले हार जाते है. फिर यज से वल प्राप्त करके उसे अपनी गदा, अग्निरूपी वाज़िश्त. से मारते है और फिर मरुतों के बताये मार्ग से जल वह निकलता है।</p>
+<p>त्रैतन की कथा अवेस्ता में भी है। वह जिस रूप में है उसमें त्रैतन और त्रित आप्स दोनों की कथाओं का मेल है। इससे भी अनुमान होता है कि त्रैतन और त्रित आदा एक ही हैं। अवेस्ता के अनुसार यूँतौन आध्वय से आज़ि दहाक ( आहि हैत्य ) की, जो लाप्ट्र की भांति तीन सिर और छ, ग्रॉल वाला था, चतुकोए वरेख ( वस्त्य=आकाश ) में लडाई हुई । थ्रैतान ने आहि को सार टाला ।</p>
+<p>স্থাত ২१</p>
+<p><em>Scan pages 159–180 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p160-1">
+<p>देवों के पास पहुँचाये गये, एक सूर्य्य इस योग्य नहीं समम्हा गया।</p>
+<p>तिलक सूर्य्य-संबंधी इन वातों के वारे में यह तर्क करते हैं कि धुव --- प्रदेश के उस भाग में जहां आर्य्यगए रहते थे सात महीने तक दिन&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>कहता । वह मंत्र उस प्रकार है :--- ते दशग्वाः प्रथमा यज्ञमूहिरे तेनो हिन्वन्तूपसो व्युष्टिपु । डषानरामीररुँगैरपोर्ग्धुते महो ज्गोतिपा शचतागो त्रर्थसा ॥</p>
+<p>( ऋक २--३४, १२) वह दशग्व रूपी मरुद्गरा जिन्होंने पहिले यज्ञ किया प्रभातकालों में हमारी बुद्धि को प्रेरित करें। जिस प्रकार उथा रात के अंधेरे को दूर करती है&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-17.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. तेरहवां ऋष्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</div>
+</div>
+</a>
+<a href="chapter-19.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. पन्द्रहवां अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

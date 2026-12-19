@@ -1,0 +1,671 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-13.html">
+<link rel="prev" href="chapter-12.html">
+<link rel="next" href="chapter-14.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-13.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-">Chapter 6: भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय<a class="headerlink" href="#chapter-6-" title="Permanent link">&para;</a></h1>
+<h2 id="61-">6.1 भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय<a class="headerlink" href="#61-" title="Permanent link">&para;</a></h2>
+<p>योगिनी' की मूर्ति स्थापित की, इसलिये लोग चुनारको नैनीगढ़ भी कहते हैं । वर्तमान इमारते पिछले मुसलमान जीतने वालोंकी वनाई हुई है। वहुतेरे मालिकोंके आधीन रहनेके पश्चात् किला पठान और मुगुल खांदानोंके आधीन हुआ। लगभग १७७० ई० में वनारसके राजा बलवंतासिंहने इसको लेलिया । सन् १७६४ में यह अङ्गरेजोके हाथमें आया ।</p>
+<p>मिर्जापुर।</p>
+<p>चुनारसे २० मील ( मुगलसरायसे ४० मील पश्चिम ) पश्चिमोत्तर प्रदेशके वनारस विभागमें गङ्गाके दृहिने किनारेपर जिलेका सदर स्थान मिर्जापुर एक शहर है। यह २५ अंश 9 कला ४३ विकला उत्तर अक्षांश और ८२ अंश ३८ कला १० विकला पूर्व देशांतर मे है।</p>
+<p>इस वर्षकी मनुष्य-गणनाके समय मिर्जापुरमें ८४१३० मनुष्य थे ( ४१९२१ पुरुष और ४२२०९ स्त्रियां ) जिनमें ७११७६ हिंदू, १२५६२ मुसलमान, २२८ जैन, १४७, क्रुस्तान और १७ सिक्ख । मनुष्य-संख्याके अनुसार यह भारतवर्षमें ३४ वां और पश्चिमोत्तर प्रदेशमें ७ वां शहर है।</p>
+<p>शहर गङ्गा और रेलवे लाइनके बीचमें है, गङ्गाके तीर पत्थरके सुन्दर घाट वने है । जिनका टक्ष्य मनोहर है। शहरमें बहुतेरे देवमन्दिर, कई एक सरोवर और बहुतेरे वड़े मकान पत्थरसे बने हैं। स्टेशनसे थोड़ी दूर जेलखानेसे दक्षिण एक उत्तम धर्मशाला है, जिसको संवत् १९४३ में भारामलने बनवाया। आंगनके चारों बगलोंपर मुडेरेदार १८ कोठरियां हैं, जिनके आगे ओसारे लगे हैं, इसीमे में टिका था । धर्मशालासे थोड़ीही दूरपर गङ्गावाईकी पक्षी सराय है । शहरके पूर्वोत्तर सिविल कचहारियां हैं ।</p>
+<p>मिर्जापुर पहले रुई और ग़लेकी तिजारतके लिये प्रसिद्ध था, अब भी अनेक दूसरी तिजारतें होती है। पीतलके वर्तन बहुत बनते हैं। दूसरी जगहोंसे लाह लाकर चपरा तयार किया जाता है। पहाड़ीसे मकान बनाने योग्य पत्थर निकलता है, सवारीके लिये वग्गी, तांगा और एके मिलते हैं।</p>
+<p>शहरसे ४ मील पश्चिम विन्ध्याचल तक पक्की सड़कके किनारे पर मीलके पत्थर लगे हैं । १ - मीलके पास सड़कके किनारे सिर्जापुरके मृत महन्त जयरामगिरका वड़ा शिवमन्दिर है; जिसके भीतर एकही होजमें ५ शिवलिंग स्थापितहें । मन्दिरके चारों मकान और समीपकी वाटिकामे एक वज्जला है। २ ई मीलके पास इसी महन्तका दूसरा एक बड़ा शिवमन्दिर है जिसके आगे दोनों वगले। पर एक एक छोटे मन्दिर और पीछे</p>
+<p>की बाटिकामें एक वङ्गला है । मन्दिरसे पश्चिम इसी महन्तका वनवाया हुआ उज्वला नदी पर</p>
+<p>सुन्दर पुछ है, जिससे होकर विन्ध्याचलकी सड़क गई है। पुलके दोनों छोरोंके नीचे सीढ़ि-</p>
+<p>योंके साथ कई कोठरियां हैं और ऊपर अठपहले तीन मन्जिले पत्यरके सुन्दर दो दो दुर्ज हैं।</p>
+<p>छोरोंके वाहर सड़कके वगलों पर ओसारेके साथ कोठरियां हैं। पुलसे दक्षिण इसी नदी पर</p>
+<p>रेलवे लाइनका पुल है।</p>
+<p>महन्तके मन्दिरसे के मील उत्तर वामनजीका छोटा और पुराना मन्दिर है। दाहने</p>
+<p>हाथमें कमण्डलु और वास हाथमे छंत्र लिये वामनजी खड़े हैं, आगे गरुड़की मूर्ति है । भादों सुदी १२ वामनजीका जन्म दिन है, उस दिन यहां वामनजीके दर्शनका मेला होता है। वग्मनजीके मन्दिरसे कुछ दूर पश्चिम ( दुग्धेश्वर ) महादेवका छोटा मन्दिर है ।</p>
+<p>मिर्जापुरसे उज्वलाके पुलतक सड़कके दोनों किनारों पर इमारतोके साथ उद्यान और स्थान स्थान पर मन्दिर और सरोवर वने हैं नाई ओर रेलवे लाइन देख पड़ती है, और दाहिनी ओर कुछ दूर पर गङ्गा है। पुलसे आगे विन्ध्याचल तक सड़कके पास कोई प्रसिद्ध वस्त नहीं है।</p>
+<p>मिर्ज़ापुर जिला-इसके उत्तर जौनपुर और बनारस जिले, पूर्व विहारके शाहावाद और छोटे नागपुरके लोहार डांगा जिले, दक्षिण सुरगुजाका करद राज्य और पश्चिम इलाहावाद जिला और रीवां राज्य है।</p>
+<p>इस वर्षकी मनुष्य-गणनाके समय इस जिलेका क्षेत्रफल ५२२३ वर्ग-मील और इसमें ११५६२०५ मनुष्य थे, अर्थात् ५७४५६७ पुरुष और ५८१६३८ सियां।</p>
+<p>मिर्ज़ापुर जिलेके ३ कसबोमे इस वर्षकी मनुष्य-गणनाके समय १०००० से अधिक मनुष्य थे, जिनमेंसे मिर्ज़ापुरमें ८४१३०, अहरौरामे ११६३१ और चुनारमे ११४२३। जिलेमें जाहाण, चमार, अहीर और मलाह अधिक हैं।</p>
+<p>विन्ध्याचल ।</p>
+<p>विन्ध्याचलका रेलवे स्टेशन मिर्ज़ापुरके स्टेशनसे ५ मील पश्चिम (मुग़लसरायसे ४५ मील) है। स्टेशनसे १ मील दूर मिर्ज़ापुर जिलेमे गङ्गाके दृहिने किनारेपर विन्ध्याचल एक वड़ी वस्ती है। इसमे पण्डे लोगोहींके अधिक मकानहें । बाजारमें यात्रियोंके कामके सब सामान तैयार रहते हें । पत्थरके सिल, चक्की, कुण्डी, मकान बनानेके सरंजाम और भगवतीका प्रसाद छोटी चुनरी, गले और वाहमे बांधनेके लिये सूतके रक्षा-बन्धन और लाइचीदाने विकते हैं । पहाडियोसे पत्थर काटकर मकानके कामोंके लिये दूसरे स्थानोमे भेजे जाते हैं। विन्ध्याचलमें वनारसके महाराज और अमेठीके राजाके जद्यान हैं। स्टेशनके पूर्व एक पक्की धर्मशाला और पश्चिम नरहनके बाबूकी वनवाई हुई एक दूसरी धर्मशाला है, जिसमे वहुत यात्री टिकते हैं।</p>
+<p>भगवती, जिसका नाम पुराणोमें कौशिकी और कालायनी लिखा है, यहांकी प्रधान देवी हैं । इनका मन्दिर विन्ध्याचल वस्तीके भीतर पश्चिममुखका है । मन्दिरका दक्षिण हिस्सा काठके जङ्ग छेसे घेरा हुआ है जिसमे सिंह पर खड़ी २ ई हाथ ऊंची भगवतीकी ज्यामल मूर्ति है, निज मन्दिरमें ७ घण्टे हैं । मन्दिरसे लगे हुएँ चारों ओरके दालानोंमें पण्डित लोग पाठ कहते हैं । पाश्चिमके दालानमें ४ वडे घण्टे लटके हैं, इनमें जो सवसे वड़ा है, उसको नैपालके महाराजने दिया था। ( भविष्यपुराणके उत्तराईके ११७ वें अध्यायमें लिखा है कि जो पुरुप देवालयमें घण्टा, वितान, छत्र, चामर आदि चढ़ाता है, वह चक्रवर्ती होता है) ।</p>
+<p>पश्चिम दालानके आगे वलिदानका प्रांगण है, जिसके पश्चिम वगल पर एक मन्दिरम १२ भुजी देवी और दूसरेमे खोपडेश्वर महादेव, दक्षिण एक मन्दिरमे महाकाली और उत्तर धर्म- ध्वजा हैं। भगवतीके मन्दिरसे दक्षिण खुलाहुआ मण्डप है।</p>
+<p>मन्दिरसे थोड़ा उत्तर विन्ध्येब्वर महादेवका मन्दिर है, इसके समीप हन्मानकी मुर्तिके पास पण्डे लोग यात्रियोसे यात्रा सफल कराते हैं । जो कुछ पूजा चढ़ाई जाती है, उसमेंसे यहांके नियमके अनुसार पूजा चढाने वालेका पण्डाभी लेता है। वस्तीमें ५०० से अधिक त्राह्मण हैं।</p>
+<p>विन्ध्याचलसे उत्तर गङ्गाकी रेतीमें जमीनके बराबरके छोटे चट्टानपर बिना अधेके विन्ध्येश्वर नामक शिवलिंग हैं । चट्टानपर एक लेख है, जिसमेसे ‘‘ काशीनरेश संवत् १७३३ वैशाख कृष्ण ५ ” पढ़ा जाता है । इसके पास दूसरे चट्टानपर घिसा हुआ दूसरा लेख है। गङ्गाके बढ़नेपर यह स्थान पानीमे रहता है।</p>
+<p>भगवती, काली और अष्टभुजी इन तीनोंके दुईनिको 'त्रिकोण-यात्रा' कहते हैं । भगवती पार्वतीके शरीरसे. निकली थी, इनका नाम 'कौशिकी, कात्यायनी, चण्डिका' आदि पुराणोमे लिखा है। काली चण्ड और मुण्डसे कौशिकीके युद्धके समय कौशिकीके ललाटसे निकली, इनका नाम चामुण्डा आदि हैं, और अष्टभुजी गोकुलमें नन्दके घर जन्मी, जिसको कंसने पटका और वह आकाशको चली गई।</p>
+<p>विन्ध्याचलसे २ मील दक्षिण-पश्चिम पहाड़ीकी जड़के पास ‘काली खोह ’ नामक स्थानमें कालीका एक मन्दिर है। कालीके छोटे शरीरमे बहुत बड़ा मुख है। यहां कोई कोई कालीके लिये मुगीं छोड़ता है, जो मन्दिरके पास रहते हैं। वहां पहाड़ीपर चढ़नेके निमित्त १०८ सीढ़ियां हैं । समतल और सूखी पहाड़ीपर कालीखोहसे पश्चिमोत्तर २ मील चलनेके उपरांत हरित जङ्गलसे भरा हुआ पहाड़ीके बगलपर अष्टभुजी देवीका मन्दिर मिलता है। वहांसे विन्ध्याचल तक २ मील पूर्वकी ओर कची सड़क है। आधे रास्तेमें रामेश्वर शिवका मन्दिर है, जिससे उत्तर गङ्गाके तीर रामगयामें पिण्डदान होता है।</p>
+<p>संक्षिप्त प्राचीन कथा।</p>
+<p>महाभारत-( विराट पर्व्व-६ वां अध्याय ) राजा युधिष्ठिरने दुर्गादेवीकी स्तुति करते समय कहा कि हे देवी विन्ध्य नामक पर्वत तुम्हारा सनातन स्थान है।</p>
+<p>मत्त्यपुराण-( १५४ से १५६ वें अध्यायतक ) शिवजीने पार्वतीजीको काली र्खरूप- वाली कहा, इससे वह क्रोधयुक्त हो हिमालय पर्वतपर अपने पिताके उद्यानमे जाकर . कठोर तप करने लगीं । व्रह्माजीने प्रकट होकर पार्वतीसे वरमांगनेको कहा । गिरिजा वोली कि, मेरा शरीर कांचन वर्ण होआय । तब ब्रह्माने कहा ऐसाही होगा । इसके अनन्तर पार्वती तत्कालही कांचन-वर्ण तुल्य होगई और नीळी त्वचा रात्रिका स्वरूप होकर अलग होगई । तव व्रहाजी उस रात्रिसे वोले कि पार्वतीके कोधसे जो सिंह निकला है, वही तेरा वाहन होगा और तेरी ध्वजामे भी यही रहेगा, तू विन्ध्याचलमें चली जा, वहां जाकर तू देवताओके काय्योंको करेगी तब कौशिकी देवी विम्ध्याचल पर्वतमें चली गई और पार्वती अपने मनोरथ सिद्ध करके शिवके समीप आई ।</p>
+<p>वामनपुराण-( ५४ से ५६ वें अध्याय तक ) पार्वतीका नाम पहले काली था। और रूपभी काला था. एक समय महादेवजीने पार्वतीसे ‘हे काली ’ ऐसा उम्र वचन कहा। तव कालीने हिमालय पर्वतपर जाकर ब्रह्माके मंत्रको जपती हुई १०० वर्ष पर्य्यत तप किया । ब्रह्माजी प्रकट हुए। काली वोली कि सुवर्णके समान मेरा वर्ण होजाय । यह वरदान दे त्रह्मा चले गए पार्वती कृष्ण कोशको त्यागकर कमलके केसरके समान कान्तिवाली हुई । उसी कोशसे कात्यायनी नामसे विख्यात देवी उत्पन्न हुई, जिसका नाम कौशिकी भी है। गिरिजाने कौशिकीको इन्द्रको दे दिया। इन्द्र कौशिकीको छे विध्न्य पर्वतमे गया और बोला कि हे कौशिकी । तू यहां स्थिर रह । तू विन्ध्यवासिनी नामसे विख्यात होगी । इन्द्रने सिंह- रूपी वाहन उसको अर्पण किया । पार्वती ब्रह्मासे वरदान पाकर मन्दराचलमे शिवके समीप गई। कात्यायनी देवीने बड़ा युद्ध करफे शुम्भ और निशुम्भ दैत्योंको मारा और देवताओसे कहा कि, मैं फिर नन्द्के सकाशसे यशोदामें उत्पन्न होकर कंसका निरादर करूंगी ।</p>
+<p>पद्मपुराण-( स्वर्गेखण्ड-१४ वां अध्याय ) महादेवजी पार्वतीसे वोले कि, तुम हमारे गौर शरीरमें क्वेत चन्दनके वृक्षमे काकी सर्पिणीके समान शोभती हो । यह सुन पार्वतीजी कोध युक्त हो मन्दराचल पर्वतसे अपने पिताके उद्यानमें जाकर तप करने लगीं । व्रद्धार्जी प्रकट हुए । पार्वती बोल्री कि अब हम कांचनके रंगकी अखन्त गोरी होकर अपने पतिके समीप जाऊं और हमारा नाम गौरी हो । त्रह्याजी वोले कि, ऐसाही होगा और तुम्हारी यह नील-- त्वचा निकळ जायगी । व्रह्माके ऐसा कहतेही पार्वतीजीने अपनी नीली दीप्तिको छोड़ दिया । वह त्वचा आते भीमरूपिणी ३ नेत्रकी मूर्ति होगई । व्रह्मा वोले कि यह सिंह, जो पार्वतीके क्रोधसे उत्पन्न हुआ है, तुम्हारा वाहन और पताका होगा। अब तुम विन्ध्याचल पर जाकर देवताओंका कार्य्य करो । यह सुनकर वह कौशिकी देवीके नामसे प्रसिद्ध होकर विन्ध्याचल को चली गई। पार्वतीजी महादेवजीके पास आई।</p>
+<p>मार्कण्डेयपुराण-( ८५ से ९१ वें अध्याय तक ) पूर्व कालमे र्युंभ और निरुाभ असुरोने अपने बलसे इन्द्रका राज्य और सम्पूर्ण देवतोंका यज्ञ-भाग हरण कर लिया । तव देवता लोग हिमवान पर्वत पर जाकर विष्णुकी माया भगवतीकी स्तुति करने लगे । श्रीपार्वतीजी उनकी स्तुतिसे प्रसन्न होकर गंगा स्नानके वहानेसे देवताओं के सामने आई । उनके पीछे उनके शरीर- कोशसे शिवा प्रकट हुई । शरीरकोशसे प्रकट होनेसे वह कौशिकी कहलाती है । वह उसी हिमाचल पर्वत पर बसने लगी।</p>
+<p>देवयोगसे चण्ड और मुण्डने अस्विका देवीके मनोहर रूपको देखा और अपने स्वामी ग्रुंभ और निशुंभके पास जाकर उसके रूपका वर्णन किया। ग्रुंभने सुप्रीव नामक दूतको देवी के लानेको भेजा । असने जाकर देवीसे सम्पूर्ण हाल कह सुनाया । देवी वोली कि, मेरी यह प्रतिज्ञा है कि जो कोई समरमें मुझको जीत लेगा, वह मेरा पति होगा। वह दूत देवीकी वाते सन ईर्षा-संयुक्त हो शुंभके पास गया और देवीकी सव वाते उसने विस्तारपृर्वक कह सुनाई ।</p>
+<p>शुंभने धूम्रलोचन देखको ६०००० सेनाके साथ देवीको पकड़ लानेके निमित्त भेजा। वह हिमाचल पर्वत पर जाकर कोध कर देवीपर दौड़ा। तव अस्विका देवीने हुंकार शटर करके छसको भस्म कर दिया । असुरकी सेनाको देवीके वाहन सिंहने क्षणमात्रमे संहार कर डाला ।</p>
+<p>इसके अनन्तर ड्युंभकी आज्ञा पाकर चण्ड और मुण्ड इत्यादि दत्य चतुरंगिणी सेना टेकर हिमाचल पर्वत पर गए। जव राक्षस अपना धनुप चढ़ाकर देवीको पकड़ने पर नियुक्त हुआ, तव देवीने शत्रुओ पर ऐसा कोध किया कि उस समय भगवतीका शरीर कज्जटके सहग काला होगया । उस क्रोधसे उनके ललाटसे हाथोंमें खड़ा और पाश धारण किए हुई भयानक मुखवाली काली प्रकट हुई, जो खट्वांग धारण किए हुई, मुण्डमाला पहिने हुई और वायकी खाल ओढे हुई थी। उसका शरीर विना मांसका अलन्त भयानक था। उसके मुखमें वड़ी भारी जीभ और कुएंके समान गहरे ३ नेत्र थे। कालीने बड़े वेगसे असुर-दलमें पहुँच सम्पूर्ण और बड़े बड़े असुरोंको हथियारोंसे मार डाला । तब चण्ड और मुण्ड कालीकी ओर दौड़े, जिनको उसने तुरन्त मार डाला । असुर-सेना जहां तहां भाग गई चण्ड और मुण्डको मारनेसे कालीका नाम चामुण्डा पड़ा।</p>
+<p>शुंभ हजारों फौज अपने साथ लेकर हिमालय पर चण्डिकाके पास पहुँचा । असुरोंकी भयानक सेना देखकर चण्डिका देवीने अपने धनुषको चढ़ाया और देवीका वाहन सिंह गर्जा दैत्योंकी सेनाने काली और सिंहको चारों ओरसे घेर लिया। उस समय देवताओंके कल्याणके छिये बड़े बड़े बीरोंको साथ लेकर ब्रह्माकी शक्ति ब्रह्माणी, महेश्वरकी शक्ति माहेश्वरी, कुमार- की शक्ति कौमारी, विष्णुकी शक्ति वैष्णवी, वाराहकी शक्ति वाराही, नरसिंहकी शक्ति नारसिंही और इन्द्रकी शक्ति इन्द्राणी असुरोसे युद्ध करनेके लिये वहां आई । जिन देवताओंका जैसा रूप, जैसी सवारी और जेसी पोशाक थीं, वैसीही उन देवताओंकी शक्तिया भी धारण करके चण्डिका देवीके पास पहुँची। शक्तियोंके साथ महादेवजी भी आए। शक्तियां देखोंका नाश करने लगीं। उस समय रक्तवीज असुर लड़नेको आया । रणभूमिमे जितने रक्तविन्दु उसके शरीरसे निकलते थे, रक्तवीजके समान पराक्रमी उतनेही असुर उत्पन्न होते थे । देवीने रक्तवीजको शूलसे मारा, जो राधिर उसके शरीरसे निकला देवीकी आज्ञानुसार कालीने उसको अपने मुखमें लेलिया, पृथ्वीके उपर गिरने न दिया। 'जो असुर रुधिरसे उत्पन्न हुए थे वे सब समाप्त होगए, तब भगवतीने असल रक्तवीजको अनेक अस्त शस्त्रोंसे मारा, जिससे वह मरकर पृथ्वीपर गिर पड़ा ।</p>
+<p>इसके अनन्तर चण्डिकाने निशुंभको शूलसे मारडाला । शुम्भने भगवतीसे कहा कि, हे दुर्गे ! तुम अपनी शक्तियोके वलसे लड़ती हो और अपनेको महावली समझती हो, तुम अपने बलका घमण्ड मत करो । यह सुन देवीने ब्रह्माणी आदि शक्तियोको अपने गरीरमे भिला लिया। देवी और शुम्भसे वड़ा युद्ध होने लगा। घोर युद्धके अनंतर देवीने शुम्भको त्रिशूलसे मार डाला । उसके मरनेसे सम्पूर्ण जगत् स्थिर होगया ।</p>
+<p>देवीने देवताओंसे कहा कि २८ वीं चतुर्युगीमें वैवस्वत मन्वन्तर प्रकट होनेपर जव दूसरे शुम्भ और निशुम्भ होगे, उस समय में नन्दगोपके घरमे यशोदाके गर्भसे उत्पन्न होकर उनका नाश करूंगी और विन्ध्याचल पर्वत पर निवास करूंगी, फिर पृथ्वीतलमे भयंकररूप धारण करके वित्रचित्ती-संतानके देखोको मारूंगी ।</p>
+<p>श्रीमद्भागवत-( दुशमस्कन्ध-चौथा अध्याय ) जव कंस नन्द्की पुत्रीका चरण पकड़ कर पत्थर पर पटकने लगा, तव वह उसके हाथसे छूटकर आकाशमें चली गई । वहां प्रत्यक्ष देवीका दिव्य स्वरूप देखनेमें आया । उनकी ८ भुजाओमें धनुप, त्रिशूल, ढाल, कृपाण, गदा, मद्म, शंख और चक्र थे। वह योगमाया वहुत खानोमे दुर्गा, भट्रकाली, भगवती, भवानी, महामाया इत्यादि नामोंसे संसारमें विख्यात हुई ।</p>
+<p>(देवीभागवतके तीसरे स्कन्धके २३ वे अध्यायसे ३१ वे तक झुंभ और निशुभके युद्धमे कोशिकी, काली और शक्तियोंकी उत्पत्तिकी कथा मार्कण्डेयपुराणकी कथाके समान ह)</p>
+<p>वाराहपुराण-( २७ वां अध्याय ) अन्धकासुरके युद्धके समय योगेश्वरी, माहेश्वरी, वैष्णवी, त्रह्माणी, कौमारी, इन्द्राणी, शिवदृती और वाराही इन मातृगणोकी उत्पत्ति अष्टमी सिथिमें हुई, इसलिये यह तिथि मातृगणोकी वड़ी प्यारी है। इस तिथिमे इनकी अवच्य पूजा करनी चाहिये।</p>
+<p>( २८ वां अध्याय ) संपूर्ण देवता लोग वैत्रासुरसे पीड़ित हो, शिवजीके साथ त्रहालोकमं गए। उस समय ब्रह्माजी गंगाके भीतर डुव्वी छगा कर बैठे गायत्री मन्त्र जपरहे थे। देवता- ओंकी दीन वाणी सुन ब्रह्माजी ध्यान छोड़ विचार करने लगे कि इस समय क्या उचित है। इसी समय गायत्री कन्यारूपं धारण कर आठो भुजाओमें शंख, चक, गदा, पाश, खड़, घंटा, धनुष, वाण, लिये सिंहपर बैठी हुई प्रकट हुई, और बहुत दिनोत्तक युद्ध करके उसने दैत्यों सहित वैत्रासुरको मारा । त्रह्याने कहा यह देवी हिमाचलमे जाकर वास करे, हे देवता ! तुम सव प्रतिमासकी नौमी तिथिको इसका पूजन नियमसे करो। नौमी तिथिको भगवतीने जन्म लिया, इसीसे नौमी तिथि देवीको प्यारी हुई ।</p>
+<p>भविष्यपुराण-( उत्तरार्द्ध-५४ वां अध्याय ) देवगण महिषासुरके पुत्र रक्तासुरसे पराजित होकर कटच्छत्रा पुरीमें गए, जहां कुमारी रूप भगवती चामुण्डा और नव दुर्गा सहित निवास करती थी। भगवतीने रक्तासुर सहित सब दैत्योंको मारकर देवसाओको अभय किया । नौमी तिथिको भगवतीका विजय हुआ, इसलिये वह तिथि उनको आतिप्रिय है।</p>
+<p>( ५५ वां अध्याय ) आश्विन शुक्ठ नौमीको गंध, पुष्प, धूप, दीप, नैवेद्य आदिसे चामु- ण्डाकां पूजन करे, पीछे सात, पांच अथवां एक कुमारीका भोजन करावे ।</p>
+<p>( देवीभागवत, तीसरा स्कन्ध २७ वां अध्याय ) रोगरहित रूपवती और अपनेही माता पितासे उत्पन्न हो, ऐसी कन्या सर्वथा पूजनीय है। अपनेसे नीच वर्ण की कन्याकी पृजा न करे।</p>
+<p>विष्णुपुराण-( ५ वां अंश-१ ला अध्याय ) भगवान, भगवती माया योगनिद्रासे वेलि कि जाहाण तुमको भक्ष्य, भोज्य और अनेक पकवान चढ़ावेगे और शुद्रादिक सुरा मांस आदि तुमको देंगे।</p>
+<p>देवीभागवत-( तीसरा स्कन्ध-२६ वां अध्याय ) शरद और वसंत ऋतुमे विशेप करके नवरात्रमें पूजन करना चाहिये । इन्हामें बहुधा लोगोंको रोग होता है, इसलिये आश्विन और चैत्रमे चण्डिकाका पूजन अवइय करना चाहिये।</p>
+<p>( ५ वां स्कंध-२४ वां अध्याय ) आश्विन और चैत्रके गुरूपक्षमे नवरात्र होता है ।</p>
+<p>शिवपुराण-( ६ वां खण्ड-५ वां अध्याय ) गिरिजाने विन्ध्यवासिनी होकर दुर्ग दृत्य को मार डाला, तवसे उनका नाम दुर्गा प्रकट हुआ ।</p>
+<p><em>Scan pages 163–168 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-12.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. चौथा अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. चौथा अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-14.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

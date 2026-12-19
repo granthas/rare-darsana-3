@@ -1,0 +1,702 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31554-text/recurrent-tetrahedral-deformations-and-intercontinental.html">
+<link rel="prev" href="mechanism-of-overgrowth-in-plants.html">
+<link rel="next" href="early-man-in-america.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-recurrent-tetrahedral-deformations-and-intercontinental-torsions" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-american-philosophical-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE American Philosophical Society
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-art-of-entering-anothers-body.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ON THE ART OF ENTERING ANOTHER’S BODY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="naming-american-hybrid-oaks.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NAMING AMERICAN HYBRID OAKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interrelations-of-the-fossil-fuels.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. INTERRELATIONS OF THE FOSSIL FUELS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-names-troyan-and-boyan-in-old-russian.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE NAMES TROYAN AND BOYAN IN OLD RUSSIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symposium-on-aeronautics.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SYMPOSIUM ON AERONAUTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spectral-structure-of-the-phosphorescence-of-certain.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SPECTRAL STRUCTURE OF THE PHOSPHORESCENCE OF CERTAIN SULPHIDES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-babylonian-account-of-the-creation-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A NEW BABYLONIAN ACCOUNT OF THE CREATION OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-south-american-indian-in-his-relation-to-geographic.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE SOUTH AMERICAN INDIAN IN HIS RELATION TO GEOGRAPHIC ENVIRONMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="growth-and-imbibition.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. GROWTH AND IMBIBITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spontaneous-generation-of-heat-in-recently-hardened-steel.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SPONTANEOUS GENERATION OF HEAT IN RECENTLY HARDENED STEEL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-effects-of-race-intermingling.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE EFFECTS OF RACE INTERMINGLING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medleval-sermon-books-and-stories-and-their-study-since-1883.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MEDLEVAL SERMON-BOOKS AND STORIES AND THEIR STUDY SINCE 1883
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nebul.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. NEBUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-trial-of-animals-and-insects.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE TRIAL OF ANIMALS AND INSECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sex-ratio-in-the-domestic-fowl.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE SEX RATIO IN THE DOMESTIC FOWL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mechanism-of-overgrowth-in-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. MECHANISM OF OVERGROWTH IN PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="recurrent-tetrahedral-deformations-and-intercontinental.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-recurrent-tetrahedral-deformations-and-intercontinental-torsions" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="early-man-in-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EARLY MAN IN AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-description-of-a-new-photographic-transit-instrument.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. A DESCRIPTION OF A NEW PHOTOGRAPHIC TRANSIT INSTRUMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-of-inheritance-in-pisum.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. STUDIES OF INHERITANCE IN PISUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ecology-and-physiology-of-the-red-mangrove.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ECOLOGY AND PHYSIOLOGY OF THE RED MANGROVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-recurrent-tetrahedral-deformations-and-intercontinental-torsions" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-recurrent-tetrahedral-deformations-and-intercontinental-torsions">Chapter 17: RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS<a class="headerlink" href="#chapter-17-recurrent-tetrahedral-deformations-and-intercontinental-torsions" title="Permanent link">&para;</a></h1>
+<h2 id="171-recurrent-tetrahedral-deformations-and-intercontinental-torsions">17.1 RECURRENT TETRAHEDRAL DEFORMATIONS AND INTERCONTINENTAL TORSIONS<a class="headerlink" href="#171-recurrent-tetrahedral-deformations-and-intercontinental-torsions" title="Permanent link">&para;</a></h2>
+<p>Br B. K. EMERSON.</p>
+<p>(Recetoed May §, 1977.)</p>
+<p>Starting a long time ago to write a review of a very interesting and remarkable book I have woven so much of my own musings with the text that I may not well put upon the author the responsibility therefor. ]</p>
+<p>The book in question is “ Die Entwickelung der Kontinente und There Lebewelt. Ein Beitrag zur Vergleichenden Erdgeschichte; von Dr. Theodor Arldt, Oberlehrer an der Realschule in Radeberg, mit 17 Figuren und 23 Karten.” Leipzig. Wilhelm Engelmann, 1907. 729 pp., large 8°. It is a ponderous volume comparable to Walther’s “Einleitung” or Suess’ “Antlitz der Erde,” but more systematized, and condensed to the limit; so that an exceedingly great amount of painstaking and acute research, covering. many diverse fields, is brought into remarkably small compass.</p>
+<p>Just two thirds of the book is devoted to a biogeography of the past and the present. After chapters on method comes a general survey of the distribution of plants and animals in the present and Cenozoic, in the Mesozoic and in the Paleozoic, with discussions of their evolution and many “Stammbiume” to summarize this evolution.</p>
+<p>The principal purpose of the study is to get all the light which the distribution and probable migrations of the different classes of animals and plants can throw upon the evolution of the continents. A first chapter takes a position adverse to the so-called “ permanence of the continents.” Only certain large portions of the great ocean seem to have been permanent.</p>
+<p>This section is illustrated by a full and clear chart of the biological provinces and regions and five charts which show the migrations of the families of the vertebrates, and ends with two valuable</p>
+<p>445 paleontological chapters which give the first appearance and duration of each of the large groups of plants and animals. In these tables the part of the earth's history before the beginning of life is assumed to be to the part since as 5 to 3.</p>
+<p>The second or geological section of the book begins with a condensed systematic discussion of the geological data for the determination of the outlines of the former continents and a comparison of these data with those derived from the distribution of animals.</p>
+<p>These sections take up the larger part of the volume and then four short chapters on Ice periods; times of volcanic activity ; mountain formation, and transgressions prepare for the central idea of the book, viz.: the statement in tabular form of the cycles of the evolution of the earth as given below and the explanation of the same as due to a succession of tetrahedral deformations, producing broad elevated continents and small oceans ; and spherical recoveries, causing broad transgressions of the ocean with low lands.</p>
+<p>To his table of the geological cycles here presented I have added the statements regarding the changing carbonic acid content in the air, and the changes in climate and evolution, drawn largely from the papers of Chamberlin which are cited below.</p>
+<p>The author accepts the tetrahedral deformation of the earth as the basis of the explanation of these cycles.</p>
+<p>The law of least action, he explains, demands that the somewhat rigid crustal portion of the earth keep in contact with the lessening interior with the least possible readjustment of its surface. As a tube collapses into a triangular prism a shrinking sphere tends by the law of least action to collapse into a tetrahedron, or a tetrahedroid, a sphere marked by four equal and equidistant triangular projections ; and the earth with its three about equal and equidistant double continental masses triangular southward with three intervening depressed oceans triangular northward, its northern ocean and southerm continent, with land everywhere antipodal to Water, realizes the tetrahedroid status remarkably. When repeatedly in former geological ages ocean waters separated Europe and Asia, the agreement with hypothesis was still more marked, Gravity observations and geodetic measurements agree therewith, even giving for Asia a larger tetrahedroid surface than for Europe, and many other geological homologies point in the same direction,</p>
+<p>VENT |-HuMy, Sjooeapy) MVINITLH EZ) UNpUoAag]) = -OCUTy; VELRYS) AVY) EL A py aaoy) arnt weLTy umv |-qo0) ‘aopdaut Vary aMyY -uey poe MWiM -sauiwous 7, omy |-Saleuusy |-iv'] nv pO OWN</p>
+<p>WEL vee |prw apy oS AWANLGWO |) 502 1 wh do 50) vid wo fos Jo Vid do ap ag5 jo fave do 3 nd MA ED DMM AS Uo peipao ave ay, ev “One |e ae rls a Ad apiPAibees</p>
+<p>[99 a.rox [oq ewowewry mA UENO RY jo tN paw 19 MmLinppS fos sao] fon sacrmeuiry</p>
+<p>Aan L¥aUp “OA vane) Ast LVM) A AVENE)</p>
+<p>eae neva ies arr te fa = 5</p>
+<p>4 Peead| Sea Pere) pepo) pera) pepamieg) pede) eeproecea) — Pasereed bowed (wprit 71D Uaehing st baba IPHOPAD Tinie |, ay do Homey! jo wopliosyyluo sony) uondaqy) oly) Uoplongy| song) woliosyy) KOMI) Gopdiosyy) Koruny) UOpdinegy</p>
+<p>Kee at ee ey ed Nest ard Loe “ap Ady sparen, sonora py spay seoeE ary apts sporokyey aippyy “BpMS Ojonosny Apr i a i A apt) ny</p>
+<p>“Li MAT eo ee a ALT Be Hee MT</p>
+<p>SVM joppareey Ay BVIHOVT Gnosayuoy Svc ope Ty aape SVL wales, WHASAW</p>
+<p>Mi MOLLE SD ROLL HOLL ROLL</p>
+<p>DIMVIoA ipaq] “LOA oo sures ry et i eS a riiviavA BIW ayes, aTovinie news arn cee we Vvin vA. iawn Pr wae</p>
+<p>OMv Coy Sew eo OY Ay, on¥ oly wu A) Ge¥ ony wUV UNV coy AAV hea tory</p>
+<p>BLVD Rivas iar RiVAriS aL¥ REE aLYRPES TLAVArT vt</p>
+<p>SAELSAG [A topnpoaay Kiva eae fp, Faw ALR ‘ ALOR pl. Gop art say be Bde ary aap ae babi ahs! a! peat pape bebe aad wupe Iaawoard of opera y, Apr on mmo, apr aC) PR, NES) UMSYAOpAL o7 uMqUTE mepaaRyy mea</p>
+<p>Lobb ELE Sih PURE Sa feactnasava</p>
+<p>Aare Li SiKVS peg es bee te!</p>
+<p>a ats h ge amet b nett Sener “ J Taoimeandap |, fread i jpacujiaos foe</p>
+<p>= utRy Leva roa Ope eA eWMIaAS -weuplened</p>
+<p>Aun pune toy “Kooy mon vey seca (avin</p>
+<p>EE FEY ha wey ups weagieyty ey tometer toy 9 ad act bla +4</p>
+<p>¥- bal bel ba ban hea led ari ary SFT be La FI oT 'STIDAD) WOIMTIOG) LO FTV,</p>
+<p>SUOREAaS PEApOqEsaD Jan</p>
+<p>The axis of figure of the forming tetrahedroid chanced not to coincide with the axis of rotation and the latter gradually shifted from near Behring Straits to its present position, which is one of stable rotational equilibrium. This happened in pre-cambrian time.</p>
+<p>At this point comes the interesting novelty in the tetrahedral theory. The development of the tetrahedral form from shrinkage would proceed but a littlhe way when rotation would tend to reproduce the spheroidal form. The tetrahedroid shape would be pushed beyond the strength of the material and collapse would ensue, with reassumption of a more spherical form. In a long period of rest the crust would be recemented and strengthened and the continued escape of heat would then tend to develop the tetrahedroid again and rotation would again restore the spheroid.</p>
+<p>This is brought into connection with the six great geologic cycles as follows: The solidified crust becomes by interior shrinking slightly tetrahedral. This involves elevation with glacial conditions, large continents, inner crustal tensions, foldings, fissuring, mountain-making and outpouring of lava. Through this fissuring the crust becomes weakened, the tangential force of rotation becomes predominant, restoring the spheroid; great transgressions of the oceans then intervene while mountain-making and volcanic activity approach a minimum. In the rélatively long time of submergence and quiet the faults and fissures are sealed up by the circulating waters and the earth becomes again rigid enough to permit the oncoming of a second period of tetrahedral deformation. The oceans are deepened and contracted, the continents elevated and enlarged with mountain-making and this becomes again the cause of a glacial period and volcanic activity. This cycle is several times repeated.</p>
+<p>We are now in a period of deformation, as is shown by the marked tetrahedral features of the earth, the sinking of the Pacific coral region, the abundant volcanic and earthquake activity and the just passed glacial period.</p>
+<p>The author assumes the nebular hypothesis and Arrhentus's theory of the condensed-gaseous condition of the earth's interior, and noting the unimportance of the present equator for the structure of the earth, and the great importance of the band going through the three Mediterraneans ; that is, THE Mediterranean and the East and West Indian Seas, he assumes that the equator once went parallel with this band and about 10° south of it, with the north pole at Behring’s Straits and the axis at right angles to the ecliptic. Then a band on either side of this equator including “the zone of the intercontinental seas “ or of the above three Mediterraneans, because of the powerful tidal influence in the early ages, would be a zone of distortion and rupturing during the crust-forming period and of weakness since. This is Lowthian Green's twinning plane.t The . author follows Green also in assuming that in addition to this equatorial flood-tidal fracture zone and at right angles to it would run a meridional ebb-tidal fracture zone, which would pass through the two points where the old and new equators bisect each other and would be the meridian bordering the Pacific and including Australia and Antarctica.</p>
+<p>This equatorial fracture zone he takes to explain the Mediterranean zone and the transverse fracture zone to explain the permanence of the Pacific.</p>
+<p>For the establishment of this position he cites that part of the reviewer's article on the tetrahedral earth? where Green’s theory is explained at length but not accepted. The later postulate of the author that the earth has many times taken the tetrahedral form, collapsed, and become again so rigid that it could again suffer tetrahedral deformation would seem to militate against a continuous inheritance of weakness in this region.</p>
+<p>The zone of fissuring remained a plane of weakness and the greater elevation of the northward parts of the three triangular land masses or coigns, or “shields” bringing them to move in a longer circle and so to lag behind, caused a westward torsional motion of these three portions of the coigns as compared with the parts south of the aforesaid zone.</p>
+<p>The author accepts the suggestion first made by the reviewer" that the depressed ocean bottoms brought by sinking to move along shorter radii must exert pressure against the west sides of the con-<sup id="fnref:p462-1"><a class="footnote-ref" href="#fn:p462-1">1</a></sup><sup id="fnref:p462-2"><a class="footnote-ref" href="#fn:p462-2">2</a></sup> tinents, and makes it the basis of his classification of mountains and of his explanation of the chains around the Pacific.</p>
+<p>He follows Reyer and Suess in explaining the chains of southern Asia as “Abfiussbogen,” outflow chains due to flowage down a slope from the elevated coign or shield of “ Angara land” or Manchuria. The festoon chains along the east of Asia are “ Zerrungsbogen,” dragged chains due to the separation of ocean bottom and land because of the eastward drag caused by the depression of the ocean bottom and its differential eastward motion. These terms are discussed later in this paper.</p>
+<p>Andes and Cordillera are “ Stauungsbogen,” heaped up chains” caused by eastward pressure of the sunken Pacific ocean bottom and this pressure is transferred eastward to cause the eastward curving Antilles and the submerged South Georgean eastward curve south of South America.</p>
+<p>The sinking of the Caribbean is an accessory cause of the Antilles and the sinking of the Mediterranean the sole cause of the chains from Alps to Caucasus.</p>
+<p>It is very interesting that the hypothesis of a tetrahedral earth can be thus utilized in the fundamental explanations of the past conditions of the earth and this may be said to add to the arguments in favor of the hypothesis.</p>
+<p>Wholly novel is the suggestion that tetrahedroid may have alternated repeatedly with the spheroid. The earth js thus a composite photograph of several tetrahedra, as indicated in the title of this paper.</p>
+<p>In the following the reviewer presents (1) a different explanation of the chains in the Mediterranean zone as due to northward flow (rather than to thrust from the sinking of the Mediterranean), an explanation which was advanced in his presidential address, and (2) a new exposition of the torsional movements which differs from the book here reviewed as well as from the above-cited article of the reviewer,</p>
+<p>Tue Torsiona, Movements.</p>
+<p>The very lucid map of the book showing the tetrahedral deformation is here reproduced (Fig. 1) and the reviewer has added arrows at equidistant points on the map, in order to make clear the following explanation.;</p>
+<p>Under the first arrow, Europe-Africa has not suffered torsion and remains, as Green’s map shows, closely occupying the place of the original tetrahedral elevation. There has been no torsional motion between Europe and Africa, because of the small size of the former and the large size of the latter and the parallel relations of the ee Be, a a ee Eze é el i arnt “pF ioe fh ARK</p>
+<p>, f 1 Fy a ‘aba hi je pif — a 2] Le Fe : i te i nee i i oe ee ro i ia</p>
+<p>7 p f All i el lf % i [ Hs i j . e ee ; r ee DAS] IE LAD tel GE</p>
+<p>7 Harve der Guectigewirengy wad ter +</p>
+<p>5 Be eee iti a ae a on re a</p>
+<p>Fic. 1. Map showing the tetrahedral deformation, old and new equators. Underneath the second arrow is Australia and since the whole of western Australia is unfolded Archzan this meridian may represent the original and symmetrical position of the second tetrahedral elevation, and its north part (Asia) being abnormally large has lagged westwardly, until in its last position it coalesces with Europe. The map shows by a dotted line the depressed area north of the Caspian—the former northward extension of the Indian Ocean.</p>
+<p>The next arrow shows that North America is in or near its true tetrahedral position, while South America has drifted eastward, due to its lesser elevation and the excessive eastward thrust of the exceptionally broad South Pacific sea bottom, which was an abnormally large depression from the beginning. Thus the largest elevated land mass has made the only lag, the antipodal largest depressed area has made the only advance. This lessens by one third the amount of torsional movement heretofore assumed in the hypothesis and locates it differently.</p>
+<p>Africa is thus the torpid center of the earth in this sense and not in the more adventurous dream of Sacco,‘ that it is the inert center from which the continents have drifted away in great floes as a recoil when the Moon was torn from the bed of the Pacific, an event probably never seen by any “ glimpse through the corridors of time.”</p>
+<p>I will not suppress the fanciful suggestion that if Angara landthe Asian nucleus, or Manchurian shield—was formed (with Australia as its southern apex) and then drifted westward, in a later deformation Angara land in its new position may have grown southward, producing the triangular peninsula of India, which is a dwarf Africa, in shape a true south apex of a tetrahedral coign.</p>
+<p>The reviewer has elsewhere suggested that the westward movement of these old lands, to wit, Asia, and in lesser degree North America, may have been not wholly a slipping on some deep plastic layer but rather in part an advance by the crumbling down of eastern parts of these shields and upfolding of western parts.</p>
+<p>This may explain why Angara land lies on the eastern part of Asia and the Canadian shield on the eastern part of America and connect with the disappearance of an old land east of our Atlantic coast-line. This westward advance of the Asiatic mass may explain the great westward faulting around Angara land, especially along its western border..</p>
+<p>An inspection of the map shows broad bands of land submerged slightly, which extend on curved lines southeasterly from the three south apices to the Antarctic continent. This suggests a westward torsion of the three coigns as wholes on the Antarctic continent independent of the differential movements of the parts among themselves, but dependent on their varying size and distance ‘from the space. As favored by Reyer and Suess the abnormal elevation of Angara Land might furnish a low slope down which a superficial layer could slide, the shear being lessened by internal heat or the moisture of strata newly risen from the sea, and aided by tidal</p>
+<p>*"'Les Lois fondamentales de Vorogenie de la Terre” strains and earthquakes, thus forming the festoon of outwardcurving chains along the east coast of Asia, Their curved outspreading fronts greatly resemble the curving frontal lobes of a continental glacier. In several of these curves the rearland sunken blocks are wanting and this rearland sinking can best be explained, when it occurs, as a subsequent result of the stretching and not as a cause of the mountain building.</p>
+<p>Angara Land by its great and elevated mass developed these eastward-curving chains along its east border, aided by the deep sinking and the eastward tendency of the Pacific bottom, and by its westward lagging motion it brought its south border opposite the deep Indian ocean bottom and made this the slope for the southward-curving south Asian chains, and left the north border of Australia facing the deep Pacific, thus making the northward slope for the great northward curves of Oceanica. At the junction of these three bands is the great virgation of southern Asia emphasized by the three strange four-toed fault-bordered® islands, Borneo, Celebes, and Gilolo.</p>
+<p>It is the home of the tornado, the earthquake and of the great lines of volcanoes like Krakatoa and Tomboro. It is the “Knoten Punkt” of the earth for all natural phenomena, where plant and animal life reach their most remarkable culmination and face each other in the most remarkable contrasts across Wallace's line.</p>
+<p>In the same way the eastward movement of South America enabled it to present its north shore to the deepest Atlantic and formed the slope for the northward movement of the northward curving Antilles while the compression of the great Pacific and the small size of North America was sufficient to prevent the formation of southward-moving curves in North America like the Himalayas in Asia.</p>
+<p>THe Nortawarp Frow or THe Sourn Evropean CHains</p>
+<p>The south Asian chains flow south as long as the Indian Ocean depression is before them and Angara Land behind them, but long before they come near the influence of the Mediterranean all the great chains between the Caucasus and the Pyrenees turn and flow<sup id="fnref:p466-1"><a class="footnote-ref" href="#fn:p466-1">3</a></sup> north away from the great mass of Arabia-Afriea. Later sinking has occurred in part of the rearland and that these sinkings were later is shown because they have often included parts of the chains themselves as in the Crimea, These sinkings could not then be the cause of the chains. Indeed, in the A&amp;gean also they are known to be much more recent than the chains. The land moved northward in many divaricating folds, with enormous overthrusts far beyond the competency of the sinking Mediterranean even in ‘the most favorable sections, The abnormally small size of the European nucleus aided in this formation of the slope on which these wrinkles could form and move northwardly in great overlaps which have been the special study of Swiss and French geologists for many years,</p>
+<p>While the depression of the Pacific by combining extensive wedge action and eastward momentum from the sinking seems to be a vera causa for the Andes and Cordillera, this is not possible for the sinking of the Mediterranean where the force acting northwardly, the rotational effect of the earth is wanting, and so there is no momentum, and being much smaller the wedge effect would be insufficient to make the enormous overthrusting of the Alps, Moreover the chains go west across Spain and east across Asia Minor, extending in great loops northward far beyond the influence of the sunken blocks of the Mediterranean and Black Sea. The great virgation of the Alps and the sigmoid curves of Spain, the Carpathians and Balkans suggest a movement far north into narrowing latitudes which crumpled the curves, while the Asian chains moving in the opposite direction in an expanding area deploy flow-like, as does a glacier moving out on a plain. These chains from Spain to the Caucasus lie along the crest and northern slope of the old equatorial protuberance and when the equator was transferred south to its present position this projection was unsupported and sunk, flowing down northwardly in great convex loops. The slow southward transfer of the equatorial protuberance dependent on the movement of the pole prevented ‘corresponding southward-moving chains, except perhaps in the case of the Atlas range, or perhaps here the sinking of the Mediterranean may have been effective. If the transfer of the equator be found indefensible the mass of Africa itself may have been raised abnormally like Angara Land to form the similar slope down which the northward sliding occurred.</p>
+<p>The three intercontinental seas are not all alike, but the true Mediterranean is contrasted with the Caribbean and East Indian areas.</p>
+<p>The two latter are placed on the borders of the Pacific at the points where the old and new equators intersect near the Galapagos Islands and Sumatra (see the map), and the former where the equators are most widely separated. In the two the east-west torsions have moved the continental segments most apart, so that mountain curves could flow north toward the equatorial depths to form their curved mountain boundaries, and their three deep depressions.</p>
+<p>The classical Mediterranean has mountain chains which have moved not toward oceanic depths but toward the continental center, and it is placed directly opposite to the center of the Pacific, while the other two are where both equators intersect the volcanic border of the Pacific. By an unexplained coincidence it has three deeps like the others.</p>
+<p>The Mediterranean has been the center of civilization. The other two have been rather the opposite, more centers of seismic and of cyclone activity and the United States has unfortunately acquired foothold in both.</p>
+<p>The Mediterranean zone has always been a more continuous ocean (the Tethys of Suess) in transgression periods than in tetrahedral periods, therefore it has been many times built up and destroyed. Therefore its being maintained as equator till the Tertiary has made these cycles possible.</p>
+<p>THe Micration or tHe Pores</p>
+<p>This transfer of the pole and equator to the new position, in whole or in part, in the late Tertiary agrees with the independent Suggestions of many botanists and zoologists in explanation of the Tertiary and modern distribution of plants and animals.</p>
+<p>Arldt rejects this Tertiary deformation and places the transfer of the pole in the Archzean, because it would, he believes, have been attended by more enormous mass movements even than those of the Tertiary. He is discussing the matter from the standpoint of the Kant-Laplace hypothesis; and the hypothesis of Arrhenius (which was independently deduced by Arldt) of an interior of highly comprimated and heated gas essentially a solid of great density and elasticity, and yet the stupendous movements of the Mediterranean zone and of the Pacific zone of fire in the Miocene seem sufficiently great to meet the demand even of this radical hypothesis.</p>
+<p>With the evidence at hand interpreted in accord with the planitesimal hypothesis it is hard to estimate the relative importance of the three great revolutions, the pre-Cambrian, the Permian, and the Pleistocene. It seems probable that they increased in intensity. Would not the tetrahedroid be realized in larger and larger degree as the mass increased and solidified, and be antagonized less quickly and efficiently by the spheroidal tendency as rotation became slower? Are we not now passing slowly out of an intense glacial period?</p>
+<p>Again would the present equator be so unimportant geologically if it had been with all its tidal strain where it is now, since the early Archzean?</p>
+<p>The geological map of the earth shows many contrasts and harmonies dependent on this mode of origin.</p>
+<p>Africa is the torpid continent with no border folded mountain chains because it met the average tetrahedral conditions with the minimum of resistance.</p>
+<p>South America and Australia are balanced in relation to the two similar Mediterraneans, each with a large unfolded Archean area facing Africa and one folded mountain chain farthest from Africa. These chains are, however, of unlike origin and character, the Australian an outflow chain of the Asian festoon type; the South American a compression chain of the Cordilleran type. This is because the broad abnormally depressed Pacific is the predominant factor acting with compression against South America and with tension from Australia,</p>
+<p>North America is the normal continent, with two bordering mountain chains. In the Permian upfolding the Appalachians flowed west from an elevation east of the Presént coast, of which there is evidence in the strata, as the beds mainly grow coarser toward the east. The beds flowed west down a virtual slope crumpling and curving (stauend) where they met an old land in the Adirondacks, and dying out in faint waves against the flat unfolded forelands to the southwest. The Atlantic is specially bordered by Rias Coasts, indicating sinking. The Cordillera on the west were caused by the tangential thrust of the sunken broad Pacific.</p>
+<p>Europe is a dwarf continent. It began with the formation of the Urals in the east like the Appalachian, but stands in relation to the unique Mediterranean, and is abnormally overthrust from the south with a minimum addition to its area.</p>
+<p>Asia is a giant continent in size and shows a maximum of motion and of outflowing mountain chains.</p>
+<p>India is a dwarf counterpart of Africa. They both have the continental notch on the west, and a big island off to the southeast, but the volcanic area is on the west in India, while it is on the east in Africa,</p>
+<p>Attention is called to the consideration that the tetrahedral hypothesis does not stand or fall with the hypothesis of the suggested movement of the poles. The flattening at the poles and bulging in the lower latitudes is favorable to such movement, and if this tetrahedral configuration has been repeated the movement of the pole may be cumulative. It is recognized that the amount 22° is beyond the maximum motion of 15° suggested by G. H. Darwin as possible, and yet the argument of Green does not seem to me to have been completely met and the “ zone of the intercontinental seas" seems to plead strongly for such a movement.</p>
+<p>Darwin's paper has been quoted recently as proving mathematically that migrations of the pole sufficiently great to be of geological importance have not occurred. What Darwin really said is this: “ We have thus clearly a state of things in which the pole may wander indefinitely from its original position.” By a succession of considerable changes it might migrate in a devious way some 10° OF 15° from its geographical position at consolidation. He then goes on to make the supposition by way of illustration and as if it were a possible case that in the glacial period the north pole stood where Greenland now stands. He goes on to say: “ This would require extensive and numerous deformations and if the continents are assumed to be permanent would it not be almost necessary to give up any hypothesis which involved a very wide excursion of the poles?” This would rule out pendulations of the north pole into the present southern hemisphere and back again, but need not be called a mathematical proof that the pole may not have moved in several stages 15°-20° from a point north of Behring’s Straits to its present position. But even this is not absolutely necessary because we may make the assumption that the Pleistocene tetrahedral deformation was so irregular that the southern half of one lobe (Africa) was so abnormally raised that the Alpine chains flowed north to partly submerge Europe and when the collapse came the sinkings caused the three-lobed Mediterranean and the Black Sea, as the China seas were formed.</p>
+<p>In accordance with the idea of multiple working hypotheses we may examine and compare the other current theories concerning the genesis of continents, and see if any reason exists why the tetrahedral tendency may not coéxist with all other agencies of deformation and sometimes partially control the result.</p>
+<p>See postulates a thrust from the suboceanic area against or beneath the continental areas, getting the force from oceanic leakage by which abundant sea water penetrating the subcrusted lava froths it so that, expanding, it is thrust beneath the coastal border and raises it in mountain chains. It is difficult to understand why, if the sea bottom cracks, and water penetrates to the deep-seated lavas, the expansive force should not relieve itself through the fissured area whence the waters come, rather than propagate itself many hundred miles beneath coastal areas and form inland mountain chains.</p>
+<p>From the deflection of the pendulum at the various stations of observation in the United States Heyford concludes that “isostatic compensation” exists in a superficial earth shell about Seventy-one miles thick, so that a short suboceanic vertical section is of equal weight with a long continental one of the same base. If unloading by erosion takes place, the unloaded area will expand because decrease of pressure favors those chemical and solution changes which increase bulk, and vice versa the loaded area will contract because increase of pressure will tend to favor those chemical and solution changes which decrease bulk and increase density. Thus equilibrium will be destroyed without producing a common level, and a slow surface creep of the lighter and higher land areas toward the sea will ensue, and as a result beneath this surface creep a great slow undertow from the ocean areas toward the continents. The undertow being attached continuously to the surface strata, and the two moving in opposite directions, there must be shearing between them or crumpling of the surface layers, which are free to relieve part of the tension by folding. Therefore the mountain chains are a short distance inside the continental borders and parallel to them.</p>
+<p>Willis accepts essentially the conclusions of Heyford, but utilizes exclusively the lower layer underthrust from the oceanic areas: He speaks of a “suboceanic spread,” #. ¢., “the expansion of suboceanic masses within the upper hundred miles of the crust in consequence of the efficiency of stresses due to greater density to direct movements occasioned primarily by molecular or mass changes under varying temperature and pressure.”</p>
+<p>Much is made of the idea of great areas of habitual elevation and depression. These must be subordinate to the great persistent continental elevations and oceanic depressions.</p>
+<p>The rhythmicality is explained by the unproved consensus in the rhythm of several causes none of which are shown to be rhythmical.*</p>
+<p>The special tendency to collapse when the centers of the coigns rise too high would explain the central seas on the three shields, as the Baltic and Hudson’s Bay. It is interesting in this connection that Heyford declares™ the earth to be a failing body. He reconciles this inward thrust with Suess’s idea that the Asian chains flowed seaward by saying that the thrust of the ocean bed beneath the coastal parts of the continents would produce the same effect as an outward superficial motion of the land.</p>
+<p>“Gondwana land,” he says, “has been carried north with the deep underflow * which passed beneath and wrinkled up the Himalaya. But Gondwana land is a rising and thus a lighter area against which the fow should have impinged and formed mountains on its<sup id="fnref:p472-1"><a class="footnote-ref" href="#fn:p472-1">4</a></sup><sup id="fnref:p472-2"><a class="footnote-ref" href="#fn:p472-2">5</a></sup><sup id="fnref:p472-3"><a class="footnote-ref" href="#fn:p472-3">6</a></sup> south, or if Gondwana land is carried north with the deep underflow Angara land should be carried forward also by the larger Pacific flow.</p>
+<p>This underthrust would hardly produce the glacier-like lobing of the Asian chains so characteristic of the outflow of ice, and would not explain the northward overthrust of the mountains across Europe from the Pamir to the Pyrenees, where the oceanic area is wanting and the thrust must have come from Arabia and Africa. It does not explain the contrast between the festooned Asian chains and the straight American coasts, nor all the complexity of the zone of the intercontinental seas.</p>
+<p>Such a band thrust far under the continental mass must have had behind it an enormous force to overcome the resistance to shear (which may have approached the breaking strength of the rocks) over all its broad upper and under surfaces and have surplus force to upfold the many festooned mountain chains of Asia. Indeed this suboceanic spread occupying the greater portion of the hundred miles in depth would have caused vertical elevation of the sea bottom, instead of being transmitted so far inland beneath so small a load. We may contrast with this the superficial movement down a slope having shear only on an under surface softened by an internal heat. This sliding might be carried down a very low slope, solicited as it were, by the constant stresses of the earth tides and occasional earthquake vibrations, especially in soft and water-soaked strata recently emerged from the sea,</p>
+<p>The hypothesis as Presented by Heyford can, however, coéxist with the tetrahedral hypothesis, since an elevation of the central continental mass would favor the superficial flow and hinder the deep-seated one.</p>
+<p>It would seem, however, that for the formation of the earth's largest features much deeper portions of the earth would be concerned than are involved in the compensations of isostacy,”</p>
+<p>Heyward bases his theory upon the observed fact of isostacy but this fact itself is still sub judice,</p>
+<p>Because of the heatgradient we may assume the centrosphere to now consist of gas above the critical point, by compression made</p>
+<p>*See Chamberlin and Salisbury, “ Geology," BP. 556, 190g. heavier than iron, and from its way of conducting earthquake waves, more rigid than steel, and with rigidity increasing centerward.</p>
+<p>We may accept it as highly probable that a condition of approximate isostacy exists over the area of the United States, with compensation of the lighter land and deeper adjacent sea areas within perhaps one hundred miles of the surface” It, however, remains to be proved whether this is true of other continents or a constant condition of any continent. This must be reconciled with the existence of long periods of peneplanation when the base-leveled surface is not raised as the load is removed but often submerged beneath the waters of a transgressing sea.</p>
+<p>The theory of isostacy must also meet the fact that the lavas of midoceanic regions are nowhere ultrabasic, but rather intermediate between basic and subacid. They range from rare nepheline basalts (SiO, 39, sp. gr. 2.9) to rhyolite (SiO, 76, sp. gr. 2.4). The average is basalt and andesite (SiO, 53, FeO = 20, su. gr. 27-2.95). While all the masses of terrestrial metallic iron, the diamontiferous olivine rocks (sp. gr. 3.2-3.5), the greatest accumulations of magnetite, the greatest areas of heavy “norites with titanic iron borders" are found in the old highlands.</p>
+<p>The diamond-bearing rocks would seem to have come from great depths which could furnish great pressures, unless the Ovifak irons and the diamond-bearing Vaalite are planetesimals.</p>
+<p>The postulates of the planetesimal hypothesis are distinctly favorable to the tetrahedral hypothesis. The possible considerable irregularity in the accumulation of the matter would supply a needed condition for any such deformation and especially for a deformation into a somewhat irregular and one-sided tetrahedroid.</p>
+<p>The storage of outgoing heat in an outer shell which should promote the formation of a plastic stratum along which flow could take place would be an additional favorable condition.™</p>
+<p>It is quite possible that the planetesimal hypothesis may be found to supplement rather than supplant the nebular hypothesis.</p>
+<p>The impact hypothesis, suggested by the great multitude of</p>
+<p>10], F. Heyford, “Figure of Earth and Isostacy," Coast Survey, 1909,<sup id="fnref:p474-1"><a class="footnote-ref" href="#fn:p474-1">7</a></sup> spiral nebula comes as a welcome antecedent to either hypothesis, and permits a great latitude in the amount of heat and volatilization which may be assumed as the result of a given collision.</p>
+<p>At one extreme the conditions postulated by the usual planetesimal hypothesis may prevail; at the other with a maximum of volatilization conditions approaching the older theory may be present, a momentum derived from nebular contraction adding itself to and modifying that caused by impact, so that in most favorable cases even rings either temporary or permanent might be formed. We can perhaps follow a satellite formed by the condensation of such incandescent matter mixed with solid fragments in greater or less quantity through to the present probable condition of the earth or other planets, more easily than one made up of a cold and heterogeneous mass of discrete planetesimals; and equally well or better imagine it to assume in some degree the tetrahedral form.</p>
+<p>Chamberlin presents the calculation that shrinkage stresses of the whole globe would support domed elevations on the earth only eight miles high, but this is on the assumption that the earth material is “firm crystalline rock.”"* But the crushing strength of the deep-seated earth material should be taken as that of the steel dies of the crushing machine rather than that of brittle rock (or indeed twice that of steel as deduced from the rapidity of earthquake transmission), which would give a value for this elevation of the proper order for even more than the continental protuberances. Indeed Chamberlin in the same page seems almost to have contemplated the very rhythmical mechanism we have assumed when he says: “It is as if the shrinkage stresses accumulated to the full strength of the stress-resisting power of the whole sphere and then collapsed.”</p>
+<p>There are good grounds to believe with Chamberlin” that the greater earth movements affect all quarters of the globe together, that they are periodic and that the “ocean basins become progressively deeper and more capacious, while the protuberances become more protuberant,” that “in the process of periodic adjustment up to heights notably above the plane of isostatic equilibrium, and that these portions gradually settle back toward equilibrium.”™ That “the conditions prerequisite to baselevelling involve a high degree.of stability through a long period of time.” The great baselevellings and the great sea transgressions which are little more than alternative expressions for the same thing have as their fundamental assumption a sufficient stability of the surface to permit baselevelling to accomplish its ends.</p>
+<p>Chamberlin states these stages as (1) That of climacteric baselevelling and sea transgression favoring the expansional evolution of shallow water life and wide migrations and comminglings leading to cosmopolitan faunas.</p>
+<p>(2) The stages of retreat which are the first stages of diastrophic movement after the quiescent period marked by abundant erosion and deposition of deep soil mantles, limited life area, and lessened migration.</p>
+<p>(3) The stages of climacteric diastrophism and greatest sea retreat marked by restrictional evolution of shallow water faunas, increased land deposits, broadest continents, diversity of land surfaces and climatic extremes.</p>
+<p>(4) The stages of progressive degradation and sea advance, marked by the reéxpansion of the narrowly provincial shallow water faunas formed in isolated areas in the previous period.</p>
+<p>The tetrahedral hypothesis thus presents itself as a welcome introduction or preliminary to Chamberlin’s suggestion of diastrophism as the foundation of correlation, since it gives a cause for a rhythmical recurrence of short periods of diastrophism with long intervening periods of quiescence. In harmony with this hypothesis is the remarkable generalization of White and Knowlton," that a uniform warm humid climate extending beyond the polar circles has been the rule from early paleozoic, interrupted by relatively short periods of climatic extremes when great glacial areas coéxist with a<sup id="fnref:p476-1"><a class="footnote-ref" href="#fn:p476-1">8</a></sup><sup id="fnref:p476-2"><a class="footnote-ref" href="#fn:p476-2">9</a></sup></p>
+<p>‘The remarkably interesting new book by Professor Chamberlin*™ gives what I had suggested above as desirable and feasible, to wit, a more nebular trend to the planetesimal hypothesis. It makes clear the reality of the forward rotations of a satellite by the interaction of elliptical rather than circular orbits, and builds up with convincing clearness such a simple spiral nebula as would evolve into our solar system. He lets the approaching star exert its disrupting agency on our sun, then larger by the mass of the planets, as a tidal attraction which sets free the enormous expansive energy of the sun itself so that great masses of incandescent matter—exagyerated protuberances—were thrown off, and thrown off in rotation because of the unequal character of the expelling force. Such masses form the knots on the arms of the spiral nebula and by contraction on cooling initiate the planets. By exaggerating—which he does not do—the size of these knots in relation to the final planet’s we get all the advantages without many of the disadvantages of the old nebula theory.</p>
+<p>He then goes on to develop the thesis that the major influence in producing the larger inequalities of the earth’s surface has been the variation in the rate of rotation of the earth; thus proposing a supplement or substitute for the tetrahedral hypothesis,</p>
+<p>Starting with the idea that rotation must have had alternate increases; when the equatorial band would bulge and the polar areas flatten; and decreases when the equatorial band would flatten and the polar areas bulge, there would be a secular seesaw motion between the rising and sinking areas along circular fulcrum lines at 30° N, latitude and 30° S. latitude. The tensile stresses during elevation in the polar areas would be relieved (on the law of least action) by three fissures radiating from the north pole at 120° from each other and ending at the fulcrum line. The tensions produced during the following equatorial expansion would be relieved by 6 fissures divaricating 2 and 2 from the three ends of the set of fissures above defined, and meeting 2 and 2 at the opposite fulcrum line and Indeed a certain parson is reported by Lockyer ta have claimed that there might be areas in space in which miracles were possible and that the earth tay have passed through such an area at the beginning of our era.<sup id="fnref:p477-1"><a class="footnote-ref" href="#fn:p477-1">10</a></sup> at the three ends of the corresponding set of fissures from the south pole, dividing the equatorial band into six about equilateral triangles, set saw-tooth-wise. Three alternating ones would be placed base to base with the three north polar triangles above defined. The three intervening ones would be placed base to base with the three triangles formed around the other pole by three lines similar to those first mentioned and drawn to the south pole from where the zigzag line touched the southern fulcrum line. The six quadrilaterals made each of two triangles base to base on the fulcrum lines; three touching the north and three the south pole, and interlocking saw-toothwise across the equator would by their see-saw motion on the fulcrum lines relieve the stresses rising from the variations in the rotation. It is further assumed that all other stresses, as shrinkage, tides, erosion effects, would be localized as elevations along these lines and reach a maximum with special protuberances at their intersection. These lines become then of great width and are the nuclei of the continents and are called yield tracts rather than fissure lines.</p>
+<p>The formation of basaltic columins and especially the ball and socket structure, with protuberances rising at the points where three cracks meet, and connected by lower ridges along the cracks, is taken as an instructive illustration of how the rising in ridges along these fissure tracts would occur and the especially marked protuberances at their junction would be formed, and is considered almost a proof that the process has really taken place. There seems, however, only partial resemblance between the two cases. The tensile strains are here alternating ; in the basalt coincident and continuous. The trap column furnishes an analogy only for the action at the poles and only for the first half of the cycle, and it is not exact there. As expansion proceeds tension is relieved by three fissures radiating from the pole but this tension and fissuring are not equal along the three lines to the next angles as in the trap but decrease outwardly to zero. When the second half of the cycle begins it may first close up the fissures and then bring the polar regions into a state of compression with maximum at the pole, a state of things not occurring in the trap, where there is no compression and so no elevation. This compression might relieve itself by folding or mashing along lines of weakness with little regard to the t20° law or to the former fissure lines, which might be sometimes cemented so as to be lines of greatest strength. It would not need to fold at the same places in successive compression periods, The other points where three lines join on the fulcrum line are wholly unlike the corresponding points on a trap column. They are indeed points where three almost non-existent lines meet, since tension and motion die out as the fulcrum line is reached. During the subsequent compression period also these points are places of minimum compression and so of minimum elevation, but they are the points where the Ereatest protuberancesthe continental shields—must be,</p>
+<p>It is, moreover, hard to see how the three polar fissures can exert any influence across this dead space to locate the corresponding fissures which stretch across the equator, since the maximum tension by which these fissures are formed is at the far distant equator where it would be more probably relieved by fission along three lines at 120° (after the manner of trap), radiating from centers on the equator and at convenient distances apart, rather than by lines or bands slanting across the equator 8,000 miles apart.</p>
+<p>I have seen where the triassic sandstone has been stripped off the trap and found no elevation at the junction edges of the surface of the columns or depressions at their centers and the Same is true of mud cracks. There is rather a slight depression where the columns join. The ball and socket structure is a deep-seated one, and the ridges along the edges of adjacent columns and the elevations at the corners are not upthrusts in any sense. The six-sided column has first formed by shrinkage and rupture, and no further action takes place across the ruptured surfaces, then later shrinking and consequent fissuring inside each column separately have produced a “spheroidal parting” inside each individual column and it is this curved parting which forms the apparent hollow when the column falls in pieces, or when several columns have been eroded to a common level forms the adjacent hollows bounded by the intervening ridges and corner projections, There is no trace of a longitudinal motion of the central part of the basalt column up or down or sidewise. Indeed the blocks into which the column breaks will be con- Save upward for a while and then be followed by a double concave block and then will be convex upward for a time and then be followed by an exfoliating spherical mass as large as the cross-section of the column. There are samples of all these shapes in the collection at Amberst.</p>
+<p>Thus no support can be drawn from analogy of the ball and socket structure of trap for the explanation of the large earth features as a result of variations in rotation.™</p>
+<p>It is further difficult to see how this oscillation on unknown but very long period and of unknown but very slight amplitude can “attract” the other deforming agencies and form bands of fissuring and elevation radiating.at 120° and culminating where the movements pass through the zero point. The amplitude and period and total duration of these oscillations are left wholly indeterminate and as we exaggerate the nebular character of the original knot and minimize the mass and period of falling and variation of falling of the planetesimals, which is the cause of variation in rate, we may have conditions where the whole effect would be small or even negligible. It is further interesting to note that when a line of tension is drawn from the south pole to the fulcrum line at the south point of Australia, it is then continued northwest with the full width of Australia across the East Indies, bending north in Asia with the full width from Afghanistan to eastern China, and there is no corresponding northeast line to divide the Pacific. In the same way the line drawn from the south pole to South America goes northwest with the full width of South America and bends north in North America with a width from southern California to Georgia and there is no northeast line to divide the Atlantic. In the case of Africa the treatment is different, and the line from the south pole is made to branch, although at much too small an angle at the south point of Africa, and the branches to run up the two coasts to Afghanistan and the Atlas mountains and then converges to the north pole and a hypothetical ocean is made to occupy the area from Arabia to Scandinavia. It is more consistent and consonant with the other arrangements to have made Africa a “ yield tract” exactly analogous to South America and Australia. The line along the east border of the continent, closely parallel to the corresponding line<sup id="fnref:p480-1"><a class="footnote-ref" href="#fn:p480-1">11</a></sup> along the east border of the other continents, would be the base line of this yield tract as far as Somaliland and the tract would run northwest to meet the fulcrum between the Atlas Mountains and Asia Minor and its northern meridional part would include Europe and have on its right a diminished ocean in the depressed Aralo- Caspian Basin, and unlike the others, a northeast band across Arabia naturally separating this small ocean from the Indian Ocean. In this case each “yield tract” has a Mediterranean in its center and Italy in the center of the one trends closely parallel with Cuba and Sumatra in the center of the others.</p>
+<p>We may further notice that the elevated fissure tracts that are thus built up are coincident with the tetrahedral elements of the earth’s framework. We may welcome any new light on this dark subject and feel sure that the rotational and tetrahedral theories are supplementary and not antagonistic, the latter would seem however to be the preponderant and precedent influence since it would tend to make the two poles as unlike as possible, as is the case: while the rotational hypothesis acting on a reasonably homogeneous earth would make the poles essentially similar and symmetrical, as is not the case. The tetrahedral hypothesis would demand continents widening to a maximum where they surround the polar ocean, as is the case. The rotational theory would demand three northern continents tapering northwardly into points directed toward the corners of an arctic continent at the north pole, which is not the case. The tetrahedral hypothesis centers on the common explanation of the 4 great coigns. The other has two explanations for them: one for the south polar continent, another for the other three, placing them where the supposed causative forces are at their zero point, The drawing of six circular oceans leaves much to be desired and one superfluous ocean surrounds the north pole.</p>
+<p>A great elliptical ocean is drawn covering quite closely the present seat of war and with a major axis on the Berlin-Bagdad Railroad. An ultra-pacifist would readily see the desirableness of sub-merging this region, at least temporarily.</p>
+<p>We may go further and say that if the five great depressions were originally made in part at least by the tetrahedral deformation they would have located the five great gyrals or “ permanent highs” as they are assumed to have been located by the rotation process, and would have gained the advantage of any sorting action of the air and water currents in concentrating the heavier matter over the sea bottoms and the lighter over the land. This would tend to increase the tetrahedral depressions and promote the breaking down of the elevations and the spherical recovery.</p>
+<p>The chapter is introduced by a diagram from Darwin showing that the tidal stresses are eight times as great in the central as in the equatorial regions. This dynamical basis for the theory is largely non-existent, since as shown by Barrell'® the citation is from an earlier and erroneous calculation later corrected by Darwin, who shows that the central stresses are only two and two thirds greater than the equatorial.</p>
+<p>Barrell says further concerning the theory</p>
+<p>“It is not clear that earth strains due to the causes invoked could initiate such a primary segmentation, in fact calculations on the stresses which the reviewer has made to test this sub-hypothesis pointed ta quite a different method of yielding. The distribution of continents and oceans docs not accord very closely with it, and the evidence of isostacy does not indicate that the density differences between continents and ocean basins reach below the outer fiftieth of the earth's radius. This hypothesis of juvenile shaping should therefore be accepted with much reserve and does not appear to be as well supported a5 are the conclusions of the previous chapters.”</p>
+<p>The remarkable paper by Professor Lane* fits all the crevices of the tetrahedral theory. There is a surface layer for orogenic purposes, a deeper plastic (asthenospheric) layer to facilitate flowage, a deeper layer for epeirogenic purposes, indeed, for tetrahedral purposes and provision for periodic collapses. A nut with its acute distal point and its obtuse proximal end is a suggestive model of the tetrahedral earth; a triangular beechnut would have been simply perfect.</p>
+<p>Two tables have been published giving the periods of elevation and depression of the North American continent. The table of Shimer is based largely on the geological maps of Chamberlin and<sup id="fnref:p482-1"><a class="footnote-ref" href="#fn:p482-1">12</a></sup> Salisbury** and that of Schuchert?? averaging the results of his extensive and valuable work on the paleogeography and paleometeorology of North America, The two tables are in substantial agreement with the table of Arldt (see p. 447). The larger disturbances given by Schuchert agree with Arldt’s cycles except that the Grand Canyon revolution is local and the Caledonian cycle is less marked in North America than the others. He brings out very clearly the brevity of the elevation and the great length of the intervening times of depression.</p>
+<p>“Granting all this,” says Schuchert* (after reviewing all the theories to explain the “climates of geological time” except the tetrahedral hypothesis), “there still seems to be back of all these theories a greater question connected with the major changes in paleometeorology. This is: What is it that forces the earth’s topography to change with varying intensity at irregularly rhythmic intervals? ... Are we not forced to conclude that the earth’s shape changes periodically in response to gravitative forces that alter the body form.” The tetrahedral hypothesis is certainly trying to force this same conclusion,</p>
+<p>The idea of a spherical recovery and extensive transgression and exceptionally equable climate far poleward would take away largely the need from the biological side of many assumed continental connections across the deep oceans as bridges for migrations. Their migrations could take place during equable climates by long circuitous land connections extending far poleward, and would remove many apparent conflicts with the supposed tetrahedral configuration of the earth, which appear in many restorations of early geological periods. This was written in 1913 and the important and authoritative article by Mathew on “Climate and Evolution,"™* brought so full confirmation of this suggestion and so strong condemnation of the indiscriminating bridge building which has been customary for fear, as Colman says, “some stray marsupial might get his feet wet in migrating to a new habitat,” that I copy here his thesis and conclusions.</p>
+<p>\: “THESIS,</p>
+<p>“a. Secular climatic change has been an important factor in the evolution of land vertebrates and the principal known cause of their present distribution.</p>
+<p>“2 The principal lines of migration in later geological epochs have been radial from Holarctic centers of dispersal.</p>
+<p>“3. The geographic changes required to explain the present distribution of land vertebrates are not extensive and for the most part do not affect the permanence of the oceans as defined by the continental shelf.</p>
+<p>“4. The theories of alternations of moist and uniform with arid and zonal climates, as elaborated by Chamberlin, are in exact accord with the course of evolution of land yertebrates, when interpreted with due allowance for the probable gaps in the record.</p>
+<p>“s. The numerous hypothetical land bridges in temperate, tropical and southern regions, connecting continents now separated by deep oceans, which have been advocated by various authors, are improbable and unnecessary to explain geographic distribution. On the contrary, the known facts point distinctly to a general permanency of continental outlines during the later epochs of geologic time, provided that due allowance be made for the known or probable gaps in our knowledge.</p>
+<p>*“Susmany or Evipence,</p>
+<p>* The geologic evidence for the general permanency of the abyssal oceans is overwhelmingly strong. The continental and oceanic areas are now maintained at their different levels chiefly through isostatic balance, and it is difficult to believe that they could formerly have been reversed to any extensive degree. The floor of the ocean differs notably in its relief from the surfaces of the continents, and only in a few limited areas is the relief Suggestive of former elevation above sea-level, The continental shelf is so marked, obvious and universal a feature of the earth's surface that it affords the strongest kind of evidence of the antiquity of the ocean basins and the limits beyond which the continents have not extended. The supposed evidence for greater elevation in the erosion channels across its margin have been shown to be better interpreted as due to ‘continental creep.’ The marine formations now found in continental areas have all been deposited in shallow seas. No abyssal deposits have ever been certainly recognized among the geologic formations of the continental platform.”</p>
+<p>It would thus seem possible that with the continuous escape of heat and volatile bodies a slight constant tendency of the earth toward tetrahedral deformation might combine with the other more active forces and like the action of rotation in deflecting rivers prove effective when the other forces are balanced against each other.”</p>
+<p>The continuous escape of juvenile waters suggested by Suess may have promoted shrinking and have thus aided in regularly increasing the depth of the ocean basins.</p>
+<p>And only part of this juvenile water may have been absorbed in the hydration of minerals so that the amount of the ocean waters may have increased. We may also accept the conclusions of Walther that the earlier oceans were shallow and that the great and increasing deepening of the great permanent ocean bodies which the tetrahedral theory demands began with the Triassic, since all paleozoic survivals were shallow water forms.</p>
+<p>Indeed the slow process by which the agglomeration of planetesimals condensed into a globe of double the rigidity of steel would permit the postulated repeated recurrence of periods of tetrahedral deformation and spheroidal collapse, at first barely discernible among the other deforming agencies but gradually becoming relatively more important until at last in the grand Tertiary cycle the deformation should be so great as to cause the final stage of the movement of the pole to its present place and impress the strong tetrahedral features on the face of the present earth.</p>
+<p>Finally one might say there is a certain three-fold hierarchy in earth movements—orogenic or mountain making; epeirogenic or plateau making ; tetrahedrogenic or continent making.<sup id="fnref:p485-1"><a class="footnote-ref" href="#fn:p485-1">13</a></sup></p>
+<p><em>Scan pages 458–485 of the <a href="https://archive.org/details/in.gov.ignca.31554">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p462-1">
+<p>1T. Lothian Green, “ Vestiges of a Molten Globe,” Honolulu, 1875, Pt. Ti, 1887,</p>
+<p>"The Tetrahedral Earth and the Zone on the Intercontinental Seas.” Pres, Add. Bul, Geo. Soc. of Am., Vol. IL, 1900.&#160;<a class="footnote-backref" href="#fnref:p462-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p462-2">
+<p>Loc. cit, p. 65.&#160;<a class="footnote-backref" href="#fnref:p462-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p466-1">
+<p>"Hans y. Staff, Zeit, Deutsch, Ger. Gesell, 1911, p. 180, [Skt.] AMER. PHIL. S0C,. VOL. LVI. DD, AUGUST 3. 107.&#160;<a class="footnote-backref" href="#fnref:p466-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-1">
+<p>a” Asia,” IT, 130.&#160;<a class="footnote-backref" href="#fnref:p472-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-2">
+<p>Heyford, “Geodetic Evidence of Isostacy," Proc. Wash. Acad., [Skt.] 34-39, T9086. -&#160;<a class="footnote-backref" href="#fnref:p472-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-3">
+<p>Loc, cit, p. 133:&#160;<a class="footnote-backref" href="#fnref:p472-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p474-1">
+<p>Chamberlin, " Geology,” p. 339, of the earth to its internal stresses, portions of the crust are thrust 12" Geology,” L, 556, 14" Diastrophism as the Ultimate Law of Correlation,” Jour, Geo., AVIE, 685, 1909, torrid zone."* M4 Putnam and Gilbert's: pendulum studies indicate that the part of our continent uplifted in late Tertiary is still above the level of equilibrium,&#160;<a class="footnote-backref" href="#fnref:p474-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-1">
+<p>Science, [Skt.] Foo.&#160;<a class="footnote-backref" href="#fnref:p476-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-2">
+<p>Variations of the sun’s heat have been adduced as cause of varying climate and even the passage of the solar system through cold areas in space.&#160;<a class="footnote-backref" href="#fnref:p476-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p477-1">
+<p>“The Origin of the Earth,” 1916,&#160;<a class="footnote-backref" href="#fnref:p477-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p480-1">
+<p>Polished cross-sections of trap columns show a wholly homogeneous texture. [Skt.] B, Sosman, “Types of Prismatic Structure in Igneous. Rocks,” four. Geol, XXIV., 228, 1916.&#160;<a class="footnote-backref" href="#fnref:p480-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p482-1">
+<p>Science, XLIV., p. 244, 1916.</p>
+<p>=A. C. Lane, “On Certain Resemblances between the Earth and a Butternut,” Scientific Monthly, 1915, p. 132.</p>
+<p>[Skt.] AMER. PHIL. [Skt.] VOL. [Skt.] RE, AUGUST J, 1917. *} H.W. Shimer, “ Broader Features of the Geological History of North America,” Technology Quarterly, Vol. XX., p. 287, 1907. "Textbook of Geology,” Pt. 2, p, 980, 1915. *#" Climates of Geologic Time,” Pub. Carnegie Inst. No. 192, p. 280. *W. D. Mathews, "Climate and Evolution,” dn, N. [Skt.] Acad. Sc., Val. = DP. 171-318,&#160;<a class="footnote-backref" href="#fnref:p482-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p485-1">
+<p>**It should be distinctly borne in mind that the tetrahedral deformation is not a crystalline action any more than is the formation of hexagonal trap columns. Indeed the tetrahedral deformation of a spherical mass is exactly like the hexagonal deformation of an extended mass, Both are governed by the law of least action in a very similar way. There are isometric tetrahedral crystals and there are six-sided hexagonal crystals. They are often perfect and perfectly embody a physical law. The other cases represent a tendency and act only when the remaining agencies are balanced and should be judged by their best results. One should no more overlook the tetrahedral tendency because it is often imperfectly realized than the hexagonal tendency in all shrinking bodies.&#160;<a class="footnote-backref" href="#fnref:p485-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="mechanism-of-overgrowth-in-plants.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. MECHANISM OF OVERGROWTH IN PLANTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. MECHANISM OF OVERGROWTH IN PLANTS
+</div>
+</div>
+</a>
+<a href="early-man-in-america.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. EARLY MAN IN AMERICA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. EARLY MAN IN AMERICA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

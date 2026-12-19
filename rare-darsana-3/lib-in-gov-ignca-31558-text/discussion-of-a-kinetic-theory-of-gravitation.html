@@ -1,0 +1,665 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31558-text/discussion-of-a-kinetic-theory-of-gravitation.html">
+<link rel="prev" href="obituary-notices-of-members-deceased.html">
+<link rel="next" href="rose-atoll-american-samoa.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. DISCUSSION OF A KINETIC THEORY OF GRAVITATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-discussion-of-a-kinetic-theory-of-gravitation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. DISCUSSION OF A KINETIC THEORY OF GRAVITATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-american-philosophical-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE AMERICAN PHILOSOPHICAL SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eigenmannfishes-of-south-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EIGENMANN—FISHES OF SOUTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="growth-in-trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. GROWTH IN TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-action-of-bases-and-salts-on-biocolloids-and-cell.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ACTION OF BASES AND SALTS ON BIOCOLLOIDS AND CELL-MASSSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-natural-group-of-unusual-black-oaks.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A NATURAL GROUP OF UNUSUAL BLACK OAKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fixed-glacial-anticyclone-compared-to-the-migrating.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE FIXED GLACIAL ANTICYCLONE COMPARED TO THE MIGRATING ANTICYCLONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituary-notices-of-members-deceased.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARY NOTICES OF MEMBERS DECEASED
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. DISCUSSION OF A KINETIC THEORY OF GRAVITATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="discussion-of-a-kinetic-theory-of-gravitation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. DISCUSSION OF A KINETIC THEORY OF GRAVITATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-discussion-of-a-kinetic-theory-of-gravitation" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 DISCUSSION OF A KINETIC THEORY OF GRAVITATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="rose-atoll-american-samoa.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ROSE ATOLL, AMERICAN SAMOA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tobits-blindness-and-saras-hysteria.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TOBIT’S BLINDNESS AND SARA’S HYSTERIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-hoplophoneus-from-the-titanotherium-beds.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A NEW HOPLOPHONEUS FROM THE TITANOTHERIUM BEDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-control-of-the-foreign-relations-of-the-united-states.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE CONTROL OF THE FOREIGN RELATIONS OF THE UNITED STATES: THE RELATIVE RIGHTS, DUTIES,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-turtle-oreodon-layer-or-red-layer.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE “TURTLE-OREODON LAYER” OR “RED LAYER,”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minutes.html" class="md-nav__link">
+<span class="md-ellipsis">
+MINUTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="entelodonts-from-the-big-badlands-of-south-dakota-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ENTELODONTS FROM THE BIG BADLANDS OF SOUTH DAKOTA IN THE GEOLOGICAL MUSEUM OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-mean-relative-and-absolute-parallaxes.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON MEAN RELATIVE AND ABSOLUTE PARALLAXES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-origin-of-the-fishes-of-the-pacific-slope-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE NATURE AND ORIGIN OF THE FISHES OF THE PACIFIC SLOPE OF ECUADOR, PERU AND CHILI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-star-diameters-by-the-interferometer-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MEASUREMENT OF STAR DIAMETERS BY THE INTERFEROMETER METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peopling-of-asia.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE PEOPLING OF ASIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-electro-chemical-theory-of-normal-and-certain.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. AN ELECTRO-CHEMICAL THEORY OF NORMAL AND CERTAIN PATHOLOGICAL PROCESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-coudersport-ice-mine.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE COUDERSPORT ICE MINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituary-notices.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARY NOTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-discussion-of-a-kinetic-theory-of-gravitation" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 DISCUSSION OF A KINETIC THEORY OF GRAVITATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-discussion-of-a-kinetic-theory-of-gravitation">Chapter 6: DISCUSSION OF A KINETIC THEORY OF GRAVITATION<a class="headerlink" href="#chapter-6-discussion-of-a-kinetic-theory-of-gravitation" title="Permanent link">&para;</a></h1>
+<h2 id="61-discussion-of-a-kinetic-theory-of-gravitation">6.1 DISCUSSION OF A KINETIC THEORY OF GRAVITATION<a class="headerlink" href="#61-discussion-of-a-kinetic-theory-of-gravitation" title="Permanent link">&para;</a></h2>
+<p>Theory of Gravitation,” which is in substance briefly as follows:</p>
+<p>The ether is assumed to be endowed with vast intrinsic kinetic energy in wave form of some sort capable of motive action on particles, atoms or molecules of matter, and propagated in every conceivable direction so that the wave energy is isotropic. The waves are of such frequeticy, or otherwise of such character, that they pass through all bodies without obstruction other than that concerned in gravitation. Distribution of the ether's energy is uniform throughout the universe except as modified by the presence of matter.</p>
+<p>Atoms or particles are imagined to be continually buffeted in all directions by the ether waves like particles of a precipitate suspended in turbulent water.</p>
+<p>Each particle or atom of matter is regarded as a center of activity due to its energy of translation initially derived from the ether. There is continual absorption and restitution of the ether’s energy, normally equal in amount; but the ether is permanently robbed of as much of its energy as is represented by the mean kinetic energy of the particle or atom. The particle or atom thus has a field of influence extending in all directions, or casts a spherical energy shadow, so to speak, the depth or density of the shadow varying with the inverse square of distance, The energy shadow of a body of matter is regarded as the sum of the shadows of its<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">1</a></sup> constituent parts. The energy shadows of two gravitating bodies interblend, so that the energy density between them is less than else where, and they are pushed toward each other by the superior energy density, or wave pressure, on the sides turned away from each other.</p>
+<p>At the April meeting of the American Philosophical Society in 1914" I presented a discussion of above theory which I commend to the attention of those interested in the general subject of gravita- - tion—the greatest of all outstanding physical problems,</p>
+<p>While it is easy to picture the formation of the initial energy shadow of a single body of matter, I have always found it difficult to account for the maintenance of such a shadow. But when we consider two or more bodies (and there can be no manifestation of gravitation without involving two or more bodies), there is no trouble in picturing the interblending energy shadows between them, and this is the essence of the theory under discussion.</p>
+<p>That the ether really is endowed with vast intrinsic energy in some form or forms is the belief of many eminent physicists, and it seems to me highly probable that all energy has its source and destination in the ether; that is to say, that enérey in all the various forms in which we observe it comes in some way from the ether and is energy of the ether. ?</p>
+<p>In this connection I beg to propose the hypothesis that the ether is abstract energy—energy pure and simple, quite apart from anything else. If the quantum theory of energy is tenable, then we may perhaps regard the ether as a vast atmosphere of energy quanta in violent agitation possibly somewhat like the molecules of a hot gas, though almost infinitely finer grained,</p>
+<p>In support of my contention that ethereal energy is the cause and essence of gravitation, I wish to emphasize particularly, what seems to me an obvious fact, that the energy acquired by a falling body comes from the ether, and is restored to the ether when the body undergoes negative gravitational acceleration, (See Diseussion above referred to.) For many years I have sought for some experimental method of attacking the gravitation problem, but’ without success until a few<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">2</a></sup> months ago. Study of the nature of gravitation is beset with unusual difficulties, because gravitation is ever with us and about us; it is the one universal phenomenon, and we can not escape from its influence—can not obtain any outside point of view.</p>
+<p>In this connection I have endeavored to study the nature of a magnetic field in the hope of finding something common to it and gravitation; because we can largely localize a magnetic field and study it. Have long regarded a magnetic field not as a static affair, but alive with pulsating ethereal energy possibly akin to that of a gravitation field.</p>
+<p>This view finally led to the thought that the very minute negative permeability of many substances, known as diamagnetism, may also offer some appreciable resistance or obstacle to the gravitational energy flux through such substances, and thus affect their gravitation field, 3</p>
+<p>But what will be the nature of such modification, if any? It seems highly improbable that there can be any absorption of ethereal energy by a diamagnetic substance, because this would almost certainly generate heat in it—it would normally be warmer than its surroundings. I have carefully tested bismuth for this effect and found no generation of heat. But there may bea very slight reflection of the ethereal wave energy from each atom or ultimate particle of a diamagnetic substance, which may perhaps be regarded as a scattering effect, possibly analogous to the scattering of light by a faint opalescence in an otherwise transparent body. This I thought should weaken the gravitation field between a diamagnetic substance and a small neighboring body, whereby the attraction between them _ would be less than between the same neighboring body and a non-diamagnetic or less diamagnetic substance of the same mass as the first diamagnetic substance.</p>
+<p>I realize that there may be no real foundation for the speculations detailed above, though I now have much experimental evidence which appears to support them; but, if for no other reason, they are important because they prompted the following experiments and brought to light their surprising results.</p>
+<p>The first experiments were planned to detect, if possible, a difference between the gravitation field of a comparatively large mass of the metal bismuth, which is the most diamagnetic substance known, and the gravitation field of a similar mass of lead and of zine, which are very much less diamagnetic than bismuth, and also of tin which is slightly paramagnetic. To this end it was proposed to measure the minute gravitational attraction between each of the above masses and a very much smaller nearby mass of some metal, the same small attracted mass to be used in all cases. In such a scheme the large masses would do nearly all the attracting, and their several gravitational pulls per unit of mass would be comparable.</p>
+<p>To carry out this scheme Professor Dayton C. Miller very kindly provided; from his large collection of physical apparatus, a beautiful instrument designed for class-room demonstration of gravitational attraction between two small silver balls and two large lead spheres in the usual manner of such apparatus. It is a modification of the apparatus designed and used by Professor C. V. Boys for determining the gravitation constant and the mean density of the earth. Each small silver ball weighs three fourths of a gramme, and the ~ pair are mounted at the ends of a horizontal small straight metal rod, with their centers 3.6 cm, apart. Rising from the center of this connecting rod is a small vertical rod carrying, at a distance of 6 cm. above the silver balls, the usual small mirror for scale reading, set at an angle of 45° with the ball-carrying rod. These parts constitute the oscillating system, and are suspended by a long quartz filament in a brass tube, the balls only projecting below the tube into a narrow glass-walled chamber, made shallow in order to minimize convection currents inside. Means are provided for leveling the whole apparatus, for orienting the free-hanging system and for clamping the balls when not in use. The apparatus is permanently grounded through one of its leveling screws.</p>
+<p>The large lead spheres and their carriages were discarded and replaced by a light reversible wooden carriage.</p>
+<p>The photograph, Plate V., shows the apparatus as set up in my basement laboratory. The delicate part first described is mounted on a heavy marble slab firmly bracketed in the angle of two twenty-inch brick walls. These are inside walls, and hence not liable to sudden Proceeoines AM. PHivos. Soc. Vor. LX. 1927.</p>
+<p>Plate V temperature changes due to outside weather conditions, The whole lay-out is thirty feet from the nearest window, and the temperature of the laboratory is very uniform and steady, The room selected is an inside one and contains no heating apparatus. The floor is thick concrete, The reading telescope shown in front and the carriage referred to are mounted on a massive table with thick marble top, nowhere touching the bracketed slab or the walls to which it is attached. The illuminated millimeter scale is two meters to the right of the oscillating system and does not show in the picture.</p>
+<p>It will be noted that the tall brass tube containing the quartz filament is loaded at the top with a hollow cone of metal. This is found to increase the stability of the suspension apparatus very greatly by so lengthening the period of free vibration of the upper end of the tube that it can not respond to vibrations of the building due to street traffic or other causes. Although the nearest street 15 300 feet away, traffic vibrations often can be felt.</p>
+<p>The whole apparatus is protected from radiant heat of the scale lamp, and one other more distant lamp used to light the room, also from the heat and breath of the observer, by screens of cellular paper (not shown). All air drafts in the room are avoided as carefully as possible. The rheostat on the wall in the upper part of the picture has nothing to do with the apparatus, and never is used — during observations.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">3</a></sup> such as bismuth and zinc for instance, whose attractions for the nearer silver ball are to be compared. The cylinders are carried on the ends of a thin strip of wood D), which is pivoted at its center to, and supported by, a thick disc of cast iron E whose upper face is dressed flat and leveled. The height of &amp; is such that a horizontal plane midway between the upper and lower ends of cylinders B and C is in the center plane of the balls A. The carriage D is covered with tin-foil kept in metallic contact with E by a brass-wire spring. E is permanently grounded; thus B and C are always grounded.</p>
+<p>The cylinders B and C are very carefully so placed on the carrier PD that when the latter is revolved 180° and brought against a re-movable stop-pin F, C will occupy exactly the same position in respect to the balls 4 as did B before the reversal.</p>
+<p>All the metals experimented with are in the form of cylinders of the same size, 4.9 cm. high and 6.1 cm. diameter. When in position, the surface of a cylinder is 1.3 cm. from the center of the nearer silver ball.</p>
+<p>The zine cylinder weighs 1.014 kg., and the other cylinders weigh more or less than this according to their several specific gravities.</p>
+<p>The zinc cylinder attracts the nearer silver ball with a force of about one three hundred thousandth part of a dyne, and as the oscillating system is very sensitive, having a free period of seven and a half minutes, the excess of this attraction over that for the more ’ distant ball gives a scale deflection of about 4.2 cm., which is ample for observation, because deflections are easily read to 0.1 mm, As the mirror doubles the real deflection, the latter is 2.1 cm. at a distance of 2 meters. Hence the silver ball moves about o2 mm. toward the attracting cylinder, where the attraction is about 1 per cent. greater. This change in attracting force is approximately corrected by so locating the cylinder B that the angle a b c is slightly obtuse at the start, and becoming more so as the ball advances causes the attractive effort to be less effective. Hence the deflection as read by the telescope may be taken as a closely approximate measure of the attraction of the cylinder for the ball, Of course, the center of attraction in the cylinder does not lie in its axis, though near it. But this does not matter, because its location is the same in all the cylinders.</p>
+<p>The attraction of B on the silver balls must draw the oscillating system out of plumb; but as this effect amounts to only about a millionth of a millimeter, it is entirely negligible.</p>
+<p>Prior to using the apparatus the cylinders are swung into a position at right angles to that shown, all lights are extinguished except those to be used in making observations, and the room is closed against all draft. After two or three hours of repose, to equalize temperatures, one of the cylinders is moved into operative position a minute or two only, to start a definite movement of the oscillating balls. Then the diminishing oscillation limits are read 6 or 8 times to establish the zero point. Next, one of the cylinders is moved into operative position and left there until 6 or 8 oscillation limits have been read; then the cylinders are exchanged by reversing the carrier, and 6 or 8 more deflection readings are made: Twice again the cylinders are exchanged and similar readings taken, so that two sets of readings are had for each cylinder. Usually they agree very well indeed, and their mean is taken as the true value, Finally, both cylinders are swung out of position as at first, and another set of readings taken to redetermine the zero point.</p>
+<p>Although such a series of readings occupies about four hours, the zero drift rarely exceeds two scale divisions (2 mm.) and, assumed to have been progressive, is apportioned among the several sets of readings.</p>
+<p>In the above manner many comparisons have been made of lead and bismuth; lead and zinc; bismuth and tin; bismuth and zinc; silver and zine; and lastly of aluminum and bismuth and aluminum and zine,</p>
+<p>The interlacing observations support each other’ very satisfactorily,</p>
+<p>In every case the observed deflection is divided by the weight of metal causing it, so as to reduce all to a common standard of attraction per kilogram,</p>
+<p>Table I embodies the results thus far obtained, taking zinc for a standard and calling its attraction per kg. roo,</p>
+<p>TABLE I. a</p>
+<p>SUG Waly ether ee vie e's os eae aee ae einai ae ee reer ee ra ee OO TE OT oT Oy</p>
+<p>LL a em es ess Aes ee</p>
+<p>Each of the above values is the nearest whole number to the mean of many observations except in the case of silver, which is based on one set only.</p>
+<p>Occasionally, though not often, deflections were observed which were considerably less than usual for the metal used, and sometimes unequally less for the two metals being compared, thus showing less or more contrast between them—usually less. But in no case was the contrast even nearly obliterated, nor its sign changed, The cause or causes of these occasional irregularities have not yet been ascertained, hut are diligently sought, In view of them, however, the values given in the table must be regarded as fairly good first approximation only.</p>
+<p>Pure iron was tried because, magnetically, it is the antithesis of bismuth. But while it caused deflections neither very large nor very small, they were quite irregular, doubtless due to local disturbance of the earth’s magnetic field. The slight residual magnetism after the iron cylinder was subsequently magnetized horizontally caused it to give widely different deflections when differently oriented. But from certain pendulum experiments next to be described it is thought that iron should have a place in Table I, somewhat nearer zinc than bismuth, say about 87.</p>
+<p>The zinc and tin used in these experiments are of commercial purity only ; the bismuth, silver and lead are almost chemically pure, and the aluminum contains traces of silicon and tron,</p>
+<p>It is interesting to note that bismuth exhibits much the smallest attraction per unit of weight, as was hopefully predicted; and although this may not be due to its exceptional diamagnetic qualities, the possibility that it is so due promises a fruitful field for future exploration. If further experimentation seems to warrant it, I shall, in a future paper, endeavor to expand the idea that diamagphe ism is not simply a manifestation of negative magnetism (and }) this view is supported by the fact that diamagnetism is not affected # by varying strength of magnetic field), but is an inherent attribute, in varying degree, of many kinds of matter, often more or less masked by paramagnetic qualities.</p>
+<p>It is also interesting to note the low atomic weight and small density of aluminum at one end of the scale of attractions, and bismuth with its very high atomic weight and large density at the other end.</p>
+<p>It seems needless to say that the line of investigation indicated by the foregoing experiments is but barely begun. It is proposed to try many other metals, as well as alloys and chemical compounds, m the hope of finding some general law embracing all.</p>
+<p>If such further experimentation confirms, in general, the findings already made, and I have yet found no reason to doubt that this will be the case, the scientific possibilities of the discovery are rather bewildering. It may mean, among many things, that we shall have to revise our notions of atomic weight values; that the second part of Newton's law of gravitation is not general in its application, and that if Professor Boys and others had used zine or tin or bismuth for their large attracting spheres, instead of lead, their findings for the gravitation constant and mean density of the earth would have been materially different, though still erroneous.’</p>
+<p>As soon as the above-described experiments had proceeded far enough to afford reasonable assurance that the effects observed were not spurious, though very much larger than looked for, I planned and began work on some pendulum experiments in the hope of again showing that weight and mass are not related in so simple a manner as heretofore supposed.</p>
+<p>Of course weight is only an accidental attribute of mass and varies enormously in different localities, as on the sun, the earth, the moon and in interstellar space; while mass remains constant everywhere. But relative weight has always been taken as a true measure of relative mass in the same locality. The foregoing experiments seem to refute this; hence the pendulum experiments were undertaken for proof or further refutation.</p>
+<p>Undoubtedly the commonly accepted measure of mass, Viz, its fe resistance to a definite accelerating force, positive or Negative, is reliable and safe.</p>
+<p>If, then, we have two pendulums of exactly the same real length, one with a zine bob and the other with a bismuth bob, and find that their periods are not the same, We May reasonably infer that the accelerating force of gravity acts more strongly per unit of mass on the one having the shorter period than on the other, This is the principle, though not exactly the method, of the pendulum experiments next described,</p>
+<p>It was realized from the start that the difference, if any exists, must be very small, and not easy to detect, because the earth's field is so enormously preponderating that it does virtually all the attracting; and the supposed differences in the extremely weak fields of the zine and bismuth may be so nearly lost in the immensity of the earth’s field as to be undetectable. Nevertheless, it was thought worth while to try the experiment in view of the importance of the subject.</p>
+<p>The photograph, Plate VI, shows the pendulum apparatus as originally installed, together with driving clocks at the top, added later for long-continued observations,</p>
+<p>A starting cradle, moving in guides on the low table just below the cylindrical zine and bismuth bobs, serves to start the penduhums swinging exactly together in any desired amplitude, After pushing the bobs sufficiently to the left, the cradle is suddenly withdrawn to the right, leaving the bobs free, ‘This device is entirely satisfactory in performance..</p>
+<p>A horizontal thick plate of hardened steel is very firmly bolted to the lower flange of a heavy iron I beam imbedded in the masonry of the ceiling and walls of the room. The plate is dropped 6.5 cm. below the beam by cylindrical iron spacers through which the bolts pass and is carefully leveled. Near one edge of the upper face of the plate is a long shallow V stove of go° angle, with a slightly rounded bottom carefully ground straight and polished after the plate was hardened,</p>
+<p>From this plate hang two exactly similar pendulums of about</p>
+<p>BRUSH—KINETIC THEORY OF GRAVITATION, Oa _ 2.284 m. effective length and 15.2 cm. apart. Each pendulum rod, except for a few cm. at each end, is of mild steel, perfectly straight and 1.6 mm. diam. Both rods were cut from the same specimen, so as to have the same temperature coefficient. The upper 20 cm. of each rod is 0.4 cm. diam. round steel with fine screw thread and thumb nut on its upper part. The thumb nut has eight radial holes for a long brass pin, the whole adapted to effect very fine adjustment. of pendulum length. The thumb-nut rests on the horizontal face of a 60° triangular “knife-edge” of hardened steel through which the rod passes. The upper part of the rod is slightly flattened on one side by grinding, and a thumb-screw in one end of the knife-edge block bears against the flattened side of the rod and clamps it firmly in the block after each length adjustment is made. The knife-edge, ground true and sharp, rests in the plate groove above described, while the rod passes downward through an opening in the side of the plate.</p>
+<p>Each pendulum rod terminates at its lower end in a straight brass rod 13 cm. long and 0.4 cm, diam, A perfectly straight horizontal steel pin passes loosely through the brass rod near its lower end, and on this pin the cylindrical bob, or weight as I shall hereafter call it, rests.</p>
+<p>Fig. 2 shows the upper and lower parts of one pendulum in detail, with the bismuth weight in place.</p>
+<p>The brass rod at the lower end passes just freely through the weight, and accurately in its axis. A weight is easily removed from either pendulum by lowering it after the pin is withdrawn, and another weight may be substituted by reversing the procedure. While this is being done the pendulum rod is kept taut by another temporary, radially slotted, lead weight applied just above, and resting on the upper end of the brass rod. Thus the weights forming the bobs of the two pendulums may readily be exchanged without disturbing anything else.</p>
+<p>The weights to be compared, bismuth and zinc in the first instance, were made very accurately the same in height, and with upper and lower ends as nearly plane and parallel as possible, by careful grinding on a perfectly flat surface.</p>
+<p>Tris essential that the centers of gravity of the weights be exactly the same distance above their supporting pins. To assure this, weight was adjusted to have its center of gravity exactly midway between its upper and lower ends by the following procedure: The pendulums having been started swinging with a definite amplitude peererr</p>
+<p>Fic, 2. and brought to synchronism by length adjustment, one of the weights was turned over; this at first resulted in loss of synchronism at the same amplitude. Then, as indicated, the upper or lower cylindrical portion was slightly reduced in diameter by turning off or sandpapering in the lathe. Again the pendulums were synchronized, and again the same weight was turned over and synchronism tested, This process was repeated again and again with each weight until either could be turned over without affecting synchronism in the slightest observable degree. In making these adjustments very minute departure from synchronism could be detected in half an hour at the turning points of the swing. For certain reasons all tests were made with the same initial amplitude,</p>
+<p>Instead of making the cylinders the same in diameter, they were made approximately the same in weight, about 1.377 kg., so that when they were exchanged the length of the pendulum rods would not be affected. Otherwise it would have been necessary to apply corrections for the elastic modulus of the rods and for their weight with every exchange. The latter correction would have been very important, but liable to error.</p>
+<p>Finally, the zinc and bismuth pendulums were adjusted to synchronism as perfectly as possible in 40-minute runs with initial amplitude of 35 cm. As it turned out, the bismuth pendulum was then materially longer than the zinc one. It was the whole aim of the pendulum, experiments to detect and measure this difference if it existed.</p>
+<p>Next the weights were exchanged, so that, in effect, the bismuth pendulum was now the shorter one by double the former difference. On again starting the pendulums, at the former amplitude, loss of synchronism was easily observable in 2 minutes—the bismuth gaining. In 40 minutes the bismuth gain was very large. In the same and other forms this experiment was repeated many times, and always with the same unequivocal result.</p>
+<p>Equality of air resistance was effected by attaching small paper projections to opposite sides of the bismuth normal to the line of swing, of such size as to produce air damping equal to that of the zinc as shown by equal time loss of amplitude,</p>
+<p>It appears from this experiment that the earth's gravitation field, which is here the accelerating force, grips the bisniuth more strongly per unit of mass than it grips the zinc per unit of mass; in other words, a given mass of bismuth appears to weigh more than the same mass of zinc. Apparently the length of a seconds pendulum depends on the material of which it is made.</p>
+<p>The greater diameter of the zine cylinder slightly lowers its center of oscillation, and this accounts for about ro per cent. of the effect above described, as determined by elaborate experimentation which need not be detailed here, and which was verified by computation.</p>
+<p>A pair of high-grade, weight-driven clock movements were next added to the apparatus, as shown in the upper part of Plate V1., and adapted to drive the pendulums continuously at an amplitude of 13 cm,</p>
+<p>After synchronizing the zinc and bismuth pendulums at this amplitude, the zinc and bismuth weights were exchanged as heretofore described. Then they were started exactly together and allowed to run until they were again exactly together, the bismuth having thus gained two full beats. Half the elapsed time was taken as the value of one beat gain.</p>
+<p>Again the pendulums were synchronized, the zinc weight now being on the pendulum formerly occupied by the bismuth weight; then the weights were exchanged as before, the pendulums started together, and allowed to run until the bismuth had gained two beats as formerly. This procedure was for the purpose of verifying the first finding and to expose any considerable difference there might be in the performance of the driving clocks: No such difference was found; yet for verification the same procedure was followed in the next experiments,</p>
+<p>A cylinder of very pure iron was next prepared, of exactly the same height, and approximately the same weight as the zinc and bismuth cylinders, and adjusted for center of gravity with the same care.</p>
+<p>The iron weight or cylinder was then compared with the zinc weight and with the bismuth weight, with the same care used in comparing the zinc and bismuth as above described. The iron gave results intermediate between those of zine and bismuth, rather nearer the zinc.</p>
+<p>Table IT. shows the performance of the zinc-iron, the iron-bismuth and the zinc-bismuth combinations. The measurements of time required to gain one beat check and confirm each other remarkably well.</p>
+<p>As the pendulums make about 2,388 oscillations per hour, the bismuth gains one beat, or oscillation, in about 17.432: but as before pointed out, the real zinc-bismuth effect is only half of this, say one part in 35.000. This weight-mass difference effect, though not large, appears fairly well established and is impressive.</p>
+<p>' TABLE IL.</p>
+<p>Zine-Iron 2.22322. 1514 hrs:</p>
+<p>184 ad } Mean 17 hrs.</p>
+<p>Iron-Bismuth .... 13 «hrs.</p>
+<p>Izy“ } Mean 13 hrs.</p>
+<p>Zine-Bismuth ...... 7 hrs, 20 min,</p>
+<p>5 * G6 # } Mean 7.3 hrs.</p>
+<p>Zinc Tron Bismuth</p>
+<p>17 hrs, 13 hrs.</p>
+<p>7.3 hrs.</p>
+<p>Reciprocals:</p>
+<p>I I I</p>
+<p>17 tz) 7.30</p>
+<p>Various further pendulum experiments are contemplated; and an apparatus adapted to compare the velocities of freely falling masses of zine and bismuth, and perhaps even measure their difference, if any, has been designed,</p>
+<p>In the foregoing pendulum experiments the only force involved for both weight and acceleration was gravity. In the following experiments the accelerating force of a flexed spring was substituted for that of gravity.</p>
+<p>Everybody is familiar with the so-called “anniversary ” clock, a slow motion, torsion-pendulum clock adapted to run at least a year without rewinding, One of these clock movements of the best quality was used, and its regular disc pendulum was replaced by the arrangement shown in Fig. 3.</p>
+<p>@ is a very narrow ribbon of tempered steel about 11 cm, long, from which depends the brass member b. Rigidly clamped into the lower end of b is the horizontal brass rod c, carrying at its ends two bismuth cylinders Bi, ¢ e are brass sleeves of equal length, just loosely fitting the rod ¢, to aid in the first rough adjustment of the cylinders,</p>
+<p>The bismuth cylinders, and a similar pair of zine cylinders, one of which is, shown at the upper left, are all accurately cylindrical, and accurately the same in diameter—about 2.8 cm, Each cylifider has its ends ground as flat and parallel as possible and at right angles with its axis. The members of each pair of cylinders have very closely the same weight, and the combined weight of the bismuths differs from the combined weight of the zincs by a fraction of a milligram only. The weight of each pair is 304.541 + grms. Of course, the zine cylinders are considerably higher than the bismuths on account of their lower specific gravity.</p>
+<p>Fic, 2:</p>
+<p>It is essential that the axes of the cylinders be equi-distant from, and parallel with, the axis of the member b. This adjustment is first approximately made by means of a jig in which all the parts are placed. At the left of the figure one of the cylinders is shown in section, which also shows the rod ¢ ground wedge-shaped for a considerable part of its length within the cylinder, Into the wedge-shaped spaces thus left long thin wedges of soft wood are driven, the upper or lower one more than the other, until the axis of the cylinder is parallel with the axis of b. The wedges also serve to fasten the cylinder tightly onto the rod. After the final adjustments the protruding parts of the wedges are broken off. The weight of the wedges is small, and being virtually the same for each cylinder, is negligible.</p>
+<p>The most important adjustment of all is the radii of gyration, because an error here of only 0.03 mm. in both radii would double or obliterate the whole difference found in the behavior of the zinc and bismuth, though this difference, as will be seen, is very considerable. The aim is to make the double radius as accurately as possible the Same always when the zines and bismuths are exchanged. This adjustment is made by gently tapping with a very small hammer one or both projecting ends of the rod c, or driving either cylinder, as indicated, further onto its rod with a block of soft wood until the desired over-all dimension is obtained, indicating a standard (though much smaller) double radius. In making this adjustment for the following experiments the most patient care was exercised, and a micrometer caliper of high precision was used.</p>
+<p>The driving clock had been running about two months since winding when the experiments hereafter detailed were made, yet the amplitude of the new pendulums was nich greater than necessary to unlock the escapement. One tooth of the “ scape-wheel” was marked, and this came round to a certain definite position every five minutes by the face hands of the clock, indicating 40 gyrations of * the pendulum. Thus the clock was used as an accurate and dependable counter of pendulum gyrations, A good watch was kept always in the same position beside the clock to measure elapsed time, and always wound at the beginning of an experiment. Room temperature remained nearly constant throughout the experiments. A glass hood always covered the clock to keep out air drafts, Runs of 22 to 24 hours were usually made, to average up irregularities in watch and clock rates. Total elapsed time in seconds was divided by the counted number of gyrations to get the periods in seconds of a.single gyration.</p>
+<p>Many preliminary experiments were made to detect lack of homogeneity in any cylinder, if such existed. To this end each cylinder was separately turned about—its inner element made the outer—or its upper end the lower. In no case was there any observable change of period. The matter of unequal air resistance of the two pairs of cylinders was gone into quite extensively. Of several attempts to equalize this, the following was found the most trustworthy. A pair of short hollow cylinders of thin firm paper, closed at one end, and of such diameter as to slip snugly on the upper ends of the bismuth cylinders were prepared. These cylinders or caps were pushed just far enough down on the bismuth cylinders to make them equal the zinc cylinders in height, plus thickness of</p>
+<p>PROC. AMEE. PHIL 50C, VOL. LX, H, DEC, 20, 1927. the paper cylinder ends. The performance of the bismuth cylinters thus equipped was carefully compared with that of the zinc cylinders wearing the same paper caps pushed down to contact. Of course, the paper caps, because of their weight, slightly increased the periods of both zinc and bismuth cylinders. But, within the limits of experimental error, it increased them equally, thus showing no effect from the equalization of air resistances. Hence the paper caps, apparently serving no useful purpose, were not used in the following experiments.</p>
+<p>TABLE IIL</p>
+<p>BisMutTH ZINC</p>
+<p>Period 8" 92352 Period 8" .9290</p>
+<p>231 8.9318 9329</p>
+<p>223 ———</p>
+<p>2 B’g279 89278</p>
+<p>8 oad te arg</p>
+<p>&amp;" 9232 BY o302 ry §". a</p>
+<p>8 g2ak 8.9318</p>
+<p>218 2790</p>
+<p>232 02</p>
+<p>247 05</p>
+<p>Mean B'.g9231 8.9298</p>
+<p>8".9208</p>
+<p>231</p>
+<p>Difference 0 .0o8F I</p>
+<p>8 .ox8 «1333</p>
+<p>Table III. embodies the results of a series of experiments with the zinc and bismuth cylinders on the torsion pendulum. Each period is computed from a run of 22 to 24 hours. All the observed periods are given—not those selected from a larger number.</p>
+<p>All bracketed periods were obtained with one setting of the cylinders, After one period or set of periods was observed with either pair of cylinders, these were removed from the pendulum frame and the other pair substituted. This involved each time a new and very careful adjustment of the radii of gyration as before explained. ft is seen that the bismuth pendulum had the shorter period by one part in 1333. This is a very gratifying confirmation im kind of the earlier gravity pendulum findings.</p>
+<p>It is also extremely interesting to note that the weight-mass difference between bismuth and zinc appears to be many times greater (75900 5.5) when the mass is measured by the accelerating force of a steel spring than when it is measured by the accelerating force of gravity as in the former pendulum experiments. This is very suggestive and will be discussed in a future paper. Of course, these relative values are only rough first approximations; but their difference is very much too large to be attributed to experimental errors. -</p>
+<p>More torsion-pendulum experiments are in progress, and all, thus far, confirm the above findings. A pair of pure silver cylinders are being prepared to compare both with the zine and with the bismuth ones.</p>
+<p>Although the three distinctly different lines of experiment detailed herein loyally support each other, I hesitate to draw general conclusions from their (to me) astonishing results until after much further experimentation for additional data, and much more time for reflection.</p>
+<p>I am greatly indebted to Charles F. Brush, Jr., for efficient aid in preparing the apparatus described, in reducing observation data and in making computations.</p>
+<p>Cueveann, April, 1921.</p>
+<p>By ALFRED GOLDSBOROUGH MAYOR.</p>
+<p>(Read April 22, 1921.)</p>
+<p>His Excellency the late Commander Warren Jay Terhune, U.S. N., then Governor of Samoa, was so kind as to invite me to accompany him on the U.S. 5. Fortune to visit the little known Rose Atoll in S. Lat. 14° 32’, W. Long. 168° 12’, and we spent</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0072.jpg" alt="Page 72 of the scan: a picture, a plate or a page with little text." loading="lazy" width="597" height="970">
+<figcaption><strong>Scan page 72.</strong> Page 72 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0073.jpg" alt="Page 73 of the scan: a picture, a plate or a page with little text." loading="lazy" width="611" height="969">
+<figcaption><strong>Scan page 73.</strong> Page 73 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0080.jpg" alt="Page 80 of the scan: a picture, a plate or a page with little text." loading="lazy" width="622" height="968">
+<figcaption><strong>Scan page 80.</strong> Page 80 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="610" height="969">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 68–90 of the <a href="https://archive.org/details/in.gov.ignca.31558">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p68-1">
+<p>Science, March 10, 1911; Nature, March 23, 191t. [Skt.] AMER, [Skt.] 50C,, VOL. LX, D, DEC. 20, Igzt,&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Proc. Amer, Phil, Soc., Vol, LIT, No. 213, Jan.-May, 19T4.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>by. 5°</p>
+<p>A a Ds i:.</p>
+<p>Fic. 1.</p>
+<p>‘Fig. 1 is a plan diagram of the essential parts. The suspended _ silver balls are seen at 4. B and C are cylinders of different metals,&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="obituary-notices-of-members-deceased.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: OBITUARY NOTICES OF MEMBERS DECEASED">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+OBITUARY NOTICES OF MEMBERS DECEASED
+</div>
+</div>
+</a>
+<a href="rose-atoll-american-samoa.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. ROSE ATOLL, AMERICAN SAMOA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. ROSE ATOLL, AMERICAN SAMOA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

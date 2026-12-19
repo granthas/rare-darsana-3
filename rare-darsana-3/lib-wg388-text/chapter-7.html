@@ -1,0 +1,590 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg388-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. सप्तमाध्याये प्रथमः वादः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. सप्तमाध्याये प्रथमः वादः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1942 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trivandrum-sanskrit-series-no-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRIVANDRUM SANSKRIT SERIES / No VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE / TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथमः पारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ द्वितीयाध्याये प्रथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ततीयाध्या के प्रथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थांच्याये मथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पश्चमाध्याये प्रथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. षष्ठाध्याये प्रथमः पादः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. सप्तमाध्याये प्रथमः वादः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. सप्तमाध्याये प्रथमः वादः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 सप्तमाध्याये प्रथमः वादः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टमाध्याचे प्रथमः पातः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+दुर्घटवृत्तौ स्मृता ग्रन्थाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+दुर्षेठद्वची स्मूता अन्वकाराः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+दुर्घटवृत्तेरुदाहरणानुक्रमणी
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 सप्तमाध्याये प्रथमः वादः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: सप्तमाध्याये प्रथमः वादः<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 सप्तमाध्याये प्रथमः वादः<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>सप्तमाध्याये प्रथमः वादः ।</p>
+<p>299 (रा १ ना) उदविस्या (ता) नगि पुरुगः (नगरु ? उ)द्धिस्यः । य जोपस्या- सिद्धत्वानित्यत्वादाद्गुणः । कथं 'मा मा सखेऽवदन्तम्य सुप्तोऽहं विजन वने' । उच्चतने । अवदत्तिति किसारहाने इंवहानि । (वा १) ‘नरछःयत्रशान् ’ (८-३-७) इति रुत्वं न भवति, अमंहि ग्रश्नवत्वान् । कथम् 'अतिजरसस्य भिक्षुस्य कन्या वर्गेग्रां गते'ति कठापट्टातेः । उच्यने ।असाधुरेवायम् । यद्वा ङसि पूर्वनिपानेन 'अन' इत्यनु ग्रतेतित्य- खात्। तेन भिक्षुस्थेति । अतिजरं स्याते नाज्यति, मूठावेनुजादित्वात् कप्रत्ययः, आंतेजरसः, तस्य । कथं 'देरिद्रस्ये'ति' । उच्छने । इच्चापो- स्संज्ञाच्छन्द्सोर्थहुलम्' (६-३-६३) इति हुम्वत्वेनेति तत्र वृत्तिः । सौत्र- त्वाद्वा । कथं 'पुत्रादेकान् पराजय' इति । ङसिङचोः (७-१-१५) इति पूर्वनिपातव्यभिचारादस्यानित्यत्वादिति श्रीकण्ठः । *सुरलश्च । 'एकादा- किनिचासहाय' (५-३-५२) इत्यत्र कन् छकौ चातुवर्त्ते । तत्र महा विभाषया प्रकृतिश्रवणे सिद्धे छग्विधानं सर्वकार्याश्वावार्थमिति 'अटकृपु' (८-४.२) इति सूत्रे रक्षितः । 'शक्तुवन्ति चैकैकशः परस्परसहिता' इति व्यासेनोक्तसिद्ध्वर्थ ‘एकं बहुवी हेवत्’ (८-१-९) इत्यतिदेशा(र्था ?) ‘न्न बहुवीहों’ (१-१-२९) इत्यत्र सर्वनामनिरेधो नात्र द्रष्टव्यः, आति- देशिके बहुवी दी तस्यानिष्यमाणत्वात् । एतच भ्आद्यन्तवदेकस्मिन्' (१-१- २१) इति निर्देशात सर्वादिपाठाच ॥</p>
+<p>नपुंसकाच ॥ १९ ॥</p>
+<p>कथम 'अप्रत्याल्येये दधिसुमनसी' इति, परवाछिङ्गतायां स्नीत्वे शीभावाभावात् । उच्यते । असाधुरेवायम् । ‘लिङ्गमशिष्यं लोकाश्रयत्वा- दि'ति (वा) वाच्यम् ॥</p>
+<p>अतोऽम ॥ २४ ॥</p>
+<p>कथं ‘मकारस्य मकारवचनं मोऽनुस्वारनित्रत्यर्थम्’ इति वृत्तिः ।</p>
+<p>‘इद् दरिहस्य’ (६-४-११४) इति सूत्रीय एष मयोग.। तत्र हि आतों लोपे दन्दि इति हि भाव्यम् । छान्दसहूरवर्षन तु अदन्तत्वात् इसः स्यादेशोपपतिः<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">1</a></sup></p>
+<p>दुर्घटन्तौ 220 अमोऽम्तचतं लुग्तिवृत्त्पर्यसेति युज्यते । जब्यते । अफारसहितो मकारो मकारः । स चामेव । अत्रवा अझरस्यांनि मुर्वत्वेन लुका वा निद्यत्तिः । प्रत्ययविरोषान् तत्नारित्यज्य मकारम्यत्यु कम् । अनुभ्वारनिवृत्तार्थमि यत्रार्थ- शन्दो निरानेगचनः अनुम्मारानेगुनेनिष् तेरिवर्यः । छका ह्यनुस्वार- निवृत्तिः स्या देति तन्निवृत्ते ईकाउपि निवृत्तिरियर्थः । अनुस्वारभाविनि मकारेडनुस्वारशव्दी वर्तते, यथा सम्यनारणभाविनि रेके सम्यमारणशब्द इति 'न सम्त्रसारणे सम्त्रसारणम्' (६-१-३७) इत्यत्र भाव्यम् । यद्वा लुकः प्रकृतत्वाद् ‘अनुस्वारनिवृत्त्पर्यामे’ त्यत्र लुका निवृत्तिः स्वराब्दादेव । तन्निवत्यर्थामित्यर्थः ॥</p>
+<p>समासेऽनञ्पूर्वे क्त्वो ल्यप् ॥ ३७ ॥</p>
+<p>कर्ध 'स्वयनं त्यज्य गच्छती'ति । उच्यने । 'वा च्छन्दसी'ति वाच्ये क्त्वापि च्छन्दमि'(७ १-३८) इति वचनमसमामेऽपि ल्यवर्थम् । तेन 'अर्च्य देवानागत' इति 'क्त्वापि च्छन्दपि' इत्यत्र न्यासः । अत- इछान्दसा अपि क्वचिद् भाषायां प्रयुज्यन्त इति भाषायामपि मिद्धम् । अपिशब्दस्य सर्वोपाधिव्यमिचारार्थत्वाद्वा भाषायामसमामे ल्यप् । अन्ये ‘धनं सन्त्यज्य गच्छन्ती’ति पठन्ति ॥</p>
+<p>त्रेस्त्रयः ॥ ५३ ॥</p>
+<p>कथं 'त्रीणां (मणीमुद्राप्यापु?) गोत्रेषु समागम' इति (वृद्धिन्दः?), छन्दसि त्रीणामित्येवं भवतीति भाषावृत्तिः । उच्यतं । छान्दसा अपि ब्वचिद् माषायां प्रयुज्यन्त इति माप्यम् ॥</p>
+<p>हूस्वनद्यापो नुट् ॥ ५४ ॥</p>
+<p>कथं 'तनिपतिदरिद्राणामि'ति । उच्यने । 'ड्यापोः संज्ञाडन्द- सोर्षहुलम्' (६-३-६३) इति द्रस्वत्वे । एतच्च 'इद्दारिद्रम्य' (६-४-११४) इति सिद्धेय वृत्तिकृता व्याख्यातम् । यद्वा समाहारैकत्वे द्रस्वे चैकरोषेण मावेप्यति ॥</p>
+<p>आङो यि ॥ ६५ ॥</p>
+<p>सप्तमाध्याये प्रथमः पादः ।</p>
+<p>कथं 'पुमांस्तत्रानुपालभ्यो (देव'तान्तरेभ्यो ?) तपौरुषः, आङा स्टिकेस्य (स ? पर)म्प्रत्यादिवद्भावात् नुमो भावात् । आगमशासना- Madai II</p>
+<p>उपसर्गात खल्खञोः ॥ ६७ ॥</p>
+<p>कथं ‘दुरालभः’, दुःखेनालभ्यन इति खलि नुम् स्यात् । उच्यते । भागमञ्चासनानित्यत्वान्नुममात्रः । 'निर्न्शमा त्राणिज्ये' इति । प्रादिसमासेन । भावे बज् । बहुत्रीहिणा वा । कथं 'राष्ट्रालम्भः' । चिन्त्यमिति भाषावृत्तिः ॥</p>
+<p>न सुर्दुम्यां केवलाम्याम् ॥ ६८ ॥</p>
+<p>कथम् 'अतिसुल्भमतिदुर्लभमि'ति । उच्धते । प्रादिसमासेन । 'वतेः कर्मप्रवचनीयत्वादि'तीह न्यासः ॥</p>
+<p>इकोऽचि विभक्तौ ॥ ७१ ॥</p>
+<p>कथं 'प्रमुल्वः' (१-१-१४९) इति निर्देशः । इन्द्रे एकले हर्सले तुष स्यात् झीवत्वे । 'हलस्करयोः गुवः' (३-२-१८३) इत्येतद्रदुवङ् स्यात । डच्यते । निर्देशदेव । जान्दसतान्नोवङ ॥</p>
+<p>वापृश्यनोर्नित्यम् ॥ ८१ ॥</p>
+<p>कथं 'कुर्वन्ती व्यचरत्तदा' इति चण्डी । आरम् असामर्थ्यानित्वे छन्धे नित्यप्रहणं नित्यमंत्रेत्यवधारणार्थम् । तनान्यत्रान कारान्तात् नवाचि- दिकल्पः । तेन कुर्वता कुर्वन्ताति सिद्धमिति भाष्यम् । उत्तरार्थेऽप्युत्तरत्रेव क्रतं स्यात् ॥</p>
+<p>अनङ् सौ ॥ ९३ ॥</p>
+<p>कथम् 'अर्जुनस्य सखा कृष्णः कृष्णस्य सखिरर्जुनः' इति मारतः । इच्यते । 'नहि व्यासप्रभूतीनधिकृत्याष्टाध्यायी कृता । ते हि भगवन्तो बाग्विषये स्वतन्त्रा' इत्यतुन्यासः । यदा सखायं सखित्वं करातीति णिचि बिलोपे 'अच इः' इति इकारे सजिरिति ॥</p>
+<p>१. 'देवेन इतपोड्य:' इति वा 'दैवाभ्याहतपोक्य' इति वा पाठ: स्थात्.</p>
+<p>द्रघटबुत्ती 559</p>
+<p>ऋत इदातोः ॥ १०० ॥</p>
+<p>अथम 'उद्रिरणमि'ति, 'इत्त्वोत्वाभ्यां मुणवृद्धा भवतो विपति- बेधेने'ति । इत्त्वमपि भवति । एवं 'किरणास्तमय् खांशि'ति । 'कृष्णुणि- बन्दिनिधाझः न्युः' इति ना न्युः ॥</p>
+<p>डांत अरणदर्वावरांचतर्घटवृत्तौ</p>
+<p>सन्तमाध्याय प्रथम पारः ।</p>
+<p>अग किर्तायः पादः ।</p>
+<p>सिचि वृद्धिः परस्मैपदेषु ॥ १ ॥</p>
+<p>एकाच उपदेशेऽनुदाचात ॥ १० ॥</p>
+<p>कथं 'प्रवेना', तीमान क्रने स्थानिवत्त्वादुदात्तत्वान् सेट्केत्वाद् बयितेति स्यात् । उक्त्यतं । 'गणस्थम्दन्तमि'ति । गणस्थप्रहणं नाग- णस्यनिवृत्त्वर्थं, किन्तु स्वरूपग्रहणम् । नित्यग्रब्दान्वाख्याने अस्तेः प्रसङ्घे मबतेः प्रयोग इति । यद्वा 'हनो नध लिडि' । 'लुडि च' (२-४-४३) इति वघादेशो यथोदातः पत्र्यंत तथा वीभावाऽपि । कथं 'भरितं' 'रुजिजतमि'ति । भृतं रुप्रमिति स्यात् । उच्यनं । भरलज्जाशम्दाम्यां सारकादित्वादित च् । एवं 'मनीषितं तु हितमि'ति । मनस ईषा मनीषा । तत इताचे मनीषितम् ॥</p>
+<p>श्रगुकः किति ॥ ११ ॥</p>
+<p>कथम् 'उदार्णरागप्रतिराधक जनैरि'ति । तथा 'यावदावद्वदीरित- मि'ति । 'त्र गलावि'त्यस्य कथादिकस्यादीणीमिति । 'ईर गताबि'त्य- स्यादीरितमिति । कथं ('दैवाहता वि'?)गिलितो हचकेने'ति । गीर्ण इति हि स्यान् । उत्तयते । गिरतेर्घअर्थे कविधाने इत्त्वे रपरत्वे च रत्योरेकस्व- म्परणाद् गिरु इति निष्पाद्य ततो णिजन्तान्निष्ठायाम् ॥</p>
+<p>१. 'अस्तेरिति । अस्तेः प्रसङ्घे ज्या अवतेः प्रयोगः, एषम् अजेः प्रउन्ने वयते. प्रबोग इज्रयां स्प्रतः अले: यसक्ने वण्तेः इत्येव वा पाठी स्वेत्</p>
+<p>सप्तमाध्याये द्वितीयः शवः ।</p>
+<p>177</p>
+<p>श्वीदितो निष्ठाबाम् ॥ १४ ॥</p>
+<p>क्रमम 'अत्रार्थ' यतितमि'ति, 'यती प्रयत्न' इलस्य बल्बिति स्यात् । उच्यते । 'यत निकारोपकारयोः' इत्यस्य णिचोअनित्यत्वात् ॥</p>
+<p>यस्य विभाषा ॥ १९ ॥</p>
+<p>कश्रम् ‘आखेटके तया नीतः (शुद्धा तु ?) धा(वि)तः पट' इति । 'सेअसिचि' (७-२-५७) इत्यादिना नृतविंकल्पे 'यत्य विभाषा' सति बियेंने सिद्धे दियातोरीत्त्वेनास्यानित्यत्वज्ञापनात् । (न च व्यापारिपता बतावेब.?). यतं 'पतित' इत्यपि । 'द्वितीया श्रिवातीतपतित' (२-१-२७) ति, चिदेवाहा । एवं 'तैनिपतिदरिद्राणां' इति विभाषा । 'पत गवाबि'- लस्य (पातितमिति) रूपम् । 'तनिपती'त्यादौ नास्य प्रहणम् अण्यन्त- बाहजमीत म</p>
+<p>- बिरावेदाब्दने ॥ २१ ॥</p>
+<p>अथमः 'जन्नेईष्टं तु चीवणमि'त्यमसः, अविशब्दन इति विषेषात् । इष्यते । जलवणेतिवदल्पार्थे नञ्विधानात् ॥</p>
+<p>वा नाजनाजाम् गदरतस्पष्ट क्रमजसाः ॥ २७ ॥</p>
+<p>क्रयं ''यूर्त' सातादिकमणि' । 'पूरी बाध्यायन' इत्यस्य पूर्वविति मियालाग्यः अच्यले । पृत्रातोः 'न ध्वारन्यापृ मुच्छिमदाम्" (८-२-५७) ते नत्वनिषेभातः ॥</p>
+<p>हवेलेमिस ॥ २९ ॥</p>
+<p>कार्थ 'हुष्टः पुरुषः' । 'हुषु अठीके' इत्यत्य ठोमस्वनेन विकल्पः । युख्यादी "यस्य विमाषा' (७-२-१५) इति नित्यनिषेषात् ॥</p>
+<p>आर्षधातुकस्येड् वलादेः॥ ३५॥</p>
+<p>कथं 'सागरं तर्तुमिच्छति' । ती(ण ? तु)मिति स्वात् । उष्ण्यले ।</p>
+<p>१. एष 'सनीवन्तारे'ति ( ... २.४९) सूत्रे नुविस्यः वातः.</p>
+<p>३. 'बीबवा' इति तु पाठाः अमरकोवेषु रायन्ते.</p>
+<p>द्घटवृत्ती 128 आगमशासनानित्यन्वान्नेद् । ती(ण ? र्त्)मित्यसाधरेव । कथं 'विश्वस्तो वान्तबृष्टिः' । 'आदिनअ' (५२.१६) इति चकारस्यानुक्तसमुख्यार्थ- त्वाद् 'विभाषा भावादिकमणोः' (७-२-१७) इति विकल्प इति वृत्ति- र्षातुप्रदीपश्च ॥</p>
+<p>स्नुकमोरनात्मनेपद्रनिमिने ॥ ३९ ॥</p>
+<p>कथं 'चिकंसया अत्रिमपत्रिपङ्केः' इति माघः. क्रमेरनात्मनेपद- निमित्तत्वाद् इट्झमङ्गात् । उत्त्यते । 'वृत्तिसगैतायनेषु क्रमः' (१-३-३८) इत्यनुवृत्तेः 'अनुपसर्गाद्वा' ( ?- २-४३) इति पक्षेऽनुपसर्गे उत्साहेऽर्थे भारमनेपदनिमित्तत्वात् । नंश्वेवं. यतः 'तेनायं सत्यात्मनेपदे प्रतिषेधो नास्तीति' इनि वृत्तिः, 'योग्यनामात्रेण नात्मनेपदनिमित्तते'ति न्यासः उच्चने । तद्यांगमानित्यत्वान्ने : अहोर्जिषक्षयेति पाठ इति भागवृत्तिः । जिमांसयेति वा पाठः । यदा आकृत्रिगपत्रिपङ्क्तिमपि चिकंसे इलयीं ॥</p>
+<p>जुवरच्योः क्तिव ॥ ९५ ॥</p>
+<p>कथं 'जुत्वा', अनेनेट्प्रसङ्गात् । उच्यने । जूष्धातोः सातुबन्ध- कत्वेनाग्रहणादिति न्यासः ॥</p>
+<p>उपदेशेऽत्वतः ॥ ६२ ॥</p>
+<p>कथं 'पेचिथ'। उच्यने । 'ऋतो भारदाजस्य' (७-२-६३) इति नियमात् । कथं 'नुष्टोथ' 'इद्रांथ' । पुरस्नान्निषेधप्रकरणप्रणयनात् प्रतिषेधस्य षटीयम्त्वात् कषादिनियमादिति भाषावृत्तिः ॥</p>
+<p>विभाषा गमहनविदुविशाम् ॥ ६८ ॥</p>
+<p>कथं 'विदितः समाययावि'ति भारविः, अनेन क्वसौ विकस्पे 'यस्य विभाषा' (७-२-१५) इति निवेधात् । उच्घने । राज्यपरविम्रति- षेधेन विशिना साहचर्याद् विदर्ञामार्थस्य प्रहणात् । वदनं वित्, क्विब- न्तात्तारकादित्वादिताचे विदित इति तु सुवर्षरेखा ॥</p>
+<p>आने मुक् ॥ ८२ ॥</p>
+<p>कथम् 'अपि शाकं पचानस्ये'ति । उच्यते । आगमानित्यत्वाज्ञ</p>
+<p>१ स स्वेवामीति । अयसिबभावसमर्थनप्रकारी नोपपकत इत्यर्थः.</p>
+<p>MELKOTE-571 431</p>
+<p>सप्तमाच्याये द्वितीयः पादः ।</p>
+<p>234 सुगिति न्यासेः 1. 'आतो डित' (७-२-८१) इतीयादेवां अप नास्ति । 'आतिदेत्रिकं कार्यमनित्यमि'ति अनित्यत्वादिति रक्षितः ॥</p>
+<p>त्रिचतरोः स्त्रियां तिसःचतसः ॥ ९९ ॥</p>
+<p>कथम ‘एको (ग ह)विसयो गाव’ इति, ‘बलीवर्दे च गौः पुमा- नि'ति अर्धनाराश्वरके दर्शनात् स्नीगव्यां तिस्भावात् । उच्यते । (१व- केवां निषेबेऽपि शिशुरैन्द्र शहरणे पशौं । रश्मां मूर्खे तु वीरनसि गौः बीपुरुषयोः ?) इति विश्वः ॥</p>
+<p>अदस औ सुलोपश्च ॥ १०७ ॥</p>
+<p>कयम् . 'अमुक' इति । 'औत्वप्रतिषेधम्साकच्कस्य वा सादत्वं चे'ति भौत्वामावे उत्वे च असक इति वृत्तौ साधितम् । उच्यते । 'जराया जरसन्यतरस्याम्' (७-२-१०१) इत्यतः अन्यतरस्यां ग्रहणं मण्डकप्लति- न्यायेनानुवर्तते । तस्य व्यवस्थितविभाषात्वात् 'तदोस्सः सावनन्त्वयोः' (७-२-१०६) इति सत्त्वाभावे 'अदसोऽमेः' (८-२-८०) इति मत्लोत्वाम्यां सावितव्यंस ।।</p>
+<p>अचो ञिणति ॥ ११५ ॥</p>
+<p>कषम् 'अतिशायनम्' । उच्छले । 'बतिशायने तमम्' (भन्द-५५) इति निर्देशात ॥</p>
+<p>अत उपधायाः ॥ ११६ ॥</p>
+<p>कर्ष 'वाहनम्' । उच्चाते । 'वाहनमाहिताद' (८-४-८) इति निर्देशात् । आणं 'माण्डे भाराः', 'भाडि कल्याण' इत्यस्य तुमि उपघात्वा- मावात्। 'अण रण मण' इत्यतो 'ञमन्ताइ' इति डे बाहुल्काद् बुद्धिः । ‘पुच्छभाण्ड’ (३-१-२०) इति निपातनादा । कथं ‘प्रतिषेभपदमि’ति वजि वृद्धेः । उच्यते । अनुदात्तं पदमेकवर्जम्' (६-१-१५८) इ<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">2</a></sup></p>
+<p>दर्घटवृत्तौ 225 म्बोडमि चे परमिति वा । कथं 'अन्थिसुद्य थयितुं हृदयेशे' इति । 'कंभ दीर्बस्य' इत्यस्यादन्तस्य चौरादिकस्यांनेकार्थत्वात् । कथम् 'अभ्यस्या बिहा' 'सगस्या कदे:', ज्यति वृद्धः । उच्चयले । संज्ञापूर्वकविधेरनित्य- त्वाद् बाहुलबाहा यत् । कथम् 'उद्यमापरमा' । उच्यने । 'अड उद्यमे' 'यम उपरम' इति निर्देशात् । 'नोदाचोपदेशस्य' (७-३-३४) इति नास्ति, बनुदात्तोपदेशत्वात ॥</p>
+<p>तबितेष्वचामादेः ॥ ११७ ॥</p>
+<p>क्षयं 'मंगजं', भिषज(इद)मित्यादिपदवुद्धः । उच्यते । 'भेगजात म्बः' (५-४-२३) इति निर्देशाद्गुणोऽवृदिश्व. । कथं 'ज्योतिवं शास- मिं'ति, 'अधिकृत्य कृते प्रन्थे' (४-३-८७) इति आणि वृद्धे । हर्यने । संज्ञापूर्वकानित्यत्बादिति भवभूतिः ॥</p>
+<p>इति शरणदेवांवरचितदुर्घटवृत्तां</p>
+<p>माप्तमाध्याये हिर्नायः पातः ।</p>
+<p>अथ तृतीयः पादः ।</p>
+<p>वेनिकासि शपादित्यवाइदीर्घसत्र श्रेयसामात् ॥ १॥</p>
+<p>बारावीनां च ॥ . ॥</p>
+<p>कथं 'शब्दशक्तिस्वाभाव्यादि'ति. तथा 'स्वाभाविकमि'ति, द्वारा- दिषु स्वजन्दस्य पाठादेच्य्रसङ्गात् । उच्यले । 'स्वागतादींनां ब' (७३-७) इति निषेधात् । कथं 'द्वारिकः' । स्वर स्वब्द साहस्वर्यादकारम न्तरन डाक्जब्दस्वैजिति दौवाहिकः, हलन्तस्य द्वारिक इति ॥</p>
+<p>हद्रगमिन्ध्वन्ते पूर्बपदस्य च ॥ १९ ॥</p>
+<p>१. अध्यपि 'अध दार्बिल्य' होते कबादीं पाठी नोपंलभ्यते, तथापि 'बहुकः विर्वात्र वर्धवान् इन्युब्हया पाठां इनं कृत्पत इत्यभित्राय:.</p>
+<p>र, 'सजं प्रथयती'ति सम्दर्शांवें यत्र कर्वचत् प्रयोगदर्शनेऽपि होबैल्बार्बानचेंशस्योपपस्यर्थमाह -- झलेकार्थ स्वाविति.</p>
+<p>सप्तमाध्वाचे लखीयः पातः ।</p>
+<p>280</p>
+<p>क्यं 'भावताध्वसपरिग्रहादमत कामसौहदसुखं गनोहाविंदी. सथा- 'अवसीबद' इति कुमारः, तथा 'सौहचमि'ति । युवादित्सादाण आवणादित्वादा प्याञ अनेनोमयपदवृद्धौ सौहार्दमिति । उच्याले । बंडापूर्वकस्याविसत्वात् ‘इत्रम’ इत्यस्याप्रवृत्तौ आरदेवृद्धिते । अभ्यास्त 'इडग' इत्यत्र मोत्मकोकस्य इदयपर्यायस्य हच्छन्दस्य अहणान् 'हदयस्य इल्लेब' (६-३-५०) इति इदावेशस्यादिवृद्धौं साधयन्ति । किन्त्वेतद् अदावस रहेव' इत्यादिसूत्रे वृत्तिग्रन्थेन विषदम् । रधितस्त्वाह --- का कित् अर्थवत्वारिभाषया 'सहद्हुईदौ मित्रामित्रयोः' (५-४-१५०) हति तिरातीयका सह ज्वद्स्य यो प्वयवो हज्छन्दस्तदन्तस्वोत्तरपदन्य बृदिने भवतीति स्थाप्याले । समुदायस्तत्र मित्रवचनोऽवयवस्तु निरर्वक' इति ॥</p>
+<p>अनुशातिकादीनां च ॥ २० ॥</p>
+<p>अवस् 'आतिशायिकः', अत्रापाठात् । उच्याने । प्रायिकः प्रत्यम विक्रिय । अतोऽस्य साधुत्वम् । कथं तर्हि 'व्याप्तिमातिश्वयिकेन रसेने'ति बारः । जब्दाले । जन्मरादमतेन । कर्थ 'पुरीमाजातआत्रवीमि'ति आषः, अत्रमाठात् । उच्यते । आकृतिगणत्वाद् मबिष्यतीत्येके । एवं क्ततो विषा'वात्वेंबमि'ति । असाधुरेव वा ॥</p>
+<p>हनस्तोऽचिण्णलोः ॥ १२ ॥</p>
+<p>क्रथ बुत्रन्न इदं 'बार्त्रज्ञम्', अनेन तत्वभावात् । उँच्यत । बाबोः बार्यग्रन्थयानं तटात्यये भवतीति वृत्तिः ॥</p>
+<p>नोदाचोपदेशस्य मान्तस्यानाण्यमेः ॥ ३४ ॥</p>
+<p>क्रथं 'वन्नधुर्वम आमज्वरः', 'अनाचमिकमिवमीनामिति वर्खन- मि'ति निषेषामावात् । उच्यते । संज्ञापूर्वकानित्यत्वात् । एवं ध्वमकरवा- दि'ति । आम इति चौरादिकस्य णिवि वृद्धौ तत्र मिलं वास्तीति बुसिः । कथं 'बिश्रामस्थितिहेतवो न गणिता बन्धूतमाः पादपाः' । 'विश्वामाञ्जायते बलमि'ति च । उच्यते । 'अवाचनिकमिषवीनाम्' रत्यत्र केचिच्छ्मिवमी पठन्तीति रक्षितः । ये तु न पठन्ति तेषां विश्वम इति । तथा च याघः - 'निश्रमार्थमुपगुहमज्समि'ति । '(वा )भाम निकेत छण मुच चामन्त्रणे' इति चौरादिकत्य ता । 'सूर्यावेभाममुमि-'</p>
+<p>दुर्घटवृत्ती 189. रिलाबन्याम्यमवेति वृत्तिः । कथम् ‘उपरमाद्यममि’ति । यमिरमी अनु- दात्ती । 'अड उद्यमे' 'यम उपरम' इति गिष्टप्रयोगात् । अथ मुनित्रय- विठक्षणत्वादस्यात्राभान्यम् । तथा । यहाक्षणमप्रयुक्त' इति उपराम उषाम इत्येब भवतीति भर्तृहरिणा भागवृत्तिकृता चोक्तस् ॥</p>
+<p>इम्रसुक्तान्तात् कः ॥ ५२ ॥</p>
+<p>कथम् 'आकस्मिकः', अकस्मा च्छव्दादध्यात्मादित्वाट्ठत्र इका- देशात्। उच्यने । 'येषां च विरोधः शामानिकः' (२-४-९) इति निर्देशादस्यानित्यत्वान् । अकस्मादिति नकारान्तोऽयं विभक्तिप्रतिरूपको निपात इति वा । आवभक्त्यन्तम्य जश्त्वन दकारान्तादपि ॥</p>
+<p>चजोः कु घिण्णयतोः ॥ ५२ ॥</p>
+<p>कर्श 'नेदिसम्मार्जदक्षा' इति कुमागः , घञि कुल्वात् । 'घञ्चधे कविधानमि'ति कः । वेदिं सम्माष्टांति कर्मण्यण् . वेदिसम्मार्जी चासौ द्धा चेति कर्मवारये पुंवत्त्वाद्वा । कथम् 'अविद्यः पुरुषः शोच्य' इति, व्यति घश्चि च कुल्वात् । उत्त्यते । 'आंजत्रज्यांश्व' (७-३-६०) इति भकारस्यानुक्तममुचयार्थत्वात् । 'न क्वादेः' (७-३-५९) इति योग- विभागादिति कश्चित् । 'ण्य आवश्यक' (७-३-६५) इति वा शोच्य- सिदिः । कथम् 'आलोचः' 'लोचृ दर्शने' इत्यतो घभि कुत्वात् । इच्यने । ‘लोच् णद कुप नर्क इन् वृधु भाषार्था’ इति चौरादिकाद् एरचि । एरजन्तानां तु आर्धधानुक इत्यस्य विषयसप्तमीत्वं लब्धम् । अतः परसप्तमीपक्षे अच् । विषयसप्तम्यां तु पचाद्यच् । एवं ‘प्रपञ्च’ शन्दः । ‘पचि व्यक्तीकरण’ इति भौवादिकादा । कथं ‘काचाः शिक्य- मुद्रेद्रमुज' इत्यमरः । 'कच बन्धने' इत्यतः स्वार्थे णिचि एरचि ।</p>
+<p>चकाराद्वा ॥</p>
+<p>इषुगमियमां छः ॥ ७७ ॥</p>
+<p>कथं 'प्रतीश्ळिष्याग्यहं प्रीखे'ति चण्डी. शिति उत्वविधानात् '</p>
+<p>इच्यले। इच्छां प्रतिगतः प्रतीच्छः । तद्वदाचरिष्यामीति प्रतीच्छशब्द-</p>
+<p>दाचार * क्विपि ऌद । कथं 'निर्गण्डनकाले चतुथी न पतती'ति, तुकि</p>
+<p>'विवयन्तान्द्र' स, पाठ'.</p>
+<p>सप्तमाध्याये तृतीयः पादः ।</p>
+<p>258 कर्तव्ये बहिरक्रस्य छत्वस्यासिद्धत्वात् । उच्चयते । ‘नलोपः सुप्स्वर’ (८-२-२) इत्यत्र तुग्विधिग्रहणेनास्यानित्यत्वज्ञापनात् ॥</p>
+<p>षाघाध्मास्थाम्नादाण्हत्त्यतिसत्तिंशदसदां पिवजिघ- भग्निख्यान्वर्ण्डपद्यर्छधौर्शायसीदाः ॥ ७८ ॥</p>
+<p>कर्य ‘व्यतिषपे’ । एशादेशे पिबादेशः स्यात् । इच्यते । ‘वर्षे यत् स्यात् तच विद्यात्तदादावि'ति 'लिटस्तझयोरेशिरेच् ' (३-४-८१) इत्यत्र न्यासः । अन्यथा शेशब्दमेव विदध्यात 🕴</p>
+<p>पुगन्तलघूपधस्य च ॥ ८६ ॥</p>
+<p>कथं 'ष्ठीवनं' 'सीवनं', गुणसद्भावात् दीर्घत्वामावात् । उच्यते । ाधोदसाहत्वादरणो दीर्घश्च । (चाप्रग १ चन्द्रगो)मी त्वेतत्सिद्धये छिवि- सिव्योर्दीर्धश्च' इति सूत्रं पठितवान् । कथं 'मेत्ता' । उच्धते । क्तु- सनोः कित्त्वं ज्ञापयति प्रकृतिप्रत्ययादिसंयोगे तत्प्रत्ययनिमित्ते कार्ये गुरूसंज्ञा नाश्रीयते । कथं 'तुलयति स्म विलोचनतारका' इति माघः, ‘तुल उन्मान’ इसस्य गुणभावात् । उच्यते । ‘घनंर्थे’ कविधानमि’ति कप्रसयान्तात् तुलाशब्दात् तुलया परिच्छिनत्तीति णिचि । एवं 'तुलना' । कथं 'ठिखनमि' सादि । उच्यते । संज्ञापूर्वकानि सत्वात् । यहा कुठ सादिः कुटादिः, कुट् आदिर्यस्येति कुटादिः । तत एकग्रेषे ‘गाङ्कुटा- दिम्यः' (१-२-१) इति निर्देशेन डित्त्वमावः । ( 'कृष विठेखन' इति विदेंग्रात् १)। एवं भ ‘ठेखको ठेखो ठेखिनी’। कथं ‘ठेखनी’ति । उच्यते । अतिलेशिदं कार्यमनित्यमिति डित्त्वामावाद् गुणः 'कृष विळेखन' रति निर्देशात् ॥</p>
+<p>अतो दीर्घो यञि॥ १०१॥</p>
+<p>कथं 'जयंन्ति ते सदा सन्त' इति न्यासः, अन्तादेशाकारेका, देशस्य पूर्वं प्रत्यन्तवत्त्वेऽनेन दीर्घात् । परं प्रत्यादिवत्त्वे सार्वधातुकत्वात् । उच्यते । ‘उभयत आश्रये नान्तादिवदि'ति निषेधात् । एवं तर्दि नान्तादिवश्वं, किन्त्वेकदेशविकृतत्वात् सार्वधातुकत्वे भावेण्यति । न चैब्सुभयत आश्रय इत्सस्य वैयर्थ्यम् । वृक्षावित्येतदर्थलात् । एकादेशस्य पूर्वं प्रत्यन्तवत्त्वे प्रातिपादिकावयवत्त्वं सुपः । परं प्रत्यादिवत्त्वाद्</p>
+<p>दर्घटवूत्तौ 230 ‘सुपो षातु’ (२-४-७१) इत्यादिना छक् स्यात् । अन्तवत्त्वाभावान्न भवति । न चात्रैकदेशविकृतत्वम् । उच्यते । अस्या लिङ्गं [वैचनं समान ?] निर्देशः । तत्रावर्णान्तत्वात् 'सुपि च' (७-३-१०२) इति दीर्घत्वं प्राप्तमेव । एवंविधे एकदेशविकृतपारीभाषया न अवर्तितव्यमित्य- त्राप्येतदेव लिङ्गम् । 'अन्येभ्योऽपि दृश्यन्ते ' (३-२-७५) इति निर्देशो वा ॥</p>
+<p>सुपि च॥ १०२॥</p>
+<p>कथं ‘वृक्षाय’, यभावे सन्निपातलक्षणपरिभाषया दीर्घाभावात् । जच्यते । 'कष्टाय क्रमणे' (३-१-१४) इति निर्देशादस्या अनित्य- लात् ॥</p>
+<p>सोसि च॥ १०४॥</p>
+<p>आङि चापः ॥ १०५ ॥</p>
+<p>कथम् । 'अखटवेन', इस्वेऽप्यावन्तत्वादनेनैत्वं स्यात् । तथा चातिसदवव्यावृत्तये ‘हल्डचा’दिसूत्रे दीर्घप्रहणं क्रियते । उच्चते । माप इत्याकारप्र छेपादीर्घान्तादेवैत्वमिति भाष्यम् । अत एवातिखट्वादि- त्यादौ या (जनयन्ति ? इ न मवति) ॥</p>
+<p>हस्वस्य गुणः ॥ १०८ ॥</p>
+<p>कथं 'सुतनु ! सत्यमलङ्करणाय त' इति माघः, 'सुतनु ! जहीहि कोपम्', तथा 'वरतनु ! सम्प्रवदन्ति कुक्कुटा' इति च, अनेन गुणप्राप्तेः । 'ऊङ्गत' (४-१-६६) इति मनुप्यजातिविवक्षायाम् डि 'अम्बार्थनद्योर्द्रस्वः' (७-३-१०७) इति न वाच्यम् । अनूङन्तस्यापि दर्शनात् 'सुतनो ! स्तनौ च दयितोषगमे' । अच्यमे । 'कृषिचमितनिधनिसर्जिखर्जिभ्य जः' इति अअलयान स्तनूशव्दोऽप्यस्ति । 'स्नियां मूर्त्तिस्तनुस्तनूरि'त्यमरः । तत्प्रयोगे ‘भम्बार्थनद्योईस्व’ इति हस्वाविधानसामर्थ्यान्न गुण इति । यदि हि स्यात् अभ्यार्थानां हस्व इत्युत्तवा नदीहस्वयोगुंण इति कृतं स्यादिति भागवृत्तिः। ननु 'नघुतम्ब' (५-४-१५३) इति कपात्र माव्यस् । उष्यते । समा-</p>
+<p>१. 'प्रयत्नं सन्पर्णमि'ति इति यठनीयं स्यात् ।</p>
+<p>सप्तमाध्याये तृतीयः पादः ।</p>
+<p>१३१ सान्तविधेरनित्यत्वात् । अन्ये हस्वान्तस्य संज्ञापूर्वकानित्यत्वाद् गुणा- मावयाहुः । अत एव 'कुतस्त्यं भीरु ! यत् तेभ्यो दुद्यद्भ्योऽपि क्षमामहे' इति महिः । जयमङ्गठायां (च नाज्य + + ? चानूबन्तस्य) रूपं, 'सपदि वारिधरारवभीरव' इति माघेऽनुइन्तस्य प्रयोगात् । कथं 'दे कर्तृ! कुछ !' । परत्वाद् गुणेन भाव्यम् । उच्यते । बडीयस्त्वाल्छुकः पूर्व- विप्रतिषेधाच छुकि ‘न छुमता’ (१-१-६३) इति प्रत्ययख्यणप्रतिषेधेन सम्बुद्धिपरत्वाभावात् । कथं तर्दि 'हे वारे !' 'हे सुनो ! । 'इकोऽचि विभक्ती' (७-१-७३) इत्यत्राचीत्यनेन 'न लुमते'त्यस्यानित्यत्वज्ञाप- नात ॥-</p>
+<p>ऋतो ङिसर्वनामस्थानयोः ॥ ११० ॥</p>
+<p>फथं 'कर्तृणि बाह्यणकुठानि', परत्वादनेन गुणप्रसङ्गत् । उच्यते । पूर्वविप्रतिषेधेन तुम् भविष्यति ॥</p>
+<p>घेकिति ॥ १११ ॥</p>
+<p>कथं 'वारिणः', नुमः परत्वाद् गुणप्राप्तेः । उच्यते । 'शरुालुनो- अन्यतरस्याम्' (४-४-५४) इति निर्देशत् पूर्वविप्रतिषेषात् ॥</p>
+<p>सर्वनाम्नः स्याड्द्रखश्च ॥ ११४ ॥</p>
+<p>कथम् 'अनन्तरायाः प्राप्तेः', नञ्समासे सर्वनामत्वात् । उच्यते । अविद्यमानमन्तरं यस्या इति बहुवीही कृते निषेधः ॥</p>
+<p>केराम्रद्याम्रीभ्यः ॥ ११६ ॥</p>
+<p>क्यं इटः 'त्तवायां विकल्पः सिद्ध' इति 'क्लिशः त्तवानिष्ठयोः' (७-२-५०) इत्यत्र वृत्तिः । उच्यते । कत्वाश्चव्दस्याजादौ कचित् पाठः क्रियते ॥</p>
+<p>इति शरणदेवविरंचितदुर्षटवृत्तौ</p>
+<p>सप्तमाध्याये वृतीयः पादः॥</p>
+<p>द्र्षटवृत्तो 181</p>
+<p>अथ चतुर्थः वादः ।</p>
+<p>णौ चङ्युपधाया हुम्वः ॥ १ ॥</p>
+<p>केऽणः ॥ १३ ॥</p>
+<p>कथं 'तूर्णाञीलस्तु तूष्णीकं इत्यमरः, तथा 'कुर्वतेऽपि (तु) तूष्णीका नाम गम्भीरचेतसः । लघवो घोषयन्त्येव न कुर्वन्ति कदाणन', ‘शीले को मलापश्च’ इति के कृते हस्वप्राप्तेः । उच्यने । ‘न कारि’ (७-४-१४) इत्यत्र नेति यागवि नागः कार्यः । कथम् 'एकः', 'इण्झकि'ति के गुणे च हस्वप्राप्तेः । उच्यने । 'केऽच' इति 'केऽट' इति वा कर्तव्ये अण्यहणात् पूर्वेण ग्राकारेण प्रत्याहागदिति न्यासः । चरवार्यण्यहणानि पूर्वेण णकारेणेति भाष्याच । नचा(नट ? त्राणि)ति । 'आशीष्कः' 'ब (छि ? हि)ष्क' इत्यत्र विसर्जनीयत्वपत्वादरसिद्धत्वात् प्राप्तेश्वान्तरतम्यात् , न तु सावण्यीत् ‘नाज्झलौ’ (१-१-१०) इति सावण्येनिषेधात् ॥</p>
+<p>एतर्लिङि ॥ २८ ॥</p>
+<p>कथम् 'अभीयात् पगीयादि'ति वृत्तिः । उपसर्गेण सहकादेशे- प्त्यपसर्गयोर्रावभागात् । अन्तादिवद्वावैकदेशविकृतत्वं नास्तीति, 'उभयत आश्रय' इत्यस्य वा (न समास ?) इति ज्ञापकात् । अत एव 'मक्तिनम- परीयाः' इति मेघः । उच्यते । 'इापकसिद्धं न सर्वत्रे'त्येकदेशविकृत- बारेण विशेषादेशाद् अस्वः ॥</p>
+<p>अकुत्सार्वधातुकयोदींर्घः ॥ २५ ॥</p>
+<p>कथं 'प्रायः पुण्यवतां देशे शरदियं प्रावृषायते', इठन्तलान् । खच्चते । हठन्तादर्शआदित्वादचि प्रावृपाशब्दात् साध्यस् । ‘काठन्यता श्वरदा प्रावृषा तु जलार्णवा' इति संसारावर्त्तः ॥</p>
+<p>रिङ् शयग्लिङ्षु ॥ २८ ॥</p>
+<p>9. अभियात परियाद् इति प्रयोगवित्रयमिदं चोदां प्रतिभाति । तत्र दीषां म पात्यः,</p>
+<p>3. 'प्रयस्नं सवर्णम्' इति पठनीयं स्थात्.</p>
+<p><em>Scan pages 119–132 of the <a href="https://archive.org/details/wg388">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p119-1">
+<p>'सादलक्ष' इनि इ. पाठः,&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>निपातनादिति न्यासः । 'खनो ध-च' (३-३-१२५) इति वकरणादनं</p>
+<p>१. वचनमिदं भूयिष्टं लेखकेन खब्बीकृतम् । विश्वकोशवाक्यं तु गौ; स्वर्गे / रम्मों बजे बन्द्रमास स्मृतः । अर्जुनीनेत्रदिग्वाणभूवाग्वारिषु गौमंता ॥' इति बिञ्च वष्क्याक्यायां (४ स॰ १७ क्षो॰) महिलावेनोदाहतम.&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. षष्ठाध्याये प्रथमः पादः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. षष्ठाध्याये प्रथमः पादः
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. अष्टमाध्याचे प्रथमः पातः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. अष्टमाध्याचे प्रथमः पातः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

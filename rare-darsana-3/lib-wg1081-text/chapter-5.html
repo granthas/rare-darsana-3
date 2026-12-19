@@ -1,0 +1,1094 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg1081-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. अथ दशमोऽध्यायः प्रारभ्यते - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. अथ दशमोऽध्यायः प्रारभ्यते
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1902 -The Rekha Ganita Geometry In Sanskrit Vol 2 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rekhaganita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE REKHAGANITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ सप्तमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथाष्टमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ नवमाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. अथ दशमोऽध्यायः प्रारभ्यते
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. अथ दशमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 अथ दशमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथैकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अथ द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अथ चतुर्दशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ पञ्चदन्नोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 अथ दशमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: अथ दशमोऽध्यायः प्रारभ्यते<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 अथ दशमोऽध्यायः प्रारभ्यते<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>9 D., V. and K. omit this sentence. २ प्रमाणं निःशेषकारकं<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">1</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">2</a></sup></p>
+<p>यथा बृहत्प्रमाणम् अबं कल्पितम् । लघुप्रमाणं जं कल्पितम् । पुनर्ज्जप्रमाणस्य यावद्रुणाः कैल्प्या यथा अबादधिका भवन्ति । ते च लससंज्ञकाः कल्प्याः । पुनः प्रत्येकं लमं मनं नसं जतुल्यं कल्पि- तम् । पुनर अबात् बतं किंचिद्धिकमर्द्धं पृथकार्यम् । पुनर् अतात् किंचिद्धिकमर्द्धे तकं पृथकार्यम् । एवं मुहुः कार्यम् । यावन्तो लसे जविभागाः सन्ति तावन्त एव अबे यथा विभागा भवन्ति तावल्पर्यन्तं कार्याः । ते च बततककअसंज्ञका भवन्ति</p>
+<p>। तसा- च्छेषं कअं जान्यनं भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अकस्य तावन्तो घाताः पूर्वतुल्या आह्याः । ते च दह्संज्ञकाः कल्प्याः । तसात दहम् अबाच्यूनं भविष्यति । कुतः । दझस्य अकतुल्यत्वात् । झवं कताच्यून- मस्ति । वहं तबान्नितान्तं न्यूनमस्ति । पुनर् अबं सलाच्यूनमस्ति । तसात् दहं सलात् नितान्त- मल्पं भविष्यति । पुर्नेर्दझसनयोर्निष्पत्तिझेवनमनि- ष्पत्तितुल्यास्ति वहमल्ँयोर्निष्पत्तेरपि तुल्यास्ति तसात् दहसऌनिष्पत्तिदेझसननिष्पत्तितुल्या भ- विष्यति । दहं सलाच्यूनमस्ति । तस्मात् दझ- तुल्यम् अर्कं सनतुल्यात् जान्यूनं भविष्यति । इद- मेवासाकमिष्टम् ॥</p>
+<p>प्रकारान्तरम् ।</p>
+<p>न्यूनाधिकप्रमाणयोर्मध्ये बृहत्प्रमाणात् कोऽपि विभागः शोध्यः । पुनः शेषात्तत्रिष्पत्तिंतुल्यो विभागः शोध्यः । एतत्त-<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">3</a></sup> च्छेषादपि। चरमावशिष्टं प्रमाणं ऌघुप्रमाणान्न्यूनं भविष्यति।</p>
+<p>यथा गफफछयोर्निष्पत्तिः कल्पिता । पुनः सनं जतुल्यं पृथका- र्थम् । सननखयोर्निष्पत्तिः गफफछनिष्पत्तितुल्या कार्या । तसात् सखं जात् खल्पं भविष्यति । सखखनयोर्निष्पत्तिर्ग- छछफयोर्निष्पत्तितुल्या भविष्यति । पुनः खनस्य गा स् अद्यावन्तो घाता अबादधिका दहाः कल्पिताः । छपुनः सननमयोर्निष्पत्तिः सममऌनिष्पत्तिश्च ग- क छछफनिष्पत्तितुल्या कार्या । एवं तावत्कार्यं या- वत् खननममला दहमध्ये खनतुल्या भवन्ति । पुनर्नखखसनिष्पत्तिमेननसनिष्पत्ति व्यास्ति पुनर्नखमननिष्पत्तिः खसनसनिष्पत्तितुल्यास्ति। खसश्च नसात् खल्पोस्ति । तसान्नखं मनात खल्पं भविष्यति । एवं हि मनं लमात् खल्पं भविष्यति । तस्मात् संपूर्णं खलं दहादधिकं भविष्यति । इदं च अबाद्धिकमस्ति । तस्मात् संपूर्णः खलुः अबा- दधिको भविष्यति । सलुः असादत्यधिकोऽस्ति । पुनः प्रत्येकसलु- लमनिष्पत्तिः सममननिष्पत्तिः सननखनिष्पत्तिश्च गफफछयोर्नि- षत्तितुल्यास्ति । अस्यां निष्पत्तौ अबात् बशं पृथकार्यम् । अशात् शतं अतात तकं पृथकार्यं यावत् अबविभागाः सलभागसमाना- स्तस्यामेवनिष्पत्तौ भवन्ति । तस्मात् अकअबयोर्निष्पत्तिः खससलु- निष्पत्तितुल्या भविष्यति । पुनः अकसखनिष्पत्तिः अवसलनिष्पत्ति- तुल्या भविष्यति । अबः सलाव्यूनोऽस्ति । तसात् अकं सखाव्यूनं भविष्यति । तच्च जाच्यूनमस्ति । तसात् अर्कं जान्नितान्तं स्वल्पं भविष्यति । इदुमेवेष्टम् ॥</p>
+<p>अथ द्विंतीयं क्षेत्रम् ॥ २ ॥</p>
+<p>न्यूनाधिकप्रमाणयोर्भध्येऽधिकप्रमाणाच्यूनं प्रमाणं शोध्यं<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">4</a></sup> तावद्यावच्छेषं न्यूनप्रमाणात् स्वल्पमवशिष्यते । पुनर्न्युनप्र- माणात् स्वरुपं शोध्यम् । पुनस्तच्छेषं तच्छेषाच्छोध्यम् । एवं मुहुः कार्यम् । यद्येवं निःशेषं न भवति तदा ते प्रमाणे भिन्ने स्तः।</p>
+<p>यथा अबजदं प्रमाणद्वयं ताहरां कल्पितम् । यद्येते प्रमाणे भिन्ने न भवतस्तदोभयोरपवर्तकस्तः कल्पितः । पुनर्जदं अबात्तावच्छोध्यं यथा अहं रोषं जदाल्यूनमवशिष्यते । पुनरहं जदाच्छोध्यं रोषं जझं तच अहाच्छोध्यं शेषम् अवम् । हबम् अबार्द्धादधिकमस्ति । हवं अहार्द्धादधिकमस्ति । अनेन प्रकारेण शेषं ताच्यनं भविष्यति । तच्च अवं कल्पितम् । पुनस्तः दुर्ज निःशेषं करोति । तसात् हबमपि निःशेषं करिष्यति । अबं च पूर्वमेव निःशेषमकरोत् । तसादहमपि निःशेषं करिष्यति । इदं झदं निःशेषं करोति। जदं च पूर्वमेव निःशेषमकरोत् । तसात जझमपि निःरोषं करिष्यति । इदं हवं निःशेषं करिष्यति । तं हवं निःशेषं करिष्यति । अहं निःशेषमक- रोत । तसादवमपि निःशेषं करिष्यति । अवं ताच लघुरस्ति । इदम- शुद्धम् । इष्टं समीचीनम् ॥</p>
+<p>अथ तैतीयं क्षेत्रम् ॥ ३ ॥</p>
+<p>महत्प्रमाणस्य मिलितप्रमाणद्वयनिःशेषकारकस्योत्पादनं चिकीर्षिंतमस्ति ।</p>
+<p>यथा अबजदप्रमाणे मिलिते कल्पिते । तसाद्यदि लघुप्रमाणं जदम् अबं निःशेषं करोति तैदेदमेवेष्टम् । यदि न करोति तदा जदान्यूनं अहमवशिष्टं कल्पितम् । इदं जदं निःशेषं करिष्यति । अनेन प्रका-<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">5</a></sup> रेण चरमं तादृशप्रमाणमुत्पन्नं स्यात् यत् स्वोपरिस्थप्रमाणानि निःशेष- यिष्यति । यतो मिलितप्रमाणे स्तः । तसात कल्पितं जझम् अहं निःशेषं करोति। इदं महत्यमाणं प्रमाण- द्वयमपि निःशेषयति। यदि ईदं महत्प्रमाणं न भवति तदा वं मैहत्प्रमाणं कल्पितं यद्वयं निःशेषयति । तसादिदं जदं निःशेषं करिष्यति । हबमपि निः- शेषं करिष्यति । अबं निःशेषं करोति स । तसात् अहं निःरोषं करिष्यति । झदं निःशेषं करिष्यति । जझं निःशेषं करिष्यति । जैंझं वालघ्वस्ति । इदमग्रुद्धम् । अस्मदिष्टं समीचीनम् ॥</p>
+<p>अनेन क्षेत्रेणेदं निश्चितं यत् प्रमाणं प्रमाणद्वयं निःशेषं करोति तत् प्रमाणद्वयनिःशेषकारकं महत प्रमाणं च निःशेषयति ।</p>
+<p>अथ चतुर्थं क्षेत्रम् ॥ ४ ॥</p>
+<p>बेहूनां मिलितप्रमाणानां निःशेषकारकं महत् प्रमाणं चि- कीर्षितमस्ति ।</p>
+<p>यथा अबजा मिलितप्रमाणानि कल्पितानि । अबनिःशेषकारकं महत प्रमाणं दं कल्पितम् । यदि दः जं निःशेषं करोति तदिदं महत प्रमाणं त्रयाणामपि निः- शेषकारकमस्ति । यदिदं महत प्रमाणं न भवति तदा हं महत् प्रमाणं कल्पितम् । तदिदम् अबं निःशेषं करिष्यति । दमपि निःशेषयति दश्व लघुरस्ति । इदमग्रद्धम् ॥<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">6</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">7</a></sup> यदि दं जं निःशेषं न करोति तदा हं महत् प्रमाणं कल्पितम् । एतचैतद्वयं निःशेषं करोति। हः दं निःशेषयति। तदा अबमपि निःशेषं कैरोति । तसादिदं महत प्रमाणमस्ति यतस्त्रयमपि निःशेषं करोति । यदीदं न केरोति तदा झं महत् प्रमाणं कल्पि- तम् । झम् अबाँ निःशेषं करिष्यति । तदाँ झं दमपि निःशेषं करिष्यति । पुनः स दं जं निःशेषं करोति । तदा हमपि निःशेषं करिष्यति । इदं च तसालघ्वस्ति । इदमशुद्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अथ पश्चमं क्षेत्रम् ॥ ५ ॥</p>
+<p>प्रमाणयोर्निष्पत्तिईयोरङ्कयोनिंष्पत्तितल्या</p>
+<p>मिलितयोः भवति ।</p>
+<p>यथा अबप्रमाणे हे मिलिते कल्पिते । हं प्रमाणं ुन्तृतीयं कल्पनीयं येन द्वयोरपवर्तः स्यात् । हः अं यावद्वारं निःशेषयति तत्र लघ्वङ्कः जः कल्पनीयः । हर्ममाणं बप्रमाणं यावद्वारं निःशेषयति तत्प्रमाणं दः कल्पितः । तसात् हअनिष्पत्तिः रूपजनिष्पत्ति- तुल्या भविष्यति । अहयोर्निष्पत्तिर्जरूपयोर्निष्प- त्तितुल्यास्ति । हबयोर्निष्पत्तिः रूपदयोर्निष्पत्तितु- ल्यासि । तस्मात् अबयोर्निष्पत्तिर्जद्निष्पत्तितुल्या भविष्यति । एतौ जदावङ्गौ स्तः । इदमेवासाकमिष्टम् ॥<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">8</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">9</a></sup></p>
+<p>अंथ षष्ठं क्षेत्रम् ॥ ६ ॥</p>
+<p>ययोईयोः प्रमाणयोनिंष्पत्तिईयोरङ्कयोनिंष्पत्तितुल्या भ- बेति ते मिलितप्रमाणे भवतः ।</p>
+<p>यथा अबं प्रमाणे कल्पिते । जदावङ्को कल्पितौ । अबनिष्पत्ति- र्जदनिष्पत्तितुल्या कल्पिता । तदा अबौ मिलितौ भविष्यतः ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अप्रमाणस्य जतुल्या विभागाः कल्पिताः । तस्तात् ह्रप्रमाणमुत्पर्न जातम्। पुनईस्य दतुल्या घातामाह्याः । लब्धा- क्को झमंज्ञोऽस्ति। तसात अहनिष्पत्तिर्जरूप- निष्पत्तित्रल्या भविष्यति । हझनिष्पत्तिरू- पदनिष्पत्तितुल्या भविष्यति । तसात अझ- निष्पत्तिर्जदनिष्पत्तितुल्या भविष्यति । अ- बनिष्पत्तितुल्यापि भविष्यति । तसात् बझौँ समानौ भविष्यतः । अझौ मिलितप्रमाणौ स्तः। तस्मात् अबौ मिलितप्रमाणौ भविष्यतः। इदमसदिष्टम् ॥</p>
+<p>अथ सप्तमं क्षेत्रम् ॥ ७ ॥</p>
+<p>द्वयोमिंलितरेखावर्भयोनिष्पत्तिर्द्वयोरङ्कवर्भयोनिष्पत्तितुल्या भवति । यदि रेखाद्वयवर्गयोर्निष्पत्तिरङ्कवर्गयोर्निष्पत्तितुल्या भवति तदा ते रेखे मिलिते भवतः । यद्यङ्कवर्गयोर्निष्पत्ती रेखावर्गतल्या न भवति तदा ते रेखे भिन्ने ज्ञातच्ये।</p>
+<p>१ अथ is omitted in V. २ भविष्यति J. ३ अवौ V. ४ झसं- ज्ञक: K., झसंज्ञकोऽस्ति V. ५ अझे मिलितप्रमाणे J. ६ ०दिष्ट समी- चीनम् J. ७ °निंष्पत्तेस्तुल्या V.</p>
+<p>यथा अबरेखाद्वयं कल्पितम् यदि ते मिलिते रेखे भवतस्तदैतयो- निष्पत्तिर्द्रयोरङ्स्योनिष्पत्तित- ल्या भविष्यति । तौ द्रावङ्कौ जढौ कल्पितौ। अबयोर्वर्गयो- निष्पत्तिः अवनिष्पत्तिवर्गतल्या भविष्यति। जदवर्गयोर्निष्पत्ति- जीदनिष्पत्तिवर्गो भविष्यति । जढनिष्पत्तिः अबनिष्पत्तिस्त-</p>
+<p>जःग्दःग ल्यांस्ति । तसाद्वयो रेखा- वर्गयोनिष्पत्तिर्द्वयोरङ्कवर्गयोनिष्पत्तित्लया जाता ।</p>
+<p>पुनरपि अबयोर्वर्गयोनिष्पत्तिर्ज्ञदयोर्वर्गयोनिष्पत्तितुल्या कल्पिता । हुझौ जदस्य भुजौ कल्पितौ । तसाद्रेखावर्गयो- र्निष्पत्ती रेखानिष्पत्तिवर्गतुल्या जाता । जदनिष्प- त्तिह्रेझनिष्पत्तिवर्गें। तसादेखयोर्निष्पत्तिरङ्कयो निष्पत्तितुल्या जाता । तसात्ते रेखे मिलिते संपैत्रे ।</p>
+<p>रेखावर्गयोर्निष्पत्तिरङ्कद्वयवर्गनिष्पत्ति-</p>
+<p>पनरपि तल्या न भवति तदा ते रेखे भिन्ने भवतः । यदि भिन्ने न भवतस्तदा मिलिते कल्पितें। तैंदा अनयो- र्वर्गनिष्पत्तिरङ्कद्वयवर्गनिष्पत्तितुल्या भविष्यति । इद- मशद्भम् । असदिष्टं समीचीनम् ॥</p>
+<p>अनेनेदं निश्चितं रेखे यदि मिलिते स्थातां तयोर्वर्गावपि मिलितौ भवतः । यदि रेखावर्गौ भिन्नौ तदा रेखे अपि भिन्ने भवतः । अस्य विलोमता नास्ति ॥</p>
+<p>१ °र्निष्पत्तेसुल्या V. २ J. omits तौ. ३ जाते J. ४ J. Omits तदा. ५ °र्वर्गयोर्नि° J. ६ J. Omits स्यातास.</p>
+<p>अथाष्टमं क्षेत्रम् ॥ ८ ॥</p>
+<p>यानि चत्वारि प्रमाणानि सजातीयानि सन्ति तेष प्रथम- दितीयौ यदि मिलितौ सतसदा तृतीयचतुर्थावपि मिलितौ भविष्यतः । यैदा प्रथमद्वितीयौ भिन्नौ भवतस्तदा ततीयच- तुर्थावपि भिन्नौ भविष्यतः ।</p>
+<p>यथा अबजदाश्चित्वारि प्रमाणानि सजातीयानि कल्पितानि । तत्र अबो यदि मिलितौ स्यातां तदा तौ द्वयोरङ्क- योर्निष्पत्तौ स्याताम् । जदावप्यङ्कयोर्निष्पत्तौ भ- विष्यतः । तैंदा जदरेखे मिलिते भविष्यतः । यदि अबौ भिन्नो जदावपि भिन्नो४ भविष्यतः । कुतः । यदि भिन्नों न भवतः मिलितौ भवतस्तदा द्वयोरङ्ग- योर्निष्पत्तौ भविष्यतः। अबावप्येतादृशौ भविष्यतः। इद्मशुद्धम् । असंदिष्टं समीचीनम् ॥</p>
+<p>यदि प्रमाणानि रेखा भवन्ति तत्र अजवगौँ मिलितौ वा भिन्नौ भवतस्तदा जदावप्येतादृशौ भविष्यतः । कुतः । अनयोर्वर्गयोः स- जातीयत्वात् ॥</p>
+<p>अथ नवमं क्षेत्रम् ॥ ९ ॥</p>
+<p>तार्द्दशं रेखाद्वयमुत्पादनीयं यथेंष्टरेखया प्रत्येकं भिन्नं स्यात् । तयोरेकस्या रेखाया वर्गः कल्पितरेखावर्गाझिन्नः स्या-<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">10</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">11</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">12</a></sup> न भवति तथा द्वावङ्को प्राह्ये। । तावङ्को बजो कल्पितौ । पुनर् अवर्गदवर्गयोर्निष्पत्तिस्तयोरङ्ग- योर्निष्पत्तितल्या कार्या। तसात् दम् असंज्ञाद्रिन्नं भविष्यति। कुतः। अनयोर्वगौ द्वयोरङ्कवर्गनिष्पत्तौ न स्तः। अनयोर्वगौँ मिछितौ भविष्यतः। कुर्तः। अ- नयोर्वर्गनिष्पत्तिर्द्वयोरङ्कयोर्निष्पत्तित्रत्यास्ति । पुनर् अदरेखयोर्मध्ये हरेखा एकनिष्पत्तौ निष्कास्या। तसादिमे अरेखाहरेखे भिन्ने भविष्यतः । अनयोर्वर्गावपि भिन्नौ भ- विष्यतः । कुँतः । अवर्गहवर्गयोर्निष्पत्तिः अदनिष्पत्तितुत्यास्ति । अद- निष्पत्तिः अहनिष्पत्तिवर्गतुत्यास्ति । अः दाद्भिन्नोऽस्ति ।</p>
+<p>तसात अहवर्गावपि भिन्नौ भविष्यतः । ययोर्वगौं भिन्नौ भवतस्तौ मिथोऽपि भिन्नौ भवतः । ईद्मेवाऽसाकमिष्टम् ॥</p>
+<p>अथ दशमं क्षेत्रम् ॥ १० ॥</p>
+<p>एकप्रमाणेन थावन्ति प्रमाणानि मिलितानि सन्ति तानि मिथोऽपि मिलितानि र्रेयुः ।</p>
+<p>यथा अबौ द्वे प्रमाणे जप्रमा- णेन मिलिते कल्पिते । अजप्रमा-<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">13</a></sup></p>
+<p>अथैकादशं क्षेत्रम् ॥ ११ ॥</p>
+<p>यदि द्वे प्रमाणे मिलिते भवतस्तदा तयोयोंगोऽपि तेन मिलितो भवंति तयोरन्तरमपि ताभ्यां मिलितं भविष्यति ।</p>
+<p>यथा अबबजे द्वे प्रमाणे मिलिते कल्पिते । अनयोरपवर्तको दः कल्पितः । तदा दोऽपि अ-</p>
+<p>1-1a नयोर्थोगस्याप्यपवर्त्तको भ- विष्यति ।</p>
+<p>यैदि दः उभयोर्थोगमेकं प्रमाणं च निःशेषं करोति तदा द्वितीय- प्रमाणमपि निःशेषं करिष्यति । ईदमेवास्माकमिष्टम् ॥</p>
+<p>अथ द्वादशं क्षेत्रम् ॥ १२ ॥</p>
+<p>यत्र चतस्रो रेखाः सजातीया भवन्ति तत्र यदि प्रथमरे-</p>
+<p>द्वितीयरेखावर्गप्रथममिंलितान्यरेखावर्गयोगतुल्यो खावर्गो भवति तदा तृतीयरेखावर्गश्चतुर्धरेखावर्गतृतीयरेखामिलि- तान्यरेखावर्गयोगतूल्यो भविष्यति । यदि प्रथमरेखावर्गो द्वितीयरेखावर्गस्य प्रथमरेखाभिन्नान्यरेखावर्गस्य च योगेन तुल्यो भवति तदा तृतीयरेखावर्गोंऽपि चतुर्थरेखावर्गस्य तृ- तीयरेखाभिन्नान्यरेखावर्गस्य च योगेन तुल्यो भवति।</p>
+<p>यथा अबजदाश्चतस्रो रेखाः सजातीयाः कल्पिताः । अरेखावर्गो<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">14</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">15</a></sup> बरेखाहरेखावर्गयोगत्ल्योऽस्तीति कल्पितम् । जरेखावगों दरेखाझ- रेखावर्गयोगत्रल्यः कल्पितः । अ- वर्गतुल्यस्य बहयोर्वर्गयोगस्य बव- गेंण निष्पत्तिर्जनगेतुल्यझदवर्ग- योगस्य दवर्गेण या निष्पत्तिस्ततु- ल्यास्ति । पुनईवर्गबवर्गयोर्निष्पत्ति- झेवर्गदेवर्गनिष्पत्तेः समानास्ति तसात हबनिष्पत्तिईदनिष्पत्तिस-</p>
+<p>ਬੱੱ ਕੇ माना भविष्यति । बहनिष्पत्ति- र्दझनिष्पत्तेः समाना भविष्यति । तसात् अहनिष्पत्तिज्झनिष्पति- समाना भविष्यति । तसात् यदि अहौ मिलितौ स्तस्तदा जझावपि मिलितौ भविष्यतः । यँदि अहौ भिन्नौ स्तस्तदा जझावपि भिन्नौ भविष्यतः ।</p>
+<p>पुनः प्रकारान्तरम् ।</p>
+<p>अबबजदहहझाश्चतस्रो रेखाः कल्पिताः । तत्र अबवर्गबजव- गैयोनिंष्पत्तिद्दृहवर्गझहवर्गनिष्पत्तेस्तुल्यास्ति । तसात् अ- बवर्गेस्य निष्पत्तिः अबवर्गबजवर्गान्तरेण तथास्ति</p>
+<p>यथा दहवर्गस्य निष्पत्तिर्दहवर्गझहवर्गान्तरेणास्ति । अबस्य निष्पत्तिः अबवर्गबजवर्गान्तरभुजेन तथास्ति यथा दहस्य निष्पत्तिदृहवर्गहझवर्गयोरन्तरमुजेनास्ति । अबम् अब- बजवर्गान्तरभुजेन मिलितं भवति । तदा दहं दहवर्ग- हझवर्गान्तरभुजेन मिलितं भविष्यति । यदि ते भिन्ना<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">16</a></sup></p>
+<p>अथ त्रयोदशं क्षेत्रम् ॥ १३ ॥</p>
+<p>न्यूनाधिके द्वे रेखे भवतस्तदा ऌघुरेखावर्गचतुर्थांशतु- ल्यमेकं क्षेत्रं बृहद्रेखाखण्डोपेरि कार्यं यथा द्वितीयखण्डोपरि कृतं क्षेत्रं वर्गों भवति । तत्रेदं क्षेत्रं बृहद्रेखाया द्वे खण्डे यदि मिलिते कैरिष्यति तदा बृहद्रेखावर्गों ऌघुरेखावर्गस्य बृहद्रेखामिलितान्यरेखावर्गस्य च योगेन तुल्यो भविष्यति । यदि च बृहद्रेखावर्गः पूर्वोक्तरूपो भवति तदा क्षेत्रं बृहद्रे- खाया मिलिते दे खण्डे करिष्यति ।</p>
+<p>यथा अधिकरेखा बजं कल्पिता रुधुरेखा अं कल्पिता। अवर्गचतु- र्थांशः अलघुरेखाया अर्धवर्गतुल्योऽस्ति । एतत्तुत्यं बजरेखाखण्डो- परि क्षेत्रं कार्यं यथा द्वितीयख- ण्डोपरि शेषक्षेत्रं वर्गरूपं भवति ।</p>
+<p>- াির तदेयं बजरेखा दचिन्होपरि ख- ण्डिता भविष्यति नैत्वर्धिता यतो अरेखार्धवर्गी बजरेखार्धवर्गतो न्यूनोऽस्ति तसात् बदं महत्ख- ण्डं कल्पितम् । दहरेखाजदतुल्या प्रथकार्या । पुनर्बददजयोर्घातः अवर्गचतथौशतुत्वोऽस्ति । अयं चतुर्गुणः अवर्गतुत्यो भवति । अ- सिन् बहुवर्गश्चेचोज्यते तदा बजवर्गसमानो भवति । तसात् बजवर्गः अवर्गबहवर्गयोर्योगतुल्यो भवति । तस्मायदि बददजौ मिलितौ भवतस्तदा बहबजो मिलितौ भविष्यतः । कुतः । बजं जदेन मि- लितमस्ति । जदं जहेन मिलितमस्ति । तस्मात् बजं जहेन मिलितं भविष्यति । पुनरपि यदि बजं बहेन मिलितं स्यात् तदा बदं दजेन मिलितं भविष्यति । कुतः । बजं हजेन मिलितमस्ति । हजं दजेन</p>
+<p>१. J. has यत्र in the beginning. २. कार्यम् । परं तथा कार्ये यथा D., K., V. ३. करोति J. ४. अवर्गचतुर्थोशतुल्यं बजरेखाखण्डोपरि &amp;c. J. ५. J. omits न त्वधिता.</p>
+<p>মা০ ৭০ मिलितं चास्ति । तसात् बजं दजेन मिलितं भविष्यति । तसात बढं द्जेन मिलितं भविष्यति । ईंदमेवेष्टमसाकम् ॥</p>
+<p>अथ चतुर्दशं क्षेत्रम् ॥ १४ ॥</p>
+<p>3हे रेखे न्यनाधिके यदि भवतस्तत्र न्यूनरेखावर्गचतुर्थांश- तुल्यं क्षेत्रं बृहद्रेखाखण्डोपरि तथा कार्यं यथा शेषखण्डक्षेत्रं वर्गरूपमवशिष्यते । तत्क्षेत्रं यद्यधिकरेखायाः खण्डद्वयं भिन्नं करोति तदा महद्रेखावर्गो लघुरेखावर्गस्य महद्रेखाभिन्नान्य- रेखावर्गस्य च योगेन तुल्यो भविष्यति । यदि महद्रेखावर्ग ईदशो भवति तदा क्षेत्रं तस्या रेखायाः खण्डद्वयं भिन्नं करिष्यति ।</p>
+<p>उपरितनक्षेत्रेणैव निश्चितं बजरेखावर्गः अवर्गबहवर्गयोगत्रत्यो- ऽस्ति । यदि बदं दजाद्भिनं भवति तदा बजं बहाझित्रं भवि- ष्यति । कुतः । यदि मिलितं स्यात तदा बददजों मिलितों भ- विष्यतः । इदमशुद्धम् ।</p>
+<p>पुनरपि यदि बजबहो मिन्नो भवतस्तदा बददजावपि मिन्नो भ- विष्यतः । कृतः । यदि मिलितौ भवर्तस्तदा बजबहौ मिलितौ भविष्यतः । इदमशुद्धम् । असादिष्टं समीचीनम् ॥</p>
+<p>अथ पञ्चदशं क्षेत्रम् ॥ १५ ॥</p>
+<p>यानि समकोणक्षेत्राणि भवन्ति तेषां भुजा यद्यङ्कसं- ज्ञाही भैवन्ति तदा तत्क्षेत्रमप्यङ्कसंज्ञाई भवति ।</p>
+<p>9. J. omits अस्माकम्. २. J. has त्रयोदशक्षेत्रोक्तद्वे रेखे. ३. चेतू J.</p>
+<p>यथा बजक्षेत्रं कल्पितम् । अबअजो तस्य भुजौ कल्पितौ । अब्भुजोपरि बदं समकोणसम- चतुर्भुजं क्षेत्रं कार्यम् । इदमङ्क- संज्ञाई भविष्यति । क्षेत्रं चानेन मिलितमस्ति। कुतः । अजम् अद- तल्येन अबेन मिलितमस्ति । त- सात क्षेत्रमप्यङ्कसंज्ञाईं भविष्यति । इद्मेवासाकमिष्टम् ॥</p>
+<p>अथ षोडशं क्षेत्रम् ॥ १६ ॥</p>
+<p>यद्यङ्कसंज्ञाईभुजोपर्यङ्कसंज्ञाईं क्षेत्रं भवति तैदा द्विती- यभुजोऽप्यङ्कसंज्ञाहों भविष्यति ।</p>
+<p>यथा अबभुजोपरि बजक्षेत्रं कल्पितम् । अजभुज उत्पन्नः । तत्र अबोपरि बदसमकोणसमचत्रभुजं कार्यम् । तसादिदं बजक्षेत्रेण मिलितं भविष्यति । कृतः । उभयोरङ्कसंज्ञार्ह- लात्।तसात दअम् अबत्रल्यम् अजेन मिलितं भविष्यति। तसात् अजम् अङ्ग- संज्ञाईं भविष्यति । इदमसदिष्टम् । अस्य क्षेत्रं पूर्वोक्तवदुस्ति ॥</p>
+<p>अथ सप्तदशं क्षेत्रम् ॥ १७ ॥</p>
+<p>यत् क्षेत्रं चतुर्भिः कोणैः समकोणमस्ति तस्य यदि भुजौ भिन्नों भवतो भुजवर्गों च मिलितौ भवतस्तदा तत् क्षेत्रं करणीरूपं भविष्यति । तस्यैवै मध्यक्षेत्रसंज्ञा कृता । यस्या रेखाया वर्ग एतत्क्षेत्रतुल्यो भवति सापि करणीगतैव स्यात् । इयं रेखा मध्यरेखाभिधाना भवति ।<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">17</a></sup></p>
+<p>यथा क्षेत्रं बजम् । अबअजो भुजो भिन्नो कल्पितौ । पुनर अब्भुजोपरि</p>
+<p>बदसमकोण- समचतर्भजं क्षेत्रं कार्यम् । त- सादिदमङ्कसंज्ञाहे</p>
+<p>भविष्यति</p>
+<p>Via कल्पितक्षेत्राद्धिन्नं च पतिष्यति। रेखैयोर्भिन्नत्वात् । तसात क्षेत्रं करणीरूपं भविष्यति । एवं हि यस्या रेखाया वर्गः क्षेत्रतुल्यो भवति तदा सापि रेखा करणीरूपा भविष्यति । इद्मेवेष्टम् । पूर्ववत् क्षेत्रं कार्यम् ॥</p>
+<p>अथ मध्यरेखाः कदाचित मिथो मिलिता भवन्ति । यथा अबरेखा अङ्कसंज्ञाही कल्पिता । यस्य क्षेत्रस्यैकभुजः अजं भवति द्वितीयश्च अबेरखाचतुर्थांशतुल्यो भवति ततुक्षेत्रतुल्यो यस्या रेखाया</p>
+<p>वर्गो भवति सा रेखा मध्यरेखा भवति । सैव रेखा बजक्षेत्रतुल्यो यस्याः रेखाया वर्गों भविष्यति तया मिलिता भवति । कुतः । अनयो रेख- योर्वगौं रूपस्य चतुर्णों च निष्पत्तौ भविष्यतः । रूपं चत्वारः वर्गौ स्तः । कदाचिन्मध्यरेखा भिन्ना भवन्ति मिलितवर्गश्चि भवन्ति । कुतः । यस्या रेखाया वर्गस्ततक्षेत्रतल्यो भवति यस्य क्षेत्रस्यैको भूजः अजं दितीयश्च अबार्धतल्यो भवति तदा सा रेखा मध्या भवति । अस्या वर्गस्तद्रेखावर्गमिलितो भवति यस्या रेखाया वर्गी बजक्षेत्रतत्योऽस्ति । यतोऽनयोर्वगौं अवर्गाङ्कद्रयनिष्पत्तौ स्तः । कदाचित्ता मध्यरेखा भिन्ना तद्वर्गाश्च भिन्ना भवन्ति । कुतः । यस्या रेखाया वर्गस्तेन क्षेत्रेण तुत्यो भवति यस क्षेत्रस्यैकभुजः अबं द्वितीयभुजः अजरेखाया भिन्नो भवति तस्य वर्गोऽङ्कसंज्ञाहीं भवति सा रेखा मध्या भवति तद्रेखातो भिन्ना भविष्यति यस्या रेखाया वर्गो बजक्षेत्रतुल्यो भवति । यतोऽनयोर्वगौँ भिन्नौ भवतः ।<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">18</a></sup></p>
+<p>अथाष्टादशं क्षेत्रम् ॥ १८ ॥</p>
+<p>अङ्कसंज्ञाईरेखोपरि क्षेत्रं कार्यम् । मैध्यरेखावर्गतुल्यं क्षेत्रं चेन्द्रवति तदा तदुत्पन्नभुजः करणीरूपो भवति । तस्य वर्गो- ऽङ्कसंज्ञाहों भविष्यति ।</p>
+<p>यथा अं मध्यरेखा कल्पिता बजम् अङ्कसंज्ञाहरेखा कल्पिता। जदक्षे- त्रम् अवर्गतल्यं कल्पितम् । पैनर्य- स्य भुजौ भिन्नौ भवतोऽइसंज्ञाहौँ वगौँ च भवतस्ततक्षेत्रं हवं क- ल्पितम् । जदहवसमानक्षेत्रयो- र्बकोणझकोणौ समानौ स्तः तदा जबहझनिष्पत्तिझवबदनि- ष्पत्तितत्या भविष्यति। जबहझौ मिलितवर्गौ स्तः । तसात् झवबदावपि मिलितवर्गौ भविष्यतः । पुनर्ज- दक्षेत्रबदवर्गौ मिथो भिन्नौ स्तः । तसात् जबबदावपि मिथो भिन्नौ भविष्यतः । तसात् बद्वर्ग एवाङ्कसंज्ञाहीं जातः । इदमेवेष्टम् ॥</p>
+<p>अथैकोनविंशतितमं क्षेत्रम् ॥ १९ ॥</p>
+<p>मध्यरेखामिलिता रेखापि मध्या भवति ।</p>
+<p>यथा अं मध्यरेखा कल्पिता । एतन्मिलिता बरेखा कल्पिता । अ- इसंज्ञाईदजरेखोपरि तदे- खाद्वयवर्गतुल्यं दहक्षेत्रं द- झक्षेत्रं कार्यम् । एते क्षेत्रे मिलिते भविष्यतः । हजं</p>
+<p>192 जझेन मिलितं भविष्यति । हजस्य वर्गोऽइसंज्ञाहींऽस्ति।<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">19</a></sup> हजजदौ भिन्नौ स्तः । तसात् जझमप्येवमेव भविष्यति । तसात् दझं मध्यक्षेत्रं जातम् । इद्मेवेष्टम् ॥</p>
+<p>अथ विंशतितमं क्षेत्रम ॥ २० ॥</p>
+<p>हयोर्मध्ययोः क्षेत्रयोरन्तरं करणीरूपं भवति ।</p>
+<p>एको मध्यः आबः कल्पितः । द्वितीयो मध्यः आः कल्पितः । अन्तरं बं कल्पितम् । जदम् अङ्कसंज्ञाईं कल्पितम् । अस्योपरि अबsqrt{frac{37}{12}} sqrt{frac{37}{27}} sqrt{12} sqrt{27} त्रत्यं क्षेत्रं कार्यम् । अस्य द्वितीयो भुजो जहो भविष्यति । पुनर्द्वि- तीयक्षेत्रतुत्वं क्षेत्रं कार्यम् । तत्र जझं द्वितीयो भुजो भविष्यति । अनयोर्वर्गावङ्कसंज्ञाहों भविष्यतः । एतौ जदात् संकाशात् भिन्नौ भविष्यतः । हैवं क्षेत्रान्तरं भविष्यति । इदं च करणीरूपं भविष्यति । यदि करणीरूपं न भवति तदाङ्कसंज्ञाईं कल्पितम् । तदत्पन्नभुजो झहः अङ्कसंज्ञाहों भविष्यति । अस्य वर्गों जझवर्गश्चाङ्कसंज्ञाहोंऽस्ति । पुनर्ज- झझहयोर्भिन्नत्वात् जझझहयोर्घातोऽनयो रेखयोर्वर्गाद्भिन्नो भविष्यति। तसात् जझझहवगों जझझहयोद्विंगुणघाताद्भित्रौ भवतः । तसात् संपूर्णं मिलितं जहवर्गतुल्यं जझझहअङ्कसंज्ञाईवर्गयोभिन्नं भविष्यति । तसात तत्करणीरूपं भविष्यति । कल्पितं चाङ्कसंज्ञार्हम् । इदमर्झु- द्धम् । असदिष्टं समीचीनम् ॥<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">20</a></sup></p>
+<p>अथैकैविंशतितमं क्षेत्रम् ॥ २१ ॥</p>
+<p>तत्र तादृशमध्यरेखाद्वयोत्पादनं चिकीर्षितमस्ति ययोर्भ- ध्यरेखयोः केंवलं वर्गावेव मिलितो भवत एतो चाङ्कसं- ज्ञाईक्षेत्रभुजौ भवतः ।</p>
+<p>अथ प्रथमं दे रेखे अबसंज्ञे कल्पिते । अनयोर्वर्गावेव केवलमङ्कसं- ज्ञाहौँ भवतः । अनयोर्मध्ये जरेखा मध्य- निष्पत्तिरूपा कल्पिता । दरेखा चतर्थ्य-</p>
+<p>37৮ स्यां निष्पत्तौ कल्पिता । अबघातो जवर्गतल्यो मध्यक्षेत्रं भविष्यति । त- सात जं मध्यरेखा भविष्यति । अब- निष्पत्तिर्जदनिष्पत्तितुल्यास्ति । अबयोः केवलं वर्गौ मिलितौ स्तः । त- सात् जदयोरपि केवलं वर्गौ मिलिंध्यतः । दोऽपि मध्यरेखा भवि- ष्यति । जदयोर्घातो बवर्गतुल्योऽङ्कसंज्ञाहोऽस्ति । तसात् जदाविष्टे मध्ये रेखे जाते ॥</p>
+<p>अथ द्वाविंशतितमं क्षेत्रम् ॥ २२ ॥</p>
+<p>ये द्वे मध्ये रेखे केवलवर्गमिलिते मध्यक्षेत्रस्य द्वौ भूजौ भवतस्तादृशरेखाद्वयस्योत्पादनमिष्टमस्ति ।</p>
+<p>अबजास्तिस्रो रेखाः केवलवर्गमिलिताः कल्पिताः । अबयोर्मध्ये दरेखा मध्यनिष्पत्तौ कल्पिता । अजयोर्निष्पत्तित्तल्या दहनि-</p>
+<p>4/12.8 ष्पत्तिः कल्पिता । अदनिष्प-</p>
+<p>बढनिष्पत्तिर्जह- त्तितल्या</p>
+<p>भविष्यति निष्पत्तितल्या अबयोर्घातो दवर्गतुल्योऽस्ति । तसात् दुरेखा मध्या भविष्यति ।<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">21</a></sup> अजो केवलवर्गमिलितो स्तः । तसात दहावपि केवलवर्गमिलितो भवि- ष्यतः । तसात् हरेखा मध्यरेखादरेखायाः केवलवर्गमिलिता भवि- ष्यति । दहयोर्घातो बजयोर्घातेन तुल्योऽस्ति । तसात् दहाविष्टमध्य- रेखे भविष्यतः ।</p>
+<p>अथ त्रयोविंशतितमं क्षेत्रम् ॥ २३ ॥</p>
+<p>यस्य क्षेत्रस्य द्वौ भुजौ मध्यरेखे भवतस्तयोः केवलवर्गौ मिलितौ स्तस्तदा तत् क्षेत्रं केवलमङ्कर्सज्ञाईं भविष्यति मध्यसंज्ञकं भविष्यति ।</p>
+<p>बजनक्षेत्रस्य अबअजो हो मुजो च मध्यो कल्पितो । द्वयोर्भुजयो- रुपरि बदजहौ समकोण-</p>
+<p>√8 ∜s 437 ∜32 ब समचतर्भजौ कायौँ। झवरे- खाङ्कसंज्ञाही कल्पिता। तस्या उपरि बदबजजहक्षेत्राणां तुल्यं वतकलमनक्षेत्रत्रयं कार्यम् तत्र झततऌलना उत्पन्ना भुजा भविष्यन्ति । प्रत्येकं झतलनयोर्वगौं केवलमङ्कसंज्ञाहौं सः । एतौ च मिलितरेखारूपौ स्तः । अबअजवर्गयोर्मिलितत्वात् । बदक्षेत्रबजक्षे- त्रयोर्निष्पत्तिर्दअअजनिष्पत्तितुत्यास्ति । बअअहयोरपि निष्पत्तितु- ल्यास्ति । तदा बजक्षेत्रजहक्षेत्रयोरपि निष्पत्तितुल्या भैविष्यति । तसात वतकलमनानि त्रीणि क्षेत्राणि झततललनासिसो रेखाश्चे- कनिष्पत्तौ भविष्यन्ति । झतलनयोर्घातस्तलवर्गतुल्यो भविष्यति । झतलनयोर्घातो झतवर्गेण मिलितोऽस्ति । तस्मात् तलवर्गोऽङ्कसंज्ञाहों भविष्यति । यदि तलं झवमिलितं भवति तदा कलकेत्रतुल्यं वजक्षेत्रमङ्कसंज्ञाईं भविष्यति । यदि तऌरेखा झवरेखातो भिन्ना भवति तदा तत् मध्यक्षेत्रं भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ चतुर्विंशतितमं क्षेत्रम् ॥ २४ ॥</p>
+<p>तत्र तादशरेखाद्वयस्योत्पादनमिष्टमस्ति ययोः केवलवर्गा- वङ्कसंज्ञाहौँ मिलितौ भवतोऽधिकरेखावर्गो लघुरेखावर्गस्य महद्रेखामिलितान्यरेखावर्गस्य च योगेन तुल्यो भवेतु तथो- त्पादनमिष्टमस्ति ।</p>
+<p>तदा द्रावङ्कवर्गराशी कल्प्यौ ययोरन्तरं वर्गो न भवति। तौ अब- बजो वर्गी कल्पितो । पुनर्दहरेखाङ्कसंज्ञार्हा कल्पिता । अस्योपरि दझहं वृत्तार्धं कार्यम् । तत्र दहवर्गदझव- गेयोर्निष्पत्तिः अबअजनिष्पत्तितुल्या कल्पि- ता । तसात् दहदझौ इष्टरेखे भविष्यतः ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>दझं पूर्णज्या कल्पिता । हझरेखा संयो- ज्या । तत्र दैहवर्गदझवर्गयोार्नेष्पत्तिर्द्वयोर- इर्योनिष्पत्तित्रल्यास्ति । वर्गराश्योनिष्पत्तौ न स्तः । तस्मादेतद्रेखाद्वयं केवलमिलितवर्गो भविष्यति । पुनर्दहरेखावर्गोऽङ्कसंज्ञाहोंऽस्ति सात् दझमप्येवं भविष्यति । पुनर्दहवर्गों दझवर्गहझवर्गयोगतुल्यो- ऽस्ति । तदा दहवर्गस्य हझवर्गेण निष्पत्तिस्तथा भविष्यति यथा अव- बजाङ्कवर्गराश्योर्निष्पत्तितुल्या भविष्यति । तसात् हझं दहेन मि- लितं भविष्यति । कुतः । यतोऽनयोर्वर्गौ द्वयोरङ्कयोर्वर्गयोर्निष्पत्तौ स्तः । तसाहे रेखे इष्टे जाते ॥</p>
+<p>अथ पञ्चविंशतितमं क्षेत्रम् ॥ २५ ॥</p>
+<p>तादृशरेखाद्वयस्योत्पादनमिष्टमस्ति ययोर्वर्गावङ्कसंज्ञाहौँ भवतः पुनः केवलवर्गौ मिलितौ यथा भवतः । पुनर्बृहद्रेखा- वर्गो लघुरेखावर्गस्य महद्रेखाभिन्नान्यरेखावर्गस्य च योगेन तुल्यो भवति ।<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">22</a></sup></p>
+<p>ययोर्वगराज्योयोंगो वर्गों न भवति तौ अजबजौ राज्ञी कल्पितौ। पुनर्दहरेखा अङ्कसंज्ञार्हा कल्पिता। रोषमुपरि- तनक्षेत्रोक्तवत कार्य यथा दझरेखोत्पन्ना भ- वति । तसात् दहदझरेखे इष्टे भविष्यतः । कतः । अनयोर्वगौं अबअजाङ्कयोर्निष्पत्तौ स्तः । सा निष्पत्तिर्वर्गनिष्पत्तिसदृशी नास्ति । तसात्तो केवलवर्गमिलितौ भविष्यतः । दहम् अङ्कसंज्ञाईमस्ति । तसात् दझवर्गोऽङ्कसंज्ञाहों भविष्यति । अबबज- योर्निष्पत्तिर्वर्गद्वयनिष्पत्तिनीस्ति । दहृहझवर्गौ तस्यां निष्पत्तौ स्तः । तसात् दहवर्गो दझवर्गस्य तदेखाभिन्नान्यरेखावर्गस्य च योगेन तु- ल्योऽस्ति। यथेष्टं कल्पितं तथा सिद्धम् । अस्य क्षेत्रमुपरितनवद्वोध्यम् ॥</p>
+<p>अथ षडविंशतितमं क्षेत्रम् ॥ २६ ॥</p>
+<p>अत्र तथा मध्यरेखाद्वयोत्पादनमिष्टमस्ति ययोर्वगौं केव- लमिलितौ भवतः । रेखे चाङ्कसंज्ञाहैंकक्षेत्रस्य भुजौ भवतः । पुनरधिकरेखावर्गो लघुरेखावर्गस्य मिलितान्यरेखावर्गस्य च योगेन तुल्यो भवति।</p>
+<p>अबरेखे तथा कल्पिते यथा अवर्गो बरेखावर्गस्य अरेखामिलितान्य- रेखावर्गस्य च योगेन तुल्यो भवति । अनयो- र्मध्ये एका रेखा मध्यनिष्पत्तौ निष्कास्या।सा जरेखा कल्प्या। एताभ्योऽन्या चतुर्थी अस्यां निष्पत्तौ निष्कास्या । सा दरेखा कल्पिता ।</p>
+<p>ਫ਼ ਮ तत्र जदरेखे मध्यरेखे जाते । अनयोर्वगौ केवलमिलितौ भविष्यतोऽक्रसंज्ञाईक्षेत्रस्य च भुजौ भविष्यतः । अङ्कसं- ज्ञाईक्षेत्रस्य च सुजौ भविष्यतः । अनयोर्जवर्गो दवर्गजमिलितरेखा-<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">23</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">24</a></sup> वर्गोक्तवर्गयोगतुल्यो भविष्यति । यत एतौ अबयोर्निष्पत्तौ स्तः । इदमेवेष्टम् ॥</p>
+<p>अथ सप्तविंशतितमं क्षेत्रम् ॥ २७ ॥</p>
+<p>तत्र तथा मध्यरेखाद्रयमिष्टमस्ति ययोर्वगौं केवलमिलिनौ स्तोऽङ्कसंज्ञाईक्षेत्रस्य भुजौ स्तः । अधिकरेखावर्गो लघुरेखा- वर्गस्य बहद्रेखाभिन्नरेखावर्गस्य च योगेन तुल्यो भवति ।</p>
+<p>पुनर् अबरेखे तथा कल्प्ये यथा अवर्गो बवर्गस्य अरेखाभिन्नान्य- रेखावर्गस्य च योगेन तुल्यो भवति । रोषं पूर्वीक्तवत् ज्ञेयं ॥</p>
+<p>अथाष्टाविंशतितमं क्षेत्रम् ॥ २८ ॥</p>
+<p>तत्र तथा मध्यरेखाद्वयोत्पादनमिष्टमस्ति यथा द्वे मध्यरेखे केवलवर्गमिलिते मध्यक्षेत्रस्य च मुजौ भवतोऽधिकरेखा- वर्गों लघुरेखावर्गस्य च महद्रेखामिलितान्यरेखावर्गस्य च यो- गेन तुल्यो भवति।</p>
+<p>अबजासिस्रो रेखास्तथा कल्प्या यथा अवर्गो जैवर्गस्य अरेखा- मिलितान्यरेखावर्गस्य च योगेन तुल्यो भ- वति । अबमध्ये दरेखा मध्यनिष्पत्तौ क-</p>
+<p>√48₹⁄22683 ल्पनीया । पुनर्हरेखान्या तथा तुल्या यथा दहनिष्पत्तिः अजनिष्पत्तितुल्या भवति3। तसात दहौ इष्टमध्यरेखे भविष्यतः ॥</p>
+<p>अथोनत्रिंशत्तमं क्षेत्रम् ॥ २९ ॥</p>
+<p>द्वे मर्ध्यरेखे केवलवर्गमिलिते मध्यक्षेत्रभुजौ यथा भवत- स्तथा कल्पनीये । पुनरधिकरेखावर्गो ऌघुरेखावर्गस्य बृह- देखाभिन्नान्यरेखावर्गस्य च योगेन तुँल्यो यथा भवति ।<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">25</a></sup></p>
+<p>अस्य प्रकारस्त्वनन्तरोक्तक्षेत्रवत् ज्ञेयः । विशेषस्त</p>
+<p>अवर्गो जवर्गस्य अरेखाभिन्नान्यरेखावर्गस्य च योगेन तुल्योऽस्ति ॥</p>
+<p>अथ त्रिंशत्तमं क्षेत्रम् ॥ ३० ॥</p>
+<p>तादशरेखाद्वयोत्पादनमिष्टमस्ति ययोरेखयोर्वगौं मिथो भिन्नो स्तो वर्गयोगश्चाङ्कसंज्ञाहों भवति रेखयोर्घातो द्विगुणो मध्यक्षेत्रं भवति ।</p>
+<p>पनर अबबजा हे रेखे कल्पिते । तत्र अबवर्गो बजवर्गस अबरे- खाभिन्नान्यरेखावर्गस्य च योगेन तुल्यो भवति । अबरेखोपरि अझब- वृत्ताद्वे कार्यम् । बजवर्गस्य चतुर्थौशतुल्यं क्षेत्रम् अबरेखाखण्डोपरि तथा कार्यै शेषखण्डस्य क्षेत्रं यैथा वर्गरूपं भैवेत् । अस्या अंबरेखाया हचिह्नोपरि विभागद्वयं भविष्यति ।</p>
+<p>पुनईचिहात् हझलम्बो निष्कासः । पुनर् अझझबरेखे संयोज्ये । एते इष्टरेखे भविष्यतः । कुतः । अझझबयोर्निष्पत्तिः अहहझयो- निष्पत्तितुल्यास्ति । हझहबयोरपि निष्पत्तितुल्यास्ति । तसात अझ- झबवर्गनिष्पत्तिः अहहबभिन्नरे- खयोर्निष्पत्तेस्तल्यास्तीति सात् अझझबयोर्वगौं भिन्नौ भविष्यतः । अनयोर्वगौं अबअङ्कसंज्ञा- हेवर्गेण समानौ स्तः । तस्मादनयोर्वर्गयोगोऽप्यङ्कसंज्ञार्हो भविष्यति । अहहबयोर्घातो हझवर्गतुल्योऽस्ति । बदवर्गस्य तुल्य आसीत् । बदवर्गश्च बजवर्गचतुर्थांशोऽस्ति । तसात् हझवर्गो बदवर्गसमानो भविष्यति । पुनर् अबअझयोर्निष्पत्तिझेबझहयोर्निष्पत्तितुल्यास्ति ।</p>
+<p>9 J. has तत्र in the beginning. २ A and J. have यथा after कार्य. 3 Omitted in A and J. in which it is used before. ४ भवति A., J. ५ रेखया J. ६ कारेष्यति D. तसात् अझझबघातः अबबद्घाततुल्यो भविष्यति । तसात अझ- झबद्रिगुणघातः अबबजमध्यक्षेत्रेण समानो भविष्यति । इदमेवा- साकमिष्टम् ॥</p>
+<p>अथैकत्रिंशत्तमं क्षेत्रम् ॥ ३१ ॥</p>
+<p>तत्र तादृशरेखाद्वयस्योत्पादनमिष्टं ययो रेखयोर्वगौं भिन्नौ भैवतो वर्गयोगश्च मध्यक्षेत्रं भवति । तयोर्घातो द्विगुणो- ऽङ्कसंज्ञाहों भवति ।</p>
+<p>तत्र तथा मध्यरेखे अबबजे कल्पिते । अनयोर्वगौं केवलमिलितौ । एतावङ्कसंज्ञाईक्षेत्रस्य भुजो भवतः । एकस्या वर्गो द्वितीयरेखावर्गस्य तदन्यभिन्नरेखावर्गस्य च योगेन समानो भवति तथा कल्पनीयः । पुनरनयो रेखयोरुपरि पूर्वोक्त- प्रकारेण तथा क्षेत्रं कार्यं यथा अझझबे इष्टरेखे उत्पन्ने भवतः । अनयोर्वगौं अहहबभिन्नरेखावर्गनिष्पत्तौ सतसाद्विन्नौ जातौ । अन- योर्वर्गयोगो मध्यक्षेत्रं कुतो जातम् । यतोऽनयोर्वर्गौ अबमध्यवर्गयो- स्तत्यौ स्तः । अनयोर्द्विगुणो घातोऽङ्कसंज्ञार्हः कथम् । अबबजघातक्षे- त्रस्राङ्कसंज्ञॉर्हस्य तुल्यत्वात् । इदमेवेष्टं । क्षेत्रमुपरितनवत् ॥</p>
+<p>अथ द्वाविंशतितमं क्षेत्रम् ॥ ३२ ॥</p>
+<p>तत्र तादृशरेखाद्वयोत्पादनमिष्टं ययोर्वगौं भिन्नौ सः तयोर्वर्गयोगो मध्यक्षेत्रं भवति । तयोर्द्विगुणो घातो द्विगुण- प्रथममध्यक्षेत्रं भवति । तयोद्दिंगुणो घातो द्विगुणप्रथममध्य-<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">26</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">27</a></sup><sup id="fnref:p99-3"><a class="footnote-ref" href="#fn:p99-3">28</a></sup></p>
+<p>तत्र दे मध्यरेखे अबबजे कल्पिते । अनयोर्वगौं केवलमिलितौ भ- वतः । रेखे च मध्यक्षेत्रस्य अजौ भवतः । एकस्या वर्गो द्वितीयरेखा- वर्गस्य प्रथमरेखाभिन्नान्यरेखाव- र्गस्य च योगेन तुल्यो भैवतीति केल्पिते । अनयोरुपरितनप्रकारे- णैव अझबझे इष्टरेखे उत्पाचे । अनयोर्वगौं भिन्नौ भवतः । अन- योर्योगो मध्यक्षेत्रतुल्यो भवतीति पूर्वोक्तप्रकारेणैव ज्ञेयः । अनयोः अझबझयोर्द्विगुणो घातो मध्यक्षेत्रम् । कुतः । अबबजघातमध्यक्षे- त्रतुत्वोऽस्ति । ततो मध्यक्षेत्रं प्रथममध्यक्षेत्रात भिन्नं कुतोऽस्ति । यस्मा- दबबजो भिन्नो स्तः । अनयोर्भिन्नत्वात् । अबवर्गः अबबजघातश्च भिन्नो भविष्यति । इदमेवेष्टम् । क्षेत्रं पूर्ववत् ॥</p>
+<p>अथ त्रयस्त्रिंशत्तमं क्षेत्रम् ॥ ३३ ॥</p>
+<p>ययोभिन्नरेखयोर्वर्गावङ्कर्सज्ञाहौं भँवतस्तयोयोंगतुल्या रेखा सा करणीगता भविष्यति । इयं रेखा योगजाख्योच्यते ।</p>
+<p>यथा अजरेखा अबबजयोगोत्पन्ना करणीरूपा भवति । तयो- दिंगणघातोऽङ्कसंज्ञाईवर्गयोगात्।</p>
+<p>नंज भिन्नो भविष्यति । अनयोर्भिन्न- त्वात् । तसात् अस्य अजस्य वर्गो द्वाभ्यां वर्गाभ्यां भिन्नो भविष्यति । तसादियं करणीगता भविष्यति ॥</p>
+<p>अथ चतुस्त्रिंशत्तमं क्षेत्रम् ॥ ३४ ॥</p>
+<p>ययोर्मध्यरेखयोः केवलवर्गौं मिलितौ भवतोऽङ्कसंज्ञाईक्षे- त्रस्य द्वौ भुजौ भवतस्तयो रेखयोयोंगतुल्या या रेखा भवति सा करणीरूपा भविष्यति । इयं प्रथममध्ययोगरेखोच्यते ।<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">29</a></sup></p>
+<p>यथा अबबजयोगोत्पन्ना अजरेखा करणीरूपास्ति । अनयोर्भि- न्नत्वाद्नयोर्द्विगुणघातोऽप्यनयोर्वर्ग- योगात् भिन्नो भविष्यति । तसात् रेखावर्गो द्विगुणघाताद्भिन्नो भविष्यति। तसादियं करणीरूपा भविष्यति॥</p>
+<p>अथ पश्चत्रिंशत्तमं क्षेत्रम् ॥ ३५ ॥</p>
+<p>ये मध्यरेखे केवलवर्गमिलिते मध्यक्षेत्रस्य भुजरूपे सास्तदा तयोयोंगतुल्या या रेखा सा करणीरूपा भविष्यति । इयं च द्वितीयमध्ययोगरेखासंज्ञा ज्ञेया।</p>
+<p>अजरेखा</p>
+<p>अबबजयोगोत्पन्नास्ति । दहरेखाइसंज्ञाही</p>
+<p>यथा कल्पिता । अस्या उपरि अबवर्गबजवर्गयो- गतुल्यं दझक्षेत्रं कार्यम् । द्वयोर्द्विगुणघात- तुल्यं झतक्षेत्रं च कार्यम् । तदैते भिन्ने भविष्यतः । रेखयोर्भिन्नत्वात् । तसात् दववतरेखे भिन्ने भविष्यतः । अनयोर्वर्गा- वङ्कसंज्ञाहें। भविष्यतः । तस्मात् दतं योग- रेखा भविष्यति । दहम् अङ्कसंज्ञाईरेखा भ- विष्यति । तसात् हतक्षेत्रं करणीरूपं भविष्यति। तसात् अज्ञरेखा क- रणीरूपा भविष्यति ।</p>
+<p>अंथ षट्त्रिंशत्तमं क्षेत्रम् ॥ ३६ ॥</p>
+<p>यदि द्वयो रेखयोर्वगौं भिन्नौ भवतो वर्गयोगश्चाङ्कसंज्ञाहों भवति तयोद्धिंगुणघातो मध्यक्षेत्रसंज्ञको भवति तद्योगतुल्या<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">30</a></sup></p>
+<p>अध संप्तत्रिंशत्तमं क्षेत्रम् ॥ ३७ ॥</p>
+<p>ययो रेखयोर्वगौं भिन्नों भवतो वर्गयोगश्च मध्यक्षेत्रं भ- वति द्विगणघातोऽङ्कसंज्ञाहों भवति तद्वेखाद्वययोगतुल्या या रेखा भवति सा करणीगता भविष्यति । अस्या वर्गो- sङ्संज्ञाईरेखामध्यरेखयोर्वर्गयोगतुल्योऽस्ति ।</p>
+<p>यथा अबबजयोगोत्पन्ना अजरेखास्ति । अस्याः क्षेत्रं विचारश्च पूर्ववत ज्ञेयम् ।</p>
+<p>अथौष्टत्रिंशत्तमं क्षेत्रम् ॥ ३८ ॥</p>
+<p>ययोर्वगौं भिन्नौ भवतो वर्गयोगश्च मध्यक्षेत्रं भवति तद्धि- गणितघातो मध्यक्षेत्रं भवत्यनयोर्वर्गयोगमध्यक्षेत्रं</p>
+<p>दिग- णघातमध्यक्षेत्राझिन्नं भवति तदा तयो रेखयोयोंगतुल्या या रेखा भवति सा करणीरूँपा भवति । अस्या वर्गों मध्यरेखा- द्वयवर्गयोगतुल्यो भवति ।</p>
+<p>यथा अजरेखा अबबजयोगोत्पनास्ति । अस्या विचारः क्षेत्रं च पूर्वोक्तवत् ज्ञेयम् ॥</p>
+<p>अधैकोनचत्वारिंशत्तमं क्षेत्रम् ॥ ३९ ॥</p>
+<p>योगरेखाया योज्यखण्डे एकचिह्ने भवतः ।</p>
+<p>र्यचन्यसिंश्चिह्ने भवतस्तदा तचिह्नं दं कल्पितम् । अबबज- वर्गयोगअददजवर्गयोगान्तरमिँदमङ्कसंज्ञाईरूपम् । द्विगुणअबवज- धातद्विगुणअददजघातयोरन्तरं</p>
+<p>द्ध-</p>
+<p>दं बं</p>
+<p>ন্জ योर्मध्ययोरन्तररूपमस्ति । तसादन्तर- मङ्कसंज्ञाहें करणीरूपं च भविष्यति । इदमग्रुद्धम् । इष्टं समीचीनम् ॥<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">31</a></sup></p>
+<p>अथ चत्वारिंशत्तमं क्षेत्रम् ॥ ४० ॥</p>
+<p>प्रथममध्ययोगरेखाया अपि योज्यखण्डे एकचिहे अवतो नान्यत्र ।</p>
+<p>यद्यन्यत्र भवतस्तदा कल्पितं दचिह्ने भवतः । तत्र अबबजयो- र्वगयोगस्य अददजयोरपि वर्गयोग- स्यान्तरं द्वयोर्मध्यमयोरन्तररूपं द्वयोः संज्ञाईयोरन्तररूपस्य अबबजद्विगुणघातअददजघातयोरन्तरस्य तुल्य- मस्ति । इदमशुद्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अधैकचत्वारिंशत्तमं क्षेत्रम् ॥ ४१ ॥</p>
+<p>द्वितीयमध्ययोगरेखाया योज्यखण्डे एकचिह्ने भवतः ।</p>
+<p>यद्यन्यत्र स्यात्तदा दचिहं कल्पितम् । तत्र हझरेखाइसंज्ञाही कल्पिता । अस्या उपरि अबबजयोर्वर्ग-</p>
+<p>द बल व योगतुल्यं झवक्षेत्रं कार्यम् । अनयोर्द्विगुण- घातत्रल्यं कतं क्षेत्रं कार्यम्। तसात् हक- रेखाया वचिह्नोपरि द्रौ विभागौ स्तः । तसादियं योगरेखा भविष्यति । पुन- ईझरेखोपरि अददजवर्गयोगत्रल्यं झल- क्षेत्रं कार्यम् । तत्र मकक्षेत्रं द्वयोर्घातयो- द्विंगुणतुल्यं भविष्यति । तसात् हकरेखाया छचिह्ने विभागद्वयं जातम् । इयं योगरेखा भविष्यति।इदमशुद्धम् । अस्मदिष्टं समीचीनम् ॥</p>
+<p>अथ द्विचत्वारिंशत्तमं क्षेत्रम् ॥ ४२ ॥</p>
+<p>अधिकरेखाया अप्येकचिहे एव खण्डद्वयं भविष्यति नान्यत्र</p>
+<p>यद्यन्यत्र भवति तदा दचिह्नं कल्पि- तम् । पूर्वोक्तप्रकारेणैवात्रानुपपत्तिर्ज्ञेया ॥</p>
+<p>সা০ ৭২</p>
+<p>अथ त्रिचत्वारिंशत्तमं क्षेत्रम् ॥ ४३ ॥</p>
+<p>अङ्कसंज्ञार्हरेखावर्गमध्यरेखावर्गयोगतुल्यो यस्या रेखाया वर्गो भवति तस्या अपि योज्यखण्डे एकचिहे भवतः ।</p>
+<p>यद्यन्यत्र भवतस्तदा दचिह्नं कल्पि- ar F तम् । पूर्वीक्तप्रकारेणात्राप्यनुपत्तिर्ज्ञेया ॥</p>
+<p>अथ चतुश्चत्वारिंशत्तमं क्षेत्रम् ॥ ४४ ॥</p>
+<p>द्वयोर्मध्यरेखयोर्वर्गयोगतुल्यो यस्या रेखाया वर्गो भवति तस्या रेखाया अपि योज्यखण्डे एकचिह्ने एव भविष्यतो नान्यत्र ।</p>
+<p>यदि भवतस्तदा दचिह्नं कल्पितम् ।</p>
+<p>ST I पुनः पूर्वोक्तप्रकारेणात्राप्यनुपपत्तिईया ॥</p>
+<p>अथ शेषक्षेत्राणां परिभाषा प्रथमं लिख्यते ॥</p>
+<p>योगरेखाया महत्खण्डवर्गो ऌघुखण्डवर्गस्य बृहद्रेखामिलितान्यरे- खावर्गस्य च योगेन तुल्यो भवति पुनर्महत्खण्डं चेदिष्टसंज्ञाईरेखामिलितं भवति तढा सा प्रथमयोगरेखोच्यते ।</p>
+<p>यदि तत्र लघुखण्डरेखावर्ग इष्टसंज्ञाईरेखामिलितो भवति तदा सा द्वितीययोगरेखाभिधा भवति ।</p>
+<p>यदि खण्डद्वयस्य वर्गी केवलाङ्कसंज्ञाहौँ भवतस्तदा तृतीययोगरेखा- संज्ञका भवति ।</p>
+<p>यदि महत्खण्डवर्गो ऌघुखण्डवर्गस्य महत्खण्डभिन्नान्यरेखावर्गस्य च योगेन तुल्यो भवति पुनर्महत्खण्डं चेदङ्कसंज्ञाईं स्यात्तदेयं चतुर्थी योग- संज्ञा रेखा भवति ।</p>
+<p>यदि च लघुखण्डमङ्कसंज्ञाईं भवति तदा पञ्चमी योगसंज्ञा रेखा भवति ।</p>
+<p>१. अङ्कसंज्ञाईमध्यरेखावर्गयोगतुल्यो J.</p>
+<p>यदि द्वे खण्डे केवलवर्गसंज्ञाहें भवतस्तदा षष्ठी योगसंज्ञा रेखा भवति ॥</p>
+<p>अथ पञ्चचत्वारिंशत्तमं क्षेत्रम् ॥ ४५ ॥</p>
+<p>तत्र प्रथमयोगरेखोत्पादनमिष्टमस्ति ।</p>
+<p>तत्र प्रथमं अरेखा इष्टसंज्ञाही कल्प्या । पुनस्तन्मिलिता बजरेखा कल्पिता । द्वौ वर्गराश्यक्नौ दहदझौ तथा कल्प्यौ यथाऽनयोरन्तरं झहं वर्गराशिने भवति । पुनर्बजवर्गजवव- र्गयोर्निष्पत्तिर्दहझहनिष्पत्तितुल्या क- ल्पिता । तसात् बवं प्रथमयोगरेखा भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>बर्जं महत्खण्डमङ्कर्सज्ञाईमस्ति । जवखण्डमसाद्वित्रमस्ति । केवलं मिलितवर्गों भवति । वर्गश्चाङ्कसंज्ञाहोंऽस्ति । बज्जवर्गजववर्गयोरन्तरं तवर्गतुल्यं भवतीति कल्पितम् । तसात् बजवर्गजवर्गयोरन्तरं तवर्ग- तुल्यं भवतीति कल्पितम् । यस्मात् बजवर्गतवर्गयोर्निष्पत्तिर्दहदझ- योर्निष्पत्तितुल्या भविष्यति । तसात् तं बजेन मिलितं भविष्यति । बजवगोंऽपि जबवर्गतवर्गयोगतुल्यो भविष्यति ।</p>
+<p>अथ षट्चत्वारिंशत्तमं क्षेत्रम् ॥ ४६ ॥</p>
+<p>तत्र द्वितीययोगरेखोत्पादनमिष्टमस्ति ।</p>
+<p>प्रथममिष्टसंज्ञाही अरेखा कल्पिता । तन्मिलिता जबरेखा कल्पि- ता । द्वावङ्को पूर्ववत् कल्प्यौ । जबज- ववर्गयोर्निष्पत्तिर्झहदहनिष्पत्तितुत्या क- व ---------------------------------</p>
+<p>हण्ण्यः झण्ट् भविष्यति ।</p>
+<p>१. कल्पितौ D.</p>
+<p>अस्योपपत्तिः ।</p>
+<p>जबं लघुखण्डमङ्कसंज्ञाईमस्ति । वजस्य केवलवर्गोऽङ्कसंज्ञाहोंऽस्ति । वजमहत्खण्डस्य वर्गो जबवर्गस्य बजमिलितरेखावर्गस्य च योगेन तुल्योऽस्ति । क्षेत्रं च पूर्ववत ज्ञेयम् ॥</p>
+<p>अथ सप्तचत्वारिंशत्तमं क्षेत्रम् ॥ ४७ ॥</p>
+<p>तत्र ततीययोगरेखोत्पादनमिष्टम ।</p>
+<p>तत्र प्रथंममिष्टसंज्ञार्हरेखा अकल्पिता । द्वौ वर्गराश्यक्की झवझतौ कल्पितौ । अनयोरन्तरं वर्तं यथा वर्गो न भवति तथा कार्यों । अन्याङ्को</p>
+<p>371-</p>
+<p>VIG हं कल्पितः । अयं वर्गराशिर्नास्ति । पुनरस्य निष्पत्तिवतेन वर्गराश्योर्निष्प- त्तिर्न भवेत्तथा कल्प्या। पुनर् अरे- खावर्गनिष्पत्तिर्बदवर्गेण तथा कल्प्या यथा हस्य निष्पत्तिर्झतेनास्ति । बदवर्गस्य निष्पतिर्दजवर्गेण तथास्ति यथा झतनिष्पत्तिर्वतेनास्ति । तसात् बजं तृतीययोगरेखा जाता ॥</p>
+<p>अस्योपपत्तिः ।</p>
+<p>बजखण्डे अरेखाभिन्ने स्तः । खण्डयोर्वर्गावङ्कसंज्ञाहीं स्तः । बदवर्गो दजरेखावर्गबदरेखामिलितकरेखावर्गयोगतुल्योऽस्ति । कुतः । वदवर्गः कवर्गश्च झतझवनिष्पत्तावस्ति ॥</p>
+<p>अथाष्टचत्वारिंशत्तमं क्षेत्रम् ॥ ४८ ॥</p>
+<p>तत्र चतुर्थयोगरेखोत्पादनमिष्टमस्ति ।<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">32</a></sup> राज्ञी तथा कल्प्यौ यथैतयो-</p>
+<p>व्य योंगो वर्गराशिन भवति । तसात बजवर्गी जववर्गवरेखाभिन्नत- वर्गयोर्थोगतुल्योऽस्ति । कुतः । यतो वजनर्गतनगौं दहदझयोर्निष्पत्ती स्तः ॥</p>
+<p>अथैकोनपञ्चाशत्तमं क्षेत्रम् ॥ ४९ ॥</p>
+<p>तत्र पञ्चमयोगरेखोत्पादनमिष्टमस्ति ।</p>
+<p>तत्र द्वितीययोगरेखोक्त-</p>
+<p>व्यः प्रकारोऽत्र कार्यः । परं च दहझहराशी चतुर्थयोगरेखो- क्तवत्कायौँ ।</p>
+<p>अथ पश्चाशत्तमं क्षेत्रम् ॥ ५० ॥</p>
+<p>तत्र षष्ठयोगरेखोत्पादनमिष्टम् ।</p>
+<p>तत्र द्वितीयरेखोक्तवत्प्र- कारः कार्यः । द्वावङ्कराशी चत्रर्थरेखोक्तवत्कायौँ । इद- मेवास्माकमिष्टम ॥</p>
+<p>अथैकपञ्चाशत्तमं क्षेत्रम् ॥ ५१ ॥</p>
+<p>तत्रैकक्षेत्रस्यैको भुजोऽङ्कसंज्ञाहों भवति द्वितीयभुजः प्रथमयोगरेखा भवति तत्र यस्या रेखाया वर्ग एतत्क्षेत्रफल- तल्यो भवति सा योगरेखा भवति ।</p>
+<p>यथा बजक्षेत्रम् । एक अङ्कसंज्ञार्हः अबभुजः । द्वितीयः प्रथम- योगरेखा अजभुजः । अजस्य द्चिहे द्वौ विभागौ कल्पनीयौ यथा अदं महत्त्वण्डं देजं न्यूनखण्डं च कल्पितं भवेत् ।</p>
+<p>पुनर्दजं हचिहेऽद्वितं कार्यम् । पुनर्दहवर्गो दजवर्गचतुर्थांशतुल्यः</p>
+<p>9. दर्ज च न्यूनखण्डं J. अदस्पैकखण्डो- परि तथा कार्यो यथा रोषखण्ड- क्षेत्रं वर्गतुल्यम- वज्ञिष्यते । त- सात अदरेखा- या झचिह्रोपरि खण्डद्वयं भविष्यति । अझझदौ मिलितौ भविष्यतः । पुनर्झवदतह- करेखा अबरेखायाः समानान्तराः कार्याः । पुनर् अवक्षेत्रतुल्यं सन- क्षेत्रं समकोणसमचतुर्भुजं कार्यम् । वद्क्षेत्रतुल्यं मनं समकोणसम- चतुर्भुजं क्षेत्रं कार्यम् । गखक्षेत्रं समकोणसमचतुर्भुजं संपूर्णं कार्यम्। सनसमकोणसमचतुर्भुजक्षेत्रस्य निष्पत्तिनगक्षेत्रेण सफफगनिष्पत्ति- रूपा फननछनिष्पत्तिरूपनगनमक्षेत्रनिष्पत्तितुल्यास्ति । तदा नगक्षेत्रं सनक्षेत्रनमक्षेत्रयोर्भध्ये एकनिष्पत्तौ पतिष्यति । तदा अववद्योर्भ- ध्येऽप्येकनिष्पत्तौ पतिष्यति । तहक्षेत्रं द्वयोर्भडेये एकनिष्पत्तावासीत् । कुतः । अझदहनिष्पत्तिर्दहझदनिष्पत्तितुल्यास्ति । तसात् नगतहौ समानौ भविष्यतः । तसात् वर्जं गखतुल्यं भविष्यति । तसादस्य भुजो योगरेखा भविष्यति । कुतः । अझझदौ अदेन मिलितावद्भ- संज्ञाहीं सः । तसात् अववदौ सननमतुल्यावद्वसंज्ञाहीं भविष्यतः । तसात् सफफगवर्गावइसंज्ञाहौँ भविष्यतः । पुनर् अववदौ अङ्क- संज्ञाहें। तहहल्रमध्यक्षेत्राभ्यां भिन्नो स्तः । तसात् सननगौ भिन्नो भविष्यतः । तैंसात् सफफगौ भिन्नौ भविष्यतः । तसात् बजतुत्यो यस्या रेखाया वर्गः सा सगरेखा योगरेखा भविष्यति ॥</p>
+<p>अथ द्विपञ्चाशत्तमं क्षेत्रम् ॥ ५२ ॥</p>
+<p>यस्य क्षेत्रस्यैको मुजोऽङ्कसंज्ञाहों भवति द्वितीयो मुजो</p>
+<p>१. °क्षेत्रस्य J. २. °र्मध्येऽप्येकनि° J. ३. °र्मध्येऽप्येकनि° J. ४. तस्मात सगं योगरेखा भविष्यति । D., K. द्वितीययोगरेखा भवति यस्या रेखाया वर्ग एतत्क्षेत्रतृल्यां भवति सा प्रथममध्ययोगरेखा भविष्यति ।</p>
+<p>यथा बजक्षेत्रम्</p>
+<p>স্থ अबम् अङ्कसंज्ञाहों मजः अजं द्विती- ययोगरेखाभुजश्च कल्प्यः ।</p>
+<p>क ते</p>
+<p>उपरितनप्रकारवत्कार्यम् । परं च अवक्षेत्रवदक्षेत्रे मिथो मिछिते ं मध्यक्षेत्रे भविष्यतः । अतमध्यक्षेत्रेण च मिलिते भविष्यतः । दककजौ अङ्कसंज्ञाईक्षेत्रे भविष्यतः । तस्मात् सनमनौ मिलितमध्यक्षेत्रे भवि- ष्यतः । नगनखक्षेत्रे अङ्कसंज्ञाहें भविष्यतः । तस्मात् सफफगौ केव- लमध्यमिलितवर्गौ अङ्कसंज्ञाईनगक्षेत्रस्य भुजौ भविष्यतः । तस्मात् सगरेखा प्रथममध्ययोगरेखा भविष्यति ॥</p>
+<p>अथ त्रिपश्चाशत्तमं क्षेत्रम् ॥ ५३ ॥</p>
+<p>एकक्षेत्रस्यैको भुजोऽङ्कसंज्ञाईरेखा द्वितीयभुजश्च तृतीय- योगरेखा भैवति तदा यस्या रेखाया वर्ग एतत्क्षेत्रतुल्यो भवति सा द्वितीयमध्ययोगरेखा भविष्यति ।</p>
+<p>तैत्र क्षेत्रं द्वी भुजौ चोपरितनोक्तवत्कल्प्यं तदक्तवत् । कार्यं च । परंच अववद- क्षेत्रे मध्यमिलिते भविष्यतः । ककजौ च मध्यौ भविष्यतः । अतं च तजादिनं भ- विष्यति । तसात् सननमक्षेत्रे मध्यमिलिते भविष्यतः । नगनख- क्षेत्रे च मध्यभिन्ने भविष्यतः । तस्मात् सफफगे मध्यकेवलवर्गमि- लिते भुजौ नगमध्यक्षेत्रस भविष्यतः । तसात् सगं द्वितीयमध्ययो- गरेखा भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ चतुःपञ्चाशत्तमं क्षेत्रम् ॥ ५४ ॥</p>
+<p>एकक्षेत्रस्यैको भुजोऽङ्कसंज्ञाहों द्वितीयो भुजश्चेतुर्था यो- गरेखा । अस्य वर्गतुल्यो भुजोऽधिकरेखास्ति ।</p>
+<p>अस्य विचारः क्षेत्रं च पूर्ववत् ज्ञेयम् । विशेषस्तु अझझदौ भिन्नौ भविष्यत: । अतक्षेत्रं सनन-</p>
+<p>Per la मयोगतुल्यमङ्कसं- ज्ञाई भविष्यति । तजक्षेत्ररूपो न- गनखयोगो मध्यो</p>
+<p>ন্দ भविष्यति । तसात् सफफगौ भिन्नवर्गौ भविष्यतः । द्वयोर्वर्गयो- गोऽइसंज्ञाहों भविष्यति । द्विगुणघातो मध्यो भविष्यति । तसात् सगम् अधिकरेखा भविष्यति ॥</p>
+<p>अथ पद्यपञ्चारात्तमं क्षेत्रम् ॥ ५५ ॥</p>
+<p>क्षेत्रस्यैकभुजोऽङ्कसंज्ञाहों भविष्यति द्वितीयो पश्चमयोग- रेखा भवति । एँतत्तुल्यो यस्या रेखाया वर्गः सोऽङ्कसंज्ञाई- रेखावर्गमध्यरेखावर्गयोगतुल्यो भवति ।</p>
+<p>अस्यापि प्रकारः क्षेत्रं च पूर्ववत् ज्ञेर्यंस् । परं चात्र अझझदौ</p>
+<p>9. J. drops मुजः. २. A. has चतुर्थयोगरेखा. ३. भविष्यति A., J. ४. एतत्क्षेत्रतुल्यों J. ५. विचारः J. ६. बोध्यम्. J. भिन्नौ भवतः। अतक्षेत्ररूपः सननमयोगो मध्यो भवति। तजक्षेत्ररूपो नगनखयो- गोऽइसंज्ञाहों भवति । तसात सफफगों भिन्नवर्गों भविष्यतः अनयोयोंगो मध्यो भैवति । द्विगुणघातोऽङ्कसंज्ञाहों भविष्यति । तसात् सगवगोंऽङ्कसंज्ञार्हमध्ययोगत्तत्यो भविष्यति ॥</p>
+<p>अथ षट्पञ्चाशत्तमं क्षेत्रम् ॥ ५६ ॥</p>
+<p>क्षेत्रस्यैकभुजोऽङ्कसंज्ञाहों भवति द्वितीयश्च षष्ठी योगरेखा भवति । अस्य तुल्यो वर्गों मध्यद्वयवर्गयोगतुल्यो भवति ।</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्ववत् । अपरम् अझझदौ भिन्नौ भ- विष्यतः । अत- क्षेत्ररूपसननमौ मध्यौ भवतः । तजक्षेत्ररूपनग- तावौ मध्यौ भ- वतः । पूर्वसात् मध्याद्भिन्नों भवतः । तस्मात् सफफगों भिन्नवर्गौं भवतः । अनयो- र्वर्गयोगो मध्यो भविष्यति । द्विगुणघातो मध्यो भविष्यति । प्रथमा- द्भिन्नश्च । तस्मात् सगवर्गो मध्यद्वययोगतुल्यो भविष्यति । ईंदमिष्टम् ॥</p>
+<p>अथ सप्तपञ्चाशत्तमं क्षेत्रम् ॥ ५७ ॥</p>
+<p>अङ्कसंज्ञाहरेखायां योगरेखावर्गतुब्यं क्षेत्रं भवति । तदा द्वितीयो भुजः प्रथमयोगरेखा भविष्यति ।</p>
+<p>9. भविष्यति J. २. भिन्नो वर्गी J. ३. इदमेवेष्टम् J.</p>
+<p>भा० १३ अबयोगरेखाया जचिह्ने द्वे खण्डे कल्पनीये । पुनर्दहअङ्कसंज्ञाई- रेखायां आखव- र्गतल्यं हझक्षेत्रं कल्प्यम् । तसात् ढहरेखाया द्रि- तीयो भुजः प्रथ- मयोगरेखा भवि- ष्यति । अजवर्गो हवक्षेत्रतुत्यो जबवर्गस्तकक्षेत्रतुत्यः कैल्प्यः । शेषं लझम् अजजबद्विगुणघाततुत्यमवशिष्यते । कझं मचिह्रोपरि अर्द्ध कार्यम् । पुनर्दहसमानान्तरा मनरेखा कार्या । तत्र अजजववर्गयो- गोऽङ्कसंज्ञाहोंऽस्ति । तसात् हकक्षेत्रमङ्कसंज्ञाईं अविष्यति । दकम् अङ्कसंज्ञीहमस्ति । दवं वकं मिलितं भविष्यति । अजजवघातो मध्योऽस्ति । तस्मात् लझं मध्यो भविष्यति । कझं केवलवगींकसंज्ञाहीं भविष्यति । दृहमिन्नो भविष्यति । अजजबवर्गयोगः</p>
+<p>अजजबद्रि- गुणघातादधिकोऽस्ति । तसात् दकं कझादधिकं भविष्यति । अज- ज्जबघातः अजजबवर्गयोर्मध्यनिष्पत्तिरस्ति । कनं दततकयोर्मध्यनि- ष्पत्तिर्भविष्यति । कमं द्ववकयोर्भध्यनिष्पत्तिर्भविष्यति ।</p>
+<p>पुनर्दवकमनिष्पत्तिः कमवकनिष्पत्तितुल्यास्ति । पुनः कझवर्गच- तुर्थांशरूपः कमवर्गो दके कार्यः । तदा दकं वचिह्रे मिलितविभागं भवति । तसात् दकवर्गः कझवर्गस्य मिलितान्यरेखावर्गस्य च योगेन तुल्यो भविष्यति । इदमिष्टम् ।</p>
+<p>अथाष्टपञ्चाशत्तमं क्षेत्रम्॥ ५८॥</p>
+<p>अङ्कसंज्ञाईरेखायां प्रथममध्ययोगरेखावर्गतुल्यं क्षेत्रं कार्यं तदा द्वितीयो भुजो द्वितीययोगरेखा भवति ।</p>
+<p>9. कार्य: A. २. अधितं A. ३. अस्ति A. ४. संज्ञाई भवति J.</p>
+<p>क्षेत्रं प्रकारश्च पूर्ववत् ज्ञेयः । अत्र हकं मध्यो भविष्यति । अज्ञ- जबवर्गयोगो हवतकरूपौ मध्यमिलि- तौ भवतः । कुतः । अजजवयोरङ्क- संज्ञाईत्वात् । तसात् दककझौ के- वलवर्गावङ्कसंज्ञाहौं भविष्यतः । कझम् अङ्कसंज्ञाईमस्ति । तसाद् दकवर्गः कझवर्गमिलितरेखावर्गयोर्योगतुल्यो भ-</p>
+<p>স্ফ विष्यति । कुतः । द्ववकयोर्मिलित- . त्वात् । तसाह्झं द्वितीययोगरेखा भविष्यति ॥</p>
+<p>अथैकोनषष्टितमं क्षेत्रम् ॥ ५९ ॥</p>
+<p>अङ्कसंज्ञार्हरेखायां द्वितीयमध्ययोगरेखावर्गतुल्यं</p>
+<p>क्षेत्रं कार्यं द्वितीयभुजस्तृतीययोगरेखा भविष्यति ।</p>
+<p>क्षेत्रं प्रकारश्च पूर्ववत्। परं हकम् अत्र मध्यो भविष्यति। यतः अज- जबवगौँ मध्यमिलितौ स्तः । लझं मध्यो हकाद्विन्नो भविष्यति । अ- जजबयोभिन्नत्वात्। तसात् दककझे वर्गावङ्कसंज्ञाहों भैविष्यतः । मिथो भिन्नौ दहादपि भिन्नौ भविष्यतः दकवर्गः कझमिलितरेखावर्गयोयोंग- तुल्यो भविष्यति । दववकयोर्मिल्लित- त्वात् । तस्मात् दझं तृतीया योगरेखा भविष्यति ॥</p>
+<p>अथ षष्टितमं क्षेत्रम् ॥ ६० ॥</p>
+<p>अङ्कसंज्ञाईरेखायामधिकरेखाया वर्गतुल्यं क्षेत्रं यद् भ- वति तदुत्पन्नो द्वितीयमुजश्चतुर्थी योगरेखा भवति ।</p>
+<p>9. J. omits भविष्यत:.</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्ववत्। परमत्र दववकौ भिन्नौ भविष्यतः। अजजबवर्गयोभिनत्वात् ।</p>
+<p>हकम् अङ्कसंज्ञाईमस्ति । कुतः ।</p>
+<p>अजज- वयोर्वर्गयोगस्याङ्कसंज्ञाईत्वात् ।</p>
+<p>लझं मध्यमस्ति । तसात् दककझयोर्वर्गा- वङ्कसंज्ञाहों भविष्यतः । दकम् अङ्कसं- ज्ञार्हमस्ति । अस्य वर्गः कझवर्गदक- भिन्नरेखावर्गयोर्थोगतुल्योऽस्ति । द्व- वकयोर्भिन्नत्वात् । तसाहझं चतुर्था योगरेखा भविष्यति ॥</p>
+<p>अथैकषष्टितमं क्षेत्रम् ॥ ६१ ॥</p>
+<p>अङ्कसंज्ञार्हरेखायामङ्कसंज्ञार्हरेखामध्ययोगवर्गतुल्यं</p>
+<p>क्षेत्रं यदा भवति तदा द्वितीयो भुजः पश्चमी योगरेखा भविष्यति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परमत्र द्ववकों मिन्नौ मविष्यतः । अजजबवर्गयोर्भिन्नत्वात्। हकं मध्यो भविष्यति। अजजबवर्गयोर्मध्यत्वात्। लझम् अङ्कसंज्ञाईं भविष्यति। तसात् दककझयोर्वर्गावङ्कसंज्ञाहौँ भविष्यतः। कझम् अङ्कसंज्ञाईमस्ति । दकवर्गः कझवर्गभिन्नरेखावर्गयोगत्रल्योऽस्ति दकवकयोर्भिन्नत्वात् ॥ तसात् दझं पञ्चमी योगरेखा भविष्यति ॥</p>
+<p>अथ द्विषष्टितमं क्षेत्रम् ॥ ६२ ॥</p>
+<p>अङ्कसंज्ञाईरेखायां द्वयोर्भध्ययोर्योगवर्गतुल्यं क्षेत्रं चेत् तदा द्वितीयोत्पन्नभुजः षष्ठी योगरेखा भविष्यति ।<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">33</a></sup></p>
+<p>प्रकारः क्षेत्रं च पूर्वोक्तवद्वोध्यम् । परमत्र दववकौ भिन्नौ भवि- ष्यतः । हकं मध्यं भविष्यति । लझं मध्यं भवति । हकात् भिन्नं च । तसात् द्ककझवगीवङ्कसंज्ञाहौँ भवि- ष्यतः । मिथो भिन्नौ भविष्यतः दहादपि भिन्नौ भविष्यतः । दकवर्गः कझवर्गभिन्नरेखावर्गयोगत्तल्यो भवि- ष्यति । तसात् दझं षष्ठी योगरेखा भविष्यति । इदमिष्टम् ॥</p>
+<p>अथ त्रिषष्टितमं क्षेत्रम् ॥ ६३ ॥</p>
+<p>योगरेखया या रेखा मिलितांस्ति सापि तादृश्येव योग- रेखा भवति ।</p>
+<p>यथा अबयोगरेखाया जचिहे योज्यविभागद्वयं कल्पितम् । तन्मि- लिता दहरेखा कल्पिता। पुनर् अबद- हनिष्पत्तितुल्या अजद्झनिष्पत्तिः के- ल्प्या । तदा जबझहों शेषों तस्यामेव निष्पत्तौ स्तः । प्रत्येकं अजजबौ दझझहाभ्यां मिलितौ स्तः । तथै- वाङ्कसंज्ञाहौं स्तः । अथवाऽनयोर्वगौं मिलिताङ्कसंज्ञाहौं स्तः । अजजजब- निष्पत्तिर्दझझहनिष्पत्तितुल्यास्ति । अजजजबौ भिन्नौ स्तः तसात दझझहावपि भिन्नौ भविष्यतः । यदि अजवर्गो जबवर्गअजमिलितरे- खावर्गयोगतुल्यो भवत्यथवा जबवर्गअजभिन्नरेखावर्गयोगतुल्यो भवति तदा दझवर्गो झहवर्गदझमिलितरेखावर्गयोगतुल्यो वा झहवर्गदझभि- न्नरेखावर्गयोगतुल्यो भविष्यति । तसात् अबं यादशी योगरेखा भवति दहमपि तथैव भविष्यति ॥</p>
+<p>) मिलिता भवति J. २ कल्पिता A. J.</p>
+<p>अथ चतुःषष्टितमं क्षेत्रम् ॥ ६४ ॥</p>
+<p>मध्ययोगरेखाया या रेखा मिलिता भवति सा ताइइयेव मध्ययोगरेखा भवति ।</p>
+<p>यथा अबं प्रथममध्ययोगरेखा वा द्वितीयमध्ययोगरेखास्ति । अस्या जचिहे द्वी विभागी कल्प्यी । तन्मि- लिता दहरेखा कल्पिता । पुनरु अम अबदहनिष्पत्तित्तव्या अजदझनि- द- ष्पत्तिः कल्प्या । जबझहनिष्पत्तिः कल्प्या । प्रत्येकं अजजवे दझझहाभ्यां मिलिते भविष्यतः । तथैव ्र मध्ये भविष्यतः । अजजबो भिन्नो स्तः । तसात् दझझहावपि भिन्नौ भविष्यतः । अजवर्गअजजबघातयोर्निष्पत्तिः अजजबनि- ष्पत्तिरूपा इयं दझवर्गदझझहघातनिष्पत्तितुल्यदझझहनिष्पत्ति- तुल्यास्ति । पुनर् अजवर्गदझवर्गयोर्निष्पत्तिः अजजबवातदझ- झहघातनिष्पत्तितुल्यास्ति । द्वौ वर्गौ मिलितौ स्तः । तस्मात घाता- वपि मिलितौ भविष्यतः । द्वौ वर्गावङ्कसंज्ञाहौं वा मध्यौ भवतः । तदा धातावपि अङ्कसंज्ञाहों वा मध्यों भवतः । आजयोर्मध्ये यादशी मध्यरेखा भवति दहमपि सैवै भविष्यति । क्षेत्रं च पूर्वोक्तवद्वोध्यम् ॥</p>
+<p>प्रकारान्तरम् ॥</p>
+<p>अरेखा प्रथममध्ययोगरेखा वा द्वितीयमध्यरेखा कल्पिता । तन्मि- लिता बरेखा कल्पिता । जदरेखा अङ्कसं- ज्ञाही कल्पिता। अस्यां दहक्षेत्रम् अव- गेतुल्यं कार्यम् । देझक्षेत्रं बवर्गतुल्यं च कार्यम् । तसात् जहं द्वितीययोगरेखा वा तृतीययोगरेखा भविष्यति । जझम् एतन्मिलितं भविष्यति । तसात् जझमपि<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">34</a></sup> ताहइयेव भविष्यति । दझतुत्यो यस्य वर्गः स प्रथममध्ययोगो</p>
+<p>द्रितीयमध्ययोगो वा भविष्यति । यथा अम् ॥</p>
+<p>अथ पञ्चषष्टितमं क्षेत्रम् ॥ ६५ ॥</p>
+<p>अधिकरेखातो या मिलिता रेखा भवति साप्यधिकरेखा।</p>
+<p>यथा अब अधिकरेखाया जचिह्ने विभागद्वयं कृतम् । दहं तस्या मिलिता कल्पिता । पुनर्दहरेखायां झचिह्ने तस्यामेव निष्पत्तौ विभागद्वयं कार्यम् । तत्र अजजबनिष्पत्तिर्दझ- • झहनिष्पत्तित्रल्या भविष्यति । अज- जबयोर्वगौं भिन्नौ स्तः । तसात् दझझहयोरपि वर्गौं भिन्नौ भविष्यतः । अजजबयोर्वर्गयोर्निष्पत्तिर्दझझहवर्गनिष्पत्तितुल्यास्ति ।</p>
+<p>अजजब- वर्गयोगनिष्पत्तिर्दझझहवर्गयोगनिष्पत्तिरस्ति । तस्मात योगस्य योगेन तथास्ति यथैकस्य द्वितीयेन । एको द्वितीयेन मिलितोऽस्ति । योगो यो- गेन मिलितो भविष्यति । अजजबवर्गयोगोऽङ्कसंज्ञाहोंऽस्ति । तसात दझझहवर्गयोगोऽप्यङ्कसंज्ञाहों भविष्यति । पुनरपि अजजबद्विगुणघातो मध्योऽस्ति । तसात् दझझहघातो द्विगुणस्तेन मिलितोऽपि मध्यो भविष्यति ॥</p>
+<p>पुनः प्रकारान्तरम् ॥</p>
+<p>अधिका रेखा अः कल्पिता। बं मिलितरेखा कल्पिता। अनयोर्व- गौँ जैदोपरि कायौँ । तसात् अवर्गात् द्वितीयो जहभुजोत्पन्नो भविष्यति । इयं चतुर्थी योगरे- खास्ति । जझं च तन्मिलितं भविष्यति । इदमपि तथैव भविष्यति । तसात् या रेखा दझवर्गतुल्या भवति साऽधिका भविष्यति ॥<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">35</a></sup></p>
+<p>अथ ६६ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञाईमध्ययोगतुल्यो यस्या रेखाया वर्गो भवति तन्मिलितरेखाया अपि वर्गोऽङ्कसंज्ञाईमध्ययोगतुल्यो भवति ।</p>
+<p>तस्य प्रकारः क्षेत्रं च पूर्ववत् बोध्यम् ॥</p>
+<p>अथ ६७ क्षेत्रम् ॥</p>
+<p>द्वयोर्मध्ययोर्थोगतुल्यो यस्या रेखाया वर्गोऽस्ति</p>
+<p>तस्या मिलितरेखाया वर्गोऽपि मध्ययोगतुल्यो भवति।</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्वोक्तवत् ज्ञेयम् । इद्मेवेष्टम् ॥</p>
+<p>अथ ६८ क्षेत्रम्॥</p>
+<p>यस्या रेखाया वर्गोऽङ्कसंज्ञाईक्षेत्रमध्यक्षेत्रयोगसमो भ- वति सा रेखा योगरेखा वा प्रथममध्ययोगरेखाथवाऽधि- करेखा भविष्यति वा अस्या वर्गोऽङ्कसंज्ञाईमध्ययोगतुल्यो भविष्यति ।</p>
+<p>यथा अबम् अङ्कसंज्ञाईक्षेत्रं जदं मध्यक्षेत्रं कल्पितम् । पुनईझम् अङ्कसंज्ञाईरेखा कल्पिता । अस्यां रेखायां हवक्षेत्रं वकक्षेत्रं तत्क्षेत्रद्वय- तुल्यं कार्यम् । तसादुत्पन्नो हतमुजो- sइसंज्ञाहों भविष्यति । तकं केवलव- गोंऽङ्कसंज्ञाहों भविष्यति । यदि हत- रेखा तकादधिका भवति पुनईत- वर्गः तकवर्गहतमिलितरेखावर्गयोग- तुल्यः स्यात्तदा हकरेखा प्रथमयोग- रेखा भविष्यति । यस्या रेखाया वर्गो<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">36</a></sup> भविष्यति । यदि हत्तवर्गः तकवर्गहतभिन्नरेखावर्गयोगतुंल्यः स्यात् तदा हकरेखा चतुर्थयोगरेखा भविष्यति । यस्या वर्गो झकक्षेत्रतल्यः स्यात साधिकरेखा भविष्यति ।</p>
+<p>यैदि तकरेखा हतरेखाँया अधिका स्यात् पुनस्तकवर्गो हतवेर्ग- तकमिलितरेखावर्गयोगतुँल्यः स्यात् तदा हकं द्वितीययोगरेखा भ- विष्यति । यस्या रेखाँया वर्गा झुँकक्षेत्रतुल्यः स्थात् सा प्रथममध्ययोग- रेखा भविष्यति । पुँनर्यदि तकवर्गेा हतवर्गतकभिन्नरेखावर्गयोगसँमेः स्यात् तदा हकरेखा पञ्चमी योगरेखा भविष्यति । यस्या वर्गो झैक- क्षेत्रसमः स्यात तस्या वर्गोऽङ्कसंज्ञार्हमध्ययोगसमः स्यात । इद- मेवेष्टम ॥</p>
+<p>अथ ६९ क्षेत्रम् ॥</p>
+<p>यस्या रेखाया वर्गी मिथो भिन्नयोर्मध्यक्षेत्रयोर्योगेन तुल्यो भवति तदा सा रेखा द्वितीयमध्ययोगरेखा भविष्यत्यथवा तस्या वर्गों मध्यद्वययोगतुल्यो भविष्यति ।</p>
+<p>दे मध्यक्षेत्रे अवजदे कल्प्ये । झहम् अङ्कसंज्ञाईरेखा कल्पिता । अस्या उपरि कल्पितक्षेत्रद्वयतुल्यं हव- क्षेत्रं वकक्षेत्रं च कार्यम् । तसाद- त्पन्नौ हततकभुजौ मिथो भिन्नौ भ- विष्यतः । हझयोरपि भिन्नौ भविष्यतः। अनयोर्वर्गावङ्कसंज्ञाहोँ</p>
+<p>भविष्यतः अनयोरधिकरेखावर्गी छघुरेखावर्गस्या- धिकरेखामिलितरेखाया</p>
+<p>वा भिन्नरे- खाया वर्गस्य योगेन तुल्यो भविष्यति ।<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">37</a></sup> हकं तृतीययोगरेखा वा षष्ठी योगरेखा भविष्यति । तद्रेखावर्ग एतत्- क्षेत्रतुत्य उपरितनोक्तरेखयोरन्यतराया वर्गो भविष्यति । क्षेत्रं च पूर्व- वह्रोध्यम् । इदमेवेष्टम् ॥</p>
+<p>अथ ७० क्षेत्रम् ॥</p>
+<p>ये द्वे रेखे भिन्ने भवतस्तयोः केवलवर्गावङ्कसंज्ञाहौं भवत- स्तत्रैकतुल्यं यदि द्वितीयात्पृथक्रियते तदा शेषं करणीरूपं भवति । इयमेवान्तररेखोच्यते ।</p>
+<p>यथा अबम् अजात् पृथक् कृतम् । रोषं बजं करणीरूपमवशिष्टम् । कुंतः । एते भिन्ने स्तः । अनयोर्वर्गावङ्कसं-<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">38</a></sup> दाऽनयोरन्तरं करणीरूपं भविष्यति । अस्याभिधानं द्विती- यमध्यान्तररेखेति ।</p>
+<p>यथा अबम् अजात् प्रथक् कृतं रोषं बर्जं करणीरूपं स्यात्। पुनर्द- हम् अङ्कसंज्ञार्हरेखा कल्पिता । अस्या उपरि अबअजवर्गयोगतुल्यं हतक्षेत्रं कार्यम् । अ- बअजधातद्विगुणतुल्यं हवक्षेत्रं कार्यम् । शेषं झतक्षेत्रं बजवर्गतुल्यमवशिष्यते । कुतः । अबअजयोर्भिन्नत्वात् । हतहवौ मध्यक्षेत्रे ् भिन्ने भविष्यतः । उत्पन्नौ दतदवभुजौ मिथो भिन्नो भविष्यतः । वर्गावद्धसंज्ञाहौँ भविष्यतः । तसात् वतम् अन्तररेखा भविष्यति । झतं करणीरूपमस्ति । तसात बजमपि करणीरूपं भविष्यति ॥</p>
+<p>अथ ७३ क्षेत्रम ॥</p>
+<p>तैयो रेखयोरन्तरं करणीरूपं भवति ययोभिन्नरेखयोर्वगौँ भिन्नौ स्तो वर्गयोगोऽङ्कसंज्ञाहों भवति द्विगुणघातश्च मध्य- क्षेत्रतुल्यो भवति । इयं न्यूनरेखोच्यते ।</p>
+<p>यथा अबम् अजात्प्रथक् कृतम् । रोषं बजं करणीरूपमवशिष्टम् । अस्य विचारः क्षेत्रं च पूर्ववत् बोध्यम् ॥</p>
+<p>अथ ७४ क्षेत्रम ॥</p>
+<p>द्वंयो रेखयोर्वगौं भिन्नौ स्तो वर्गयोगो मध्यक्षेत्रतुल्यो भवति द्विगुणघातश्चाङ्कसंज्ञाहों भवति । अनयोरन्तरं करणी- रूपं भवति । इयमङ्कर्सज्ञाईयोगमध्यरेखोच्यते ।<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">39</a></sup></p>
+<p>अथ ७५ क्षेत्रम ॥</p>
+<p>द्वयोभिन्नवर्गरेखयोर्वर्गयोगो मध्यक्षेत्रतुल्यो भवति द्विगु- णघातः प्रथममध्यक्षेत्राद्भिन्नं मध्यक्षेत्रं भवति । अनयो रेखयोरन्तरं करणीरूपं भवति । इयं मध्ययोगजमध्यरेखो- च्यते ।</p>
+<p>विचारः क्षेत्रं च पूर्ववत् । ईदमेवेष्टम् ॥</p>
+<p>अध ७६ क्षेत्रम ॥</p>
+<p>अन्तररेखायामेकैव रेखा लगति या तस्याः पूर्वस्वरूपं करोति।</p>
+<p>यद्येवं न भवति तदा अबरेखायां बज्जरेखाबदरेखे लम्ने । ताभ्यां तस्याः पूर्वस्वरूपमेव कृतमिति कल्पि- तम् । अजजबयोर्वगौं अजजबघात- द्विगुणअबवर्गयोगेन हुँल्यौ साः । अददबर्वर्गयोगोऽपि अददबघा- तद्विगुणअबवर्गयोगेन तुल्योऽस्ति । अजजबवर्गअददबवर्गयो- रन्तरं च द्वयोरङ्कसंज्ञाईयोरन्तररूपम् । अजजबघातद्विगुणअद्द्व- घातद्विगणयोरन्तरं द्वयोर्मध्ययोरन्तररूपं द्वयं समानं भविष्यति । इदमग्रद्धम् । असादिष्टं समीचीनम् ॥</p>
+<p>अथ ७७ सेत्रम् ॥</p>
+<p>प्रथममध्यान्तररेखयैकैव रेखा मिठाति याँ तस्याः प्रथ- मस्वरूपं करोति ।</p>
+<p>यचेवं न भवति तदा अबरेखायां बजबदरेखे संलमे । अबस्य प्रथमसरूपं कृतम् । तदा अजजबवर्गयोः</p>
+<p>अम्न अददबवर्गयोश्चान्तरं द्वयोर्मध्ययोरन्तररू-</p>
+<p>9. Omitted in A. and J. २. वर्गयोगः A., J. ३. तुल्योऽस्ति omits दूयम्. ६. सा J. पम् अजजबघातद्विगुणः अदद्बघातद्विगुणः अनयोरन्तरस्य द्वयो- रङ्कसंज्ञाईयोरन्तररूपस्य समानमस्तीत्यशुद्धम् । इष्टं समीचीनम् । क्षेत्रं च पर्ववत ॥</p>
+<p>अथ ७८ क्षेत्रम् ॥</p>
+<p>द्वितीयमध्यान्तररेखामेकैव रेखा मिलिष्यति याऽस्याः पूर्वस्वरूपं करिष्यति ।</p>
+<p>यधेवं न भवति तदा कल्पितम् अबरेखया बजबदरेखे मिलिते अस्याः पूर्वस्वरूपं कुरुतः । पुनर्हझरेखा अङ्कसं- ज्ञाही कल्पिता । अस्यां अजजबयोर्वर्गयोगो झकक्षेत्रं कार्यम् । अबवर्गतुल्यं झवक्षेत्रं च कार्यम् । शेषं तकक्षेत्रम् अजजबधातद्विगुण- तुल्यमवशिष्यते । द्वयोर्वर्गयोगो मध्यक्षेत्रतु- ल्योऽस्ति । द्विगुणघातश्च प्रथममध्यक्षेत्राद्भिन्नः मध्यक्षेत्रतुल्योऽस्ति । तदा हककवरेखे मिथो भिन्ने भविष्यतः । अनयोर्वर्गावङ्कसंज्ञाहौँ भविष्यतः । तसात् हवम् अन्तररेखा भविष्यति ।</p>
+<p>पुनरपि हझरेखोपरि अददबवर्गयोगझलक्षेत्रं कार्यम् । तसात् तलक्षेत्रम् अददबधातद्विगुणतुल्यं भविष्यति । हलरेखालवरेखावगौँ केवलमङ्कर्संज्ञाहौँ भविष्यतः । हवमन्तररेखास्ति । तस्मात् हवरेखया वक- रेखावलरेखे संलग्ने । आभ्यामन्तररेखा प्रथमरूपा कृतेत्यशुद्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अथ ७९ क्षेत्रम् ॥</p>
+<p>न्यूनरेखायामप्येकेव रेखा छगति या तस्याः पूर्वस्वरूपं<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">40</a></sup></p>
+<p>अथ ८० क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञाईयुक्तमध्यरेखायामेकेव रेखा लगति याऽस्याः पूर्वस्वरूपं करोति।</p>
+<p>यद्येवं न स्यात अबरेखायां बजरेखाबदरेखे संलमे ।</p>
+<p>आभ्यां पूर्वस्वरूपं च कृतम् । अस्य विचारः क्षेत्रं च पूर्ववत् ज्ञेयम् ॥</p>
+<p>अथ ८१ क्षेत्रम ॥</p>
+<p>मध्ययोगमध्यरेखायामप्येकेव रेखा लगति याऽस्याः पूर्व- स्वरूपं करोति ।</p>
+<p>अबरेखायां बजबदरेखे संख्ये पूर्वस्वरूपं कुरुतः । विचारः क्षेत्रं च पूर्ववत् ॥</p>
+<p>॥ अथ शेषक्षेत्राणां परिभाषोच्यते ॥</p>
+<p>यद्यन्तररेखयैका रेखा मिलति पूर्वस्वरूपं च करोति तत्र संपूर्णरे- खावर्गे। लगरेखावर्गसंपूर्णरेखामिलितान्यरेखावर्गयोगेन तुल्यो भवति । संपूर्णरेखाइसंज्ञाहरेखा चेद्भवति तदान्तररेखा प्रथमान्तररेखा भवति ।</p>
+<p>यैदि लमरेखाइसंज्ञार्हा भवति तदेयं द्वितीयान्तररेखा भविष्यति ।</p>
+<p>यद्यनयोः काप्यङ्कसंज्ञाही न भवति तदेयं तृतीयान्तररेखा भविष्यति ।</p>
+<p>पुनः संपूर्णरेखावर्गो लग्नरेखावर्गसंपूर्णरेखाभिन्नान्यरेखावर्गयोगेन तुल्यो भवति ।</p>
+<p>संपूर्णरेखा चाङ्कसंज्ञाही भवति तदेयं चतुर्थ्यन्तररेखा स्यात ।</p>
+<p>यदि लमरेखाइसंज्ञाही भवति तदा पश्चम्यन्तररेखा भवति ।</p>
+<p>यदि काप्यङ्कसंज्ञाही न भवति तदा षष्ठचन्तररेखा भवति ।</p>
+<p>॥ इति परिभाषा ॥</p>
+<p>9. पूर्वोक्तलक्षणाकान्ता यदि लप्तरेखा &amp;c. J., A.</p>
+<p>अथ ८२ क्षेत्रम ॥</p>
+<p>प्रथमान्तररेखोत्पादनमिंष्टम् ।</p>
+<p>प्रथममिष्टरेखाइसंज्ञाही अः कल्पिता । तन्मिलिता बजरेखा कल्पिता । दहदझौ वर्गराश्यद्वौ तथा कल्प्यौ यथाऽनयोरन्तरं झहं वर्गें। न भवति । पुनर्बजवर्गजववर्गयोर्निष्पत्तिर्दहझहनिष्पत्ति- तुल्या कल्पिता । तसात् बवं प्रथमान्तर- रेखा भविष्यति । कुँतः । बजरेखाङ्कसं- , ज्ञार्होस्ति । जवरेखा बजरेखया केवलवर्गमिलितास्ति । अस्या वर्गोऽङ्क- संज्ञाहोंऽसित । इयं जवरेखा बजरेखातो भिन्नास्ति । पुनर्बजवर्गस्य जववर्गेणान्तरं तवर्गः कल्पितः । तसात् बजवर्गस्य तवर्गेण निष्पत्ति- देहदझवर्गराश्योर्निष्पत्तितुल्यास्ति । तस्मात् तं बजेन मिलितं भवि- ष्यति । बजनर्गो जननर्गतनर्गयोगतल्यो भविष्यति ॥</p>
+<p>अथ ८३ क्षेत्रम् ॥</p>
+<p>तत्र द्वितीयान्तररेखोत्पादनमिष्टम् ।</p>
+<p>तत्राद्धसंज्ञाहरेखा अं कॅल्प्या । जवरेखैतन्मिलिता कल्पिता । द्वावङ्कौ पूर्ववत् कल्प्यौ । पुनर्जववर्ग- बजवर्गयोनिष्पत्तिझहदहनिष्पत्तितुल्या क- ल्पिता । वर्ब द्वितीयान्तररेखा भविष्यति । वार्मि न न न कुतः । जबस्याङ्कसंज्ञाईत्वात् । जवं केवल्र- वर्गाङ्कसंज्ञाहरेखास्ति । जबवर्गो जबवर्गत- वर्गयोगतुल्योऽस्ति । क्षेत्रं च पूर्ववत् ॥</p>
+<p>अथ ८४ क्षेत्रम् ॥</p>
+<p>तत्र त्तीयान्तररेखोत्पादनमिष्टम् ।<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">41</a></sup></p>
+<p>प्रथमाइसंज्ञाहरेखा अं कल्पिता । द्रौ वर्गराश्यद्शौ झवझतौ क- ल्पितौ यथा तवम् अन्तरं वर्गो न भवति। हम् अन्योऽङ्कोऽवर्गराशित्तथा कल्प्यो यथा तस्य निष्पत्तिर्वर्गद्वयनिष्पत्तितुल्या न भवति। पनर अवर्गजबवर्गयोनिष्पत्तिर्हझवयोनि- ष्पत्तितुल्या कल्प्या । पुनर्बजवर्गद्जवर्ग- योर्निष्पत्तिईवतवनिष्पत्तितुल्या कल्प्या । तस्मात् बदं तृतीया- न्तररेखा भविष्यति । कुतः । बजजदौ केवलवर्गाङ्कसंज्ञाहौं स्तः आद्वित्रौ स्तः । बजवगों जदवर्गबजमिलितकवर्गयोगतुल्योऽस्ति । यतोऽनयोर्वगौँ झवझतनिष्पत्तौ स्तः ।</p>
+<p>अथ ८५ क्षेत्रम ॥</p>
+<p>तत्र चतर्थ्यन्तररेखोत्पादनमिष्टम् ।</p>
+<p>अत्रोपरितनप्रकारवत् । परं द्वौ वर्गराशी दझझहौ तथा कल्प्यौ यथेतयोयोंगो दहं वर्गराशिर्न भवति । बजवर्गी जववर्गबजभिन्नतवर्गतुल्यो</p>
+<p>31-1-1-1-1-1</p>
+<p>-107 भविष्यति । कुतः । बैजनगतवर्गयोर्नि- ष्पत्तिर्दहदझयोर्निष्पत्तितुल्यास्ति । क्षेत्रं च प्रेवेवत ॥</p>
+<p>अथ ८६ क्षेत्रम् ॥</p>
+<p>तत्र पञ्चम्यन्तररेखोत्पादनमिष्टम ।</p>
+<p>अकारः क्षेत्रं च पूर्वीक्तवत् । परं तु दझझहो वर्गराशी तथा कल्प्यो यथे- तयोयोंगो दहं वर्गों न भवति । क्षेत्रं पूर्ववत् ॥<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">42</a></sup></p>
+<p>अथ ८७ क्षेत्रम् ॥</p>
+<p>तत्र षष्ठचन्तररेखोत्पादनमिष्टम् ॥</p>
+<p>प्रैकारः पूर्ववत् । परं दहझहाँै वर्गरा- अ इयड्रौ तथा कल्प्यो यथैतयोर्योगो वर्ग- राशिर्न भवति । क्षेत्रं च पूर्ववद्वोध्यम् ॥</p>
+<p>अथ ८८ क्षेत्रम् ॥</p>
+<p>क्षेत्रस्यैको भुजोऽङ्कसंज्ञाहों भवति द्वितीयो भुजः प्रथ- मान्तररेखा भवति । यस्या रेखाया वर्ग एतत्क्षेत्रतल्यो भवति सान्तररेखा भविष्यति ।</p>
+<p>यथा बझं क्षेत्रं कल्पितम्। अङ्कसंज्ञाईरेखा अबं कल्पिता। प्रथमान्त- ररेखा अझम्। अझरेखया झजरेखा तथा योज्या यथा प्रथमरूपा भवति।</p>
+<p>पुनर्बजक्षेत्रं संपूर्णं कार्यम् । पुनर्झजरेखा दचिहेऽद्धिता कार्या । पुनर् अजरेखाखण्डोपरि जदवर्गतुल्यो झजवर्गस्य चतुर्थांशस्तथा कार्यो यथा रोषखण्डक्षेत्रं वर्गतत्यमवशिष्यते। तसात् अजरेखाया हचिहे विआगो भविष्य- ति। पुनर् अहरेखाद जरेखानिष्पत्तिर्दजरेखा- जहरेखानिष्पत्तितुल्या भविष्यति । जहं च खण्डद्वयमध्ये लघुखण्डमस्ति । तसात् जहं जदालघ भविष्यति । जदं च अहालघ भविष्यति । पुनईचिह्रद्चिह्राभ्यां हकरेखा- दतरेले अबरेखासमानान्तरे कार्ये । पुनः समं समकोणसमचतुर्भुजं बहक्षेत्रतुल्यं कार्यम् । अस्य कर्णेन सनं समकोणसमच-</p>
+<p>ন্দ तुर्भुजं हलक्षेत्रतुल्यं कार्यम् । पुनः खगक्षे-<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">43</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">44</a></sup> त्रस्य रेखाः पूर्णा कार्याः । तदा समसमकोणसमचतुर्भुजस्य नि- ष्पत्तिः खफक्षेत्रेण तथास्ति यथा खफक्षेत्रस्य निष्पत्तिः सनस- मकोणसमचतुर्भुजेनास्ति । कुतः । यत एतद्वयं गससफनिष्पत्तौ अस्ति । तदा खफक्षेत्रं द्वयोः समकोणसमचतुर्भुजयोर्मध्ये एकनि- ष्पत्तौ भविष्यति । तदा बहक्षेत्रहलक्षेत्रस्य मध्येऽपि खफक्षेत्रमेक- निष्पत्तौ भविष्यति । दलक्षेत्रं बहक्षेत्रहलक्षेत्रस्य मध्येऽपि एकनि- ष्पत्तावासीत् । तसात् दलक्षेत्रखफक्षेत्रे समाने भविष्यतः । पुनर्द्व- क्षेत्रं च रगक्षेत्रेण समानं भविष्यति । तसात् जवक्षेत्रं तसराक्षेत्रस्य सनसमकोणसमचतुर्भुजयोगेन समानं भविष्यति । पुनर्बझरोषक्षेत्रं नमसमकोणसमचतुर्भुजेन समानमवशिष्टं भविष्यति । अस्य सुजः फगोऽस्ति । तसात फगमन्तररेखा भविष्यति ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अजवगों जझवर्गस्य अजमिलितरेखावर्गस्य च योगेन समा- नोऽस्ति । तसाद्यदि जदवर्गतुल्यो जझवर्गस्य चतुर्थांशः अजरेखा- खण्डे तथा कार्यो यथा शेषखण्डक्षेत्रं वर्गतुल्यमवशिष्यते तदा अज- रेखाया हचिहे मिलिते द्वे खण्डे भविध्यतः। अजरेखा चाइसंज्ञार्हास्ति। तसात बहक्षेत्रत्रत्यं समं समकोणसमचत्रर्भजं हलक्षेत्रत्रत्यं सनं समकोणसमचत्रभुजमङ्कसंज्ञाहें भविष्यतः । तसात् गसरेखासफ- रेखयोर्वर्गावङ्कसंज्ञाहौँ भविष्यतः । झजरेखा अजरेखातो भिन्नास्ति । तसात दजरेखा जझरेखाया मिळितापि मिळितअहरेखाअजरेख- योर्भिन्ना भविष्यति । तसात् दलक्षेत्रतुल्यं खफक्षेत्रं बहक्षेत्रतुल्यसम-<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">45</a></sup> समकोणसमचतुर्भुजात् भिन्नं भविष्यति । तस्मात् गसरेखासफरेखे मिथो भिन्ने भविष्यतः । फगं चान्तररेखा भविष्यति । एवं यस्या रेखाया वर्गो बझक्षेत्रेण तुल्यो भवति सैवान्तररेखा भविष्यति ॥</p>
+<p>अथ ८९ क्षेत्रम ॥</p>
+<p>यदि क्षेत्रस्यैको भुजोऽङ्कसंज्ञाहों भवति द्वितीयभुजो द्वि- तीयान्तररेखा भवति तदा यस्या रेखाया वर्गोऽनेन क्षेत्रेण तुल्यो भवति सा प्रथममध्यान्तररेखा भवति ।</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्ववत् । परं च हबक्षेत्रतुल्यं समसमकोण- समचतुर्भुजं हलक्षेत्रतुल्यं सनसमकोण- समचतुर्भुजं चैतद्वयं मिलितमध्यक्षेत्रं भवि- ष्यति । कुतः । अहहजयोर्मिलितरेखा- त्वात् । पुनर्दलक्षेत्रतुल्यं खफक्षेत्रमङ्कसं- ज्ञाई भविष्यति । तस्मात् गसरेखा सफरेखा चैते मध्यरेखे भविष्यतः । अन- योर्वगौँ मिलितौ भविष्यतः । एतौ भुजौ अङ्कसंज्ञार्हक्षेत्रस्य भविष्यतः । तसात् फगरेखा यस्या वर्गो बझक्षेत्रतुल्योऽस्ति सा प्रथममध्यान्तररेखा भविष्यति ॥</p>
+<p>अथ ९० क्षेत्रम् ॥</p>
+<p>यस्य क्षेत्रस्यैकभुजोऽङ्कर्संज्ञाहों भवति द्वितीयभुजस्तृती- यान्तररेखा भवति तदा यस्या रेखाया वर्ग एतत्क्षेत्रतुल्यो भवति सा द्वितीयमध्यान्तररेखा भवति।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परं च हबक्षेत्रतुल्यं समसमकोणसम- चतुर्भुजं हलक्षेत्रतुल्यं सनसमकोणसम- चतुर्भजं चैते मिलितमध्यक्षेत्रे</p>
+<p>भवि- ष्यतः । कुतः । यतः अहहजौ मिलिते रेखे साः । झलं दलक्षेत्रतुल्यमपि खफ- क्षेत्रं मध्यक्षेत्रपूर्वक्षेत्राभ्यां भिन्नं भविष्य-</p>
+<p>ন্দ ক ति । तसात् गसरेखासफरेखे मध्यरेखे केवलवर्गमिलिते भविष्यतः । एते च मध्य- क्षेत्रस्य भुजौ भविष्यतः । तस्मात् फगरे- खावगों बझक्षेत्रतुल्योऽस्ति । सं च द्विती- यमध्यान्तररेखा भविष्यति ॥</p>
+<p>अथ ९१ क्षेत्रम् ॥</p>
+<p>यस्यैको भुजोऽङ्कसंज्ञाहों भवति द्वितीयभुजश्चतुर्था- न्तररेखा भवति तदा यस्या रेखाया वर्ग एतत्क्षेत्रतुल्यो भवति सा न्यूनरेखा भविष्यति।</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्ववत् । परं च अहहजरेले अपि च हब- क्षेत्रहलक्षेत्रतुल्ये समक्षेत्रसनक्षेत्र</p>
+<p>भिन्ने</p>
+<p>ত হা भविष्यतः । अनयोर्योगोऽङ्कसंज्ञाहों भवि- ष्यति । पुनर्झलक्षेत्रतुल्यं द्विगुणखफक्षेत्रं मध्यो भविष्यति । तसात् गससफौ मि- न्नवगौँ भविष्यतः । अनयोर्वर्गयोगोऽङ्कसं. ज्ञाहों भविष्यति । अनयोर्द्विगुणो घातो मध्यो भविष्यति । तस्मात् फगरेखावर्गो बझक्षेत्रतुल्यो भविष्यति ॥</p>
+<p>अथ ९२ क्षेत्रम् ॥</p>
+<p>यस्य क्षेत्रस्यैको भुजोऽङ्कसंज्ञाहों भवति द्वितीयश्च<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">46</a></sup> अम्यन्तररेखा भवति पुनर्यद्रेखावर्ग एतत्क्षेत्रतुल्यो भवति सा अङ्कसंज्ञाईयुक्तमध्यरेखा भवति।</p>
+<p>प्रकारः क्षेत्रं चोपैरितनक्षेत्रवत् । परं च अहहजरेखे अपि च हबक्षेत्रहलक्षेत्रतुल्ये समक्षेत्रसनक्षेत्रे भिन्ने भविष्यतः । अनयोयोंगो मध्यो भवि- ष्यति । झलक्षेत्रतुल्यं द्विगुणखफक्षेत्रम- ङ्कसंज्ञाई भविष्यति । तसात गससफौ भिन्नवर्गौ भविष्यतः । अनयोर्वर्गयोगो</p>
+<p>দ্দ मध्यो भविष्यति । द्विगुणघातश्चाङ्कसंज्ञाहों भविष्यति । तसात् फगवर्गो बझक्षेत्रतुल्यो- ऽस्ति । सोऽङ्कसंज्ञाईयुक्तमध्यो भविष्यति ॥</p>
+<p>अथ ९३ क्षेत्रम् ॥</p>
+<p>ন্ম</p>
+<p>यस्यैकभुजोऽङ्कसंज्ञाहों भवति द्वितीयश्च षष्ठचन्तररेखा भवति तत्र यस्या रेखाया वर्ग एतत्क्षेत्रतुल्यो भवति मध्ययुक्तमध्यरेखा भवति।</p>
+<p>क्षेत्रं प्रकारश्च पूर्ववत् । परं चात्र अहहजरेले हबहरुक्षेत्रतुल्ये समक्षेत्रसनक्षेत्रे च मिन्ने भविष्यतः । अनयोयोंगो मध्यो भविष्यति । पुनर्झलक्षे- त्रतुल्यद्विगुणखफक्षेत्रं मध्यो भविष्यति प्रथममध्याद्भिन्नो भविष्यति । तसात् गस- सफौ भिन्नवर्गौ भविष्यतः । अनयोर्वर्ग- योगो मध्यो भविष्यति । अनयोर्द्विगुणो घातश्च मध्यो भविष्यति । प्रथममध्या- द्विन्नो भवति । तसात् फगरेखावर्गो बझ- क्षेत्रतुल्योऽस्ति । सा मध्ययुक्तमध्या भवि- ष्यति । इद्मेवेष्टम् ।<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">47</a></sup></p>
+<p>अथ ९४ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञार्हरेखायामन्तररेखावर्गतुल्यं क्षेत्रं कार्यं तदोत्पन्नो द्वितीयभुजः प्रथमान्तररेखा भविष्यति ।</p>
+<p>यथान्तररेखा अबं कल्प्या। यान्तररेखा अनया मिलित्वा प्रथमरूपं करोति सा बजरेखा कल्पिता । अङ्कसंज्ञाहरेखा च दहं कल्पिता । पुनर्दहरेखोपरि अबवर्गतुल्यं दतक्षेत्रं कार्यम् । तसादुत्पन्नो दवमुजः प्रथमान्तर- रेखा भविष्यति । उपपत्तिः ।</p>
+<p>पुनर्दहरेखायाम् अजवर्गतल्यं दन- क्षेत्रं कार्यम् । बजवर्गतुल्यं च नझ- क्षेत्रं कार्यम् । तस्मात् तझक्षेत्रं द्विगुण- अजजबघातसमानं भविष्यति । पुनर्वझरेखा कचिहेऽर्द्धिता कार्या । पुनः कल्ठरेखा दहरेखायाः समानान्तरा कार्या । अजजबवर्गावङ्कसं- ज्ञाहौं स्तैः । ततो दनक्षेत्रनझक्षेत्रे दमरेखामझरेखे अपि मिलिता- ङ्कसंज्ञाहें भविष्यतः । तस्मात् दझरेखा संपूर्णाङ्कसंज्ञाही भविष्यति । अजजबघातो मध्यक्षेत्रतुल्योऽस्ति । तदा झलक्षेत्रझतक्षेत्रे</p>
+<p>अपि मध्यक्षेत्रे भविष्यतः । झबवर्गोऽप्यङ्कसंज्ञाहों भविष्यति । दहरेखाया दझरेखाया भिन्नो भविष्यति । पुनर् अजजबघातः अजवर्गबजवर्ग- मध्ये एकनिष्पत्तावँस्ति । तस्तात् झलक्षेत्रं दनक्षेत्रनझक्षेत्रमध्ये एक- निष्पत्तौ भविष्यति । पुनर्दमझकनिष्पत्तिः झकरेखाझमरेखानि- ष्पत्तितुल्यास्ति । यदि झकवर्गतुल्यझववर्गचतुर्थांशतुल्यं क्षेत्रं दझ- रेखाखण्डे तथा कार्यं यथा शेषखण्डक्षेत्रं वर्गरूपं भवति दझरेखाया मचिह्रे मिलिते द्वे खण्डे भविष्यतः । पुनर्दझरेखावर्गो झवरेखावर्गस्य दझरेखामिलितरेखावर्गस्य च योगेन तुल्यो भविष्यति । असादिष्टं समीचीनम् ॥<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">48</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">49</a></sup></p>
+<p>अथ ९५ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञाईरेखायां प्रथममध्यान्तररेखावर्गतुल्यं क्षेत्रं कार्यं तदोत्पन्नो भुजो द्वितीयान्तररेखा भविष्यति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परं च दनक्षेत्रनझक्षेत्रे मध्यमिलिते भविष्यतः । तसात् हझक्षेत्रं मध्यं भवि- ष्यति । दझरेखायाः केवलवर्गोऽङ्कसंज्ञाहों भविष्यति । पुनर्झतक्षेत्रतुंल्यो द्विगुणअज- जबघातोऽङ्कसंज्ञाहों भविष्यति ।</p>
+<p>तसात झवरेखा अङ्कसंज्ञाही भविष्यति । झदरे- खावर्गों झवरेखावर्गस्य हदरेखामिलितरे- खावर्गस्य च योगेन तुल्यो भविष्यति। कुतः । दममझयोर्मिलितत्वात्। तसात् दवरेखा द्वितीयान्तररेखा भविष्यति॥</p>
+<p>अथ ९६ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञाईरेखोपरि द्वितीयमध्यान्तररेखावर्गतुल्यं क्षेत्रं कार्यं तदोत्पन्नभुजस्तृतीयान्तररेखा भविष्यति ।</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्ववत् । परं च हझक्षेत्रमपि मध्यं भविष्यति । दननझयोर्मध्ये मिलितत्वात् । दझवर्गः के- वलमङ्कसंज्ञाहों ऽस्ति। तझक्षेत्रमपि मध्योऽस्ति। प्रथममध्यादिन्नोऽस्ति । अजजवयोभिन्न- त्वात् । तसात् झवरेखापि केवलवर्गाङ्कसं- ज्ञाही भविष्यति । दझाद्भिना भविष्यति दझवर्गो झववर्गस्य दझमिलितरेखावर्गयो-</p>
+<p>हें गेन तुल्यो भविष्यति । कुतः । दुममझयो- र्मिलितत्वात् । तसात् दवं तृतीयान्तररेखा भविष्यति ॥</p>
+<p>۹ °तुल्य° A.</p>
+<p>अध ९७ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञार्हरेखायां न्यूनरेखावर्गतुल्यं क्षेत्रं कार्यं तत्रो- त्पन्नभुजश्चतुर्थ्यन्तररेखा भविष्यति ।</p>
+<p>अस्य प्रकारः क्षेत्रं च पूर्ववत् । अजबजवर्गयोर्भिन्नत्वेन दनक्षेत्र- नझक्षेत्रे भिन्ने भविष्यतः । दमरेखामझ- रेखे अपि भिन्ने भविष्यतः । द्वयोर्वर्गयोर्यो- गस्याङ्कसंज्ञाईत्वेन हझसेत्रमप्यङ्कसंज्ञाई भवि- ष्यति । दझरेखा चाङ्कसंज्ञार्हा भविष्यति द्विगुणअजजबघातस्य मध्यभावित्वेन तझ- क्षेत्रमपि मध्यं भविष्यति । वझरेखापि के- वलवर्गाङ्कसंज्ञाहीस्ति । दझवर्गी वझवर्गस्य दझभिन्नरेखावर्गस्य च योगेन तुल्योऽस्ति । कुतः । दममझयोर्भिन्न- त्वात् । तस्मात् दवं चतुर्थ्यन्तररेखा भविष्यति ॥</p>
+<p>अथ ९८ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञाहिरेखायामङ्कसंज्ञाहिरेखायुक्तमध्यरेखावर्गतुल्यं क्षेत्रं कार्यं तत्रोत्पन्नभुजः पञ्चम्यन्तररेखा भविष्यति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परं अजबजवर्गयोर्भिन्नत्वेन दनक्षेत्रनझ- क्षेत्रे भिन्ने भविष्यतः । दममझरेखापि भिन्ना भविष्यति । द्वयोर्वर्गयोर्योगस्य मध्यभावि-</p>
+<p>ವ್ರ</p>
+<p>জ হা त्वेन दझं केवलवर्गसंज्ञाहों भविष्यति । दिगुणअजबजघातस्याङ्कसंज्ञार्हभावित्वेन झ- वरेखा अङ्कसंज्ञाही भविष्यति । तसात् दझ-</p>
+<p>झवरेखावर्गस्य दझरेखाभिन्नरे- रेखावर्गी खावर्गस्य च योगेन तुल्यो भविष्यति । दममझयोर्भिन्नत्वात् । दमरेखा पञ्चम्यन्तररेखा भविष्यति ॥</p>
+<p>१चJ.</p>
+<p>अथ ९९ क्षेत्रम् ॥</p>
+<p>अङ्कसंज्ञाहरेखायां मध्ययुक्तमध्यरेखावर्गतुल्यं क्षेत्रं कार्यं तत्रोत्पन्नद्वितीयभुजः षष्ठवन्तररेखा भविष्यति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परं च अजबजवर्गयोर्भिन्नभावित्वेन दनक्षेत्रनझक्षेत्रे भिन्ने भविष्यतः । दम- मझरेखापि भिन्ना भविष्यति । द्वयोर्व- अ र्गयोर्योगस्य मध्यक्षेत्रभावित्वेन तथा द्विगु- णअजवजघातस्य मध्यभावित्वेन प्रथमम- ेध्याद्भिन्नत्वेन च दझझवरेखे केवलवर्गाङ्कसं- ज्ञाई भविष्यतः । भिंन्ने च भविष्यतः ।</p>
+<p>155 केवर्लवर्गावद्वसंज्ञाहौँ भविष्यतः । दझवर्गो झववर्गस्य दझभिन्नरेखावर्गस्य च योगेन तुल्यो भविष्यति । दमम- झयोर्भिन्नत्वात् । तसात् दवं षष्ठचन्तररेखा भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ १०० क्षेत्रम् ॥</p>
+<p>अन्तररेखामिलितरेखा तादृश्येवान्तररेखा भवति ।</p>
+<p>यथा अजम् अन्तररेखा कल्पिता। दझं मिलितरेखा कल्प्या । पुनर अजरेखायां जबरेखा तथा युक्ताँ कार्या यथा पूर्वरूपं करोति। पुनर्दझरेखाझहरेखानिष्पत्तिः अजजबनिष्पत्तितुल्या कल्प्या ।</p>
+<p>यदि अबवर्गो बजवर्गस्य अजमिलितरेखाया अथवा भिन्न- रेखाया वर्गस्य योगत्रल्यो भवति तदा दह- रेखा झहरेखे तांहरो स्तः । पुनरपि प्रत्येकं अबबजौ प्रत्येकृदहझहाभ्यां मिलितत्वेन प्रत्येकमङ्कसंज्ञाहों भवति वाँ वर्गाङ्कसंज्ञाहों<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">50</a></sup><sup id="fnref:p135-2"><a class="footnote-ref" href="#fn:p135-2">51</a></sup> भवति । तदा द्वितीयरेखापि तथैव भविष्यति । तसात् अजं यान्तर- रेखा भवति दझमपि तथैवान्तररेखा भविष्यति ॥</p>
+<p>अथ १०१ क्षेत्रम् ॥</p>
+<p>मध्यान्तररेखया या मिलिता रेखा भवति सा मध्यान्तर- रेखासहशी भवति ।</p>
+<p>यथा अर्जं प्रथममध्यान्तररेखा वा द्वितीयमध्यान्तररेखा कल्पिता । तदेखा मिलिता दझरेखा कल्पिता । पुनर् अजरेखया लमा जबरेखा तथा कल्प्या यथा सा अजरेखां पूर्वरूपां करोति । दझ- झहयोर्निष्पत्तिः अजजबनिष्पत्तितुल्यास्ति । प्रत्येकम् अवजवौ दहहझाम्यां मध्यखजातीयेन मिलितौ स्तः । या- हशो मध्यसजातीयोऽस्ति तावत्त्रेथेव प्रत्येकम् अववजयोर्मध्योऽस्ति । अबबजो भिन्नो स्तः । तसात दहहझावपि भिन्नो भवेताम् । अबवर्म- निष्पत्तिः अबबजघातेन तथास्ति यथा दहवर्गनिष्पत्तिर्दहहझघाते- नास्ति । अबवर्गदहवर्गयोर्निष्पत्तिः अबबजघातदहझहघातनिष्पत्त्या समानास्ति । अबवर्गदहवर्गौ मिलितौ स्तः । तसात् अबबजघात- दहहझघातावपि मिलितौ भविष्यतः ।</p>
+<p>यदि अबबजघातोऽङ्कसंज्ञाहों भवति तदा दहहझघातोऽप्यङ्क- संज्ञाहों भविष्यति । यदि अबबजघातो मध्यो भवति तदा दहहझ- घातोऽपि मध्यो भविष्यति । क्षेत्रं च पूर्ववत् ॥</p>
+<p>अथ १०२ क्षेत्रम् ॥</p>
+<p>न्यूनरेखया मिछिता रेखा न्यूना भवति ।</p>
+<p>यथा अं न्यूना रेखा कल्पिता । तन्मिलिता बरेखा कल्पिता । अन-<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">52</a></sup> योर्वर्गतुल्ये क्षेत्रे जदअङ्कसंज्ञाहरेखायां कार्ये। अवर्गतुल्यं क्षेत्रं जदरेखायां यत्तद्वितीयो भुजो जहं चतुर्थ्यन्तररेखा भवति । बवर्गतुल्यं क्षेत्रं जदरेखायां यत् कृतं तदुत्पन्नो जझभुजो जह- मिलितोऽस्ति । तसात् जझमपि चतुर्थ्यन्तररेखा भवति । तस्माद्यदेखावर्गों दझक्षेत्रतुल्यो भवति सा बरेखा भवति । इयं न्यूनरेखा भविष्यति ॥</p>
+<p>अथ १०३ क्षेत्रम्॥</p>
+<p>अङ्कसंज्ञाईयुक्तमध्यरेखाया मिलिता रेखा भवति</p>
+<p>साप्य- ङ्कसंज्ञाईयुक्तमध्यरेखा भैवति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत ॥</p>
+<p>अथ १०४ क्षेत्रम् ॥</p>
+<p>मध्ययुक्तमध्यरेखया या मिलिता रेखा भवति सापि मध्य युक्तमध्यरेखा भवति।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् ॥</p>
+<p>अथ १०५ क्षेत्रम् ॥</p>
+<p>अङ्कर्संज्ञाईक्षेत्रेस्य मध्यक्षेत्रेण यदन्तरमस्ति तत्तुल्यो यस्या रेखायां वर्गी भवति सा रेखान्तररेखा वा न्यूनरेखा अवति।</p>
+<p>यथा अङ्कसंज्ञाईक्षेत्रं अबम् कल्पितम्। मध्यक्षेत्रम् अदं कल्पितम्। अङ्कसंज्ञाईक्षेत्रस्य मध्यक्षेत्रेणान्तरं जबक्षेत्रं क- ल्पितम्। पुनईझम् अङ्कसंज्ञाईरेखा कल्पिता। अस्याम् अबक्षेत्रतुल्यं झकक्षेत्रं कार्यम्। तस्या- मेव अद्क्षेत्रतुल्यं झवक्षेत्रं कार्यम् । तस्मात् हकरेखा अङ्कसंज्ञाही भविष्यति । हवरेखा च केवलवर्गाङ्कसंज्ञाही भविष्यति । यदि हक-<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">53</a></sup> रेखावर्गी हवरेखावर्गस्य हकरेखामिलितरेखावर्गस्य च योगेन तुल्यो भैवेत् तदा वकं प्रथमान्तररेखा भविष्यति ।</p>
+<p>यद्रेखावर्गस्तकक्षेत्रत्वत्यजनबक्षेत्रसमानो भवति सा अन्तररेखा भवति । यदि हकरेखावर्गी हवरेखावर्गस्य हकरेखाभिन्नरेखावर्गस्य च योगेन तुल्यो भवति तदा वकरेखा चतुर्थी अन्तररेखा भविष्यति । पुनस्तकक्षेत्रतुल्यजबक्षेत्रसमानो यद्रेखावर्गो भवति सा न्यूनरेखा भविष्यति ॥</p>
+<p>अथ १०६ क्षेत्रम ॥</p>
+<p>मध्यक्षेत्रस्याङ्कसंज्ञाईक्षेत्रेणान्तरतुल्यो यद्रेखावर्गो भवति सा प्रथममध्यान्तररेखा भविष्यति वाङ्कसंज्ञाहेयुक्तमध्यरेखा भविष्यति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परं त्वत्र अबं मध्यक्षेत्रं भविष्यति । हकरेखा केवलवर्गाइसंज्ञार्हा भविष्यति । हवरेेला चाङ्कसंज्ञाही भविष्यति । वैकरेला द्वितीयान्तररेखा वा पञ्चम्यन्तररेखा भवि- ष्यति । जबक्षेत्रतुल्यो यद्रेखावर्गो भवति स प्रथममध्यान्तररेखा भविष्यति वाङ्कसं- ज्ञाईयुक्तमध्यरेखा भविष्यति ।</p>
+<p>अथ १०७ क्षेत्रम् ॥</p>
+<p>मध्यक्षेत्रतद्भिन्नमध्यक्षेत्रान्तरतुल्यो यद्रेखावर्गो</p>
+<p>भवति सा द्वितीयमध्यान्तररेखा वा मध्ययुक्तमध्यान्तररेखा भ- विष्यति ।</p>
+<p>प्रकारः क्षेत्रं च पूर्ववत् । परं त्वत्र हवरेखाहकरेखे भिन्नरेखे</p>
+<p>१ भवति V. २ Omitted in K., A., J. मिथो भविष्यतः । अनयोः केवलवर्गाङ्कसं- जाहौँ भविष्यतः । वकं ततीयान्तररेखा तदा भविष्यति यदा हकरेखावर्गो हवरे- खावर्गस्य हकमिलितरेखावर्गस्य च योगेन तुल्यो भविष्यति । पुनः सैव वकरेखा षष्ठचन्तररेखा तदा भविष्यति यदा हकरे- खावर्गो हवरेखावर्गस्य हकभिन्नरेखावर्गस्य च योगेन तुल्यो भवति । तसात् यद्रेखावर्गो जबक्षेत्रतुल्यो भवति सा द्वितीयमध्यान्तररेखा वा मध्ययुक्तमध्यरेखा भविष्यति ॥</p>
+<p>अथ १०८ क्षेत्रम् ॥</p>
+<p>अन्तररेखा योगरेखा न भवति ।</p>
+<p>यदि भवति तदा कल्पितम् अरेखा अन्तररेखा भवति योगरेखापि। बजम् अङ्कसंज्ञाहरेखा कल्पिता। अरेखावर्ग- तुल्यं क्षेत्रं बजरेखायां दजक्षेत्रं कार्यम् । तदोत्पन्नो वद्भुजः प्रथमयोगरेखा भविष्य- ति । कुतः । अरेखाया योगरेखात्वात् । स एवोत्पन्नो बद्धुजः प्रथमान्तररेखा भ- विष्यति । यतः अरेखा अन्तररेखास्ति । तदा कल्पितं बदरेखाया झचिहे योज्यखण्डे बझं महत्खण्डं कल्पि- तम् । इदं बझम् अङ्कंसज्ञार्हरेखा भविष्यति । झदं केवळवर्गाङ्कसंज्ञार्हा रेखा भविष्यति । बदरेखया दहरेखा संलमा तथा कल्प्या यथा बद- रेखां पूर्वरूपां करोति । तसात् बहरेखा अङ्कसंज्ञाही रेखा भविष्यति । हदरेखा केवलवर्गाङ्कसंज्ञाहीस्ति । शेषं झहरेखा अङ्कसंज्ञाही भविष्यति । तसात् झहरेला झदरेलया वा दहरेलया सह केवलवर्गाइसंज्ञाही भविष्यति । तस्मात् दहरेखा वा दझरेखा अन्तररेखा भविष्यति । अस्या एव दहरेखाया बदझरेखाया वर्गोऽइसंज्ञाई आसीत् । इदम- शुद्धम् । असादिष्टं समीचीनम् ॥</p>
+<p>अध १०९ क्षेत्रम् ॥</p>
+<p>मध्यरेखातः करणीरूपा रेखा बेह्वच उत्पत्स्यन्ते तासां मध्ये कापि द्वितीयोत्पन्ना प्रथमानुकारा न भवति ।</p>
+<p>यथा अबरेखा अङ्कसंज्ञार्हा कल्पिता । अस्यां अझरेखा लम्बरूपा कल्पिता । अर्जं अझे मध्यरेखा कल्पिता । पुनर् आहक्षेत्रं संपूर्ण</p>
+<p>ज्ञ कार्यम् । इदं अहक्षेत्रं मध्यक्षेत्रं न भविष्यति । कुतः । मध्यक्षेत्रतुल्यम् अबरेखायां क्षेत्रं यदि कियते तदो- त्यन्नभजवगोंऽङ्कसंज्ञाहों भवति । अ- हक्षेत्रोत्पन्नभुजश्च मध्यरेखास्ति । पुनर्जदरेखावर्गः अहक्षेत्रतुल्यो- ऽस्तीति कल्पितम् । इयं जदरेखा अजरेखासदृशी न भवति । पुनर्दहक्षेत्रं संपूर्णं कार्यम् । इदं दहक्षेत्रम् अहक्षेत्रसहज्ञं न भविष्यति । कुतः । अहक्षेत्रस्रोत्पन्नभुजो मध्योऽस्ति । दह्वक्षेत्रस्रोत्प- न्नभुजो जदमस्ति । पुनर्दहक्षेत्रतुल्यो यदेखावर्गो भवति सापि जद- रेखासद्दशी न भविष्यति । अजरेखासदृशी अपि न भविष्यति । अनेनैव प्रकारेण तद्रेखातो जझरेखातुल्यं पृथक्रियते क्षेत्राणि च क्रियन्ते तदा तादृश्यो बह्वचो रेखा भविष्यन्ति परं पूर्वानुकारा न भवेयुः।</p>
+<p>श्रीमद्राजाधिराजप्रभुवरजयसिंहस्य तुष्ट्यै द्विजेन्द्रः</p>
+<p>श्रीमत्सम्राङ् जगन्नाथ इति समभिधारूढितेन प्रणीते ।</p>
+<p>अन्थेऽसित्रामि रेखागणित इति सुकोणावबोधप्रदात-</p>
+<p>र्य्यध्यायोऽध्येतृमोहापह इह विरति दिझितः संगतोऽभूत ॥</p>
+<p>॥ इति श्रीसम्राइजगन्नाथविरचिते रेखागणिते</p>
+<p>द्शमोऽध्यायः संपूर्णः ॥ १० ॥<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">54</a></sup></p>
+<p><em>Scan pages 75–140 of the <a href="https://archive.org/details/wg1081">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p75-1">
+<p>प्राप्यते तदा तानि V., D., K. ३ प्रमाणान्युच्यन्ते J. ४ अधैकेष्टरेखा J.; अथेष्टा रेखा K. ५ केवलं भिन्नाः J. ६ तत्सेत्रफलमिलितवर्गश्च D.; तत्- क्षेत्रवर्गमिलितश्च {f B}. ७ तन्मूलद् J. ८ ते वर्गाः करणशब्दवाच्या भवन्ति J.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>प्रथमक्षेत्रम V.&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>प्राह्याः J., V. २ J. omits विभागाः. ३ वहमलयोरपिनिष्पत्तेस्तु- ल्यास्ति J. ४ °तुल्यविभागः J., V.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>द्वितीयक्षेत्रम् V.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>त्तीयक्षेत्रम् V. २ J. inserts तत्र before महत्प्रमाणस्य. ३ तदेव- मेवे° D. ४ अनेनैव J., V.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>यत स्तोपरिप्रमाणानि D., K., V. २ महत् प्रमाणमिदं न भवति J.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>द्वयोनिःशेषकारकं महत् प्रमाणं कल्पितम् J. ४ K. has इदं लघ्वस्ति for जझं वात् लघ्वस्ति. ५ मिलितप्रमाणनिःशेषकारकमहत् प्रमाणं J.</p>
+<p>भा॰ ९&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>करिष्यति J., V. २ भवति K., J., V. ३ This sentence is omitted in D. and J. They read the next sentence as follows:-पुनर्द जं झं निःशेषं करोति D. पुनर्झ दं जं निःशेषं करोति J.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>मिलितप्रमाणयो° J. ५ तत् प्रमाणं जं कल्पित J. ६ यावद्वारं हं बं निःशेषं करोति तदङ्कं दं कल्पितम् J.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>त्तथा कल्पनीयों भवति।</p>
+<p>यथा इष्टरेखा अं कल्पिता । ययोरङ्कयोर्निष्पत्तिर्वर्गनिष्पत्तितुल्या&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>यदि V. २ चत्वारः प्रमाणाः सजातीयाः कल्पिताः D., K., V.&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>This sentence is omitted in K. and V. &amp; J. inserts तदा after भिन्नो. ५ इष्टमस्पत्समी° V. ६ तादशरेखा° J. ७ इष्टया रेखया णयोर्निष्पत्तिर्दहाङ्कयोर्निष्पत्तेस्तुल्याः कल्पिता । पुनर्जबप्रमाणयोर्निष्पत्ति- झेवाङ्कनिष्पत्तितुल्या कल्पिता । अस्यां निष्पत्तौ त्रयो लघ्वङ्कास्त- कला प्राह्याः । तत्र अबप्रमाणयो- निष्पत्तिस्तलाङ्कयोर्निष्पत्तितुल्या भ- विष्यति। तसादेते द्वे प्रमाणे मिलिते भवतुः । इदमेवेष्टम् ॥&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>यतः J. २ एते आहरेखे J. ३ यतः J. ४ इत्येवेष्टम् J. ५ K. inserts अन्ये here; J. has अन्यानि. ६ भवन्ति J. ७ भविष्यतः J.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>भविष्यति J., V. २ तदानयोर्थोगस्यापि दोऽपवर्त्तको भविष्यति । J.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>यदि दः योगं निःशेषं करोति द्मुभयोः (एकं) प्रमाणं च निःशेषं करोति तदा &amp;c. J. ४ इदमेवेष्टम J. भविष्यन्ति तदा एतेऽपि भिन्ना भविष्यन्ति ॥&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>बहवर्गयोगतुल्यो° J. २ °वर्गयोर्निष्पत्तेः J. ३ भिन्नौ तदा भिन्नौ भविष्यतः र्गे.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>J. omits अस्माकम्. २ तद्रत्पन्नद्वितीय° J. ३ J has तस्यैव एवनै- ( यवने ? ) मेध्यक्षेत्रमिति संज्ञा.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>भिन्नरेखात्वात् J. २ क्षेत्रं पूर्ववत् कार्यम् J. ३ यदि D., K.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>तचेन्मध्यरेखावर्गतुल्यं क्षेत्रं भवति J. २ J. inserts अरेखावर्गतुल्यं after क्षेत्रं. ३ J. omits पुनर्.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>J. drops सकाशात. २ एवं क्षेत्रान्तरं करणीरूपं भविष्यति । यदि करणीरूपं न भवति J. ३ जझझहयोर्घातो भिन्नोऽस्ति । जझझहयोभिन्नत्वात् । तसात &amp;c. D. ४ इदमनुपपत्रम् J.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>अथैकविंशं J. २ मिलितौ स्तः J. ३ दं मध्यरेखा भविष्यति J.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>द्हद्झवर्गयो° J.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>D. inserts प्रकारेण before कार्य. २ क्षेत्रं पूर्वोक्तमेव बोध्यम् । J.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>तत्र J.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>तत्र तथा अबजास्तिम्रो रेखा कल्प्या यथा J. २ जनगंअरेखामिलितरेखा- वर्गयोगतुल्यो J. ३ D. inserts the words तस्या निष्पत्तिः अरेखया तथा भविष्यति यथा अज्जरेखयास्ति । after भवति । ४ तुल्योऽस्ति J.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>क्षेत्राद्धिन्नं वा मध्यक्षेत्रं भवति ।&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>भविष्यतः J. २ पूर्वक्रमप्रकारेण क्षेत्रं A. ३ ॰हींऽस्ति अबबज्ज॰ J.&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-3">
+<p>°ईतुल्यत्वात् J.&#160;<a class="footnote-backref" href="#fnref:p99-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>भविष्यतीति J. २ कल्प्यते A. ३ भविष्यतीति J. ४ मध्यक्षेत्ररूपो जात: । अखबजघातरूपस्य मध्यक्षेत्रस्य तुल्यत्वात । A. ५ J. inserts मिथ: before भिन्नो. ६ भविष्यतः J. ७ ^{circ}रूपास्ति J. या रेखा सा करणीरूपा भविष्यति । इयमधिकरेखासंज्ञा । यथा अजरेखा अववजयोयोंगो- त्पन्ना स्पात् । अस्या विचारः क्षेत्रं च अं पूर्ववत् ज्ञेयं ॥&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>षट्त्रिंशं J.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>सप्तत्रिंशं J. २ पूर्वोक्तवत् K. ३ अथाष्टात्रिंशं J. ४ °रेखा J. ५ A. inserts यथा योगरेखा अजं अबबजे खण्डे एते बचिहे एव भवत: । ६ J. has तन्यूनाधिके यदि &amp;c. v J. has इष्टम् for इदम्.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>प्रथमयोगरेखोक्तप्रकारोऽत्रापि कार्यः । विशेषस्तु दझझहौ द्वाै वर्ग- १. प्रथममङ्कर्तं° J.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>अङ्कसंज्ञाईरेखामध्ययोगवर्गतुल्यं क्षेत्रमङ्कसंज्ञाईरेखायां यदा भवति J.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>तथैव J. २ बवर्गतुल्यं दझक्षेत्रं कार्यम् J.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>तस्माद् द्विगुणो दझझहघातस्तेन मिलितोऽपि &amp;c. J. २ अम् अधिका रेखा कल्पिता J. ३ अङ्कसंज्ञाईजदोपरि &amp;c. J. झकक्षेत्रतुल्योऽस्ति योगरेखा&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>भविष्यति A. २ पूर्ववत् J. ३ प्रथमसंयोगरेखा J.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>समः J. २ एतत्क्षेत्र J. ३ पुनर्यदि J. ४ °रेखातोऽधिका भवति तकव- गेश्व J. ५ हतरेखातकरेखामिलितरेखा° J. ६ °तुल्यो भवति सा द्वितीय° J. . J. omits रेखाया:. ८ एतत्क्षेत्र J. ९ भवति J. १० J. omits पुनर. ११ J.Omits रेखा. १२ °तुल्यो भवति तदा J. १३ एतत्क्षेत्र J.</p>
+<p>भा० १४ ज्ञाहौँ तयोयोंगः अबअजघातद्विगुणमध्य- क्षेत्राद्भिन्नोऽस्ति । तसात् स एव वर्गः शेषात् वर्गोदपि भिन्नो भविष्यति । तस्मात् बजवर्गः करणीरूपो भविष्यति । एवं बजमपि करणीरूपं भविष्यति ॥ अथ ७१ क्षेत्रम् ॥ ययोर्मध्यरेखयोः केवलवर्गौं मिलितौ भवतोऽङ्कसंज्ञाहौं क्षेत्रभुजावनयोरेखयोरन्तरं करणीरूपं भविष्यति । इदं प्रथ- ममध्यान्तराभिधानम् ॥ यथा अबम् अजात् प्रथक् कृतम् तद्ा शेषं बजं करणीरूपमव- शिष्टम् । कुतः । अनयोर्भिन्नत्वात् । अन- योर्द्विगुणघातोऽङ्कसंज्ञाईरूपोऽनयोर्वर्गयोगाद् जत नेअ मध्यरूपाद् भिन्नो भविष्यति । तसात् द्विग- णघातः रोषबजवर्गादपि भिन्नो भविष्यति । तस्मात् बजं करणीरूपं भविष्यति ॥ अथ ७२ क्षेत्रम् ॥ केवलवर्गमिलिते द्वे मध्यरेखे मध्यक्षेत्रस्य भुजौ भवतस्त-&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>अवअजयोभिनत्वात A. J. विचारः क्षेत्रं च पूर्ववत् ॥&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>इयं द्वितीयमध्यान्तररेखोच्यते A., J. २ J. Omits कुत:. ३ ययो रेखयोर्वगौँ भिन्नौस्तस्तयो रेखयोरन्तरं करणीरूपं भवति A., J. v. A. and J. have ययो: in the beginning and तयो: for अनयो:.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>करोति । यदेवं न स्यात् अबरेखायां बजबदरेखे संलग्ने। पूर्वस्वरूपं कृतम्। विचारः क्षेत्रं च पूर्ववत् ॥&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>°मिष्ठमस्ति J. २ अं A_{cdot}, J. ३ यतो J. ४ कल्पिता A_{cdot}&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>J. inserts यतः. २ J. omits च. २ A. and J. have दितीयान्तररेखोत्पादनप्रकारः.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>A. and J. have तृतीयान्तररेखोत्पादनप्रकार:. २ दहदझौ A.&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>द्वौ विभागौ भविष्यतः A., J.</p>
+<p>भा० १५&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>J. has तस्मात अजहजे मिलिते जाते । after भविष्यतः. २ J. has तसाद्धलक्षेत्रतुत्यं जझक्षेत्रं वहक्षेत्रतृत्यसमकोणसमचतुर्भुजाद्वित्रं भविष्यति । after भविष्यति.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>J. has तस्मात् for स च. २ °तुल्यो न्यूनरेखा भवति D.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>च पूर्ववत् J.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>या रेखा एतां (एनां A., J.) पूर्वखरूपं करोति K. २ भविष्यत: A., K.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>भविष्यति K., A., J.&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>J. adds मिथो. २ J. Omits this sentence. ३ J. Omits कल्प्या. ४ योज्या A., K., J. ५ कल्पिता A., K., J. ६ सदशे A., J.&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-2">
+<p>वर्गोऽङ्कसंज्ञाहों भवति A.</p>
+<p>भा० १६&#160;<a class="footnote-backref" href="#fnref:p135-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>V. inserts द्वयोर्मध्यान्तररेखयोर्मध्येऽन्तररेखा अर्ज यथा भवति तथैव मध्यान्तरं दझमपि भविष्यति.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>भवेत् V. २ क्षेत्रमध्यक्षेत्रयोर्थदन्तरमस्ति K., A., J. ३ भविष्यति V.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>याः तुल्याः सन्ति तासां J. २ पूर्णे V. ३ पूर्णे V.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. अथ नवमाध्यायः प्रारभ्यते">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. अथ नवमाध्यायः प्रारभ्यते
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. अथैकादशोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. अथैकादशोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

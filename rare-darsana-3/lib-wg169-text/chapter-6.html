@@ -1,0 +1,570 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg169-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. रसायनीखण्डम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. रसायनीखण्डम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1941 -Pratyaksha Shariram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pratyaksha-shariram.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRATYAKSHA-SHARIRAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रत्यक्षशारीरस्य द्वितीयभागारम्भे ग्रन्थकर्त्तुर्निवेदनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. धमनीखण्डम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. सिराखण्डम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. रसायनीखण्डम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. रसायनीखण्डम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 रसायनीखण्डम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. आशयखण्डम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 रसायनीखण्डम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: रसायनीखण्डम्<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 रसायनीखण्डम्<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>१। रसायन्यः-Lymphatic Vessels or Lymphatics. २। गुद्धो रसः (लसीका ना)- Lymph ( Pure ). ३। पायसरसः-Chyle. यस्तु भ्राग्नेयरसः भ्रामाशय-पक्ताशयाभ्या-<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">1</a></sup></p>
+<p>रसग्रन्थयः', लसीकाग्रन्थयो वा नाम (१२८।१२६ चित्रयोः) गुआ-निम्बफल-शिम्बोबीजाद्याकारा मृदुरूपर्शा प्रन्थयः, ये कक्षा वंक्षण-प्रीवा- कर्णमूलादि-बाह्यप्रदेशेषु, उद्रोरसोरभ्यन्तरतश्च दृश्याः । ते रसायनोमार्गेषु मुस्ताकन्दवत् पुञ्जीभूताः पृथक् चाज्वतिष्ठन्ते। ते बहिर्भागे तनुस्नायुस्तमयैः कोषैः ' प्रावृताः, कोड़देशेषु खाताङ्किताश्च। तैश्च खातैः ' तदन्तः प्रविशन्ति नाड़ो-धमनी-रसायनीनां स्त्वाकाराः प्रतानाः। एकैकप्रन्थिपरिधेश्च विनिर्गताः नवीना रसायन्यः सिराश्च, तास्तद्भ्यन्तरविशोधितं रक्तं संग्रह्णन्ति ।</p>
+<p>पवञ्च दिविधा रसायन्यः – अन्तर्मुख्यः *, बहिर्मुख्य भ्रुचेति ।</p>
+<p>रसप्रन्थिनिर्माणं त्वणुवीक्षणयन्त्रसहायेन चक्षुषा दूश्यते बीजपूरवत् । सन्ति हि प्रन्थोनां बहिरावरणकोषाः, अभ्यन्तरतश्च स्नायुप्राचोरिकाः , तदन्तरालेषु च रसजालिकाः प्रत्यप्रश्वेतकणिकासंकुलाः, यासु अन्तर्मुख रसायनीभिरानीतो रसो निर्विषत्वमापद्यते, आपूर्यते च श्वेतकणिकाभिस्तद्रक्षिभूताभिः, निर्गच्छति च बहिर्मुखीभिः रसायनीभिस्तत्परिधिनिर्गताभिः।</p>
+<p>( १२८ चित्रम्--पञ्चाशद्गुणवर्धितायतनम् )</p>
+<p>रसम्रन्थिनिर्माणप्रदर्शकम् ।</p>
+<p>त्र्यन्तर्मुखी →</p>
+<p>श्वन्तर्मुखी रसायनी</p>
+<p>रसायनी क्ष ग्रन्थिकोषः→</p>
+<p>रसजालिका</p>
+<p>(श्वेतकग्रिका-</p>
+<p>सङ्कला)</p>
+<p>प्राचीरिका</p>
+<p>जालिकापरिधो सूत्तमरसायनीमार्गाः</p>
+<p>) -&gt; बहिमेखी रसायनी [ 🛞 तच्छाखाश्च रसजालिकाप्रविशिन्योऽत्र लत्तग्रीयाः । प्राचीरिकाश्च रसजालिकान्तरालेषु । ]</p>
+<p>१। रसग्रन्थयः-Lymphatic Glands. २। ग्रन्थिकोषः-Capsule of gland.</p>
+<p>Hilus of gland. 81 Afferent Lymphatics. &amp; I Efferent Lymphatics.</p>
+<p>Trabeculæ. vi Lymphatic tissue,</p>
+<p>यदा पुनः शरीरे कस्यापि विषस्य संक्रमणं रसायनीमार्गैः, तदा टसीका- प्रन्थिष्वेवादौ तदवरोधः तद्विध्वंसनप्रयत्नश्च श्वेतकणिकाभिः तस्मात् शरीर- रक्षिभूताः खल्विमे लसीकाग्रन्थयः । प्रवत्तमाने च विषविध्वंसनप्रयत्ने रुजाशोथौ, काठिन्यं बृहत्तुञ्च प्रन्थोनां प्रादुभवन्ति रसायनीनाञ्च, विषजीवाणुभिः युद्धारम्भात् । विषस्य तीव्रत्वे तु विपच्यन्ते प्रन्थयः, कचिद् रसायन्यश्च, व्रणवत् ।</p>
+<p>रसकुल्येः नाम (१२६ चित्रम्) समग्रस्य शरीरस्य रससंग्राहिण्यौ प्रणाल्यौ । तयोर्वामा अतिदीर्घा महाप्राचीरां निर्भिद्य ऊर्ध्वं गता, समप्रस्य शरीराधरार्धस्य वामोत्तरार्धस्य च रससंप्राहिणी, सा मुख्या रसकुल्येति कथ्यते।</p>
+<p>सेयं मुख्या रसकुल्या ( वामा वा-१२६ चित्रम् ) प्रायो वितस्तिप्रमाणदैर्घ्यां, शरेषीकापरिणाहा, ऊर्ध्वं क्रमशः संकुचितमुखी, कटिवंश- पुरःस्थाया रसप्रपाया निर्गत्य महाप्राचीरामध्यस्थेन महाधमनीच्छिद्रपथेन उरसि प्रविशति, प्रसरति च पृष्ठवंशपुरस्तात्तदनुकमेणोर्ध्वं सर्पवत्। सा सप्तमप्रीवा- कशेरुकायाः पुरस्ताद् वक्रीभूय अक्षाधरां धमनीमुल्लंघ्य अनुमन्याऽक्षाधरयोः सिरयोः संयोगस्थले गलमूलिकां सिरां प्रविष्टा। उरसि च पश्चिमफुस्फुसा- उन्तराले वर्त्तमानायास्तस्या वामतो दूश्या महाधमनी, दक्षिणतो दक्षिणा पुरोवंशिका सिरा, पुरो दक्षिणतश्च अन्ननलिका, पश्चिमतश्च पृष्ठवंशः ।</p>
+<p>द्तिगा रसकुल्याः तु ( १२६ चित्रम् ) क्षुद्रा, अर्धांगुलमात्रदीर्घा शरेषीकापरिणाहा केवलं त्रीवामूले दृश्या । सा दक्षिणयोरनुमन्याऽक्षा- धरयोः सिरयोः संयोगस्थले प्रीवामूलिकां सिरां प्रविष्टा। तस्या निर्माणं तिस्भिः स्थूलरसायनीभिः।, तासामेका दक्षिणबाहोः रसायनीनां संग्राहिणी, अपरा शिरोप्रोवदक्षिणार्धगतानाम्, अन्या उरोदक्षिणार्धस्थानामाशयादिगतानाञ्च। ताश्च रसायन्यः कचित् पृथगपि पूर्वोक्तसिरासन्धिं प्रविशन्ति, तदा दक्षिण- रसकुल्याऽभावः ।</p>
+<p>रसप्रपाः नाम ( १२६ चित्रम् ) रसाधारिका प्रथमद्वितीयकटि- कशेरुकयोः पुरस्तान्महाधमनीपृष्ठतो वर्त्तते । सा चतुरंगुलदीर्घा द्वांगुलायता, निम्नतः स्थूला लघुपरोलफलसमाकारा च प्रायः। प्रविशन्ति च तां तिस्नः स्थूलरसायन्यः-द्रे कटिमूलिके, एका च आन्त्रिकीति। ताश्च सर्वा अपि</p>
+<p>रसकुल्ये—Lymph Ducts. २। मुख्या रसकुल्या—Thoracic Duct. ३। दक्तिगा रसङ्ख्या—Right Lymph Duct. ४। रसप्रपा—Cisterna Chyli. रसप्रपादिसंस्थानम् ।<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">2</a></sup> महाधमनीं परितः स्थितेभ्यो रसग्रन्थिभ्यो चिनिर्गताः। तासां कटिमूलिके अधरशरीरार्धस्य वस्तिबृकादेश्च लसीकामभिवहतः, आन्तिकी तु</p>
+<p>आमाशय- पकाशय-यकत्- स्नोहादेः । प्रन्थिषु च तेषु प्रविष्टास्तास्ता रसायन्यः, पयस्विन्यः श्चान्तेभ्यो दुग्धसदूशं पायसाख्यं रसमभिवद्दन्ति ।</p>
+<p>सैयं रसप्रपा ऊर्ध्वं क्रमशः संकुचितमुखी मुख्यायां रसकुल्यायां परिणमति महाप्राचीराधस्तले। युज्यन्ते च तया तत्नैव महाप्राचीरोध्दंश्च कार्यचन रसायन्यः पश्चिमपर्शुकान्तरालीयेभ्यो लसीकाग्रन्थिभ्यः समागताः, फुरुफुसान्तरालीय- प्रन्थिभ्यश्च । प्रीवामूलं प्राप्तां च तां प्रविशन्ति तिस्नः स्थलतररसायन्यः। ताश्च — वामा प्रोवामूलगा या शिरोप्रोववामाधींयरसायनीनां संप्राहिणी, वामा बाहुमूलगा, वामा उरोमूलगा चेति।</p>
+<p>द्वितीयोऽध्यायः।</p>
+<p>अर्थातो रसायनीविशेषवर्णनीयमध्यायं व्याख्यास्यामः।</p>
+<p>सत्यपि सामान्यतो रसायनीविज्ञाने विशेषा अवश्यं ज्ञातव्याः, स्थान- सम्बन्धपरिज्ञानार्थम्, वोसर्पगतिनिर्णयार्थञ्च। तस्मादिहाधुना रसप्रन्थीन् रसायनीश्च नातिसंक्षेपविस्तरं ब्रमः।</p>
+<p>ते पञ्चसु प्रदेशेषु दृश्याः – शिरोग्रीवे, ऊर्ध्वाधःशाखासु, उद्रोरसोश्चेति ।</p>
+<p>अथ शिरोग्रीवीया रसग्रन्थयो रसायन्यश्च।</p>
+<p>तत शिरसि रसम्रन्थयः सप्तसु बाह्यप्रदेशेषु दूश्याः । तद्यथा-</p>
+<p>(१) कपालमूलिकाः नाम दिता प्रन्थयः (१३० चितम्) शिरोष्रीव- सन्धिपृष्ठे एकैकतः पश्चिमकपालमूले । तान् प्रविशन्ति करोटिपश्चिमाः रसायन्यः ।</p>
+<p>(२) पश्चिमकर्शिकाः नाम (१३० चितम्) तावन्त एव प्रन्थयः कर्णपृष्ठे एकैकतः । तान् प्रविशन्ति शंखदेशीयाः कर्णपश्चिमाश्च रसायन्यः ।</p>
+<p>(३) अग्रिमकणिकाः नाम च तावन्तो प्रन्थयः कर्णपालीपुरस्ता- दूर्ध्वभागे। तेषु प्रविष्ठाः कर्णपालीप्रभवाः काश्चन रसायन्यः।</p>
+<p>१। कपालमूलिकाः ग्रन्थयः - Occipital Glands, २। पश्चिमकणिकाः ग्रन्थयः - Posterior Auricular Glands. ३। ग्राग्रिमकर्णिकाः ग्रन्थयः—Anterior Auricular Glands.</p>
+<p>(४) पुरःकर्गामूलिकाः ' नाम रसप्रन्थयः (१३० चितम् ) कर्णमूले पुरस्तादेकैंकतः । ते द्वयोः प्रन्थिपुञ्जयोर्विभक्ताः । तयोराद्यो प्रन्थिपुञ्ज उत्तानः, स त्वगधस्तात् कणैमूलिकाख्यस्य महतो लालाग्रन्थेः पिएडान्तरेषु च वर्त्तते, तं प्रविशन्ति शिरोऽपाङ्ग-कर्ण-ललाटाऽगताः रसायन्यः । द्वितीयौ प्रन्थिपुञ्जो गम्भोरो गलविलपार्श्वस्थः, तस्मिन् नासा-तालु-गल-विलप्रभवाणां रसायनीनां प्रवेशः ।</p>
+<p>(५) मोखिकाः' नाम मुखसम्बन्धिनः सप्त अष्टौ वा क्षुद्रा रसप्रन्थयो मुखस्य एकैकपार्श्वे तिधा सन्निविष्टाः । नेत्राऽधरप्रदेशे नेताऽधरीया नाम द्वित्राः, कपोले सुक्रणीबहिर्देशे तावन्तः कपोलिका नाम तदधश्वाधोहनुपार्श्वतोऽपि द्विता हनुपार्श्विका नाम इति । तेषु नेतपुर-नेतवर्मप्रभवाणां गएड-नासा-मुखोत्थानाञ्च रसायनीनां प्रवेशः। सन्ति च गभोरप्रन्थयोऽपि द्वितास्ततैव हनुकुन्त-कूटयो- रन्तराले, ते मुख-नासा-गलविलरसायनीनां रससंग्राहकाः ।</p>
+<p>(६) जिह्वामूलिकाः नाम दिता प्रन्ययः, तेषु मुख्यो प्रन्थिरेको जिह्वामूले चिवुकजिह्वाकण्टिकयोः पेश्योमेध्यस्थः । जिह्वामूलस्थरसायनोनां तत प्रवेशः ।</p>
+<p>(७) गलविलपश्चिमाः नाम प्रन्थयो प्रसनिकायाः पश्चिमतो निगूढ़ाः । ते नासा-गळविळागतानां कासाश्चिद्रसायनोनां रसं शोधयन्ति। सर्वेभ्यश्चैतेभ्यो विनिगैता रसायन्यो गम्भीरप्रीविकेषु प्रन्थिषु प्रविष्टाः ।</p>
+<p>प्रोवायान्तु द्विविधा रसग्रन्थयः--उत्ताना गम्भीराश्च। तत्न---</p>
+<p>(१) उत्तानग्रीविकाः " नाम प्रन्थयस्त्रेधा बिभज्यन्ते – हन्वधरीयाः, कण्ठिकोत्तराः, पुरोग्रोविकाश्चेति । तेषु-(१३० चित्रम्)</p>
+<p>(क) हन्वधरीयाः नाम पञ्चषा रसप्रन्थयो हनुकोणाधस्ताद् वत्तन्ते, तन्नामक-लालाप्रन्थेः पुरःस्थाः । तेषु प्रविशन्ति भ्रूमध्य-नासापार्श्व-गण्ड-जिह्वा- ऽधरोष्ठ-दन्तवेष्टाद्यागता रसायन्यः।</p>
+<p>(ख) कारिकोत्तराः नाम दिता रसग्रन्थयः कण्ठिकास्थनः उपरिष्टा- न्मध्यरेखामुभयतः । ते जिह्वाग्र-मुखभूमिप्रभवाणां रसायनीनां लसीकामाद्दते ।</p>
+<p>पुरःकर्गमूलिकाः रसप्रन्थयः --Parotid Lymph-Glands. २। मौखिकाः रसग्रन्थयः-- Buccinator Lymph-glands. ३। जिह्नामूलिकाः रसग्रन्थयः – Lingual Lymph-glands.</p>
+<p>गलविलपश्चिमाः रसग्रन्थयः-Retro-pharyngeal Lymph-glands. ४। उत्तान- प्रोविकाः रसग्रन्थगः -- Snperficial Cervical Lymph-glands. ६ । हन्वधरीयाः रसग्रन्थयः -Sub-maxillary Lymph-glands. 91 Sub-mental or Supra-hyoid Lymph-glands.</p>
+<p>(ग) पुरोग्रीविकाः' नाम मन्यापुरःस्था बहवो रसप्रन्थयो ( १३० चित्रम् ) मन्याख्यपेश्याः पुरस्ताद् अधिमन्याख्यसिरामुभयतः, अन्तरा च मन्ययोः, क्लोमनलिकामुभयतश्च वर्त्तन्ते । तेषु पूर्वोक्तानां कर्णमूल-कपोलाद्यागतानां प्रोवागतानाञ्च कासाञ्चिद् रसायनीनां प्रवेशः ।<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">3</a></sup> प्रीवापार्श्वयोरवतिष्ठन्ते, अनुवर्त्तन्ते च प्रायेण अन्तर्मातृकां धमनोमनुमन्याख्यां सिराञ्च आ गलमूलादुभयतः । सर्वासाञ्च करोटिबाह्यानां, करोटिगुहान्तरीयाणां, गम्भीरग्रीविकाणाञ्च रसायनीनां तैरैव चरमः सम्बन्धः ।</p>
+<p>तेभ्यो विनिर्गताश्व सर्वा अपि रसायन्यः क्रमशः परस्परं मिलिताः द्विताः स्थूलरसायनीरारचयन्ति प्रीवामूलयोरेकैकतः । तासां दक्षिणवामयोः कुल्ययोर्थथासम्भवं प्रवेशः ।</p>
+<p>[ १३१ चितम् ]</p>
+<p>ऊर्ध्वशाखीया रसमन्थयो रसायन्यश्च ।</p>
+<p>उत्तानग्रीविका रसग्रन्थयः, अंसान्तरिकग्रन्थिश्च</p>
+<p>अंसच्छदा पेशी -&gt;</p>
+<p>कज्ञादरोस्था ग्रन्थयः</p>
+<p>वहिर्बाहुका सिरा</p>
+<p>कूर्परोत्तरिको ग्रन्थिः</p>
+<p>उ-उरःपरिसरीया रसग्रन्थयो रसायन्यश्च।</p>
+<p>पकैकस्यामूर्ध्वशाखायां द्विविधा रसप्रन्थयः, रसायन्यश्च - उत्तानाः, गम्भीराश्चेति (१३१ चितम्)। तेषु-</p>
+<p>उत्ताना रसग्रन्थयः कूर्परान्तःसीम्नि, अंसपुरस्ताच वर्त्तन्ते। तेषां कूर्परान्तरिको ' नाम प्रन्थिरेको (द्वौ वा) कूर्परसन्धेरुपरिष्टादन्तर्बाहुकायाः सिरायाः पाश्वतः। तस्मिन् कासाश्चिदुत्तानरसायनीनां कर-प्रकोष्ठान्तः- सोमस्थानां प्रवेशः । अंसान्तरिकस्तु प्रन्थिरेको (द्वौ वा) अंसच्छदायाः पेश्या अन्तःसीम्नि पुरश्च दूश्यः । तत कासाश्चिदंसगतानामुत्तानरसायनीनाम् प्रवेशः ।</p>
+<p>कत्तान्तरीयाः नाम गम्भीराः रसग्रन्थयः पकैकतः कक्षादर्यां तदुपकण्ठे पुरः पश्चाच वर्त्तन्ते । तेषां संख्या आ विंशतेः लिंशत्पर्यन्ता । ते प्रायेण कक्षाधरे सिराधमन्यौ अनुवर्त्तन्ते, छाद्यन्ते च उरश्छदाभ्यां पेशीभ्याम् । सन्ति च तत्- सम्बन्धिनो प्रन्थयः अक्षकास्थ्नोऽधस्तादपि पेशोच्छादिताः, तेषु विशेषेण उरःपुरःस्थानां स्तनप्रभवाणाञ्च कासाञ्चिद् रसायनीनां प्रवेशः। सन्ति च तत्- सम्बन्धिनः तिचतुरा प्रन्थयः पृष्ठतोऽपि, अंसफलकाच्छादिताः । सर्वासां च बाह्वं सीयानां, बहूनामुरःपुरःस्थानाञ्च रसायनीनां कक्षान्तरीयेषु प्रन्थिषु प्रवेशः।</p>
+<p>कक्षान्तरीयप्रन्थिभ्यो विनिर्गताः रसायन्यस्तु क्रमेण परस्परमिलिताः प्रीवामूले एकैकतो द्वितासु स्थूलरसायनीषु परिणमन्ति। तासां पूर्वोक्तदिशा शिरोष्रीबोयस्थूलरसायनीभिर्मिलितानां रसकुल्ययोः प्रवेशः। कचित् पृथगपि वा पूर्वोक्तसिरासन्धौ।</p>
+<p>अथ अधःशाखीया रसप्रन्थयो रसायन्यश्च।</p>
+<p>एकैकस्यामधःशाखायां द्विविधा रसप्रन्थयः, रसायन्यश्च - उत्तानाः, गम्भीराश्चेति। तत रसप्रन्थोनां तिषु प्रदेशेषु विभागः -- जानुपृष्ठिके खाते, अनुवंक्षणोयच्छिद्रं परितः, वंक्षणदेशे च। तत-</p>
+<p>जानुपृष्ठिकाः नाम क्षुद्रा रसग्रन्थयः षट् सप्त वा साकल्येन। तेषां चत्वारः पश्च वा उत्तानाः, ते जानुपृष्टस्थे खाते मेदःपुञ्जानुविद्धाः, जङ्घापश्चिमानां रसायनीनां संप्राहिणः । अवशिष्टो प्रन्थिः (प्रन्थिद्वयं वा) जानुसन्धिकोषस्य</p>
+<p>१। कूर्परान्तरिको रसग्रन्थिः-Supra-trochlear Lymph-gland. २। कत्तान्तरीया रसग्रन्थयः-Axillary Lymph-glands, ३। जानुष्ट्रिका रसग्रन्थयः-Popliteal Lymph-glands.</p>
+<p>[ १३२ चितम् ] अधःशाखीया रसम्रन्थयः</p>
+<p>रसायन्यश्च ।<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">4</a></sup> पृष्टस्थः, तत जानुसन्धिवेष्टनीनां रसायनीनां प्रवेशः । तेभ्यो निर्गताश्च रसायन्यः प्रायेण ओवोंसंज्ञे सिराधमन्यों अनुवर्त्तमाना गम्भोरवंक्षणीयान् प्रन्थीन् प्रविशन्ति ।</p>
+<p>अनुवंचगाियाः ' नाम सप्त अष्टों वा प्रन्थयों वंक्षणाधस्तादूरुमूलपुरस्ताद् वर्त्तन्ते ( १३२ चित्रम् ), अनुवंक्षणीयं "ठकारच्छिद्रं' † परितः । तेषां पञ्चषा उत्तानाः, तिचतुरा गम्मोराः । तेषु प्राधान्येन शिश्न-वृषण-नितम्बीयानामधः- शाखोयानाञ्च कासांचिद् रसायनीनां प्रवेशः ।</p>
+<p>वंत्तगाीयाः नाम रसप्रन्थयो वंक्षणिकाख्यस्नायुरज्ज्वा अनुक्रमेण तिर्यगास्तृताः---उत्ताना गम्भोराश्च (१३२ चित्रम्)। तेषां संख्या दशकादारभ्य विंशतिपर्यन्ता। ते गुद्रोपस्थ-वृषण-नितम्बीयानाम् अधःशाखीयानाञ्च रसायनीनां पूर्वोक्तप्रन्थिभ्यो विनिर्गतानां लसीकां पुनर्विशोधयन्ति । उद्रनिम्नार्धपरिसरीया अपि रसायन्यस्तानेव प्रविष्टाः। चरणक्षतादिसम्भूतं हि वीसर्पादिविषं, फिरङ्गादिविषं च शिश्नक्षतादिप्रभवं वंक्षणप्रन्थिष्वेव प्रसर्पतीति तेषां रुजाशोधौ पाकश्च प्रायः।</p>
+<p>दृश्यते च कचिद् गृध्रसीद्वारेऽपि रसग्रन्थिरेको (द्वौ वा), गृध्रसीद्वारिको नाम। स अनिश्चितावरूथानः।</p>
+<p>वंक्षणोयप्रन्थिभ्यो विनिर्गता रसायन्यस्तु वंक्षणद्रीपथेन औव्यांख्ये सिराधमन्यौ अनुवर्त्तमाना उद्रगुहान्तरधिश्रोणिकान् रसग्रन्थीन् प्रविशन्ति।</p>
+<p>अथ उदर्या रसप्रन्थयो रसायन्यश्च।</p>
+<p>उद्या रसग्रन्थयः ' खलु असंख्यप्रायाः आभ्यन्तराश्च। दिविधाश्च ते-परिसरीयाः आशयिकाश्चेति । सर्वेऽपि ते महाधमन्याः, तत्काण्डशाखानाञ्च अनुक्रमेण तदुभयतः, तत्पुरस्ताच वर्त्तन्ते। आशयिकास्तु आशयानभितः सज्जिताः आशयसंज्ञानुसारेण संज्ञायन्ते । तेषु चेह मुख्या एव रसप्रन्थयो वर्ण्यन्ते, केषांचिदुद्र्यरोगाणां संप्राप्तिपरिज्ञानाय । तत --</p>
+<p>(१) परिसरोयाः रसग्रन्थयः पुनश्चतुर्धा विभज्यन्ते। तद्यथा- श्रोणिगुहायां अधिश्रोणिका उत्तराः, अधिश्रोणिका अधराः, तिकपूर्विकाश्चेति। कटिवंशस्य पुरस्तात् अनुकटिकाश्च।</p>
+<p>त्रनुवंज्ञग्रीया रसग्रन्थयः-Sub-inguinal Lymph-glands. २।</p>
+<p>वंज्ञगीया रसग्रन्थयः-Inguinal Lymph-glands, ३। उदया रसग्रन्थयः-Abdominal Lymph-glands. † तच २य भागस्य ६५ पृच्ठे वर्गिातम् ।</p>
+<p>त्र्यधिश्रोणिका रसयन्थयः ।</p>
+<p>महाधमनीपुरःस्था रसग्रन्थयः</p>
+<p>ग्रधरा महासिरा</p>
+<p>त एव ग्रधराः।</p>
+<p>ग्राधिश्रोगिका उत्तरा नाम रसग्रन्थयः ।</p>
+<p>21212</p>
+<p>818</p>
+<p>४। बस्तिसमुत्था रसायन्यः।</p>
+<p>त्र गिश्रोगिका साधारगी धमनी।</p>
+<p>રાર</p>
+<p>अधिश्रोगिका उत्तराः नाम एकैकतः अष्टौ दश वा पृथुतरा रसप्रन्थयो जघनोद्रे महाधमनीमधरमहासिरां चोभयतोऽनुवर्त्तन्ते तत्पुरश्च (१३३ चितम्)।</p>
+<p>उपस्थ- तान् प्रविशन्ति अधःशाखीया वंक्षणोदरपरिसरीयाश्च</p>
+<p>रसायन्यः । मूल-बस्तित्रभवाणां योनि-गर्भाशयिकानाञ्च कासाञ्चिद्रसायनीनां तेषु प्रवेशः ।</p>
+<p>बहवो प्रन्थयो बस्तिगुहाभ्यन्तरे</p>
+<p>त्र्यधिश्रोणिका</p>
+<p>ग्रधराः</p>
+<p>नाम पश्चिमतो दूश्याः । बस्तिगुहापरिसरीयाः, गुद्-बस्ति-मूलाधाराद्यागताश्च रसायन्यः प्राधान्येन तानेव प्रविशन्ति।</p>
+<p>१। अभिश्रोणिका उत्तरा रसग्रन्थयः — Upper Pelvic Lymph-glands. २। अभिश्रोणिका ज्रधरा रसग्रन्थयः-Lower Pelvic Lymph-glands.</p>
+<p>केचित्तु अधिश्रोणिकाख्यानां धमनीनां संज्ञानुसारेण पञ्चविधान् ' अधि- श्रोणिकान् रसप्रन्थीनाचक्षते । सर्वेऽपि ते इहैवान्तर्भ्ताः ।</p>
+<p>त्रिकपूर्विकाः नाम रसग्रन्थयः तिकास्थनः पुरस्तात् कोरोद्रे भागे तिकमध्या-तिकपार्श्विकाख्य-धमनोद्यानुक्रमेण सन्निविष्टाः । तेषु प्रविशन्ति गुरसम्भवाः वस्तिगुहायाः पश्चिमप्राचीरोत्थाश्च रसायन्यः । तेभ्यो विनिर्गतानां रसायनीनामधिश्रोणिकाख्यप्रन्थिषु प्रवेशः ।</p>
+<p>अनुकटिकाः नाम असंख्यकल्पा प्रन्थयः (१२६ ज्ञित्रम्) कटिवंशस्य पुरस्ताइ महाधमनीं परिवृत्य समन्ताइ वर्त्तन्ते। तेषु पूर्वोक्तप्रन्थिप्रभवाणां रसायनोनां प्रवेशः । प्रन्थिविनिगैतानान्तु रसप्रपायाम् ।</p>
+<p>(२) आशयिका रसयन्थयः पुनरधोंदरिकां नाम महाधमन्याः अक्षशाखाम्, उत्तरान्त्रिकीमधरान्त्रिकोञ्च नाम धमनीद्रयमनुवर्त्तन्ते । तत्र अर्धोद्रिकायाः प्रधानशाखात्वयसंज्ञानुसारेण प्रन्थयोऽपि --- यकुन्मूलिकाः पर्या- माशयिकाः, पर्यग्न्याशयष्ठोहिकाश्चेति तिधा संज्ञिताः । आन्तिक्योर्धमन्योरनुवृत्त्या अवस्थिता प्रन्थयस्तु अन्तमूलबन्धनीनां स्तरद्वयान्तःस्थाः, ता अन्तमूलिका उत्तराः, अधराश्चेति अभिधीयन्ते । तत-</p>
+<p>यकृन्मूलिकाः " नाम रसन्रन्थयः यकृन्मूले तिष्ठन्ति । ते द्विविधाः -- (१) याकृतधमनोसहचराः, (२) ग्रहणोद्वारिकाश्चेति । तत्राद्याः उद्रयांख्य- महाकलायाः लघुकोषस्य स्तरद्वयान्तरालस्थाः आयकृद्द्वारम् । तेष्वेको प्रन्थिः पित्तकोषत्रोवोपकण्ठे दूश्यो नियमेन। अपरे प्रन्थयः, संख्यया चत्वारः पश्च वा। ते प्रहण्यामाशययोः सन्धिं पुरिवृत्य तिष्ठन्ति । त पते यक्तन्मूलिकाः रसप्रन्थय आमाशय-प्रहणो-यकृत्-पित्तकोषाऽग्न्याशयोत्थानां रसायनीनां रससंप्राहिणः । तेभ्यो विनिर्गताः रसायन्यस्तु महाधमनोषुरःस्थान् उद्रयरसम्रन्थीन् प्रविशन्ति ।</p>
+<p>पर्यामाशयिका नाम बहबः क्षुद्रग्रन्थयः आमाशय-ग्रहण्योः उत्तराधर- सीम्नोरास्तृताः मालाकारेण। आमाशयप्रभवाणां रसायनीनां, प्रहणोप्रभवाणाञ्च कासाञ्चित् तेषु प्रवेशः ।</p>
+<p>१। पञ्चविधाः रसग्रन्थयः -- (a) External Iliac Lymph-glands. (b) Common Iliac Lymph-glands. (c) Inferior Epigastric Lymph-glands. (d) Iliac Circumflex Lymphrglands. (e) Hypogastric Lymph-glands. २ । त्रिकपूचिकाः रसग्रन्थयः- Sacral Lymph-glands. ३ । ग्रानुकटिकाः रसग्रन्थयः-Lumbar Lymph-glands. ४। यक्तन्मूलिकाः रसग्रन्थयः—Hepatic Lymph-glands. ४। Gastric Lymph-glands.</p>
+<p>पयेग्न्याशयम्नीहिकां नाम प्रन्थयः अग्न्याशयस्य ऊर्ध्वधारायामभि- ष्ठोहिकां धमनीमनुसरन्ति, आ ष्ठीहमूलात् । ते आमाशय-ष्ठीहाऽग्न्याशयोत्थानां कासाश्चिद् रसायनोनां रसं संगृह्णन्ति।</p>
+<p>अन्त्रम्लिकाः नाम रसप्रन्थयः पुनः सार्धशतावधिसंख्याः प्रायः। ते अन्तबन्धनीनां स्तरद्वयान्तरालेषु विन्यस्ताः । तान् अन्त्रेभ्यः सौम्यरसाकर्षण्यः पयस्विन्यो नाम रसायन्यः प्रविशन्ति । तद्विनिर्गतानां तु रसायनीनां प्रवेशो उद्रयमहाधमन्याः पुरोवर्त्तिषु रसग्रन्थिषु, तेभ्यश्च रसप्रपायाम्।</p>
+<p>तेषां च प्रन्धीनां रुजाशोधों कठिनीभावश्च उद्रयक्षयरोगे विशेषात्, आन्त्रिक ज्वरादों च स्तोकेन भवन्तोति विशेषेण स्मर्त्तव्यम्।</p>
+<p>उदर्या रसायन्यः पुनस्त्रिविधाः - बहिःपरिसरीयाः, अन्तःपरिसरीयाः, आशयिकाश्चेति । तत्र-(१) बहिःपरिसरीया नाभेरधःस्थाः वंक्षणीयग्रन्थिषु प्रविष्टाः, नाभेरुध्वर्रस्थास्तु उरोऽन्तःपरिसरीयप्रन्थिषु । कटिपृष्टस्थाः पुनः उद्रान्तः- स्थेषु अनुकटिकाख्येषु प्रन्थिषु प्रविशन्ति । (२) अन्तःपरिसरीयाः पुनर्यथा- सम्भवम् अन्तःपरिसरीयग्रन्थीनधिश्रोणिकादीन् प्रविशन्ति। (३) आशयिकास्तु आशयान् परिवृत्य वर्त्तमाना आशयिकप्रन्थोन् पूर्वोक्तान् प्रविशन्ति ।</p>
+<p>अथ उरस्या रसप्रन्थयो रसायन्यश्च।</p>
+<p>ते ताश्च द्विचिधाः--परिसरोया आशयिकाश्चेति । तत परिसरोयाः पुन- दिविधाः--बाह्या आभ्यन्तराश्च। आशयिकास्तु आभ्यन्तरा एव।</p>
+<p>तत्र—</p>
+<p>(१) बाह्याः परिसरीय रसग्रन्थयः स्वल्पतरा उरःपुरोभांगे दूश्याः (१३१ चित्रम् ) । सन्ति च कक्षान्तरीयाः अक्षकाधरीयांश्च प्रन्थयः उरोबाहुसन्धौ, ते वर्णितपूर्वाः । उरःपूर्विकानां बाह्यरसायनीनां भूम्ना तेषु प्रवेशः, आभ्यन्तरीणाञ्च कासाञ्चित्। प्रविशन्ति च प्रायस्तानेव स्त्रोणां स्तनपरिसरीयाः स्थूलरसायन्यः। अन्तःपरिसरोयाणां तु रसायनीनामाभ्यन्तरेष्वेव रसग्रन्थिषु प्रवेशः ।</p>
+<p>(२) आभ्यन्तराः परिसरोयरसग्रन्थयः पुनरुरसि तिविधाः । तद्यथा-</p>
+<p>(क) उरःफलकपार्श्वगाः ' (उपपर्शुकान्तरालीया वा) प्रन्थयः उरःफलक- पाश्वंगयोरन्तः स्तनिकाख्यधमन्योरनुसारिणः । ते एकैकतः पश्चषाः, उपपर्शुका-</p>
+<p>पर्यग्न्याशयझोहिकाः रसग्रन्थयः - Pancreatico-lienal Lymph-glands. २। ग्रन्त्र- मूलिका रसग्रन्थयः-Masenteric Lymph-glands. ३। उरःफलकपार्श्वगाः रसग्रन्थयः- Sternal or Internal Mammary Lymph-glands. न्तरालेषु दूश्याः । तेषु कासाश्चित् स्तनोत्थानां रसायनीनां, नाभेरूर्ध्वस्थाना- मुद्रपरिसरीयाणां, उरःपूर्विकाणाञ्च गम्भीराणां प्रवेशः । तद्विनिर्गता रसायन्यस्तु द्वयोः स्थूलतररसायन्योः परिणमन्ति। ते रसकुल्ययोः प्रविशतः ।</p>
+<p>पृष्ठवंशपार्श्वगाः १ ( पर्शुकान्तरालीया वा ) नाम प्रन्थयः पृष्ठवंशमुभयतो वर्त्तन्ते पर्शुकान्तरालेषु । ते पकेकतो दश द्वादश वा संख्यया। पृष्ठस्यानां<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">5</a></sup><sup id="fnref:p223-2"><a class="footnote-ref" href="#fn:p223-2">6</a></sup> रसायनीनां पृष्ठपेश्यादीन् निर्मिद्याऽन्तःप्रविष्टानां तेषु प्रसरः। तन्निर्गतानान्तु स्थूलतररसायनीषु परिणतानां रसप्रपायां, रसकुल्ययोर्वा प्रवेशः ।</p>
+<p>महाप्राचीरोत्तराः नाम रसग्रन्थयां महाप्राचीराख्यपेश्याः समन्ताद् वर्त्तन्ते। तेषु कासाञ्चित् पेशोसमुत्थानां यकृत्पृष्ठादिप्रभवाणां च रसायनीनां प्रवेशः । तन्निर्गतानान्तु पूर्वोक्तेषु प्रन्थिषु यथासम्भवम् ।</p>
+<p>आश्यिकाः पुनर्प्रन्थयः उरोगुहायां त्रिविधाः--अग्रिमफुस्फुसान्तरीयाः, पम्चिमफुरूफुसान्तरीयाः, अधिक्लोमकाश्चेति । तत-</p>
+<p>अग्रिमफ्र्फ्सान्तरीयाः नाम रसम्रन्थयः पुरस्तादुत्तरे फुस्फुसान्त- राले वर्त्तन्ते तोरण्या महाधमन्याः ऊर्ध्वं काएडसिराधमनीरभितश्च ।</p>
+<p>तेषु बालग्रैबेयकग्रन्थेः, हृत्कोषतश्च समुत्थितानां रसायनीनां प्रवेशः । तेभ्यो विनिर्गतानान्तु अधिक्लोमकाख्येषु रसम्रन्थिषु ।</p>
+<p>पश्चिमफर्फ्सान्तरीयाः नाम रसप्रन्थयः हत्कोषस्य पश्चिमस्थाः। ते अवरोहिणों महाधमनीमन्नर्नालकाञ्च परितो वर्त्तन्ते । तत् प्रवेशिन्यो रसायन्यः, हत्कोषान्ननलिकादिप्रभवाः । तन्निर्यायिण्यश्च प्रायो दीर्घा रसकुल्यां प्रविशन्ति ।</p>
+<p>अधिक्लोमका " नाम बहवो रसप्रन्थयो नानाविधाकृतयः ( १३४ चितम् ) क्लोमनलिकामुभयतः, तत्काएडयोः शाखा-प्रशाखादीनाञ्च समन्ताद् दृश्यन्ते श्रेणीवद्धाः । तेषु क्षुद्रतमाः क्लोमकाण्डिकाभिः क्षुद्राभिः सह फुस्फुसान्तरनु- प्रविष्टाः । सर्वे च ते क्लोम-फुस्फुंस-हृद्यप्रभवाणां रसायनोनां विशोधनकर्माणः । तद्विनिर्गताश्च रसायन्यो द्वयोः स्थूलरसायन्योः परिणमन्ति। ते चोर्ध्वं गत्वा गलमूलमुभयतो रसकुल्ययोः प्रविशन्ति, कचिद् वा गलमूलिकयोः सिरयोः पृथगेव।</p>
+<p>एते चाऽधिक्ठोमका प्रन्थयः संकुलजनपद्निवासिनां श्यामाभाः कठिनी- भूताश्च दूश्यन्ते, श्वासवायुवाहितस्य रजोधूमादेः सम्पर्कात् । राजयक्ष्मादौ च बिशेषेण शोथवन्तस्ते कृच्छुकासादीन् जनयन्तीति स्मर्चव्यम्।</p>
+<p>रसायन्यश्च उरस्याः सर्वेत उरःपरिसरे, आशयिकधमनीः स्रोतांसि च संवेष्ट्य तिष्ठन्ति । तासां प्रवेश-निर्गमादिकं व्याख्यातपूर्वम् ।</p>
+<p>इति समाप्तं रसायनीखएडम् ।</p>
+<p>महाप्राचीरोत्तरा रसग्रन्थयः-Diaphramatic Lymph-glands.</p>
+<p>२। ऋग्रिम-</p>
+<p>३। पश्चिम- फुस्कुसान्तरीयाः रसग्रन्थयः-Anterior Mediastinal Lymph-glands. फुस्फुसान्तरीया रसग्रन्थयः-Posterior Mediastinal Lymph-glands.</p>
+<p>४। अधिक्लोमका रसग्रन्थयः - Tracheo-bronchial Lymph-glands.</p>
+<p><em>Scan pages 209–224 of the <a href="https://archive.org/details/wg169">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p209-1">
+<p>मुद्भूतः सिरामार्गमाश्रित्य रक्तेन मिश्रीभूय प्रविशति प्रतीहारिणीं महासिराम्, स पृथगेव। वैद्यके तु उभयमपि रसपदाभिधेयम् ।&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>ग्रन्ननलिका (कर्त्तिता)</p>
+<p>पुरोवंशिका सिरा पर्शुकान्तरीयाः रसग्रन्थयः</p>
+<p>( पश्चिमाः )</p>
+<p>मुख्या रसकुल्या</p>
+<p>←महाप्राचीरा</p>
+<p>उदर्या रसग्रन्थयः</p>
+<p>रसप्रपा</p>
+<p>म्रनुकटिकाः</p>
+<p>रसग्रन्थयः</p>
+<p>कटिलम्बिनी दीर्घा पेशी चतुर्थी कटिकशेरका</p>
+<p>१।१ ग्रज्ञाधरा सिरा, तदन्तःसीन्निधमनी । २।२ ग्रनुमन्या सिरा । ३ । दक्तिगानुमन्या- ऽत्ताधरयोः सिरयोः सन्धिप्रवेशिनी दत्तिगा रसकुल्या । ४। तादृशी वामा रसकुल्या ।&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>(२) गम्भीरग्रीविका' नाम रसग्रन्थयः (१३० चितम्) प्रायो विंशतिः पश्चविंशतिर्वा दूश्यन्ते । ते मन्याख्यपेश्या गम्भीरप्रावरण्या च प्रावृता</p>
+<p>[ १३० चितम ] शिरोग्रीवीया रसग्रन्थयो रसायन्यश्च । कपालमूलिका ग्रन्थयः</p>
+<p>हन्वधरीया ग्रन्थयः</p>
+<p>पश्चिमकर्ग्रिकाश्च</p>
+<p>कणिठकोत्तराश्च गम्मीरप्रीविका ग्रन्थयः</p>
+<p>प्ररोग्रोविका</p>
+<p>रसग्रन्थयः</p>
+<p>-कर्णमूलिकाख्यो लालाग्रन्थिः, तत्पृष्ठतश्च ग्रग्रिमकर्णिका रसग्रन्थयः ।</p>
+<p>पुरोग्रीविकाः रसग्रन्थयः - Anterior Cervical Lymph-glands.</p>
+<p>गम्भीर- मोविका रसग्रन्थयः - Deep Cirvical Lymp-glands.&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>वंत्तगाीयाश्रनुवंत्तगाीयाश्च रसग्रन्थयः दीर्घोत्ताना सिरापरितश्च ऋौव्यों रसायन्यः</p>
+<p>दीर्घोत्ताना सिरा</p>
+<p>परितश्च जङ्घागता रसायन्यः [ उ--- उदरपरिसरीया रसायन्यः ]&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>[ १३४ चितम् ] अधिक्लोमका रसग्रन्थयः ।</p>
+<p>क्रोमनलिका</p>
+<p>क्तोमकागिडकाः [ चित्रव्याख्या-१।१।१ क्वोमनलिकामुभयतोऽबस्थिता रसग्रन्थयः । २।२ क्वोम परितः स्थिताः</p>
+<p>क्लोमकाग्डिकाः, परितः स्थिताः ग्रन्थयश्च।&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-2">
+<p>फ़ुस्फ़ुसान्तरीया रसग्रन्थयः । रसग्रन्थयः । ४१४ फुल्फुसाभिगे महाधमन्यौ । ] १। पृष्ठवंशपार्श्वगाः रसग्रन्थयः- Intercostal Lymph-glands&#160;<a class="footnote-backref" href="#fnref:p223-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. सिराखण्डम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. सिराखण्डम्
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. आशयखण्डम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. आशयखण्डम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

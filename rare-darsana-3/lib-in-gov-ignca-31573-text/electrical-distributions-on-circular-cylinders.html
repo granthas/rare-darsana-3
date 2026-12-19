@@ -1,0 +1,961 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-31573-text/electrical-distributions-on-circular-cylinders.html">
+<link rel="prev" href="the-disappearance-of-primary-caudal-bands-in-the-tail-of-2.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-electrical-distributions-on-circular-cylinders" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="american-philosophical-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMERICAN PHILOSOPHICAL SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-disappearance-of-primary-caudal-bands-in-the-tail-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE DISAPPEARANCE OF PRIMARY CAUDAL BANDS IN THE TAIL OF FUNDULUS AND ITS RELATION TO THE NEUROHUMORAL HYPOTHESIS. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS. CRYPTASPIS AND OTHER LOWER DEVONIAN FOSSIL FISHES FROM BEARTOOTH BUTTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abstracts-from-the-minutes-of-the-meetings.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABSTRACTS FROM THE MINUTES OF THE MEETINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-disappearance-of-primary-caudal-bands-in-the-tail-of-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DISAPPEARANCE OF PRIMARY CAUDAL BANDS IN THE TAIL OF FUNDULUS AND ITS RELATION TO THE NEUROHUMORAL HYPOTHESIS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="electrical-distributions-on-circular-cylinders.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-electrical-distributions-on-circular-cylinders" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proposed-reforms-of-the-gregorian-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PROPOSED REFORMS OF THE GREGORIAN CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cryptaspis-and-other-lower-devonian-fossil-fishes-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CRYPTASPIS AND OTHER LOWER DEVONIAN FOSSIL FISHES FROM BEARTOOTH BUTTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-the-eurypterids-of-beartooth-butte-wyoming.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. APPENDIX THE EURYPTERIDS OF BEARTOOTH BUTTE, WYOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-contribution-to-the-osteology-and-affinities-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND CONTRIBUTION TO THE OSTEOLOGY AND AFFINITIES OF THE PALEOCENE TITANOIDES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-some-notoungulates-from-the-casamayor.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DESCRIPTION OF SOME NOTOUNGULATES FROM THE CASAMAYOR (NOTOSTYLOPS) BEDS OF PATAGONIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penrose-memorial-lecture-is-the-universe-running-down.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PENROSE MEMORIAL LECTURE IS THE UNIVERSE RUNNING DOWN?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-composition-of-cosmic-rays.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE COMPOSITION OF COSMIC RAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revolt-against-taste.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE REVOLT AGAINST TASTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-furness-variorum-shakespeare.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FURNESS VARIORUM SHAKESPEARE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-paradox-of-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PARADOX OF SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-reflections-regarding-human-heredity.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SOME REFLECTIONS REGARDING HUMAN HEREDITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-fragments-of-the-oldest-beatty-papyrus-in-the-michigan.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SOME FRAGMENTS OF THE OLDEST BEATTY PAPYRUS IN THE MICHIGAN COLLECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituaries-william-henry-welch.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARIES WILLIAM HENRY WELCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cyto-taxonomic-studies-on-certain-oenotheras-from-california.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CYTO-TAXONOMIC STUDIES ON CERTAIN OENOTHERAS FROM CALIFORNIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-alps-in-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE ALPS IN HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="democracies-and-dictatorships-the-debit-side-of-their.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. DEMOCRACIES AND DICTATORSHIPS: THE DEBIT SIDE OF THEIR LEDGERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="problems-presented-by-a-study-of-fireballs-recently.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PROBLEMS PRESENTED BY A STUDY OF FIREBALLS RECENTLY OBSERVED IN AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="development-and-correlation-of-research-in-physical.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. DEVELOPMENT AND CORRELATION OF RESEARCH IN PHYSICAL ANTHROPOLOGY AT HARVARD UNIVERSITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="genic-balance-sex-determination-and-selective-fertilization.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. GENIC BALANCE, SEX-DETERMINATION AND SELECTIVE FERTILIZATION IN HYMENOPTERA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-and-implications-of-the-hormonal-control-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. ASPECTS AND IMPLICATIONS OF THE HORMONAL CONTROL OF THE MATERNAL INSTINCT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publication-as-a-scientific-problem.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. PUBLICATION AS A SCIENTIFIC PROBLEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-provisional-hypothesis-of-child-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. A PROVISIONAL HYPOTHESIS OF CHILD DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-two-dimensional-distributions-of-electricity.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SOME TWO-DIMENSIONAL DISTRIBUTIONS OF ELECTRICITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tertiary-plants-from-brazil.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TERTIARY PLANTS FROM BRAZIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slavonic-loan-material-in-hungarian.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. SLAVONIC LOAN MATERIAL IN HUNGARIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="host-parasite-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. HOST-PARASITE RELATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-interpretation-and-dating-of-the-site-of-belo-brdo.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ON THE INTERPRETATION AND DATING OF THE SITE OF “BELO BRDO” AT VINCA IN YUGOSLAVIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="further-observations-on-the-pectoral-girdle-and-fin-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. FURTHER OBSERVATIONS ON THE PECTORAL GIRDLE AND FIN OF SAURIPTERUS TAYLORI HALL, A CROSSOPTERYGIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pedicellate-peppers-of-south-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE PEDICELLATE PEPPERS OF SOUTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spectrum-of-nova-herculis-in-the-visual-region.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE SPECTRUM OF NOVA HERCULIS IN THE VISUAL REGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-methods-in-mass-spectroscopy.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. NEW METHODS IN MASS SPECTROSCOPY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituaries-charles-e-st-john.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARIES CHARLES E. ST. JOHN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-volume-lxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO VOLUME LXXV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-electrical-distributions-on-circular-cylinders" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-electrical-distributions-on-circular-cylinders">Chapter 2: ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS<a class="headerlink" href="#chapter-2-electrical-distributions-on-circular-cylinders" title="Permanent link">&para;</a></h1>
+<h2 id="21-electrical-distributions-on-circular-cylinders">2.1 ELECTRICAL DISTRIBUTIONS ON CIRCULAR CYLINDERS<a class="headerlink" href="#21-electrical-distributions-on-circular-cylinders" title="Permanent link">&para;</a></h2>
+<p>manner, has not received as much attention as the corresponding problem of two spherical conductors. The method of images enables one to give a complete solution of the latter problem. The case of any two cylinders, whether one is external or internal to the other, and when the cylinders have equal and opposite charges, is readily solved by placing two equal and opposite line charges at the inverse points of the cylinders. Some of the problems considered in this paper have been solved by other methods, but it may be useful to treat all of them by a uniform method.</p>
+<p>Corresponding problems in the irrotational motion of a perfect fluid in the presence of obstacles in the form of the conductors can also be solved by using the methods and the results that are here obtained. But since it is known that the motion of real fluids departs widely from the motions determined in this way, it may be of greater interest to consider, at present, only the electrostatic problem.</p>
+<p>The method which will be used is one that was given by Richmond ! and applied by him to single cylinders of which an elliptic or hyperbolic contour forms a part. We shall take the plane of the complex variable, s = x + iy, as that of the conductors, and consider the plane of another complex variable, w = u +12. We assume that we know the relation w = F(z) by which the whole of the =-plane that is bounded by the given contour can be represented conformally inside an area in the w-plane which is bounded by straight lines intersecting t Proceedings London Mathematical Society, 2a, p. 483, 1923. atright angles. The Schwarz-Christoffel method is then used to transform the area inside the polygon in the w-plane to the upper half of a t-plane in such a way that the contour in the w-plane transforms to the real axis of the t-plane; points inside the contour in the w-plane are then transformed conformally into points in the upper half of the tplane.</p>
+<p>Let the complex electrostatic potential be taken as</p>
+<p>=o iy so that ¢ = constant gives the equipotentials, and » = constant the lines of force. If, by considerations of symmetry, we know that the contour in the z-plane is made up of equipotentials and lines of force, then the area external to the conductors in the s-plane can be represented conformally upon the x-plane; and since the equipotentials and lines of force intersect at right angles, the area in the x-plane thus determined is bounded by straight lines intersecting at right angles. This area can now, by the Schwarz-Christoffel method, be transformed to the upper half of the +plane. Finally, by comparing the two transformations to the same f-plane, a relation x = f(z) is derived, which gives the complete solution of the problem.</p>
+<p>PART I Two Circutar Cyruinpers or DirFerent Rap iw Contact</p>
+<p>Atone a Common GENERATOR</p>
+<p>1. The w-Plane—The transformation by reciprocal radii, w = 21/2, (1) gives ee eae<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">1</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">2</a></sup> of radius 1/8, also tangent to the y-axis at the origin, but with its centre to the left of the origin. So we can take the two cylinders to be given by a = t/a, b = 1/8, (4) a and 4 being the radii of the two cylinders. Ina similar way, “ = constant gives circles tangent to the x-axis at the origin, with their centres above or below the x-axis according as u is positive or negative.</p>
+<p>We suppose the conductor formed by the two cylinders to be freely charged. By symmetry, we need consider only the upper half of the z-plane, shown in Fig. 1.</p>
+<p>Fie. 1.</p>
+<p>Along the x-axis from — © to D and from € to + ~, u =o. Along the contour of the semi-circle from D to O, = — 8, and from 0 to C, 7 = +a. The point at infinity in the z-plane corresponds to w = 0. The w-plane is now shown in Fig. 2. We shall always use the convention that</p>
+<p>Ch - Ke</p>
+<p>7 oe oy 0 fad = cal uw ir Pal</p>
+<p>= i= eo</p>
+<p>Fig. 2. in going around a contour in the positive direction, shown by the arrows, the area considered lies to the left. The corresponding real t values at the corners of the semi-infinite rectangle in the w-plane are indicated inside the diagram. The t-plane is represented in Fig. 3.</p>
+<p>ion 9 C</p>
+<p>Fic. 3. Instead of passing through the origin O, where w becomes infinite, we must describe a semi-circle of infinitely small radius.</p>
+<p>The Schwarz-Christoffel differential equation for the transformation from the w- to the ¢-plane is dw A a tft—1t+s}) ‘5) In passing along the semi-circle at O from left to right o increases from — 8 to +a. The change in w is therefore i(a + 8), and by integration along the semi-circle we get wot ® fs, The integral of (5), satisfying the conditions that w= ta when ¢ = I, w=-1718 #=whent=—s, w=o0 whent = », sjex 2a + A). eel w —— sinh 5) thie (6) together with</p>
+<p>Sie</p>
+<p>Fars sin* ma, (7) where sa a 7 = eee = (8)</p>
+<p>2(a +8) 2(a+ 4) From (7) we determine s,</p>
+<p>5 = tan’ mae. (9) Solving (6) for t, we get</p>
+<p>= sin” mia sin* ma -+ sinh? m(w — ie) If we substitute for w from (1) we get as the relation between the®z- and the #-planes,</p>
+<p>I— ‘cos 27a 7 (10)</p>
+<p>cos 2m (2— a) — COs 2ito</p>
+<p>2. The x-Plane-—Let ¢ = 0 be taken as the potential of the conductor; then all the potentials in the field will lie between the values ¢g = oand y = — «. Let 2@ be the charge per unit length of the conductor consisting of the two parallel cylinders in contact. Referring to Fig. 1 we see that the x-axis from — © to D is a line of force; choose this to be ¥ =o. Also, the x-axis from C to + &amp; is a line of force; the constant value of ¥ along this portion of the x-axis will now be 4rQ. So all the values of ¥ in the x-plane will lie between ¥ = oandy=47Q. Figure 4 represents the x-plane,</p>
+<p>Se “7°</p>
+<p>Fre. 4 with the corresponding ¢ values indicated inside the diagram.</p>
+<p>The Schwarz-Christoffel transformation is dx _ c dt {t—1-2+ 5s} In passing from ¢ = + «© tot = — along an infinite semi-circle x decreases by 4719. Therefore we get by integration</p>
+<p>C=—40 and we find</p>
+<p>4 mani) — 40 coe -+ , (12) which satisfies the conditions x = 4mi2 when? = 1, x = owhent = —s. If we solve (12) for t we get t “—Fieee 2ma — cosh (x/4Q)} - (13) If the two values of ¢ given by (10) and (13) are equated we get the relation between x and = that gives the complete solution of the electrostatic problem. It may be shown from the resulting equation that the potential ¢, the real part of x, vanishes over the conductor, and becomes infinite at an infinite distance in the s-plane as — 2@ log r.</p>
+<p>When ¢ = 0 we get, since g = 0, f = 8madQ. The difference between the values of x att = o and att = —s gives 2x times the charge on unit length of the cylinder of radius 5; while the difference between the values of x att = 1 and at t = o gives 2% times the charge on unit length of the cylinder of radius a. Denoting these charges by Q, and Q,, so that 20 = Q, + Q, we find, using (4) and (9), ee 5 b</p>
+<p>Ss ety = 2 Thus the whole charge on the two cylinders divides between them in the ratio of their radii.</p>
+<p>3. Electric Intensity and Surface Density—The electric intensity at any point is given by the modulus of and the surface density of the charge at any point of a conductor by cr ” ae fh tex</p>
+<p>Now we can write dy _ dx dt dw</p>
+<p>Wa dod (14) Using the values from (1), (5), and (11), we get dx __ 8rQsin 2ma 2 cae es = eos am(2 ) cos 2ma &lt;0 WES) If we put z= re“, where r is the radius vector drawn from the origin QO, and @ the angle that the radius vector makes with the axis, and then take the modulus of the resulting expression, we get the real electric intensity at any point of the s-plane external to the conductors; also the direction of the electric intensity can be found. The resulting expressions will not be quoted, but we shall proceed to get the surface density at any point of the conductors.</p>
+<p>On the cylinder of radius a, r= 2acos 6 and the surface density as found from (14) is bO sin (2m/a) 2m Soe e i hie o. = sae) may {cosh (AB tan a) cos = oy) TS) The surface density on the cylinder of radius 5 is found by interchanging a and } and measuring the angle @ from the extremity D of this cylinder. In these expressions we have pry el EA aa A ne 2(a + 5)” The surface density on each cylinder vanishes when 6 = x/2, the line of contact. By integration of (16) over the cylinder of radius a we find</p>
+<p>Cat At a + a+b in agreement with the result obtained before.</p>
+<p>If the cylinders have equal radii c= S sec? 9 sech (4 tan 0)</p>
+<p>4a" 2 and Q is the charge on each cylinder per unit length.</p>
+<p>The repulsion per unit length between the two cylinders is given by = x= oo oa? cos 20-8. 24,2 is the normal force per unit area, 2ad@ the element of arc, and 20 the angle between the normal and the x-axis. Using the value of o, given by (16) we find</p>
+<p>_ 40% Ae ales ea x= A b For cylinders of equal radius, a, this reduces to where Q is the charge on unit length of each cylinder.</p>
+<p>4. Two Infinitely Long Cylinders in Contact in a Uniform Electric Field Along the Line of Centres—We now go on to find the charges induced on the cylinders when they are placed in a uniform electric field, taking first the case when the field at infinity is parallel to the line of centres. The transformation of the plane to the ¢t-plane, through the w-plane, is the same as for the freely charged cylinders, but the x-plane is different. The potential ¢ in the whole field of the zplane now varies from — » to+ «. Wetake again e = oon the conductors. The whole x-axis, excluding the portion intercepted by the cylinders, is a line of force, and since there is no charge on the whole on the cylinders, the value of ¥ is constant on the two semi-infinite segments; we shall take this constant value as ¥ =o. Fig. 5 now shows the x-plane.</p>
+<p>Fie. §.</p>
+<p>Referring to Fig. 1, there will be one line of force that meets the conductor at the point P which separates the positive induced charge to the left from the negative induced charge to the right. The corresponding ¢-value for this point is taken as — s’. We assume that this point lies on the larger cylinder, and it will be shown that this is always the case.</p>
+<p>The x-plane is now transformed to the t-plane by the relation dx _ C(t + 5‘)</p>
+<p>a {t+st—1jt (17) It is not altogether obvious that the Schwarz-Christoffel transformation leads directly to (17); for the area in the x-plane to be transformed to the upper half of the ¢+plane is not bounded by straight lines forming a polygon. It may be shown, however, by the method used by Cisotti! that the given area in the x-plane can be transformed to the interior of a unit circle in a ¢-plane, where { = £ + ty, in such a way that the contour of the y-plane transforms to the circumference of the circle. The interior of this circle can then be transformed to the upper half of the +plane in such a way that the circumference of the circle transforms to the real axis of the plane. But we can also regard the transformation ex-<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">3</a></sup> pressed by (17) as an experiment; if the resulting relation between x and : is such that the real part of x, which is the electrostatic potential, satisfies the given conditions on the conductors and at infinity, then we can be certain that the solution is right whatever the method used to establish it.</p>
+<p>Integrating (17) with the conditions x0 for tm and £2 — 5 gives x= Clt+s-¢—1}! together with</p>
+<p>5&#36;—1 tan? me — 1 If s’ is positive, as we have assumed, s must be greater than I. This implies that } is greater than a, and so the point P necessarily lies upon the cylinder of greater radius.</p>
+<p>If + Q represent the equal and opposite charges induced on the conductor, then the difference between the values of ¥ at! = tandt = — s'is 279. Thus we find</p>
+<p>C = 470 cos* ma. For the charge on the cylinder of radius a we find in a similar way by taking the difference between the values of vatt=1 and? = 0,</p>
+<p>Q, = — Osin 2ma. (18) The cylinder of radius b has an equal and opposite charge.</p>
+<p>The complex potential may now be written xX = 270 sin 2ma cos am (2 - a) — COS 2a We can put;</p>
+<p>z= re", where @ is the angle the radius vector r makes with the x-axis. On the cylinder of radius a r = 2a cos 6 and on the cylinder of radius 5 r = 2b cos 8 if now @ be measured from D in Fig. 1. It may easily be shown that the real part of x vanishes over the two cylinders, and that when r is large it approaches the value</p>
+<p>_ 7Q sin 2ma rQ sin 2m It therefore follows that the field at infinity is given by</p>
+<p>Fr wf) sin 2ma and this determines the induced charges, + GQ. Our solution (19) therefore satisfies all the conditions of the problem.</p>
+<p>The electric intensity at any point of the z-plane is given This may be found from (19), or by use of the relation (14) with the values given in (5) and (17). The result is</p>
+<p>I — cos 2ma cos 2m (2 — a)</p>
+<p>a al (2 ) iy</p>
+<p>= COS 271 Sean a j— cos 2ma When s approaches « the denominator approaches ~-o. But we find</p>
+<p>Limit = cos 2m (2 _ «) — cos 2ma} = 4m sin 2ma, eer z ime so that</p>
+<p>BF = Ff.</p>
+<p>Limit The surface density of the charge on the cylinder of radius a may now be expressed:</p>
+<p>SOF 29 1 — cos 2me cosh (2me tan 6) (20)</p>
+<p>4(a + bye {cosh (2me tan @) — cos 2ma}?? while that on the cylinder of radius 4 is obtained by reversing the sign, interchanging a, b and a, 8, and measuring @ from the extremity D of that cylinder. If 5 &gt; a, cos 2ma is negative and o, vanishes only for @ = x/2. But in this case, cos 2m is positive and so oy will vanish, besides for @ = x/2, for a value of @ determined by the relation cosh (“4 tan ‘) = ot (21) In particular, if b = 2a, we find that the position of the point P is determined by the angle @ given by cosh (Z tan a) = 3: So @ = 51° 30’ approximately. The point of equilibrium P lies between @ = 1/4, when a = 0, the case of a single cylinder in a uniform field, and @ = z/2, when the two cylinders have equal radii.</p>
+<p>5. 4 Circular Cylinder in Contact with an Infinite Plane. — If the radii of the two cylinders are equal the expression for the surface density on either cylinder becomes c= TF sec! 6 sech* (Z tan ») (22) with equal and opposite values for the two cylinders. But now the infinite plane x = 0 is an equipotential. We therefore have the solution for a freely charged circular cylinder standing on a conducting plane which has a breadth large compared with the radius of the cylinder. The surface density on the plane is found to be where y is the distance on plane measured from the origin O. When y approaches ~, ¢ approaches the value F/q7, its known value for a charged plane. The whole charge per unit length on a strip of width 2a, symmetrically situated with respect to the cylinder, is</p>
+<p>== (coth x — 1) = 0.00380, where @ is the charge on unit length of the cylinder. Our result for a cylinder standing on a plane agrees with that found by Bateman ' in a different way.</p>
+<p>6. Two Infinitely Long Circular Cylinders in Contact in a Uniform Field Perpendicular to the Line of Centres—In this case the whole x-axis, including the contour of the cylinders, may be taken as having the potential o. Then the x-plane will simply be the ¢-plane turned through a right angle. We can therefore write x = 1Dt, where D is a constant. The equal and opposite charges induced on the cylinder of radius a, or + Q,, are given by</p>
+<p>Q, = D/4r. Similarly,</p>
+<p>= D tan* ma</p>
+<p>0, =—= Saya so that</p>
+<p>D sec? ma</p>
+<p>Q=0.+Q-P8om. The complex potential is now</p>
+<p>2riQ sin® 2ma<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">4</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">5</a></sup> and m sin® 2me sin 2m € + s)</p>
+<p>dx i</p>
+<p>= vee sam (24 8) = cos ama) When « approaches infinity the electric intensity must approach F. So we get</p>
+<p>Ox abF eee 3S a+b a+b The same result follows by taking the real part of y as = approaches infinity. We now have for the charges induced upon the two cylinders, pee abF on 24 abF ab aed) ated) The surface density on the cylinder of radius a is given by</p>
+<p>_ Qm sin? 2me sinh (2me tan @)</p>
+<p>2a* cos*@ {cosh (2matan 6) + cos 2m6|?"</p>
+<p>7. Two Half-Cylinders Standing on a Freely Charged Conducting Plane—Since the plane y = 0 is at zero potential, it may be taken as a conducting plane, and we now have the solution for the problem of a freely charged plane u pon which two long half-cylinders stand (Fig. 6). The surface density</p>
+<p>D B ie)</p>
+<p>Fic. 6. at any point of the cylinders is given by (21) and the corresponding expression for the cylinder of radius b. On the plane the surface density is, at a distance x from the origin, sin 2ma sin 2m ( 2 + *</p>
+<p>4F mi? x ob</p>
+<p>\: 2 I 3" (24)</p>
+<p>x { cos 2m (247) — cos;</p>
+<p>201 For large x this approaches the known value F/4r.</p>
+<p>PART II Two Uneouat ParaLtteL Cytinpers at Any DISTANCE</p>
+<p>APART</p>
+<p>8. The problem of determining the distribution on two equal, infinitely long parallel cylinders, carrying any charges, was solved by Whipple.! His method depends upon the selection of a transformation which, from the properties of the elliptic functions, will lead to a result that satisfies all the conditions of the problem. It is the great advantage of the method that is used here that the required transformation may be found in the simplest form. Love* gave a solution of the problem of two cylinders of different radii by using a method of inversion from the solution of the problem of two infinitely long strips. ‘The method here employed leads to the desired result very directly, and, in addition, readily solves a number of related problems when the conductors are placed in a uniform electric field.</p>
+<p>9. Transformation of the z- to the w-Plane.—The transformation from the z- to the «-plane that we shall use is given by</p>
+<p>= if cot—w, cu = (25)<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">6</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">7</a></sup> The curves u = constant are circles, with their centres on the y-axis, and all passing through the two inverse points F, F’ on the x-axis, x = +f (Fig. 7). wu is the angle subtended by</p>
+<p>Fis. 7. FF’ at any point of one of these circles. The curves 9 = constant are also circles, with their centres on the x-axis. If P is any point upon one of these circles, then</p>
+<p>= log yp. If the values of » corresponding to two of the circles have the same sign then one circle is inside the other, while if they have Opposite signs the circles are external to each other; one has its centre on the positive x-axis and the other its centre upon the negative x-axis. We shall accordingly take oo; a, v =-=— fp, where « and 8 are positive, for our two circles. The distances of the centres of the two circles from the origin O are</p>
+<p>OA = f cotha,</p>
+<p>OB = f coth g, and thus the distance between their centres is</p>
+<p>2d = f(coth a + coth 8). (26) If a, b are the radii of the two circles, a =f cosech a, b = f cosech 6. If x, y are the coordinates of any point in the z-plane defined</p>
+<p>_ __fsinhs</p>
+<p>\~ cosh vy — cos 2’</p>
+<p>i fsinu y cosh 2 — cos u The element of arc of any circle, » = constant, is ae fdu ia cosh 9 — cos and the angle, ¢, between the normal to any circle, = constant, and the x-axis is given by cosh 7 cos u — I cos og = cosh p — cos 4</p>
+<p>10. The w-Plane.—The upper half of the plane which, by symmetry, is all that we need to consider, is shown in Fig. 8.</p>
+<p>G * F! Eo D FA Cc</p>
+<p>Fic. 8. Along the x-axis from — » to G,u = 0, and 2 decreases from oto — 8. Along the semi-circle GE, » = — 8 and w increases from o to x. Along the x-axis from E to D, uv = w, and 9 increases from — 6to-+ a. Along the semi-circle DC, » = a, and w diminishes from + to o. Along the x-axis from C to + *, « = 0, and v diminishes from a too. The w-plane is now shown in Fig. 9. All points in the upper half of the</p>
+<p>C 7 ET nt, “ty</p>
+<p>Fic. 9. s-plane external to the two conductors are conformally represented inside the rectangle in the w-plane.</p>
+<p>We take four real quantities, and transform from the w-plane to the ¢-plane so that the four corners of the rectangle, G, E, D, C, are represented by the points</p>
+<p>—h, — by, ty th on the real axis of the t-plane. Then the Schwarz-Christoffel transformation gives dw _ A dt |t—t-t—t-t+i-ituli</p>
+<p>We are at liberty to choose three corresponding points in the w-andi-planes. We shall first choose two relations among the four t-values in such a way that no odd powers of t appear under the radical. This leads to h +t = tg +t, and fils = byl. Accordingly, we take h = hh. We now have diy _ A ad {f@ —i2-? — ye (31) Integrate by putting i =tesnkh and we get o= ri + B. (32) The modulus, &amp;, of the elliptic functions, is given by k= te/th. Since f; &gt; 4, &amp; is less than unity. We can now take &amp; = 1, and t, = 1/k. This is the third relation between the four real i-values.</p>
+<p>We now have corresponding values of our variables shown in the following scheme: i= ty fs — ith —' iy mh = 1/k I —I —1/k fa hbk CE =K =xe+ir PS) w= Ta xrtia «r— ip 418 K and K’ are the complete elliptic integrals of the first kind to the moduli &amp; and &amp;’ respectively.</p>
+<p>Substituting these corresponding values in (32) we find</p>
+<p>Sue nia Once and wR a+6 a er (34) We therefore have, as the relation between w and t = sn 4, w= Arte ts ila — 8)</p>
+<p>. 2Ke Bee dl</p>
+<p>Me Tea ee es &gt; (35) where tee</p>
+<p>5 sro ay (36)</p>
+<p>The infinitely distant point in the z-plane transforms to w =o. Let t = — r be the corresponding real ¢ value, and take ’ so that — r = sn)’. We then have from (35) with</p>
+<p>1/r = ken. (37)</p>
+<p>t = oO corresponds to sa = 0,ord = 0. If ey is the corresponding value of ew, wo = w+ Fila — 8). Therefore ¢ = 0 lies on the segment of the x-axis between the two cylinders.</p>
+<p>When t = «, we have = 1K’, and so w = Zila — 8) lf b &gt; a, a &gt; B, and 9 is positive. The point t = » therefore lies above the u-axis, as shown in Fig. 9.</p>
+<p>The origin of coordinates in the z-plane, s = x = y = 0, corresponds to w = 7, 9 = Oo in the w-plane, and the corresponding value of tis t = — sn 6,</p>
+<p>11. Dimensions—The simplest way to introduce the dimensions of the cylinders and their distance apart into our calculations is to assume definite arbitrary values for &amp;, where k = sin @, @ being the modular angle, and the quantity 6 in (36). Legendre’s Table I gives the values of K and K’ for</p>
+<p>TABLE I oo. or o..5 Io 5*.0 to*,o ao".0 30"%.0. o g| 2638 o.Bo5 o.gas 1.290 1.597 2.042 2.455 . a |) o.7o9 0.895 1.009 L433 1.751 2.251 2.710</p>
+<p>B o.567 o.716 a.8o7 1.147 1.403 1.813 2.202 o o7a o.gky 1.110 1.506 1.925 2.470 2.964 7B 0496 0626 0.706 1,004. 1.174 1.594. 1.947 30° a 0.850 1.o74 Lait 1.720 2.098 2.689 3.218</p>
+<p>A} og25 O.5397 0.605 0.861 1.055 L375 1.693 every tenth of a degree from # = 0 to@ = go®. And so (34) and (36) give a (38)</p>
+<p>B = 75 (K — 8). Having thus determined a and 8, (24) and (25) give b _ sinha a sinh 8’</p>
+<p>2d L</p>
+<p>— (coth a + coth 8) sinh a, a = (coth a + coth §) sinh A. For equal cylinders, § = 0, a = 8.</p>
+<p>Table I gives a few values of a and 8 corresponding to assumed values of &amp; and 6; Table II gives the values of b/a and 2d/a derived from these.</p>
+<p>12. The y-Plane—We shall first take the two cylinders at the same potential, ¢ =o. Then all the potentials in the z-plane will lie between ¢ = 0 and ¢ = — ~. Referring to Fig. 8 we see that the x-axis from — © to Gis a line of force. Let this be taken as ¥ = 0. ¢ increases from — © too along</p>
+<p>TABLE II ed our 5 0 5.0 18.0 20".0 yo*.0 o Oj/a I 1 I 1 I adja 2.421 2.684 2.882 3.908 5-O4F 7.760 1L.732 10° bla 1.288 1.909 1.325 1.396 1.462 ere 1.675 adja 2.762 3.087 4-334 4.695 6.120 &#36;725 15.215 ain bja 1.668 L723 1.765 1.814 2.295 2.487 2.815 adja 3.197 3.597 3-906 5-174 7-564 12.328 19.777 « ola) 2.183 2.295 2.381 2.78 3-181 3-957 4.758 39° adja 3.767 4-268 4.657 6.761 9.257 15.718 25.902 this portion of the x-axis. Along the semi-circle from G to EF, ¢ is constant, equal to 0, and y increases from 0 at G to 297Q), at E where Q, is the charge on unit length of the cylinder of radius 6. The segment ED of the x-axis is a line of force along which ¥ has the constant value 27Q,, while ¢ first decreases to a minimum and then increases too at D. Along the semi-circle DC, ¢ is o while y increases from 270), to 27(Q0. + QO»), Qa being the charge on unit length of the cylinder of radius a. Finally, along the x-axis from C to + », y retains this last constant value and ¢ diminishes from 0 at C to — ». The x-plane is now represented in Fig. 10. We</p>
+<p>Fic. ta, shall take ¢ = — s as the value of ¢ at the point on the segment £D where the potential has its minimum value. The Schwarz-Christoffel transformation now gives dx _ C(t + s)</p>
+<p>a (t+r){f —1-f2 — 1/Ryt" (40) = —r, where r is given by (37), is the value of ¢ corresponding to the point at infinity in the z-plane. In going through t = — ralong a semi-circle of infinitely small radius, x diminishes by 27i(Q, + Q,). By integration, we find for the value of the constant C,</p>
+<p>C= —2Qa + Or) enddné ksn 6(1 — sk sn) * The integral (40) may be resolved into the three integrals, x= BC sn (3 J eee oe Piss es dt es — Ber — yh</p>
+<p>5 dt</p>
+<p>+ C6 — nk f - i +D. The first is an elliptic integral of the III kind, and by writing = sn may be expressed in terms of Jacobi’s I-function,</p>
+<p>TI(A, 6, 4) = k oe Me &gt; Bitiat (41)</p>
+<p>ras sn* ddd The second is an elliptic integral of the I kind, and the third integral is algebraic. We therefore find ne Be sn ksC x = kC(1 — sksn 8) gO 6, k) eat</p>
+<p>_ (s — rR nti. {f= pike!</p>
+<p>enédné 1--£- rH -f +D, (42) where Disa constant. This is the solution for1 ¢ # &lt; 1/h? if, fort = + 1/k, sino = 0, and for t = — 1/k, sino = ¥, with the same value for the constant D.</p>
+<p>To determine the constants, we have the following scheme: t= 1/k I —I —1/k A= K+iK' K —K —--aK td tré</p>
+<p>2K t+oK (43) a 2ri(Q, +0,) 2710, 2rif), 0 Z(5) is Jacobi’s Zeta Function, the periodic part of the elliptic integral of the IT kind.</p>
+<p>On substituting these corresponding values, we get sk = S528) + cnt dnd’ (44) which determines s. We find also</p>
+<p>Sy ae or, using (36), amie ae:</p>
+<p>0. + Or a+fBs and cae a+ sp’</p>
+<p>Oo a (45) This gives the ratio in which the total charge divides between the two cylinders at the same potential.</p>
+<p>When the cylinders approach each other and come into contact, @, the modular angle, becomes 0, K becomes w/2 and K' becomes infinite. So, by (34), @ and 6 both approach o. f also approaches o in this case, and by (25) we have a=f / om, Therefore by (45) we have as we found in Part I for the two cylinders in contact. Furthermore, (24) now gives</p>
+<p>2ad=a+hb.</p>
+<p>The complex potential, x, in the general case when a and b are unequal can now be written ee 2(0. + 01) m0, 6, k) — Zr — ix (1 +z)</p>
+<p>Fi Fain = ene (46)</p>
+<p>dnidnd 4 is given by (35), and w, expressed as a function of 2, by (24).</p>
+<p>13. Electric Intensity and Surface Density—From the relation dx _ dy dt de dz dt dwdsz we find dx roll 2(0, + Q,) K' dz af Z(8)</p>
+<p>id enbdnié on (iA? + s) - sn (1'—e08 #7);</p>
+<p>It will be convenient to have for future reference the definite expressions for 4, smh, cn 4, and dn on the cylinders as well as on the plane y = 0. These are: On the cylinder of radius a he = K+2K' — in’,</p>
+<p>Sith, = pan(w, k’), pe (47)</p>
+<p>nh, = — iz en(w', k’), dnt. = k' sn(u', k'). On the cylinder of radius } w= — K+7K' — ww, ie ON (48)</p>
+<p>dn hs = dnt ha. On the plane y = o when u = 0 sah = Esno’</p>
+<p>nry= — IL (49)</p>
+<p>ksno sng On the plane y = o when w = 7 In these expressions we have used for abbreviation</p>
+<p>»_ Ku _ 2Ku</p>
+<p>. &gt; Soop ren A= 2Ko 3 The modulus of the elliptic functions is always &amp; unless the complementary modulus, &amp;’, is expressly indicated.</p>
+<p>The surface density on the cylinder of radius a, given by can now be expressed = anf Z(8)</p>
+<p>end dni dn(u', k')</p>
+<p>TT +8 dn(u', k’) ath a — oe with a corresponding expression for a. On integration over the cylinder, using the value (26) for ds, we find just as was found before.</p>
+<p>At a great distance from the cylinders «# approaches o, and we find enédné(t — cos w) 1 ime</p>
+<p>= 5 eer ak We therefore get</p>
+<p>Limit| = (@. + a 2!</p>
+<p>lol From (24) and writing s = re*, we have</p>
+<p>Limit &amp; _ 2(06 2. + @) i); Thus this necessary condition is satisfied by our solution.</p>
+<p>14. Cylinders of Equal Radius —When the radii of the two cylinders are equal, 5 = 0, Q, = O, = Q, and we get the following expressions for the complex potential x, and the surface density, o,:</p>
+<p>x= —410 sin! oo —7 i= OF an(u B')(cosh a — cos x).</p>
+<p>The repulsion between the two equal cylinders is given by foes g. cos o du</p>
+<p>X = 4af cosh a — cos u’ using (27) for cos ¢. On carrying out the integration we find</p>
+<p>A= 20" {w= coth a — 2E'K'}. Q is the charge on unit length of each cylinder, and £’ is the complete elliptic integral of the II kind to the modulus &amp;’. The values of £ and E’ are given in Legendre’s Table I together with A and A’.</p>
+<p>For the cylinders far apart, the modular angle 6 approaches w/z, and K’ = E' = x/z. The repulsion between the cylinders therefore approaches the value</p>
+<p>When the cylinders approach each other and come into contact, the modular angle approaches 0. Then AK = x/2, K' = «, F'=1. By (34) when a = 8, and so a approaches o. For small a, coth a = +4 and the repulsion between the cylinders in contact becomes</p>
+<p>X = 20*/3a, in agreement with the result obtained directly in Part I.</p>
+<p>14. Unequal Cylinders. Any Charges—Our solution so far has assumed that the two cylinders are at the same potential and we have found that the ratio of their charges is given by (45). If we now give the cylinders any arbitrary charges, Q,, Qs, on the cylinders of radius a and 4 respectively, the difference of potential between them can be determined. A line charge Q’ per unit length placed at the inverse point F in the cylinder of radius @ and a line charge — Q” placed at the inverse point F’ in the cylinder of radius b makes each cylinder an equipotential surface. The charges on the two cylinders will now be From these we get</p>
+<p>—r + Os = Os + 0, and Or, by (45), 0 On g’ = ee . (53) With the charges Q, and Q, the difference of potential between the cylinders iso. We can readily find the difference of po- ’ tential due to the charges + (’ by taking a complex potential, The difference of potential between the cylinders is now We also have and so</p>
+<p>V = 2(Qia — @8). (54) The surface density on the cylinder of radius a resulting from the charges + Q' is eats Oey (cosh a — cos u), or, by (38), o,' = aA 0: — O2 + - (OQ: + Q2) } (cosh — cos). (55) If this be added to (49), putting 0, + 0, = Qi + Q2 we get the surface density on this cylinder when the two cylinders have arbitrary charges Q; and Q:, with a difference of potential given by (54).</p>
+<p>The repulsion per unit length between the two equal cylinders with any charges, Q; and Qs, is te ae [xr cotha — 2E'K'} peosh (1 aia</p>
+<p>It is interesting to get the results for any charges upon the cylinders directly, without making use of the line charges. This can be done by using the x-plane shown in Fig. 11.</p>
+<p>- 7 mye t = — s’ corresponds to the point on the cylinder of radius b where the surface density changes sign. We shall assume that the cylinder of radius a is at potential V and the cylinder of radius b at potential 0. The transformation to the f-plane is given by dx t+ s’</p>
+<p>ad ~@¢+nie—1-f—1/ey with</p>
+<p>2(0, + Os)en b dn 6</p>
+<p>\~ Bsn dla — ks’ sn 8) This is the same as equation (37) in Article 12, with Q; +°Qreplacing Q, + Q), and s' replacing s. But the equations for determining the constants are now different, being t = 1/k, x = F + 2ri(Q: + Q,), i= 1, x = F + 27i0:,</p>
+<p>LS 1 x = 2710s, t= — 1k, x= 0. Substituting these values, we find ks’ gO. +O) KZ) + V</p>
+<p>1—éks'sné6 = 4(0,4+Q0.)Kenbdné ’ an equation for determining s’, and in addition we get equation (54) for determining the difference of potential between the cylinders just as when the line charges were used. The electric intensity at any point in the z-plane and the surface density on either cylinder can also be obtained by this method, the results being the same as those when the line charges were used. For the cylinder of radius a we get in this way directly the sum of (52) and (55).</p>
+<p>16..Two Unequal Cylinders Connected by a Conducting Sheet.—If the two cylinders are connected by a conducting sheet, as shown in Fig. 12, we get what might be considered a two-dimensional dumb-bell. The w-plane is the same as in Article 10, and the x-plane is shown in Fig. 13.</p>
+<p>Fic. 12.</p>
+<p>Fie. 13.</p>
+<p>The transformation from the x- to the ¢-plane is given by where ieee a 20 is taken as the charge per unit length on the whole conductor formed of the two cylinders and the conducting sheet. The surface densities of the charge on the two cylinders are</p>
+<p>_ Ok'K' cné cn(u’, k’)</p>
+<p>(cosh a — cos 2),</p>
+<p>= xf 1+end dn( 1", k’)</p>
+<p>ORK’ cn en(u’, k")</p>
+<p>a= (cosh B — cos u), xy 1 —snédn(u', b') and the surface density on the plane sheet is</p>
+<p>_ ORK" eno"</p>
+<p>ie xf cus + kenésno' (cosh 9 + 1). u’ and 2’ are the same as in (51).</p>
+<p>The charges on the two cylinders are</p>
+<p>Q.= 0{1 - Zein SES</p>
+<p>2... mite</p>
+<p>Qo = O{1+2sin 1—ksné a2 2-5, en and the charge on both sides of the conducting plane is</p>
+<p>- 221, ni SHO snG+k . _, nb —k</p>
+<p>(i. UE SRS</p>
+<p>17. Two Unequal Cylinders Connected by a Conducting Sheet in a Uniform Field Along the Line of Centres —The two cylinders and the conducting plane form a single conductor which we shall assume to be uncharged; the external field induces equal and opposite charges upon it. The z-plane to be considered is the upper half of the diagram in Fig. 12. P is the point of equilibrium, to be determined, which separates the positive and the negative induced charges. The potential of the conductor is taken as ¢ = 0. The x-plane is shown in Fig. 14. The point at infinity in the s-plane</p>
+<p>5s P ea Gas gr-00 GC ee</p>
+<p>Fic. 14. corresponds to t = —r in the t-plane, where 1/r = &amp; sn 6. Accordingly, we first use an auxiliary ¢’ plane, related to the t-plane by ti+r’ (56) so that whent = — r,t’ = «. The transformation from the x- to the t’-plane is now given by iF ¥ I a ae } aa eo</p>
+<p>{! Site +9] Returning to the t-plane by (56) we have dx _ Ck(s — t)</p>
+<p>a (t+re0—- Fe” (57) where C is a new constant. Its value is to be determined from the field at infinity, F. We find dx _ iCK'k sn*6 dz af</p>
+<p>[: +hkssn (2245) an (+3)</p>
+<p>x el = (</p>
+<p>I — cos tw).</p>
+<p>{on (245) — sn8 At infinity, # = 0, and evaluating the indeterminate form in this expression we get</p>
+<p>_ _2ifFK'cn*h dni</p>
+<p>\~ wk sn? (1 + ks sn 6) (55) is to be integrated under the conditions that y = o when t = + 1/k, and the result is</p>
+<p>_ 2ifFK' dné{1 — kt}! (&lt;8)</p>
+<p>a(t + kt sn 8) : 3 together with ks = — sn. (59) This equation determines s. If 5 is positive, that is, if is greater than a, s is negative and the point of equilibrium P is either on the cylinder of radius b or on the conducting plane, nearer to the larger than the smaller cylinder. If the cylinders have equal radii, § = 0, and P is at the midpoint of the plane.</p>
+<p>(58) may be written</p>
+<p>_ 2ifF K' dné dn X a T I+ksndsnd If we use the values of dn and sn on the two cylinders and the plane conducting sheet given by (47), (48) and (50), we find that the real part of x vanishes on all the conductor. If, further, we let w in (35) approach 0, as it does in the distant parts of the z-plane, we find that the real part of y approaches From (26) we see that when w and ¢ approach o, « approaches the value Therefore the real part of x approaches the value ge = Fx in the distant parts of the s-plane. So the solution we have obtained satisfies all the conditions of the problem and the use of the auxiliary i’-plane is justified.</p>
+<p>The charges induced upon the two cylinders and the plane may be derived directly from (58) and are</p>
+<p>Dee FFK'R' dné sz wit + k sn)’</p>
+<p>pe FFK'k' dné</p>
+<p>* #O — Bsns)’</p>
+<p>O: = _ 2FFK'RR sn é</p>
+<p>— wdné °</p>
+<p>QO. + 2+ 0, = 0. The surface densities of the induced charge on the two cylinders and the plane are oe 2x7 x {dn(u', k’) + sn djen(u', k')</p>
+<p>(cosh a — cos nu),</p>
+<p>5, FRE dné fdn(u', k) — sn b}cn(u', k’) n= a7? {1 — 5H édn(u", k') 2 (cosh B — cos u),</p>
+<p>FK"k dné{k sno’ + snéleno’ =| ian ar fi +ksnisno'}? (cosh 9 + 1), u’ and o’ are the same as in (51).</p>
+<p>18. A Freely Charged Conductor Formed of a Plane and a Parallel Cylinder Connected by a Thin Sheet-—From the solution in the last article we can immediately deduce that of a plane, freely charged, to which is attached by means of a thin conducting sheet a long cylinder parallel to the plane. The section of the conductor so formed is shown in Fig. 15. In</p>
+<p>Fic. 15. the solution of the last article, put 6 = 0, so that the two cylinders have equal radii. Then the plane x = ois at potential O, the same as that of the cylinders, and can therefore be made a conducting surface. If the conductor is positively charged the surface density on the cylinder is</p>
+<p>FK"k'</p>
+<p>os dn(u', k')en(u', &amp;')(cosh a — cos u). It iso at D, where wu = x. On the conducting sheet OD the surface density is o aS This vanishes at both O, where o = 0, and at D, wherer = a. On the plane x = o, the surface density is</p>
+<p>— FR" cn(u', k')dn(u', k’)</p>
+<p>(1 — cos u).</p>
+<p>oon sn?(u', k') At a great distance from the cylinder when w approaches 0, this tends to the value F/4x. At the point O, where u = 7, the surface density vanishes.</p>
+<p>19. Two Unequal Cylinders in a Uniform Field Perpendicular to the Line of Centres —Taking ¢ = 0 as the potential of the cylinders, the values of ¢ in the upper half of the z-plane lie between o and — «. Since the point at infinity in the z-plane corresponds to t = — r, we again use the auxiliary t'-plane determined by (56). The x-plane is now the t’-plane turned through a right angle. Accordingly, aie + r- Or, with t = smh,</p>
+<p>_ Ch sn8</p>
+<p>Xx“ T+ksnisnn From this we can find dx/ds, and then determine the constant C so that the field at infinity is F. The result is</p>
+<p>2fFK' cnédné kr mtb”</p>
+<p>Since the plane y = O is at potential O, this problem is the same as that of a freely charged infinite plane with two unequal half-cylinders standing upon it. Figure 16 shows a sec-</p>
+<p>G B EDAG</p>
+<p>Fic. 14, tion. The case is that of two parallel mountain ranges, each considered as having a semi-circular section perpendicular to its length.</p>
+<p>The surface density on the cylinder of radius a is</p>
+<p>F 2) 2 c= ee enddné</p>
+<p>(cosh a — cos 4). (60) That on the cylinder of radius 5 is obtained by interchanging @ and §, and changing the sign of sn 8.</p>
+<p>On the plane u = = between the two cylinders the surface density is</p>
+<p>FK". env’ dno’</p>
+<p>St enédné + emeaner (cosh o + 1).</p>
+<p>On the plane u = 0, outside the cylinders, the surface density is fhe eno' dno’</p>
+<p>om onbdnt 7 st mot (cosh » — 1). When o approaches o, at a great distance from the cylinders, this approaches the constant value F/4zx.</p>
+<p>The charge on unit length of the half cylinder of radius a2</p>
+<p>0. = FK‘f (1 — ken bdné</p>
+<p>2 ae? (1 + 5n4)(1 + &amp; sm) That on the half-cylinder of radius 6 is</p>
+<p>_FRY (1 —kjenidnié</p>
+<p>Os = ay? (1 — sn 6)(1 — hon 5), On the portion of the plane between the two cylinders the charge per unit length is</p>
+<p>FK°fkené we dni By putting 6 = 0, and so sn 6 = 0, en6 = dn é = 1, we get the case of equal cylinders.</p>
+<p>20. Two Unequal Insulated Cylinders in a Uniform Field Along the Line of Centres —lIn the problem of Article 17 the two cylinders were supposed connected by a conducting sheet. This simplified the transformation of the x-plane to the t+ plane. We shall now suppose that the two cylinders are insulated from each other; the sum of the charges upon the two - cylinders is now zero. We shall first suppose that the two cylinders are at the same potential; then by introducing two equal and opposite line charges at the inverse points we can make the charge on each cylinder vanish and determine the difference of potential in any field between the two uncharged cylinders.</p>
+<p>The x-plane is shown in Fig. 17 (a, b) for the case when</p>
+<p>Fia. 17. b is greater than a. Which of the two forms applies depends upon the relative radii of the cylinders and their distance apart. -In (b) there is a point of equilibrium upon the cylinder b and another upon the segment of the x-axis lying between the two cylinders. In (a) there are two points of equilibrium upon this segment of the x-axis. Both these cases are included in the same transformation which is found just as in Article 17. The result is dx _ C(sy — t)(s2 + 8)</p>
+<p>da (+n) — Fer eV (61) where 1 = If/f = &amp; sn i.</p>
+<p>The integral of (61) may be reduced to an algebraic part and to the three kinds of elliptic integrals. The result is (ee psn bond dnd GC pb bowisak</p>
+<p>4Ry rz + Z(r) + SII(A, 8, &amp;)</p>
+<p>Ler — ee</p>
+<p>+ 15 sin!</p>
+<p>r— sr — xt# where ¢ = snd, and</p>
+<p>Ryisg en? 6 — b(sy — salon 6 — 1 ie cn? 6 dn? 6 ns Briss — kU = Sg)sn6 — I em" 6</p>
+<p>— k(sy — sa)(1 — B' snt6) + Besys. sn b(en* 6 + dn*§) &lt;a — sn 6(R? cn? 6 + dn? 6)</p>
+<p>emidn'é (A, 6, 4) and #(d) are the Jacobian functions introduced in Article 12.</p>
+<p>In order to determine the constants we use the scheme of Article 12 (43), except for the values of x, and with the addition of the values of Z(). So we have se r/k +1 —1 — 1/k A= K+1K' +K —K — K+iK’</p>
+<p>ix ix Zik) = meh fe) fe) 3K x= fe) 2m1Q 2ri10 o Substituting these in (62) we get</p>
+<p>RK = TE,</p>
+<p>5S = 0, sn d(kOK — 2B)</p>
+<p>R(s1 — 52) = Fonts + Ken's.</p>
+<p>Be G, Kdtti— EF</p>
+<p>4152 = Ent? + Koen? o These two equations determine the values of s; and 52 which are the real values of ¢ corresponding to the points of equilibrium. We also find</p>
+<p>C = 4QkR(E sn*i + K en* 6), (63)</p>
+<p>D= "2 Esmé + Ken'b- We can now write igs E</p>
+<p>\~~ Esntb + Kents.</p>
+<p>=~ Esnti + Kents and the complex potential is given by x= 4Kko{ SEEK + 20) + 2x0. (64)</p>
+<p>snécnidnd</p>
+<p>21. Electric Intensity and Surface Density —We find in the usual way</p>
+<p>K dn? — E+ksni(k®K —2E)snd dx CK’ — (Esn?6 + Keen™8)k* sn? d</p>
+<p>(1 — cos w). dz wef (Esnt?6+ Ken?)(1 + ksnésnv)? Since = F at the infinite point in the z-plane where tw = 0, and snd = — 1/(k sn 4), we have to evaluate</p>
+<p>I — cos wv</p>
+<p>(1+ ksnésnry* for =o. It is found that this approaches the limit</p>
+<p>Lm sn7é F</p>
+<p>2 K"cn* 6 dn?é and so we get tJ f c=- a (E sn? 6 + K cn? 6). By (63) we get for the induced charges + Q,</p>
+<p>ER FY:</p>
+<p>ae ee (65) where (34) has been used. We can now write</p>
+<p>K dn? —E+ksni(k"K —2E)snd dx _ 2FK* — B(Esn?6 + Ken*a)sn?*h</p>
+<p>(1 —cosz). de wk (1 + ksnésnd)*</p>
+<p>To find the surface density of the distribution on the two cylinders we use the values given in (47) and get</p>
+<p>E — Kdn?6+ (2E —k’K)snédn(u’, k’)</p>
+<p>FK* + (EB sn?6 + Ken? d)dn*(u', k’) to ot K {1 + snddn(u’,k)}?</p>
+<p>X (cosha —cosw). (66) o is obtained by changing the sign, writing @ for a and changing the sign of sn 6.</p>
+<p>It can now be shown that the results in Part I for two cylinders in contact may be deduced from the results just obtained. For cylinders in contact, the modular angle becomes 0, and dn(u, 0) = 1, sn(u, 0) = sin w, en(u, 0) = cos #, sn(u,1) = tanh w, en(u, 1) = dn(u, 1) = sech wu. By (26) on the cylinder of radius a, sinu sin w</p>
+<p>Jee tan = sinhy sinhe Since a and 8 approach 0, u also approaches 0 and so we can put fan = Then by (34)</p>
+<p>Alu ; wee eee a Tipe pe she one and cosh a — cos uw = 4(a* + u*) = §a* sec" 6, é . wrbhb—a wb sind = a baa =-— Cs fpr iy and we finally arrive at the result given by (20) in Part I.</p>
+<p>22. Insulated, Uncharged Cylinders—The problem whose solution we have obtained is that of two cylinders at the same potential with equal and opposite charges; Q has been taken as the charge on one of the cylinders. These conditions may be realized if, after bringing the two insulated cylinders into the uniform field, they are connected by a wire for an instant s0 as to bring them to the same potential. If now we place a line charge + Q at the inverse point F in the cylinder of radius a, and an equal and opposite line charge at the inverse point F’ in the cylinder of radius 5, the resultant charge on each cylinder will vanish, and the difference of potential between the two cylinders will be</p>
+<p>V = 20(a + 8) = 2fF, where Q is taken from (65). It therefore follows that all pairs of insulated cylinders having the same inverse points will have the same difference of potential in a given uniform field, F, along the line of centres.</p>
+<p>The surface densities, o,’, 0’, to be added to (66) and to the corresponding value of o, are</p>
+<p>% = pak (foe a@ — cos x),</p>
+<p>.’ = — ween é — cos 1). There is now one point of equilibrium on the upper half of each cylinder.</p>
+<p>In a uniform field perpendicular to the line of centres, the solution was given in Article 12. Since, in this case, the whole plane y = 0 is at zero potential it will make no difference whether a part of this plane is a conductor or not, and so the distribution on the cylinders will be that given by (60) and the analogous expression for o;. It therefore follows that two uncharged insulated cylinders when brought into any uniform field will have a difference of potential</p>
+<p>V = 2{F cos ¢, where gy is the angle between the direction of the field and the line of centres of the two cylinders.</p>
+<p>23. An alternative way of getting the results of the last article is to assume the cylinders uncharged and at a difference of potential ¥. The y-plane is shown in Fig. 18; — s’ and s</p>
+<p>=A —kGq-i +1 fl...</p>
+<p>Fic, 18. are the real values of ¢ that correspond to the points of equilibrium on the cylinders of radius b and a respectively. They are given by the two equations</p>
+<p>Ke = 1)“ Bit sesh cg Ri dath — (OED a5 = KT = ET sn The differential equation for the transformation from the x- to the t-plane is the same as (61) with s, s’ replacing 1, Ss. The equations for determining the constants are now z= afk, x= F, i= TI, x= F, t= -—TI, x=9, t= — rk, x = 0, if we assume that the cylinder of radius a is at potential and the cylinder of radius 4 at potential o.</p>
+<p>PART Il</p>
+<p>InTERSECTING CYLINDERS</p>
+<p>24. Transformation of the s- to the w-Plane.—The transformation of the z-plane to the #-plane used in Part II furnishes,</p>
+<p><em>Scan pages 46–88 of the <a href="https://archive.org/details/in.gov.ignca.31573">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p47-1">
+<p>_ a8</p>
+<p>x= eae’ 1 es Pi props i (3)&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>= constant = a@ gives a circle of radius 1/a which is tangent to the y-axis at the origin; similarly, s = — 8 gives a circle&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Tdromeccanica Piana, t. I, p. 39.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Mo</p>
+<p>cos 2m (2+8) — cos 2mp&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>Partial Differential Equations of Mathematical Physics, p. 263.&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Proceedings Royal Society, 96, p. 465, 1920.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>Proceedings London Mathematical Society, 22, p. 337, 1923-&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-disappearance-of-primary-caudal-bands-in-the-tail-of-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE DISAPPEARANCE OF PRIMARY CAUDAL BANDS IN THE TAIL OF FUNDULUS AND ITS RELATION TO THE NEUROHUMORAL HYPOTHESIS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE DISAPPEARANCE OF PRIMARY CAUDAL BANDS IN THE TAIL OF FUNDULUS AND ITS RELATION TO THE NEUROHUMORAL HYPOTHESIS
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. PART II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. PART II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

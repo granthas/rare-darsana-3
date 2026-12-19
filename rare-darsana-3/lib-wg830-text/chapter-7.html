@@ -1,0 +1,1337 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg830-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1931 -Vaidik Vangmaya Ka Itihas Part 1 Vol 2 Of 2 Vedon Ke Bhashykar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास / (प्रथम भाग - द्वितीय खण्ड : वेदों के भाष्यकार)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैदिक वाङ्मय का इतिहास
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आचार्य स्कन्द्स्वामी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. तैत्तिरीयसंहिता के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ग्रहम ग्रध्याय / निरुक्त के भाष्यकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+शब्द-सूचि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+मन्त्र-प्रतीक-सूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 चतुर्थ ग्रध्याय / अधर्ववेद का भाष्यकार<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>चतुर्थ ग्रध्याय</p>
+<p>अधर्ववेद का भाष्यकार</p>
+<p>सायग ( संवत् १३७२-१४४४ )</p>
+<p>जहां और वेदों के कई कई भाष्य इस समय भी मिलते हैं, वहां अथर्व वेद का केवल एक ही भाष्य सम्प्रति उपलब्ध होता है । है वह भी त्रुटित त्र्यवस्था में । वहु भाष्य है सायगा का । इस का सम्पादन परलोकगत पगिडत शद्भरपाराहुरङ्ग ने किया है । उन्होंने इस भाष्य का एक त्रुटित प्रन्थ प्राप्त किया । प्रथम चार कारडों का उन के पास एक और भी कोश था, परन्तु वह पहले कोश की नकलमात्र ही था। इतनी स्वल्प सामग्री से बहुयतन पूर्वक उक्त परिडत ने इस भाष्य के सुलभ भागों का सम्पादन किया</p>
+<p>साय ए ने इस की रचना महाराज हरिहरि के काल में की थी । इस समय वह ऋग्, यजु और सामवेद का भाष्य कर चुका था। वह ऋपने भाष्य के त्रारम्भ में लिखता है --</p>
+<p>व्याख्याय वेदत्रितयम् आमुष्मिकफलप्रदम् ।</p>
+<p>पेहिकामुष्मिकफलं चतुर्थं ब्याचिकीर्षति ॥१०॥</p>
+<p>अर्थात्--परलोक में फल देने वाले तीन वेदों का व्याख्यान कर के अब इस लोक और परलोक के फलरूप चौथे बेद का व्याख्यान करता है।</p>
+<p>अपने भाष्य की भूमिका में सायरा लिखता है कि यह वेद बीस कारण्ड युक्त हे---</p>
+<p>मतः एकर्चादीनाम् ऋषीणां विंशतिसंख्याकत्वाद् वेदोऽपि विंशतिकाएडात्मकः संपन्नः ।</p>
+<p>इस भाष्य की भूमिका में श्रार्थववेद सम्बन्धी अनेक ज्ञातव्य विषयों पर सायण ने प्रकाश डाला है। आधर्वण शाखाओं के विषय में वह बिसता है- मौदाः शौनकीया जाजला जलदा ब्रह्मवदा देवदर्शास्त्रारण्वैद्याः श्चेति ।</p>
+<p>इस के अनन्तर आधर्वण सूत्रों के रूम्बन्ध में वह उपवर्ष का निम्न- लिखित श्लोक उद्धत करता है ---</p>
+<p>नत्तत्रकल्पो वैतानस्तृतीयः संहिताविधिः ।</p>
+<p>तुर्य श्राङ्गिरसः कल्पः शाम्तिकल्पस्तु पश्चमः ॥ इति ॥ रस कल्प और पांचवां शान्तिकल्प है।</p>
+<p>सायए। का मत है कि रोगनिवारक आधर्वए। मन्त्र होमादि से उन गेगों की निष्टत्ति करते हैं, जिनका कारण कोई पापाचरण है। इस से आगे वह एक रुद्रभाष्यकार को उद्धृत करता है ।</p>
+<p>सायगा के आधर्वगामाध्य का प्रधानाधार कौशिक और वैतानसूत्र हैं।</p>
+<p>हम ने सुना है कि ग्वालियर में सायगा के अर्थववेद भाष्य का एक सम्पूर्ण कोश है। इसे प्राप्त करने का यतन होना चाहिए।</p>
+<p>भाष्य १० ४</p>
+<p>रेखेन प्रध्याय</p>
+<p>प द पा ठ का र</p>
+<p>पदपाठ वेदों के सब से प्राचीन सरल और संचिप्त भाष्य हैं 🗐 इन की सहायता से कई पदों की प्रकृतियां, उन के प्रत्यय, समासों का स्वरूप, और पदों का विच्छेद इत्यादि अनेक बातें अनायास ज्ञात हो जाती हैं । इन में से अधिकांश बातों को खोलने के लिए पदपाठकार अवग्रह [S] का प्रयोग करते हैं। वेदार्थ में पदपाठों का बड़ा प्रमारा है। पर क्योंकि कई पदों का आनेक प्रकार का विच्छेद हो सकता है, और भिन्न २ संहिताओं के पदपाठों में वह मिल भी जाता है, अतः वेदार्थ करने वाले की दृष्टि बड़ी गम्भीर होनी चाहिए। उस के लिए सोरे ही पदपाठों का तुलनात्मक अध्ययन अनिवार्य है। योहप और अमेरिका के कुछ वेदानुवादकों ने इन पदपाठों में कई दोष निकाले हैं । व अपना आधार आधुनिक भाषा-विज्ञान को समझते हैं । यह भाषा-विज्ञान श्वभी बड़ा अपूर्श है। इस के विपरीत हमारा सुदृढ निश्चय है कि पदपाठकारों को अपनी परम्परा सुविदित थी। वैदिक विज्ञान के, चाहे वह व्याकरण विज्ञान हो या भाषा-विज्ञान, कल्प-विज्ञान हो या छन्दोविज्ञान, वे असाधारण ज्ञाता थे, नहीं नहीं, वे इन विज्ञानों के पारदर्शा थे। अतः उन के पदपाठों का, उनके इन ग्रत्यन्त संचिप्त भाष्यों का, श्रब उल्लेख किया जाएगा।</p>
+<p>(१) ऋग्वेद का पद्पाठकार शाकल्य</p>
+<p>जिस विदग्ध शाकल्य का महाराज जनक की सभा में योज्ञवल्क्य के साथ महान् संवाद हुआ था पुराशों के अनुसार ऋग्वेदाध्यापक देवमित्र शाकल्य वही था। ब्रह्माएड पुराग के पूर्व भाग के दूसरे पाद</p>
+<p>भध्याय १४वें में लिखा है----</p>
+<p>शाकल्यः प्रथमस्तेषां तस्मादन्यो रथीतरः ।</p>
+<p>बाष्कलिश्च भरद्वाज इति शाखाप्रवर्तकाः ॥३२॥</p>
+<p>१- रातपथ ११।४/६/३॥</p>
+<p>जनकस्य स यहे वै विनाशमंगमद्दिजः ॥३३॥</p>
+<p>इस से अगले अध्याय में पुनः लिखा है ---</p>
+<p>देवमित्रस शाकल्यो महात्मा द्विजपुंगवः ।</p>
+<p>चकार संहिता पंच बुद्धिमान् वेद्वित्तमः ॥१॥</p>
+<p>मर्थात्-[ उस सत्यश्रिय के तीन शिष्य थे ] शाकल्य उन में से पहला था, दूसरा था शाकपूणि रथीतर और तोसरा था बाष्कलि भरदाज । ये शाखाप्रवर्तन थे। देवमित्र शाकल्य ज्ञानाहद्वार से गार्वत जनक के यज्ञ में बिनाश को प्राप्त हुआ। द्विजश्रेष्ठ महात्मा देवमित्र शावल्य ने, पांच संहिताएं बनाई----</p>
+<p>वायुपुराण ६०।६३॥ में वेदविसमः के स्थान में पद्विसमः पाठ है। यह पाठ ब्रह्माएड के पाठ से ऋषिक युक्त है।</p>
+<p>इस इतिहास के द्वितीय भाग के पृ० ७६, ७७ पर हम ने विदग्ध शाकल्य और देवमित्र शाकल्य को एक माना है। अपने ऋग्वेद पर व्याख्यान के पृ० २४ पर हम ने शाकल्य, स्थविर शाकल्य और विदग्ध शाकल्य तीन भिन्न २ पुरुष माने थे। अब हमारा ऐसा विचार नहीं है। इन तोनों को एक ही मानना श्रधिक संगत प्रतीत होता है।</p>
+<p>इस शाकल्य का उन्नेख निरुक्त और ऋक्यातिशाख्य में मिलना है। हम अपने ऋग्वेद पर व्याख्यान के पृ० १----२५ तक इस का वर्णनविशेष कर चुक हं।</p>
+<p>शाकल्य कब हुन्ना था</p>
+<p>कीथ प्रमृति पाश्वात्य लेखकों का मत है कि ईसा से लगभग छ: सी वर्ष वा इस से कुछ पूर्व शाव लय हुआ। था। ? उन के इस विचार का आधार उन की कलाना के सिवा और कुछ नहीं । वह कल्पना भी नितान्त निर्मूल है । दूसरी ओर हम जानते हैं कि शाकल्य महाभारत-काल का व्यक्ति है। वह क.ल र्हेंसी के सन् से ३००० वर्ष पूर्व के समीप का है। तभी मिथला में बह महाराज</p>
+<p>१--- ऐतरेय भारण्यक भूमिका, १० ७३। संवाद हुआ था। शाकल्य का काल वस्तुतः याज्ञवल्क्य का काल ही है।</p>
+<p>पद्याउ</p>
+<p>ऋग्वेद का शाकल्यकृत पदपाठ सुम्बई में छपा है । मैक्समूलर ने भी यही पदपाठ सम्पादित किया था। उस का मुद्रगा काल सन् १=७३ है। मैक्तमूलर सम्पादित पदपाठ प्राचीन पदपाठ की पूरी नकल नहीं है। सम्भवतः स्थान बचाने के लिए ही मै० मूलर ने प्रयुख पदों के साथ का पदपाठस्थ इति पद सर्वत्र उड़ा दिया है । शाकल्य का पदपाठ वई स्थानों पर यास्क को ग्रानभिमत था।</p>
+<p>ऋग्वेद के अष्टमाष्टक अन्तर्गत बालखिल्य स्क्रों पर जो पदपाठ इस समय मिलता है, वह किस का है, यह आभी विचार शीय है।</p>
+<p>(२) रावए</p>
+<p>इस के पदपाठ के विषय में पूर्व प्र॰ ६६ पर लिखा जा चुका है।</p>
+<p>(३) यजुर्वेद का पदपाठकार</p>
+<p>माध्यन्दिन संहिता के पदपाठकार का नाम आभी तक आज्ञात ही है।</p>
+<p>एशियाटिक सोसायटी बङ्गाल, कलकत्ता के नवोन स्चीपत्र के दूसरे भाग के प्र० ६८३ पर एक वाजसनेयिसंहिता पद्याठ का वर्णन है। वह माध्य- न्दिनसंहिता का ही पदपाठ है। उस के अन्त में लिखा है-</p>
+<p>इति श्रीशाकल्यकृतपद्वविंशतमोऽध्यायः।</p>
+<p>इस से अनुमान हो सकता है कि माध्यन्दिनसंहिता का पदपाठकार भी शाकल्य ही था। परन्तु इस लेख का क्या आधार है और इस पर कितना विश्वास करना चाहिए, यह विषय गवेष्णा योग्य हैं ।</p>
+<p>इस पदपाठ में एक बत विशेष विचारणीय है। यजुर्वेद में एक मन्त्र हू-</p>
+<p>.....दन्तमू सैर्म्ट् वर्स्वेस्तेगान्द श्ष्दाभ्याम् ...... २४।१॥</p>
+<p>मुद्रित पदषाठ में इस के स्थान में----</p>
+<p>१--- निरुक ४१२१॥ मासकृत् । ६१२=॥ वायः १ ऐसा पाठ छपा है । महीधर और काएवसंहिताभाष्यकार आनन्दबीध न तेगां पाठ साना है। प्रतीत होता है कि बहुत पुराने काल से लेखक प्रमाद से पदपाठ में अशुदि हो चुकी थी। यही करिडका रूपान्तर में तै० सं० ४। ७४॥ तै० बा० ३। १। ९ १। श्रापस्तम्ब श्रीत २० २ १ १॥ श्रार बौधायन श्रीत १५ ३५॥ आदि में आई है। उस का आरम्भ निम्नलिखित प्रकार से है---</p>
+<p>स्तेगान्द ध्वाभ्याम्</p>
+<p>इस से निश्चित होता है कि माध्यन्दिन पदपाठ में भी --</p>
+<p>बस्वैः । स्तेगान् ।</p>
+<p>ेएसा पाठ होना चाहिए ।</p>
+<p>वा शरि [अष्टाध्यायी = 1313 द] गर, पतजलिने वा शप्रकरण खर्परे लोगः जो वार्तिक दिया है, तदनुसार संहिता पाठ में बस्वैंः के विसर्ग का लोप है।</p>
+<p>यह पदपाठ एक स्थान में रातपथ के अभिप्राय से नहीं मिलता । अतः ७।१०॥ के भाष्य में उवट लिखता है---</p>
+<p>ऋतायुभ्यां । ..... 'ऋतशब्देनात्र मित्रोऽभिधीयते । त्रायुशब्देन वरुणः । श्रयं तावत् श्रुत्यभिष्रायः येनैवमाह- व्रह्म वा ऋतं ब्रह्म हि मित्रो ब्रह्मो हातं वरुए एवायुरिति [श०४।१।४।१०॥] पदकारस्तु--- ऋतायुभ्यामित्येकं पदं कृतवान् ।</p>
+<p>माध्यन्दिन संहिता का पदपाठ तत्त्वविवेचक मुद्रालय मुम्बई में शक १८१४ में छपा था।</p>
+<p>( ४ ) काएवसंहिता का पद्पाठकार</p>
+<p>इस के कर्ता के नामादि के सम्बन्ध में भी आमी तक हम कुछ नहीं जान सके । यह पदपाठ अभी तक अमुद्रित ही है।</p>
+<p>( ४ ) मैत्रायगीसंहिता का पदपाठकार</p>
+<p>मैत्रायणी संहिता का सम्पादन डा० श्राहर ने किया था। आने पदपाठ केवल मन्त्रपाठ का है, और पूना में सुरच्चित है। समग्र मैत्रायशी संहिता का एक पदपाठ मैंने अब प्राप्त कर लिया है। इस में मन्त्र और बाहाएं। दोनों भागों का पदपाठ है। स्वर के चिन्हों की दृष्टि से यह ऋग्वेद से मिलता है। शक १७३४ इस का लिपिकाल है। नासिकच्चेत्र वासी श्री यज्ञेश्वर दाजी ने यह ग्रन्थ प्रतिलिपि करा लेने के लिए हमें दिया है। इस के कर्ता का नाम भी अभी तक ऋजात ही है।</p>
+<p>श्राडर अथवा पूना के पदपाठ का मूल भैत्रायणी संहिता का एक विशेष पाठ है, और नासिक के पदपाठ का मूल मैत्रायणी संहिता का एक दूसरा पाठ है। उन दोनों मूल पाठों में यद्य ि बहुत मेद नहीं, तथापि मेद है अवरय। श्राडर ने मैत्रायणी संहिता का सम्पादन अपने पदपाठ के पाठों के अनुकूल किया है । दूसरे पाठ उसने टिप्पणी में दिए हैं । यथा---- म्रतस्त्वं बहिः शतवल्श् विरोह सहस्रवल्शा वि वय रहहमे ॥१।१।२॥</p>
+<p>इस स्थान पर आडर के हस्तलेखों में शतवल्शं और सहस्रवल्शा का दो प्रकार का पाठ है। एक प्रकार तो यही है और दूसरा है--शतवलिश र तथा सहस्रवलिशा ।</p>
+<p>श्राडर के पास जो पदपाठ था उसने तदनुसार शतवरुशं श्रीर सह- स्तवल्शा पाठ मूल संहिता में रखा है। हमारा पदपाठ दूसरे प्रकार की संहिता का अनुकरण करता है। हमारे पदपाठ में शतवलिशं और सहस्रवलिशा पद हैं । श्राडर स्वीकृत पाठ ऋग्वेद में मिलता है और नासिक के पदपाठ का पाठ ग्रथवा उस मूल का पाठ जिसका यह पदपाठ है, कापिष्ठल सं॰ में पाया जाता है। हम नहीं कह सकते कि इन दोनों में एक श्रशुद्ध है और दूसरा शुद्ध ।</p>
+<p>इसी प्रकार का एक और पाठ भी देखने योग्य है । मुद्रित भैत्रायखी संहिता में निम्नलिखित मन्त्रांश है---</p>
+<p>यो झस्मान्ध्वराद्य १ वयं ध्वराम तं ध्वर । १११ । १॥</p>
+<p>आडर के पूना के पदपाठ में ध्वरास् । यं । पाठ है । हमारे पदपाठ में इस के स्थान में ध्वर । आयं । पाठ है । इसका मूल में ध्वराय रूपाठ था । श्राडर के मूलसंहिता के कई कोशों में भी मूल का ऐसा ही पाठ है। यह उस से सन्देह उत्पन्न होता है कि मैत्रायणी संहिता के इन दो प्रकार के पाठों में से एक पाठ मैत्राय िएयों की किसी आवान्तर संहिता का पाठ हो सकता है। मैत्रायणी के छः अथवा सात भेद प्रसिद्ध ही हैं । सम्भव है उन्हीं अवान्तर भेदों में से ही किसी एक शाखा का यह पदपाठ हो । इस के साथ यह भी ध्यान में रखना चाहिए कि नासिक में हमने पूर्वोक्त यज्ञेश्वर दाजी के घर में मैत्रायणी संहिता का एक कोश देखा था जिस के अन्त में लिखा था---</p>
+<p>इति मंत्रायगीमानववाराहसंहिता समाप्ता ॥</p>
+<p>(६) तैचिरीयसंहिता का पद्पाठकार आत्रेय</p>
+<p>(१) निघरादु १ ३॥ के भाष्य में ठयोम शब्द की व्याख्या में देवराज यज्वा आत्रेय नाम के एक पदपाठकार का उस्नेख करता हैं।</p>
+<p>(२) भट्टभास्कर तैत्तिरीय-संहिता-भाष्य के आरम्भ में लिखता है---</p>
+<p>उल्लश्चात्रेयाय ददौ येन पद्विभागश्चके----</p>
+<p>अर्थात्---- उखा ने यह संहिता आत्रेय को पढ़ाई । उस आत्रेय ने इस का पदपाठ बनाया।</p>
+<p>(३) भट्टभास्कर के इस लेख का मूल कारण्डानुकमणी का निम्नलिखित बचन है।</p>
+<p>यस्याः पदकृदात्रेयो वृत्तिकारस्तु कुरिडनः ॥</p>
+<p>अर्थात्-जिस का पदकार आत्रेय और दृत्तिकार कुरिडन है।</p>
+<p>एक आंत्रेय का नाम तैत्तिरीय प्रातिशाख्य श ३१॥ और १७ मा में, बोधायन गृह्यसूत्र १।४।४४॥ में और वेदान्तसूत्र ३।४।४४॥ में मिलता है। बोधायनगृह्य शहाणा में लिखा है---</p>
+<p>ऋत्रियाय पदकाराय</p>
+<p>त्रर्थात्-ऋषितर्पण में पदकार झात्रेय का भी स्मरण करना चाहिए।</p>
+<p>१---- इस पाठ का अर्थ ठीक नहीं बनता । यदि मूलपाठ ध्वरायं माना जाए</p>
+<p>तो पदपाठ में ध्वर । यं । होना चाहिए । यह पाठ सार्थक हो जाता है। शाखा-प्रवर्तक सारे ऋषि एक ही काल में हुए थे, और उन की संहिताओं का पदपाठ भी उन्हीं के साथियों ने किया था अतः प्रायः सारे पदपाठकार एक ही काल में हुए थे। इस सम्बन्ध में कीथ ने लिखा ह----</p>
+<p>There appears in its treatment of grammar some ground for dating it earlier than the Pada of the Rigveda: the latter indeed is simpler in its treatment of the analysis of words into their component elements, but it would be unwise to build any theory on that fact.9</p>
+<p>मर्थात्-तै॰ प्रातिशाख्य में व्याकरण का जो वर्णन है, उससे इस बात को कुछ आधार मिलता है कि ऋग्वेद के पदपाठ से तै॰ प्रा॰ कुछ पूर्व का है, परन्तु इतनी ही बात से किसी सिद्धान्त का निश्चित करना बुद्धिमत्ता नहीं।</p>
+<p>त्रास्तु, प्रातिशाख्यों में व्याकरण का निदर्शन चाहे कैसे ही हुन्ना हो. सारे पदपाठ एक ही काल के हैं । शाखा प्रवचन सम्बन्धी आर्य ऐतिहा इस का श्वकाव्य प्रमाण है ।</p>
+<p>तैसिरीय संहिता के पदपाठ का एक बड़ा सुन्दर संस्करण कुम्भघोण में छप चुका है। २</p>
+<p>भट्टभास्कर तै० सं• भाष्य में कहीं कहीं ऐसा भी अर्थ वरता है, जो पदपाठ के अनुकूल नहीं होता । यथा---<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">1</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">2</a></sup> के विपरीत अर्थ करता है।</p>
+<p>(७) सामवेद का पदपाठकार गाग्ये</p>
+<p>(१) निरुक ४।३।४॥ में आए हुए मेहना पद के भाष्य में स्कन्द- ंस्वामी लिखता है---</p>
+<p>एकमिति शाकल्यः । त्रीगोति गार्ग्यः ।</p>
+<p>अर्थात्---शाकल्य संहिता में यह एक पद है और गाग्य की संहित, ने ंतीन पद हैं।</p>
+<p>इस के आगे शाकल्य पत्त में मेहना का मंहनीयं अर्थ कर के स्कन्द लिखता है--</p>
+<p>छन्दोगानां तु मेहना शब्दो नैवास्ति यदिन्द्र चित्र म इह नास्ति-इत्येवरूपः पाठः तेषां-चित्र ! मे ! इह ! न श्रस्ति ! इन्येषां पदानां पञ्चानां मे। इह। न । इत्येवंरूपाणि मध्यमानि पदानि । 9</p>
+<p>(२) निरुक्त के इसी पाठ के सम्बन्ध में दुर्ग लिखता है-</p>
+<p>भाष्यकारे गोभयोः शाकल्यगार्थ्य योरभिप्रायावत्रानुविहितौ । .....। पद्कारयोः पद्विकल्पे कोऽभिप्राय इति ।</p>
+<p>अर्थात्---भाष्यकार यास्क ने शाकल्य और गार्भ्य दोनों का श्रमिप्राय कह दिया। इन दोनों पदकारों के पदविकल्प में क्या ऋभिप्राय है, यह कहा जाता है।</p>
+<p>दुर्ग का स्पष्ट रूप से यहां यह अभिप्राय है कि गार्ग्य छन्दोगों का पद- पाठकार है। स्कन्द के लेख से यह बात 'इतनी स्पष्ट नहीं होती। इस का एक</p>
+<p>१---हम ने यह पाठ डा॰ स्वरूप के पाठ की अपेका यद्यपि बहुत शोधकर</p>
+<p>दिया है, अपि यह पूरा सन्तोषजनक नहीं है मूल निरुक्त के अनुसार</p>
+<p>पांच पदों में से पहला पदः यत् गिनना चाँरए |ेदुर्ग की भी यही</p>
+<p>सम्भति है । पाठ है, जो दुर्ग के अनुसार पदपाठकार का पाठ है। अस्तु, इस बात से इतना तो निश्चित हो जाता है कि सामवेद के पदपाठकार का नाम गार्म्य था।</p>
+<p>पदपाठ</p>
+<p>सामवेद का पदपाठ दूसरे पदपाठों की अपेचा कुछ नूतनता रखता है। यह नूतनता अनेक पदों के कुछ अधिक तोडने में है। आगे उन कतिपय शब्दों का नमूना दिया जाता है, जिन में यह बात पाई जाती है। इस के लिए हम ने सत्यवतसामश्रमी सम्पादित सामपदसंहिता को वर्ता है। उसी के पृष्ठ आदि का प्रमाण नीचे टिप्पणी में दिया गया है-</p>
+<p>संहिता पाठ</p>
+<p>पदपाठ</p>
+<p>मि। त्रम्।</p>
+<p>मित्रम्</p>
+<p>न्न र २</p>
+<p>শ্বয</p>
+<p>वि । प्रासः । 3</p>
+<p>विप्रासः</p>
+<p>सु । नृता । भ</p>
+<p>सृतृता</p>
+<p>श्वन् । ये। १</p>
+<p>श्रन्थे</p>
+<p>संख्ये</p>
+<p>स। ख्ये। ६</p>
+<p>श्र। हनी।”</p>
+<p>ऋनी</p>
+<p>श्रत् । धा । 5</p>
+<p>গত্তা</p>
+<p>आ । घार्ध</p>
+<p>শ্বঘ</p>
+<p>बन्द् । मसः । १ •</p>
+<p>चन्द्रमस:</p>
+<p>सम् । उद्रम् । ११</p>
+<p>समुद्रम्</p>
+<p>दुः । आत् । १२</p>
+<p>बूरात्</p>
+<p>१------पृ० १ मं० ४ ॥</p>
+<p>७--- ११मं० ३॥</p>
+<p>२---पृ० ४ मं• ६ ॥</p>
+<p>द-----पृ० १३ मॅ० १० II</p>
+<p>र--- प्र मं • = ॥</p>
+<p>४----पृ० ७ मं० २ ॥</p>
+<p>१०----प्र २१ मं ३ ॥</p>
+<p>५-----प्टु = मं॰ ६ ॥</p>
+<p>११---- ष्ट्र २७ मं० ४</p>
+<p>६--- १० २॥</p>
+<p>१२--- प्र० २६ मं० ६॥</p>
+<p>पुरम् । दर । ?</p>
+<p>पुरन्दर</p>
+<p>मेध्य । श्रतिथ । 3</p>
+<p>मेध्यातिथे</p>
+<p>सु । ऊर्यस्य ।*</p>
+<p>सूर्यस्य</p>
+<p>उ स्निया: I४</p>
+<p>उस्रिया:</p>
+<p>पुत् । त्रस्य ।</p>
+<p>पुत्रस्य</p>
+<p>ये पद हम ने दिग्दर्शनमात्र के लिए यहां रख दिए हैं । ऐसा पदविच्छेद दूसरे पदपाठों में देखने में नहीं आता । यास्कीय निरुक्त में पदपाठ की बड़ी छाया है। यास्क के अनेक निर्वचनों का आधार यही पदपाठ है, यह अगली तुलना से स्पष्ट हो जाएगा-</p>
+<p>निरुक्त</p>
+<p>पदपाठ</p>
+<p>प्रमीतेस्नायते । १०/२१ ॥</p>
+<p>नि । त्रम्।</p>
+<p>अस्मिन् रावि । १ ६ ॥</p>
+<p>त्र द्य</p>
+<p>समानख्याना । ७ ३० ॥ ७</p>
+<p>स । ख्ये ।</p>
+<p>श्रद्धानात् । १ ३० ॥</p>
+<p>श्रत् । धा ।</p>
+<p>हन्तेः। निर्हसितोपसर्गः। आहन्तीति। ६। ११</p>
+<p>चन्द्रो माता 🐩 ११/४ ॥</p>
+<p>चन्द्र मसः</p>
+<p>समुद्ददवन्त्यस्मादापः । २११० ॥</p>
+<p>सम् । उद्रम् ।</p>
+<p>दुरयं वा । ३। १९ ॥</p>
+<p>दुः । स्नात् ।</p>
+<p>सु । अस्तीति । ३ रि१ ॥</p>
+<p>सु । ऋस्तये ।</p>
+<p>उस्राविगोऽस्यां भोगाः । ४।१६ ॥</p>
+<p>उ । स्रियाः ।</p>
+<p>पुत्ररकं ततस्रायत इति । २। ११ ॥</p>
+<p>पुत् । त्रस्य ।</p>
+<p>इन निर्वचनों को करते हुए यास्क के मन में निस्सन्देह इस पदपाठ का</p>
+<p>८----प्रे ≒० मं० ६ ॥</p>
+<p>४---पु० =४ मं० ९० ॥</p>
+<p>३--- पृ० ४० मं० ७॥</p>
+<p>६---पृ० १== मं० २ ॥</p>
+<p>७--- डाक्टर स्वरूप-सम्पादित निरुक्त में समानाख्याना पाठ है। यदि सामवेद की दूसरी शाखाओं के पदपाठ भी मिल जाएं तो निरुक्त के श्रध्ययन में बड़ीं सहायता होगी । आशा है उन पदपाठों में भी इस पदपाठ के समान पदविच्छेद की ऐसी ही नूतनता पाई जाएगी ।</p>
+<p>( ७ ) स्रार्थवर्ण पदपाठ</p>
+<p>श्वर्थवेवेद का पदपाठ ऋग्वेद के पदपाठ के प्रायः समान ही है। हस्त- लेखों में श्रवग्रह के स्थान में ऐसा S चिन्ह नहीं होता प्रत्युत एक ऐसा O बिन्दु दिया होता है। इस के कर्ता का नाम भी अभी तक अज्ञात ही है। इस में कोई विशेष वर्णनं।य बात नहीं है।</p>
+<p>पदपाठों का संचेप से तुलनात्मक अध्ययन</p>
+<p>(१) पद की आवृत्ति</p>
+<p>ऋग्वेद और अर्थववेद के पदपाठों में पद में अवग्रह दिखाने के लिए शब्द की ग्रावृत्ति नहीं की जाती है। यथा---</p>
+<p>पुरः ऽहितम् । ऋ . १. १. १.</p>
+<p>त्रिऽसप्ताः । श्रथ. १. १. १.</p>
+<p>यजुः, तैत्तिरीय, मैत्रायणी और साम के पदपाठों में प्रबग्रह दिखाने के लिये शब्द की आत्रति की जाती है। यथा---</p>
+<p>श्रेष्ठंतमायेति श्रेष्ठंऽतमाय । यजुः १. १.</p>
+<p>श्रेष्ठंतमायेति श्रेष्ठंऽतमायु । तै. १. १. १.</p>
+<p>मै० १. १. १.</p>
+<p>३ १२ ३ २ ३ हब्यदातये । सा० पू० १. १. १.</p>
+<p>(२) इव का प्रयोग</p>
+<p>इव शब्द ऋक्, यजुः, अधर्व श्रौर मैत्रायणी के पदपाठकारों ने समस्त माना है। यथा---</p>
+<p>पिताऽईव । ऋ. १. १. १.</p>
+<p>पिताऽईव । अथर्व २. १३. १.</p>
+<p>बस्नेवेति वस्नाऽइव । मैत्रा. १. १०. २.</p>
+<p>साम और तैसिरीय के पदपाठ में इव पृथक् पद रखा है। यथा----</p>
+<p>क्षेंग्णीः । इव ॥ सा० पू० ४. ४. ४.</p>
+<p>राजां। इव ॥ तै० १. २. १४. २८.</p>
+<p>लौकिकसाहित्य में भी इव कहीं समस्त और कहीं असमस्त होता है। येया--</p>
+<p>समस्त-वागर्थाविव संपृक्तौ । रघुवंश सर्ग १ इलोक १।</p>
+<p>ग्रसमस्त-कचाचितौ विष्वगिवागजौ गजौ।</p>
+<p>किरा० सर्ग १ श्लोक ३६।</p>
+<p>किरात के इस श्लोक में इस का सम्बन्ध गजी पद से है।</p>
+<p>(३) पदपाठों म स्वराङ्कनप्रकार</p>
+<p>ऋक् यजु श्रयर्व के पदपाठ में श्ववप्रह के श्रन्त में विद्यमान स्वरित से परे अगले अंश में विद्यमान अनुदास को प्रचय तथा उदास से परे अनुदास को स्वरित होता है। यथा---</p>
+<p>बीरवत्ऽतमम् । भ्रा. १. १. ३.</p>
+<p>घृतऽप्रतीका । ऋ. १०. ११४. ३.</p>
+<p>श्रेष्ठंतमायेति श्रेष्ठंऽतमाय । यजु० १. १.</p>
+<p>प्रजावतीरिति प्रजाऽवतीः । यजु० १. १.</p>
+<p>इसि.उस्वात्ताः । ऋथर्व० १८. ३. ४४.</p>
+<p>म्रझिऽतैजाः । म्रथर्व० १०. ४. २४.</p>
+<p>तै• में ऐसा नहीं होता है---</p>
+<p>श्रेष्ठतमायेति श्रेष्ठं उतमाय । तै० १. १. १.</p>
+<p>प्रजावतीरिति प्रजाऽवतीः । तै० १. १. १.</p>
+<p>इस विषय में मैत्रायणी का एक पदपाठ तैत्तिरीय का अनुकरण करता है और दूसरा ऋग्वेदादि के समान है। यथा---</p>
+<p>ग्रंशवा श्रेष्ठंतमायेति श्रेष्ठंऽतमाय । मै. १. १. १. श्वयशांस इत्ययऽशंसः।</p>
+<p>মখলা म्रावरांस इत्यघऽदांसः । मै. १. १. १. इन चारों उदाहर कों में से प्रथम श्रीर तीसरा तैसिरीयों के श्रनुसार हें और रोष दोनों ऋग्वेद के अनुसार हैं। काएवसंहिता के एक पदपाठ में स्वराङ्घनप्रकार निम्नलिखित है- ऽ ऽप्रजॉवतीरिति प्रजॉ ऽवतीः अर्थात्---वह उदास अनुदास और स्वरित तीनों के चिन्ह लगाता है।</p>
+<p>(४) इतिकरण वायो इति । आह. १. २. १.</p>
+<p>अय० ६. ६८. १. तथा ‘‘म्रकः” इत्यादि पदों में कहीं इति का प्रयोग है । यथा---</p>
+<p>श्रकरित्यकः।</p>
+<p>ઝા૦ રે. રેરે. રેરે.</p>
+<p>ग्राथ० २०. ३४. ४. २--- यजुः में प्रगृह्य और अवग्रह योग्य पदों में इतिकरण है। यथा----</p>
+<p>विष्णो इति । यजु० १. २. श्रेष्ठंतमायेति श्रेष्ठं उतमाय । यजु० १.१ तथा ‘‘झक:’’ इत्यादि पदों में भी ऋग्वेदवत् इतिकरण है । यथा---</p>
+<p>म्रकरित्यकः । यजुः ११. २२. मैत्रायणी तथा तैसिरीय में प्रयुख इङ्ग्य तथा उपसर्गों में इति देखा जाता है। यथा--- प्रगृह्य- विष्णो इति । मै० १. १. ३.</p>
+<p>ao 8. 8. 3. 8.</p>
+<p>तै० १. १.१.</p>
+<p>उपसर्ग-प्रेति। मै० १. १. १.</p>
+<p>तै० १. १. १.</p>
+<p>पर मैत्रायगी का एक पदपाठ उपसगे में इति का प्रयोग नहीं करता ।</p>
+<p>तै॰ में भी जहां दो उपसर्ग साथ में हैं वहां केवल एक के साथ इतिकरण है। यथा---</p>
+<p>“सं प्रयंच्छति” सम् । प्रेति । यच्छति ।</p>
+<p>तै० ६. ३. २.</p>
+<p>साम में भी प्रग्रह्य में इति करण है। यथा-</p>
+<p>त्वे इति ।</p>
+<p>सा० पू० १. ४. ४.</p>
+<p>विभिन्न पदसंहिताश्रों में एक ही शब्द के भिन्न २ पदपाठ</p>
+<p>भद्रं कर्ऐंभिः श्टणुयाम देवा भद्रं पश्येमात्तभिर्यज्ञत्राः ।</p>
+<p>यह मन्त्रार्ध ऋ० १। ६ ६ ६ । यजुः २४ । २१॥ मै० सं० ४ । १४ । २॥ का० सं० ३४। १॥ और तै० आ० १। १। शा आदि स्थानों में मिलता हैं । तैत्तिरीय आरएयक को छोड़ कर शेष सब प्रन्थों में यजत्राः पद अनुदात्त ( निघात ) है इस प्रकार यह देवाः का विशेषणा बनता है, जो स्वयं निघात है। तै० आ० और मै॰ सं॰ के ( Bb ) पाठान्तर में इसे आधदात्त माना गया है</p>
+<p>यह बात भट्टभास्कर ने तै० आ० १ 191१॥ के भाष्य में लिखी है ।</p>
+<p>पुछा रायः</p>
+<p>यह मन्त्रांश यजुः ४।७॥ शतपथ ३।४।३।२१॥ ऐ० झा० १।२६॥ और तै० सं० १।२।११॥ में मिलता है। इस के सम्बन्ध में भाष्यकारों का निम्नलिखित लेख है---</p>
+<p>उवट-पष्टा रायः । यजतेः छतसंप्रसारणस्यैतद्र्पं निष्ठा-</p>
+<p>प्रत्यये परतो दानार्थस्य । श्रा इष्टा रायः मर्यादया</p>
+<p>इष्टानि धनानि।</p>
+<p>सायग-हे इष्टः । तृजन्तस्य सम्बुद्धिः ।</p>
+<p>भट्टभास्कर-हे पष्टः पषगुशील ।</p>
+<p>केचिन्निष्ठायां वर्णव्यत्ययेन इकारस्यैकारमादुः । त्रनामन्त्रि- तत्वं च मन्यन्ते । तदा आद्यदासत्वं च दुर्लभम् । शाखान्तरे तु---न्ना इष्टः एष्ट इति मत्वा अवग्रहं कुर्वन्ति ।</p>
+<p>इससे स्पष्ट सिद्ध होता है कि तै॰ सं॰ के पदपाठ में एषटः एक पद है और माध्यन्दिन पदपाठ में आ आ इछाः इस प्रकार का अवगृहीत पद है। तै० में यह पद सम्बोधन के म्रर्थ में है ऋौर माध्यन्दिन में रायः का विशेषण है।</p>
+<p>पदंपाठकार श्रौर महाभाष्य</p>
+<p>पतजलि मुनि अपने महाभाष्य में तीन स्थानों पर निम्नलिखित वचन लिखते हैं—</p>
+<p>न लत्तरेगेन पदकारा अनुवर्त्याः । पदकारैनाम लत्तरामनु- वर्त्यम् । यथालत्त्तणं पदं कर्तव्यम् ।</p>
+<p>त्रर्थात्-पदकारों के पीछे व्याकरण का सृत्र नहीं चलना चाहिए । पद- कारों को व्याकरण के पीछे चलना चाहिए। जैसा सूत्र हो वैसा पद होना चाहिए।</p>
+<p>इन तीन स्थानों में से पहले स्थान में पतजालि कहता है कि आउयम् के पद बनाते समय आउज्यम् इस प्रकार से अवप्रह होना चाहिए । यह पद ऋग्वेद के दशम मराडल में कई वार आया है। वहां इस पद में अवग्रह नहीं है ।</p>
+<p>इसी प्रकार दूमरे स्थान पर पतजालि का मत है कि आशितं पद में आ के पश्चात् अवग्रह चाहिए। * यह पद भी ऋग्वेद के दशम मराडल में बिना ग्रवप्रह के हैं।</p>
+<p>तीसरे स्थान में पतजलि का मत आद्रारावान् पद के विषय में है 13 वह समभाता है कि इस पद में आवग्रह नहीं चाहिए अरग्वेद १।१६४/१६</p>
+<p>१----२|१।१०३॥ कीलहार्न का द्वितीय संस्करण भाग २, ५० ८४।</p>
+<p>२--- ६ १ २०७॥भाग ३, ५० १९७ ।</p>
+<p>केवल बैय्याकरण होने से पतजलि ने पदपाठ के सम्बन्ध में यह कहा है। उसका मत है कि पागिनीयाष्ट्रक ही सब वेदों का प्रातिशाख्य हे----</p>
+<p>सर्ववेदपारिषदं हीदं शास्तम् ।'</p>
+<p>श्रतः श्रपने शास्त्र की महत्ता दिखाना उसका ध्येय है।</p>
+<p>म्रादित्य शब्द पर स्कन्द का लेख</p>
+<p>आदित्य पद के विषय में निरुक्त भाष्यकार स्कन्दस्वामी लिखता है---</p>
+<p>शाकल्यात्रेयप्रभृतिभिर्नावगृहीतम् । पूर्वनिर्वचनाभिष्रायेण्। गार्ग्यप्रभृतिभिरवगृहीतमिति । तदेव कारणम् । ? विचित्राः पदकारा- णामभिप्रायाः । क्वचिदुपसर्गविषयेऽपि नावगृह्णन्ति । यथा शाक- ल्येन अधिवासम् इति नावगृहीतम् । आत्रेयेण तु अधि । वासम् । रत्यवगृहीतम् । तस्मादवप्रहो ऽनवग्रह रति । २/१३॥</p>
+<p>अर्थात्--शाकल्य और आनेय आदि आदित्य पद में अवग्रह नहीं करते। गार्ग्य आदि करते हैं। यास्क ने दोनों के अनुसार निर्वचन दिखाया है। पदकारों की विचित्र गति है। कई उपसंग का भी अवग्रह नहीं करते। शाकल्य अधि- वासम् में अवप्रह नहीं करता आत्रेय करता है।</p>
+<p>२----यह पाठ संदिग्ध है।</p>
+<p>षष्ठ ऋध्याय</p>
+<p>निरुक्तकार</p>
+<p>पदपाठों के साथ ही नैरुकों के काल का आरम्भ हो जाता है। निरुक- कारों ने यद्यपि किसी वेद का सम्पूर्ण भाष्य नहीं किया, नथापि उन्होंने अनेक मन्त्रों का भाष्य अवश्य किया है। वह भाष्य प्राचीनता की दृष्टि से बड़ा प्रामागिक है ये निरुक्त संख्या में कभी चौदह थे इस सम्बन्ध में दुर्ग लिखता है---</p>
+<p>निरुक्तं चतुर्दशप्रभेदम् । व्याकर ग्मष्टप्रभेदम् ।</p>
+<p>व्याकरणमप्रधा। निरुक्तं चतुर्दशधा इत्येवमादि।</p>
+<p>अर्थात्---निरुक चौदद प्रकार का है और व्याकरण आठ प्रकार का है।</p>
+<p>दुर्ग के इस वचन पर श्री राजवाड़ का लेख</p>
+<p>निरुक्त पर दुर्ग भाष्य के सर्वोत्तम संस्करण के सम्यादक श्री० बैजनाथ काशानाथ राजवाड़े एम० ए० ने दुर्ग के इन वचनों पर निम्नलिखित टिप्पगी को है--</p>
+<p>निम्कं चतुर्दशप्रभेदं = निम्कस्य चतुर्दशाध्यायाः ।</p>
+<p>यास्कात्पुगतनानि सर्वाणि निरुक्तशास्त्राणि चतुर्दशाध्या- यात्मकान्यासन्निति कथं ज्ञायते ।*</p>
+<p>इस लेख से प्रति होता है कि राजवाड़े की सम्मति में दुर्ग के लेख का यह अर्थ है कि प्रत्येक निरुक्त के चौद्ह अध्याय थे।</p>
+<p>9--- निरुक्त भाष्य १११३ ॥</p>
+<p>३ - टिप्पर्गा २० २७</p>
+<p>४--टिप्पर्शी १० ४= 1</p>
+<p>राजवाड़े की भूल</p>
+<p>श्राचार्य दुर्ग निरुक्त १।२०॥ की व्याख्या करते हुए लिखता है---</p>
+<p>एकविंशतिधा बाह्वृच्यम् । एकशतधाध्वर्यवम् । सहस्रधा सामवेदम् । नवधाधर्वणम् । ११२०॥</p>
+<p>अर्थात् --- २१ प्रकार का ऋग्वेद, १०१ प्रकार का यजुर्वेद, १००० प्रकार का सामवेद और १ प्रकार का अधर्ववेद है।</p>
+<p>२९ प्रकार के ऋग्वेद का यह अर्थ नहीं हो सकता कि ऋग्वेद के २९ मएडल हैं। इसी प्रकार निरुक्तं चतुर्द्शधा का यह अर्थ नहीं हो सकता है कि निरुक के १४ अध्याय हैं, प्रत्युत इसका तो यही अर्थ है कि निरुक चौदह थे।</p>
+<p>चौरह निरुक्तकार</p>
+<p>यास्क अपने निरुक्त में जिन प्राचीन आचार्यों को उद्धृत करता है, उनमें से निम्नलिखित बारह निरुक्तकार प्रतीत होते हैं---</p>
+<p>(१) श्रोपमन्यव (२) श्रोदुम्बरायग (३) वार्घ्यायगि (४) गार्ग्य (४) आमायए (६) शाकपूरिए (७) श्रीर्एवाभ (८) तैटीकि (३) गालव (१०) स्थौला- ष्ठीवि (११) कौण्टुकि (१२) कात्थक्य । तरहवां निरुक्तकार यास्क स्वयं हैं। चौदहवां कौन था, यह अभी ज्ञात नहीं हो सका। संभव है, वह शाकपूणि का पुत्र हो इसका उक्केख निरुक्त १३।११॥ में मिलता है इससे भी अधिक संभव है कि वह कौत्सव्य हो । इसका निरुक्त-निघराटु आधर्वरा परिशिष्टों में से एक है।</p>
+<p>प्रत्येक निरुक्तकार ने भ्रपना निघएदु श्राप बनाया</p>
+<p>हमारी प्रतिज्ञा है कि इन चौंदह निरुक्तकारों में से प्रत्येक निरुक्तकार ने श्रापना श्रापना निघरादु श्राप बनाया था। उसी निघरादु पर उसने निरुक्तरूपी व्याख्या लिखी । इस प्रतिज्ञा के साथ के हेतु श्रीर उदाहरण शाकपूणि श्रीर यास्क के निरुक्त और निघरदुओं के वर्णन के समय आगे मिलेंगे यहां हम सामान्यरूप से उन शब्दों का उल्लेख करेंगे, जो विलुप्त निघएदु प्रन्थों के भाग थे। ये शब्द यास्कीय निरुक्त, महाभाष्य और अनेक वैदिक भाष्यों में पाए जाते हैं।</p>
+<p>नैरुकों की श्रेणी में यास्क सबसे श्रन्तिम है। उसने उस सारी सामग्री स काम लिया है, जो उसके पूर्वज उसके लिए झोब गए थे। निषएदु प्रन्थों से प्रमारा उद्धृत करते समय यास्क श्रमीष्ट वैदिक शब्द के निघरदु प्रदर्शित अर्थ के साथ नाम और किया के धातु से कमी पद का प्रयोग करता है। जैसे---</p>
+<p>वविरिति रूपनाम । निरुक्त । २। १॥</p>
+<p>ग्रम इति रूपनाम । निरुक्त ३।७॥</p>
+<p>बृबूकमित्युद्दकनाम । निरुक्त २।२२ ॥</p>
+<p>ये तीनों शब्द निघएदु ३।७॥ और १/१२॥ में कमशः इन्हीं अर्थों में पढ़े गए हैं । इसी प्रकार---</p>
+<p>मंहतेदानकर्मणः । निरुक्त १।७॥</p>
+<p>दाशतेः...दानकर्मणः। निरुक १। आ</p>
+<p>ये दोनों प्रमाण निघरादु ३।२०॥ में इसी ऋर्थ में मिलते हैं। यास्कीय निरुक में ठ क इसी प्रकार से पढ़े हुए अनेक ऐसे प्रमारा हैं जो इस निघरटु में नहीं मिलते वे प्रमाण निस्सन्देह प्राचीन निघरादु प्रन्थों से लिए गए हैं यथा-</p>
+<p>इति</p>
+<p>लोभनाम</p>
+<p>मत्सर</p>
+<p>21211</p>
+<p>शकुनिनाम</p>
+<p>इति</p>
+<p>विः</p>
+<p>इति</p>
+<p>प्रथम</p>
+<p>मुख्यनाम</p>
+<p>RIRRI</p>
+<p>इति</p>
+<p>सुः</p>
+<p>प्रारानाम</p>
+<p>श्रेषा</p>
+<p>स्वस्ति</p>
+<p>इति</p>
+<p>त्रविनाशनाम</p>
+<p>312911</p>
+<p>रपो रिप्रम्</p>
+<p>इति</p>
+<p>पापनामनी</p>
+<p>815311</p>
+<p>इति</p>
+<p>श्वात्रम्</p>
+<p>चित्रनाम</p>
+<p>X 211</p>
+<p>इति</p>
+<p>হাদৰ</p>
+<p>वजनाम</p>
+<p>8 3811</p>
+<p>इति</p>
+<p>तुर</p>
+<p>यमनाम</p>
+<p>921381</p>
+<p>दत्ततेः</p>
+<p>समर्धयतिकर्मगः</p>
+<p>1018</p>
+<p>उत्साहकर्मणः</p>
+<p>दत्त्ते:</p>
+<p>1011</p>
+<p>राब्दकर्मसः</p>
+<p>हादतः</p>
+<p>11318</p>
+<p>हादतेः</p>
+<p>रीतीभावकर्मणः</p>
+<p>चियतः</p>
+<p>निवासकर्मगुः</p>
+<p>रादम</p>
+<p>शब्दकर्मगः</p>
+<p>ब्रवीतेः</p>
+<p>र। र र॥</p>
+<p>इन में से श्वात्रम् को यास्क निघराटु २।१०॥ में धननामों में पढ़ता है। पुनः वह इसी शब्द को निघरटु ४।२॥ में पढ़ता है। उस की व्याख्या निरुक ४।३॥ में है। वहीं यास्क किसी प्राचीन निघराटु का पूर्वोक द्विप्रार्थ पढ़ता है । द्वियति को यास्क़ गतिकर्मा के अर्थ में पढ़ता है ।</p>
+<p>यास्कीय निरुक्त में आए हुए प्राचीन निघरारु प्रन्थों के ये प्रमारा हम ने दिग्दर्शनमात्र के लिए दिए हैं । हमारी सूची यहीं पर समाप्त नहीं होती ।</p>
+<p>पातञ्जल व्याकरण-महाभाष्य में लुन्न वैदिक</p>
+<p>निघराटु-ग्रन्थों के प्रमारा</p>
+<p>शब्दकर्मा</p>
+<p>गृणातिः</p>
+<p>3 21981</p>
+<p>प्रातिः</p>
+<p>पूरगाकर्मा</p>
+<p>3.813211</p>
+<p>एश्वर्यकर्मगाः</p>
+<p>दिवे:</p>
+<p>21912811</p>
+<p>वृद्धिकर्मसः</p>
+<p>दत्तेः</p>
+<p>1341814</p>
+<p>निघरटु २1२ श। में यास्क चार एश्वर्यकर्मा आख्यात पढ़ता है । उनमें दिव् नहीं है।</p>
+<p>उचट के यजुर्वेदभाष्य में लुप्त०</p>
+<p>इति</p>
+<p>313.8H</p>
+<p>त्रपराध नाम</p>
+<p>रेप</p>
+<p>इति</p>
+<p>पापनाम</p>
+<p>21311</p>
+<p>स्रका हति</p>
+<p>त्र्यायुधनाम</p>
+<p>9515911</p>
+<p>दीप्तिनाम</p>
+<p>इति</p>
+<p>वृशिः</p>
+<p>9019011</p>
+<p>इनमें से निषराटु २। १२॥ में एहः कोधनामों में पढ़ा गया है। याम्क निरुक्त ४।२१॥ में रपो रिप्रम् दो पाप नाम देता हैं। उवट रेप का पाप नाम पढ़ता है। प्रतीत होता है किसी प्राचीन निघएटु में पाप के ये तीनों नाम एक स्थान में ही पढ़े गए थे। सुकः निघरटु २।२०॥ में वज्रनामों में पढ़ा गया है। घृगः पद निघरटु १। ६॥ में अहनामों में पढ़ा गया है। डा॰ स्वरूप के निघएटु के संस्करण में इसी पद पर दो कोशों का पाठान्तर छाएा: भी दिया गया है। उवट के पास या तो कोई पुराने निघराटु थे, या वह किसी पुरातन भाष्य से ये प्रमारा ले रहा है।</p>
+<p>भट्ट भास्कर के तै० सं० भाष्य में लुन०</p>
+<p>हम पूर्व प्र० ११६ पर भटनास्करपठित प्राचीन निघएटु ग्रन्थों के प्रमाण लिख चुके हैं । वे यहां दोहराए जाते हैं । उन के पते उसी पृष्ठ की टिप्पणों में देखने चाहिएं ।</p>
+<p>विव इति धननाम ।</p>
+<p>योम्, स्वाहा, स्वधा, वपट्, नम इति पञ्चत्रवाणो नामतन ।</p>
+<p>मतिः इति स्तुतिनाम ।</p>
+<p>गर्नम् इति रथनाम ।</p>
+<p>लेकतिर्दर्शनकर्मा ।</p>
+<p>वररुचि के निरुक्तसमुचय में लिखा है-</p>
+<p>वर्हिः इति यज्ञनाम ।</p>
+<p>वे० माधव ऋग्भाष्य ४।१६।१३॥ में लिखता है — 🗉</p>
+<p>न्त्रत्क इति रूपनाम ।</p>
+<p>अन्य वेदमाध्यों में भी इसी प्रकार ने कई और प्रमाश मिलते हैं । विस्तर भय से हम उन्हें यहां नहीं लिखते । इस ने विज्ञात होता है कि निघर्टु प्रन्थ मंख्या में बहुत थे। इस बात को यास्क स्वयं स्वीकार करता है ---</p>
+<p>तान्यप्यके समाम्नन्ति जाभग</p>
+<p>अर्थात् - अमुक प्रकार के देवता पद भी कई आचार्य निघरटु-प्रन्थों में एकत्र पढ़ने हैं। यह वचन यास्क ने इसी खण्ड में दो बार पढ़ा है। इस से निश्चित होता है कि यारक में पहले आचार्य भिन्न भिन्न अभिप्रायों से अपने अपने निघरटुओं में देवता-पदों का समाम्तन कर चुके थे।</p>
+<p>निघरुटु प्रन्थ अनेक थे, उपलब्ध निघरुटु यास्क प्रणीत है, प्राचीन निघरुटु-प्रन्थों का आधार प्रधानतया बाह्यरा प्रन्थ ही थे, इन विषयों की विवेचना इस इतिहास के भाग द्वितीय के पृ० १३२-१३६ तक हो चुकी हैं।</p>
+<p>इस प्रकार जब हमें अनेक निघण्टुओं के अस्तित्व का ज्ञान हो जाता है,</p>
+<p>श्रब हम कमशः उन नैरुकों का वर्शन करेंगे जिन के नाम १० १६२ पर गिनाए गए हैं।</p>
+<p>(१) झौपमन्यव</p>
+<p>स्राचार्य श्रोपमन्यव का मत बारह वार इस निरुक्त में उपस्थित किया गया है। एक वार वह बृहद्देवता में उद्धृत है।</p>
+<p>१-निघरादुः---ते निगन्तव एव सन्तो निगमनानिघरटव उच्यन्त इत्याप-</p>
+<p>मन्यवः 1919॥</p>
+<p>२-दण्डः---दमनात् इत्यौपमन्यवः । २/२॥</p>
+<p>३-परुषे-भास्वति इत्यौपमन्यवः । २/६॥</p>
+<p>४-ऋषिः--- स्तोमान् ददर्श इत्यौपमन्यवः । २।११॥</p>
+<p>५-पञ्चजनाः---चत्वारो वर्णा निषादः पश्चम इत्यौपमन्यवः । शवा</p>
+<p>६-ऋषिः कुत्सः--- कर्ता स्तोमानाम् इत्यौपमन्यवः । ३। १ १॥</p>
+<p>७-काकः----- शब्दानुकृतिार्विद्यत इत्यौपमन्यवः । ३।१=॥</p>
+<p>=-यज्ञ:----बहुकृष्णाजिन इत्यौपमन्यवः । ३।१६॥</p>
+<p>१-शिपिविष्टो विष्णुरिति विष्णोर्दे नामनी भवतः । कुत्सितार्थायं पूर्व</p>
+<p>भवति इत्यौपमन्यवः । १ । ७॥</p>
+<p>१०----कागाः----विकान्तदर्शन इत्यौपमन्यवः । ६।३० ॥</p>
+<p>११-विकट: -- विकान्तगतिः इत्यापमन्यवः । ६।३० ॥</p>
+<p>१२-इन्द्र:-इदं दर्शनात् इत्यापमन्यवः 19०ा =॥</p>
+<p>इन बारह रथानों के ऋध्ययन से ऋनेक बातों का पता लगता है । प्रथम प्रमारा बताता है कि सम्भवतः औपमन्यव के निरुक्त का श्रारम्भ भी निघएटु शब्द के निर्वचन से ही था, आंर आंपमन्यव ने भी कोई निघएटु बनाया होगा। श्रौपमन्यव ने कोई निघण्टु बनाया था, यह श्रनुमान प्रमारा ६ से श्रौर भी दढ़ हो जाता है। यास्क अपने निघएटु ४।२॥ में शिपिविष्ठ और विष्णु दो नाम पढ़ता है। वहां वह उन का अर्थ नहीं देता। श्रोपमन्यव के निषण्टु में र म्भवतः ये दोनों शब्द विष्णु के पर्यायों में पढ़े गए थे । उन्हीं के व्याख्याम</p>
+<p>दूसरा प्रमाग दरण्ड का निर्वचन बताता है। तीसरा भी साधारण अर्थ चोतक है। चौथे और इठे से पता लगता है कि कती स्तोमानाम का अभिप्राय द्रष्टा स्तोमानाम् ही है, क्योंकि ऋषि दर्शन करने से कहा ही गया है। पांचवा प्रमाण श्रौपमन्यव के मत में पञ्च जनाः का अर्थ बताता है। सातवां प्रमाण बताता है कि श्रीपमन्यव भाषा-विज्ञान का बड़ा अग्न्याबुद्धि पण्डित था। वह जानता था कि पत्तियों के नाम उनके उच्चारगा मात्र से ही नहीं बनें । श्राठवां प्रमाण साधारण है । दसवें और ग्यारहवें प्रमाण से पूरा निश्चित होता है कि ऋौपमन्यव के निरुक्त में ऋ० १०।१४४। १॥ मन्त्र पढ़ा गया था । त्रान्तिम प्रमाण इन्द्र पद का निर्वचन बताता है ।</p>
+<p>गुस्टव आपर्ट के प्राचीन हस्तलिखित प्रन्थों के सूचीपत्र भाग २ पृ० ५१० पर दच्चिय के किसी घर में उपमन्युकृत निरुक्त का अस्तित्व बताया गया है। सम्भव है खोज करने पर यह निरुक्त मिल ही जाए।</p>
+<p>उपमन्यु पिता का नाम है और औपमन्यव पुत्र का । निरुक्त औपम- न्यवकृत ही होगा । यास्क का साद्त्य इस विषय में आधिक प्रमाग है ।</p>
+<p>चरणब्यूह त्रादि प्रन्थों में चरकों के ऋवान्तर विभागों में से आहेप- मन्यवाः भी है । क्या उनका निरुक्तकार श्रीपमन्यव से कोई सम्बन्ध था ।</p>
+<p>(२) ऋौदुम्बरायग्।</p>
+<p>इस का मत निरुक्त १।१॥ में उद्धृत है। उस से इस के विषय में कुछ श्रधिक पता नहीं लगता</p>
+<p>(३) वार्ष्यायरिए</p>
+<p>इस का वचन निरुक्त १।२॥ में मिलता है----</p>
+<p>षड् भावविकारा भवन्ति इति वार्ष्यायणिः । जायतेऽस्ति विपरिएमते वर्धतेऽपत्तीयते विनश्यति १ति । म्रतोऽन्ये भाववि- कारा पतेषामेव विकारा भवन्ति इति ह स्माह !</p>
+<p>षड्भाबविकारा इति ह स्माह भगवान् वार्ष्यायणिः। जायतेऽस्ति विपरिएमते वर्धते ऽपत्तीयते विनश्यति इति ।</p>
+<p>यह विचार वार्ष्यायरिए ने भाव शब्द की व्याख्या में किया होगा जिस पुरुष को पतजलि भगवान् कहता है, वह निस्तन्देह बड़ा महापुरुष होगा ।</p>
+<p>(४) गार्ग्य</p>
+<p>गार्ग्य का उद्वाख यास्क तीन वार करता है।</p>
+<p>(१) उपसगाः---- उच्चावचाः पदार्थां भवन्ति इति गाग्र्यः १।३॥</p>
+<p>(२) नाम-न सर्वाणि [ नामानि त्राख्यातजानि ] इति गार्ग्धः । १।१२॥</p>
+<p>इन तीन स्थानों में से पहले स्थान में गार्ग्य का यह मत बताया गया है कि उपसर्ग बहुप्रकार का ऋपना ऋथ रखने है ।</p>
+<p>दूसरे प्रमाण पर स्कन्द का भाष्य निम्नलिखित है --</p>
+<p>न सर्वाणि इति गाग्यों नैरुक्तविशेषः ।</p>
+<p>अर्थात्----सारे नाम आख्यातज नहीं हैं । डित्थ डवित्थ आदि शब्दों के धातु की कल्पना कठिन है।</p>
+<p>तीयरे प्रमास में गार्ग्वकृत उपमा का लत्त्रसा बताया गया है।</p>
+<p>नैरुक्त गार्ग्य ही सामपद्पाठकार गार्ग्य था</p>
+<p>हम पहले प्रु० १४२ पर एक गाग्ध का वर्णन कर चुके हैं । वह गार्ग्ध स.स. पदपाठकार है । वहीं गार्भ्य है जो अपने पदपाठ में प्रत्येक उपसर्ग को पृथक करने का पर्यास करता है। ऋग्वेद के पदपाठ में विप्र पद में कोई अवग्रह नहीं। साम में वि प्रायः ऐसा पदपाठ है इसी प्रकार ऋग्वेद के पदपाठ में सूनृता पद में कोई अवग्रह नहीं । सामपदपाठ में सु । नृता । है । निरुक्त में गाग्य का जो प्रथम प्रमारा दिया गया है, तदनुसार उपसर्ग अपना स्वतन्त्र अर्थ रखते हैं। सामपदपाठकार के मन में यही वात बैठी हुई प्रतात होती है । इस से अनु मान होता है कि एक ही गार्थ ने निरुक्त रचा और सामपदपाठ बनाया । उसी के निरुक्त के प्रमारा यास्क ने दिए हैं। का विचार यास्क और शाकपूरिए के समान ही है । एक गार्ग्य अष्टाध्यायी में तीन वार उद्धृत है। सूत्र = 1३ 1२०11 के महाभाष्य के देखने से यह निश्चय होता है कि यह गार्ग्य सामपदपाठकार ही होगा अन्य दो स्थानों में उस का नाम गालव के साथ आता है।</p>
+<p>(x) आम्रायण</p>
+<p>आप्रायण का मत इस निरुक्त में चार वार उद्धृत किया गया है---</p>
+<p>(२) कर्णः - ऋच्छतेः इत्याप्रायणः । ११६॥</p>
+<p>(३) नासत्या---सत्यस्य प्रऐातारी इत्याम्रायगाः । ६।१३॥</p>
+<p>(४) इन्द्रः---इदं करणात् इत्याग्रयणः । १०१=॥</p>
+<p>इन में से पहले और दूसरे प्रमाण से निश्चित होता है कि आग्रायण के निरुक्त में ऋ० १० ७ १७ १ भन्त्र पढ़ा गया था। उसी में ये दोनों शब्द हैं, जिन का उस का किया हुआ निर्वचन यास्क उद्धृत करता है तीसरे प्रमाण में नासत्या का निर्वचन है। चौथा प्रमाख मूल निरुक्त में आप्रयख के नाम से मिलता है, परन्तु राजवादे-सम्पादित दुर्गभाष्य में आयायण के नाम से ही है ।</p>
+<p>(६) शाकपूर्णि9</p>
+<p>श्वब तक जिन पांच नैरुकों का वर्णन हो चुका है, उन के निरुकों के ही प्रमाश मिलते हैं । परन्तु शाकपूशि एक ऐसा नैरुक्त है जिस के निधरदु के भी प्रमाश मिलते हैं</p>
+<p>शाकपूणि का निघएटु</p>
+<p>स्कन्द महेश्वर के निरुक्तभाष्य १। ४॥ में लिखा है-</p>
+<p>दाश्वान् इति यजमाननाम शाकपूर्णिना पठितम् ।</p>
+<p>त्रार्थात्-दाश्वान का यजमान अर्थ शाकपूरिंग ने अपने निघण्टु में पढ़ा है</p>
+<p>१- शाकपूर्णि के सम्बन्ध में देखों मेरा लेख श्री पाठक-स्मारक-ग्रन्थ में</p>
+<p>दाश्वान् इति यजमाननाम ।</p>
+<p>पुनः स्कन्द-महेश्वर के निरुक्तमाष्य २।१०॥ में लिखा है-</p>
+<p>व्याप्तिकर्माण उत्तरे धातवो दश-इम्वति । नक्तति । आदयः । शाकपूर्णेरतिरिक्ता पते-विव्याक । विव्याच । उरुव्यचाः । विवे । इति व्याप्तिकर्माणः ।</p>
+<p>यही पाठ स्वल्प पाठान्तर से देवराज के निघण्टु भाष्य २/१३=॥ में मिलता है। देवराज इसे स्कन्दस्वामी के नाम से उद्धृत करता है। है यह पाठ बड़ा अशुद्ध । इससे प्रतीत होता है कि शाकपूरिए के निघण्टु में व्याप्तिकम वाले थे चार आख्यात पढ़े गए थे।</p>
+<p>त्रात्मानन्द न्नर्य वा मर्य सूक के मन्त्र चालीस के भाष्य में लिखता हूं---</p>
+<p>उदकम् इति सुखनाम इति शाकपूणिः ।</p>
+<p>इसी का पाठान्तर है ---</p>
+<p>उदकम्-कम् इति सुखनाम इति शाकपूणिः ।</p>
+<p>यास्कीय निघराटु के लघुपाठ में मुखनामों में कम् नहीं पढ़ा गया, परन्तु बृहत्पाठ में यह पड़ा गया है। सम्मव है आत्मानन्द के पास यास्कीय निघण्टु का लघुपाठ ही हो, बुह्त्पाठ न हो, अतः उसने कम् का सुखनाम शाकपूगि के निघएटु से दिया हो।</p>
+<p>शाकपूरिए के निघराटु का स्वरूप</p>
+<p>त्राचार्य दुर्ग निरुक्त = 1 × 11 के भाष्य में लिखता है---</p>
+<p>शाकपूणिस्तु पृथिवीनामभ्य प्वोपकम्य स्वयमेव सर्वत्र कमप्रयोजनमाइ।</p>
+<p>अर्थात्-शाकपूणि के निघरुटु का आरम्भ भी पृथिवी के पर्यायों से ही था। शाकपूणि ने श्रपने निघराटु में जो कम रखा है, उसका प्रयोजन उसने सर्वत्र बता दिया है। शाकपूणि के निघण्टु की इस यास्कीय निघण्टु से यह विशेषता थी।</p>
+<p>निरक-वार्तिक में लिखा है---</p>
+<p>प्रकल्पयेदन्यदपि न प्रकामवसादयेत्॥ जानना चाहिए। श्रन्य प्रयोजन की भी कल्पना करनी चाहिएं, बुद्धि को बन्द नहीं करना चाहिए।</p>
+<p>इसी निघराटु पर शाऋपूरिए ने अपना निरुक्त रचा ।</p>
+<p>शाकपूणि का निरुक्त</p>
+<p>यास्क अपने निरुक्त में बीस वार शाकपूरिए के निरुक्त से प्रमाण देता हे। एक वार वह इसे निरुक्त के परिशिष्ट में उद्धृत करता है। सात वार शाक- पूणि का मत बृहेंद्वता में दिया गया है । तीन वार बृहद्वता में उसका रथीतर के विशेषण से स्मरण किया गया है । रथीतर शाकपूणि का ही अपर नाम है, इस विषय में पुराणों के निम्नलिखित श्लोक देखने योग्य हैं---</p>
+<p>प्रोवाच संहितास्तिस्नः शाकपूर्णीरथीतरः ।</p>
+<p>निरुकं च पुनश्चके चतुर्थं द्विजसत्तमः ॥</p>
+<p>रथीतरो निरुक्तं च पुनश्चके चतुर्थकम् ॥3</p>
+<p>संहितात्रितयं चके शाकपूर्णारथीतरः ।</p>
+<p>निरुक्तमकरोत्तत्तु चतुर्थं मुनिसत्तम ॥</p>
+<p>कौंचो वैतालकिस्तद्वद्वलाकश्च महामतिः ।</p>
+<p>निरुक्तरुचतुर्थोऽभूद् वेदवेदाङ्गपारगः ॥*</p>
+<p>अर्थात्---शाकपृशाि रथीतर न तीन ऋत्-संहिताओं का प्रवचन किया<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">3</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">4</a></sup> कौष्टुकिरथ तैटीकिर्गालवश्च महामतिः। इन रलोकों से यह स्पष्ट हो जाता है कि शाकपूणि का ही अपर नाम रथीतर था। यास्क श्रपने निरुक्त में शाकपूरिंग के निरुक्त से निम्नलिखित प्रमाख देता है--- १-तळित् १ - विद्यत्तळिद्भवति इति शाकपू शिः । ३।१९॥ २---महान् ---मानेनान्यान् जहाति इति शाकपूर्णिः । ३। १३॥ ४---शिताम् ---योनिः शिताम् इति शाकपूर्णिः । ४।३॥ ५--विद्रधे नवे द्रुपदे अर्भके-कंययोरधिष्ठानप्रवचनानि सप्तम्या एक-</p>
+<p>वचनानि इति शाकपूर्णि: । ४। १४॥ モー現の 901581711 現の ミ190のミリ</p>
+<p>ऋ• १०।२८।४॥ --- सर्वे चियतिनिगमा इति शाकपूषिः । ४।३॥ द-श्वच्छामेराप्तुम् इति शाकपूणि: x|२८॥ १०-११--- त्रेधा---- पृथिव्यामन्तरिद्धे दिव इति शाकपूर्णिः । ७१२८॥</p>
+<p>1381881 १४---तनूनपात्---, „</p>
+<p>15 211 १४ नराशंसः--- ,, ,,</p>
+<p>ानद्या १६-दारः -- ,, ,,</p>
+<p>5 901 १७--- त्वष्टा --- ,, ,,</p>
+<p>1=13 × 11 १म-वनस्पतिः-,, ,,</p>
+<p>519 01 १----यह शब्द ऋग्वेद में दो वार आया है। शाकपूरिंग का व्याख्यान ऋ० २।२३/६॥ पर होगा। संख्या १३-- १८ तक जो पद हैं, उनके देखने से पता लगता है कि शाकपूरिए के निघरदु के दैवतकार्ण्ड में ये सब शब्द पढ़े गए थे।</p>
+<p>बृहद्देवता में शाकपूणि १--जातवेद्स्येति स्कसहस्रमेक</p>
+<p>ऐन्द्रात्पूर्वे कश्यपार्षं वदन्ति ।</p>
+<p>जातवेदसे सूक्रमाद्यं तु तेषाम्</p>
+<p>एकभूयस्त्वं मन्यते शाकपूणिः ॥३।१३०॥ २---संप्रवादं रोमशयेन्द्रराक्षोर्</p>
+<p>पते ऋचौं मन्यते शाकपूर्णिः ॥ ३।१४४॥</p>
+<p>स्येंन्द्रौ तौ मन्यते शाकपूर्णिः ॥ ४।=॥ ४-इव्हपतिं शाकपूणिःपर्जन्याग्नी तु गालवः ॥४।३६॥ ४---महानैन्द्रं प्रस्नवत्यामग्नि चैश्वानरं स्तुतम् ।</p>
+<p>मन्यते शाकपूणिस्तु भार्म्यश्वश्चेव मुद्रलः ॥ ६।४६॥ ६ - ऋत्विजो यजमानं च शाकपूणिस्तु मन्यते ।७।७०॥ ७-मुद्रलः शाकपूणिश्च म्राचार्यः शाकटायनः ॥१०॥</p>
+<p>त्रिस्थानाधिष्ठितां वाचं मन्यन्ते प्रत्यृचं स्तुताम् ।=। १॥ चृहदेवता में रथीतर नाम से शाकपू शि का स्मरख ---तत्खल्वाहुः कतिभ्यस्तु कर्मभ्यो नाम जायते ।</p>
+<p>सत्त्वानां वैदिकानां वा यद्वान्यदिह किञ्चन ॥२३॥</p>
+<p>चतुर्भ्य इति तत्राहुर्यास्कगार्ग्यरथीतराः ।</p>
+<p>आशिषोऽधार्धवैरूप्याद् वाचः कर्मग् पव च ॥१।२६॥ ६---एकादश्या तु नासत्यौ द्वादश्याग्निमिमं पुनः ।</p>
+<p>पृथक्पृथक्स्तुतीदं तु स्क्रमाह रथीतरः ॥३/४०॥ langle cdot rangle</p>
+<p>१०--म्रापान्तमन्युरित्यैन्द्रधां स्तुतः सोमोऽत्र दृश्यते ११४४।</p>
+<p>निपातभाजं सोमं च ग्रस्यां रथीतरोऽववीत् । ७१४४॥</p>
+<p>त्रार्थात्--- कई आचार्य कहते हैं कि जातवेदस् के सहस्र सूक्तों का जो इन्द्र सूक़ से पहले हैं, कश्यप ऋषि है। उन में से पहला जातवेदसे सूक़ है। शाकपूर्णि मानता है कि अगले अगले सूक में एक एक मन्त्र बढ़ता जाता है ॥१॥</p>
+<p>शाकपूरिए मानता है कि ऋ 919२६1६,७॥ में इन्द्र और राजा का रोमशा के साथ संवाद है ॥२॥</p>
+<p>यास्क शुनासीर को इन्द्र मानता है और शाकपूणि इन को सूर्य और इन्द्र मानता है ॥३॥</p>
+<p>, ऋ० ४/४२/१४॥ का देवता शाकपूणि इळस्पति मानता है और गालव पर्जन्याप्ती ॥४॥</p>
+<p>महान् ( ऋ॰ =। ६॥ ) इन्द्र का सुक़ हैं। प्रल ऋ॰ मा६। ३०॥ मन्त्र में शाकपूरिए और सृम्यश्व का पुत्र मुद्रल मानते हैं कि वैश्वानर अग्नि स्तुत है ॥ ४॥</p>
+<p>शाकपूरिए मानता है कि चार ऋत्विज और पांचवा यजमान यही पश्च- जन होते हैं ॥ ६॥</p>
+<p>ऋ० १०।१८६॥ के सम्बन्ध में मुद्रल, शाकपूर्णि और शाकटायन मानते हें कि तीन स्थानों में विस्तृत वाक् की प्रत्येक ऋच। में स्तुति है ॥७॥</p>
+<p>इस सम्बन्ध में प्रश्न करते हैं कि वैदिक सत्त्वों का अथवा जो कुछ अन्य इस संसार में हैं, उन का नाम कितने कमों से उत्पन्न होता है । इस के उत्तर में यास्क, गार्ग्य और रथीतर कहते हैं कि प्रार्थना, पदार्थों की विभिन्नता, वाग्री और कर्म इन चार से [नाम उत्पन्न होते हैं ] ॥ = ॥</p>
+<p>ऋ० १। १ ६ १ १ भी से नासत्यों की और बारहवीं ऋचा से पुनः अगिन की स्तुति है। रथीतर कहता है कि इस सूक्त में प्रथक प्रथक स्तुति है। १।</p>
+<p>ऋ० १०। ८१ था। इन्द्र की ऋचा में सोम स्तुत हुआ हुआ दिखाई देता है। रथीतर ने कहा था कि इस ऋचा में सोम निपातभाक है। 1901</p>
+<p>स्कान्द ऋग्भाष्य में शाकपूणि के निरुक्त का प्रमाण</p>
+<p>स्तन्दस्वामी अपने ऋग्वेदभाष्य ६१६९।२॥ में लिखता है---</p>
+<p>तथा च शाकपृ खिना नद्यभिघायिनः सरस्वतीशब्दस्य परि-</p>
+<p>हपद्वत्यां मानुष श्रापयायां सरस्वत्यां रेवदंग्ने दिवीहि।</p>
+<p>चित्र इद्राजा राजका इदन्यके यके सरस्वतीमनु</p>
+<p>इमं मे गक्ने यमुने सरस्वति।</p>
+<p>सरस्वती सरयुः सिन्धुरूमिंभिः।</p>
+<p>श्रत्रायं न षष्ठः परिगणित इति ॥</p>
+<p>अर्थात् - [ वेद में सरस्वती शब्द देवता अर्थ और नदी अर्थ में आता है।] इनमें से नदी वाची सरस्वती शब्द के प्रसङ्ग में शाकपूणि ने लिखा है---</p>
+<p>चार ही उसके मन्त्र हैं। पांचवां भी उस ने उद्धत किया है। यहां यह ६१६१ २॥ छठा नहीं गिना ।</p>
+<p>चार ही कह कर शाकपूणि ने पांचवां मन्त्र इस अर्थ में कैसे पढ़ा, यह हमारी समभ में नहीं आया।</p>
+<p>इस सम्बन्ध में बृहद्देवता अध्याय २ के निम्नलिखित श्लोक देखने योग्य हैं---</p>
+<p>सरस्वतीति द्विविधम् ऋत्तु सर्वासु सा स्तुता ॥१३४॥</p>
+<p>नदीवदेवतावच तत्राचार्यस्तु शौनकः ।</p>
+<p>नदीवन्निगमाः षट् ते सप्तमो नेत्युवाच ह ॥१३६॥</p>
+<p>श्रम्ब्येका च दषद्वत्यां चित्र इमं सरस्वती।</p>
+<p>इयं शुष्मेभिरित्येतं मेने यास्कस्तु सप्तमम् ॥१३७॥</p>
+<p>अर्थात्---सब ऋचाओं में सरस्वती दो प्रकार से स्तुत है, नदीवत् और</p>
+<p>१---祝。 ミノマミン!!</p>
+<p>マ 一元の 二17912二日</p>
+<p>3---祝の 9010火火川</p>
+<p>2---- 元の マ18219511</p>
+<p>६ - इस पाठ के लिए मैकडानल्ल के संस्करण की टिप्पणी देखो । देवतावत् । इस विषय में आचार्य शौनक कहता है कि नदीवत् के छ: मन्त्र हैं। सातवां नहीं है। वे मन्त्र हैं ऋ० २।४१। १६॥ ७१४/२॥ ३।२३।४॥ = 129 9 = 11 90 90 90 90 80 81 यास्क ६ 1 ६ 9 1 २ 11 को सातवां नदी स्तुति का मन्त्र मानता है।</p>
+<p>शाकपूरिए ७ ६४ । भो नदी स्तुति नहीं मानता ।</p>
+<p>यास्कोद्धृत ६।६१२॥ मन्त्र में नदी स्तुति है, इस पर बृहद्देवता- कार एक आपत्ति उठाता है। उस का विस्तृत उल्लेख दुर्ग निरुक्तमाष्य २।२४॥ में करता है। स्कन्द-महेश्वर भी निरुक्त भाष्य में इस का समाधान करता है। यह सब वहीं वहीं देखना चाहिए।</p>
+<p>शाकपूरिंग, शौनक और यास्क में इस विषय पर कितना कम भेद है ?</p>
+<p>म्रात्मानन्द के भाष्य में शाकपूणि का प्रमाण</p>
+<p>हम पहले पृ० ४४ पर लिख चुके हैं कि ऋ० १।१६४।१४ के भाष्य म ग्रात्मानन्द लिखता है----</p>
+<p>चकं जगचकं भ्रमतीति वा चरतीति वा करोतीति वा चकम् इति शाकपूर्णिः ।</p>
+<p>यह स्पष्ट शाकपूणि के निरुक्त का प्रमाण है।</p>
+<p>शाकपूणि का काल</p>
+<p>जो प्रमारा ब्रह्माराडादि पुरार्गों से पहले पृ० १७१ पर दिए जा चुके हैं, उनमे यह ज्ञात होता है कि शाकपूणि पदकार शाकल्य के काल के आसपास का ही है । शाखाप्रवर्तक होने से भी वह महाभारत के काल के समीप ही हुआ होगा ।</p>
+<p>स्कन्दस्वामी निरुक्त २। =॥ के भाष्य में लिखता है---</p>
+<p>पवमर्थं पुराकल्पं पठन्ति-शाकपृणिः सङ्कल्पयाञ्चके ।</p>
+<p>अर्थात्-स्तन्द समझता है कि शाकपूणि का इतिहास यास्त के काल में पुराकल्प हो चुका था। शाकपूरिंग का पुत्र राधीतर नाम से बृहद्दवता ४।१४२॥ आदि में उद्धत है। शाकपूरिंग का पुत्र निरुक्त १३ ११॥ में भी उद्धृत है। अस्क से उसका १०० वर्ष से कम का अन्तर नहीं होगा</p>
+<p>शाकपूणि का एक श्रोर ग्रन्थ</p>
+<p>इम आगे यास्क के वर्णन में लिखेंग कि यास्क ने निरुक्त के अतिरिक्त है कि शाकपूर्णि ने भी निरुक्त के सिवा कोई दूसरा प्रन्थ लिखा हो---</p>
+<p>भट्टभास्कर तै० सं• इदाध्याय के भाष्य में लिखता है---</p>
+<p>द्वितीयादिनवान्तेष्वनुवाकेषु नमस्कारादिनमस्कारान्तमेकं यजुरिति शाकपूणिः।</p>
+<p>अर्थात्-तैत्तिरीय संहिता रुद्राध्याय के दूसरे से नवम अनुवाक तक नमः से लेकर नमः तक एक ही यजुः हैं, ऐसा शाकपूणि मानता है । शाकपूणि ने यह बात निरुक्त में नहीं लिखी होगी क्योंकि इससे आगे जो यास्क का मत है, वह उसके निरुक्त में नहीं है। तो क्या शाकपूरिए ने कोई श्रीर प्रन्थ भी रचा था श्रोर उसका सम्बन्ध तैत्तिरीय संहिता से था। -</p>
+<p>आत्मानन्द अपने आस्य वामस्य स्क के भाष्य में शाकपूणि के निरुक का कई वार स्मरण करता है। उसके लेख से प्रतीत होता है कि उसके पास यह निरुक्त था। आत्मानन्द बहुत प्राचीन प्रन्थकार नहीं है। इस लिए यदि उसके पास शाकपूणि का निरुक्त था, तो ऋब भी इसके मिलने की बड़ी सम्भावना हो सकती है।</p>
+<p>( ७ ) ऋौर्णवाभ</p>
+<p>यास्क अपने निरुक्त में पांच वार आचार्य और्णवाभ का स्मरण करता है । बृहद्देवताकार उसे एक वार उद्रधृत करता है ।</p>
+<p>(१) उर्वा- वृणोतेः इत्यौर्णवाभः ।२।२६॥</p>
+<p>(२) नासत्यी-सत्यावेव नासत्यौ इत्यौर्णवाभः १६११३॥</p>
+<p>(३) होता- जुहोतेहांता इत्यौर्णवाभः ।७।१४॥</p>
+<p>(५) त्रिधा-समारोहणे विष्णुपदे गयशिरसि इत्यौर्णवाभः । १२।१॥</p>
+<p>इनमें से पहले चार प्रमाशों में निर्वचन मात्र है । पांचवें में यह बताया गया है कि व तीन स्थान कोन से हैं, जहां विष्णु पाद रखता है। समारोहण मादि तीनों पदों का अर्थ विचारना चाहिए दुर्ग और स्कन्द ने इनका अर्थ</p>
+<p>निइन-ग्रान्तरिस, और अस्तगिरि किया है । यह कहां तक सत्य उदयगिरि है, यह भी द्रष्टव्य है। बृहद्देवता में श्रीरीवाभ का मत इस प्रकार है--- श्रौर्णवाभो द्वचे त्वस्मिन्नश्विनी मण्यते स्तुतौ ॥ ७ १२४॥ त्रौर्णवाम का मत है कि ऋ० १०। ५४। १५, १६ ॥ में अस्वियों की स्तुति की गई है ॥</p>
+<p>(म) तैटीकि तरीकि का मत निरुक्त में दो स्थानों पर मिलता है। १-शिताम-श्यामतो यंकृत इति तैटीकिः ।४।३॥ २--- बीरिटं- तैटीकिरन्तरिस्तमेवमाह । ४। २७॥ इन में से दूमरा प्रमास दुर्ग के भाष्य में नहीं है। निरुक्त के लघुपाठ में भी यह नहीं है ।</p>
+<p>(१) गालव गालव का मत एक वार निरुक्त में श्रीर चार वार बृहद्देवता में उद्धृत किया गया है। १--शिताम-शिताम शितिमांसतो मेदस्त इति गालवः । ४। १॥ ग्नर्थात्--शिताम का अर्थ है श्वेत मांसमेद । अतः शितामतः का अर्थ हुआ मेद से । यह गालव मानता है।</p>
+<p>बृहद्देवता में गालव का मत १--- नवभ्य इति नैरुकाः पुराखाः कषयश्च ये ।</p>
+<p>मधुकः श्वेतकेतुम्ध गालवश्चेव मन्वते । ११२४-। २--- इकस्पति शाकपृणिः पर्जन्याग्नी तु गालवः ॥४।३१॥ ३---पौष्णी प्रेति प्रगाथौ द्यौ मन्यते शाकटायनः ।</p>
+<p>ऐन्द्रमेवाथ पूर्वे तु गालवः पौष्णमुत्तरम् ॥ ६।४३॥ ४-सावित्रमेके मन्यन्ते महो अन्ने स्तवं परम्।</p>
+<p>माचार्याः शौनको यास्को गांलवस्त्रीसमामृचम् ॥ ७।३०</p>
+<p>अर्थात् -- नौ बातों से [ नाम होता है ] । यह नैरुक और मधुक, श्वेत- केतु और गालब पुराने कवि मानते हैं ॥१॥</p>
+<p>बृहद्देवताकार की दृष्टि में ये तीनों पुराने कवि थे</p>
+<p>ऋ० ४ ४२ १४॥ का देवता शाकपूरिा इळस्पति मानता है श्रीर गालव पर्जन्याग्नी ॥२॥</p>
+<p>ऋ॰ ५४१९४-३५३ प्रगाथ ऋचा पूष्ण की हैं, यह शाकटायन मानता है। गालव मानता है कि १४,१६ इन्द्र की हैं आपेर १७,१८ पूष्ण की।</p>
+<p>ऋ० १ । ३६ । १२--१४॥ तक कई सविता की स्तुति मानते हैं । और शौनक, यास्क और गालव अन्तिम ऋचा को ही ऐसा मानते हैं ॥४॥</p>
+<p>ग लव-प्रोक्त एक गालव-बाह्म एक उल्लेख हम इस इतिहास के दूसरे भाग के पृ० ३० पर कर चुके हैं। बृहेद्दव्ताकार के इस वचन से कि गालव पुराने ऋषियों में से था। यह अनुमान होता है कि बृहद्दवता और निरुक्त में उद्धृत हुआ हुआ गालव यह बाह्मण प्रवक्ता गालव ही होगा।</p>
+<p>महाभारत शान्तिपर्व में भी एक गालव का उल्लेख है। यदि वह यही गालव है, तो इतना निश्चित हो सकता है कि उत का गोत्र बाभ्रव्य था, श्रीर उसी ने ऋग्वेद का कमपाठ और एक शिद्धा बनाई ।</p>
+<p>पाञ्चालेन कमः प्राप्तस्तरमाद्भूतात् सनातनात् ।</p>
+<p>बाभ्रव्यगोत्रः स बमै। प्रथमं कमपारगः ॥१०३॥</p>
+<p>नारायणाद्वरं लब्ध्वा प्राप्य योगमनुत्तमम् ।</p>
+<p>कमं मणीय शिद्धां च प्रणयित्वा स गालवः ॥१०४॥'</p>
+<p>श्रर्थात्-गालव पाञ्चाल देश निवासी था। उस का गोत्र बाम्रव्य था वह पहला कमपारग था उस ने [ ऋग्वेद का ] कमपाठ बना कर शिचा रची ।</p>
+<p>पाणिनीयाष्टक में एक गालव का चार वार स्मरण किया गया है।?</p>
+<p>ऋक्प्रातिशाख्य ११। ६४॥ में लिखा है कि-</p>
+<p>ध-- महाभारत नीलव. यठटीका सहित, शान्तिपर्व अध्याय ३४२</p>
+<p>2- 6 3 6 9 1 4 9 9 4 1 4 9 8 6 9 1 5 9 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9 1 5 9</p>
+<p>अर्थात्---बाभ्रव्य ने कमपाठ बनाया । इस वचन के भाष्य में उवट लिखता है----</p>
+<p>बभ्रुपुत्रः भगवान् पञ्चालः [पाञ्चालः ? ]।</p>
+<p>महाभारत के लेख से ज्ञात होता है कि गालव का गोत्र बाम्रव्य था। बभ्रपुत्र होने से वह बाभ्रव्य नहीं कहलाया । उवट का कथन विचारणीय है ।</p>
+<p>(१०) स्थौलाष्ठीवि</p>
+<p>यह आचार्य दो वार निरुक्त में उद्धृत किया गया है ।</p>
+<p>२--- वायुः--- पतेः इति स्थौलाष्ठीविः । १० । १ ॥</p>
+<p>अर्थात् - रूखा करने या मुखा देने से अग्नि नीम है। इस आचार्य के अनुसार अ नकार के अर्थ में है अर्थात् जो गीला न करे । स्थौल ष्टीवि के अनुसार इए। घातु से वायु शब्द का निर्वचन किया गया है। इस प्रकार वायु में व अन- र्थक है।</p>
+<p>(११) कौण्टुकि</p>
+<p>श्राचार्य कौष्टुकि एक वार निरुक्त में श्रीर एक वार बृहद्देवता में उद्धृत है। निरुक्त में लिखा है---</p>
+<p>तत्को द्वविगोदाः । इन्द्र इति कौंण्डुकिः ॥ म । २ ॥</p>
+<p>स्रर्थात्-इन्द्र ही द्रविगोदा है।</p>
+<p>बृहद्देवता ४। १३७॥ में लिखा है---</p>
+<p>सोमप्रधानामेतां तु क्रौण्टुकिर्मन्यते स्तुतिम् । कौष्टुकि मानता है।</p>
+<p>(१२) कात्थक्य</p>
+<p>आचार्य कात्थक्य का नाम सात वार इस निरुक्त में स्मरण किया गया है।</p>
+<p>१-- इध्मः--- यज्ञेध्म इति कात्थक्यः |= प्र॥</p>
+<p>२---तनूनपात्---- आज्यम् इति कात्थक्य: ।=।४॥</p>
+<p>४-दार:----प्रज्ञे गृहद्वार इति कात्थक्यः ।= ! १ ७॥</p>
+<p>६----देवी जोब्टी---सस्यं च समा च इति कात्थक्यः । १४१॥</p>
+<p>७---देवी ऊर्जाहुती--- ,, इति कात्थक्यः । १४२॥</p>
+<p>कात्थक्य के इन सात प्रमाशों को देख कर एक बान सहसा मुख से निकलती है कि यह आचार्य नैरुक होता हुआ भी कोई बड़ा भारी याज्ञिक था। वह इन सात शब्दों का यज्ञ वा तत्सम्बन्धी अर्थ ही करता है।</p>
+<p>कात्थक्य का वृहद्देवता श्रध्याय ३ में एक वार उन्नेख श्राया है---</p>
+<p>पराश्वतस्रो यत्रति इन्द्रोलुखलयो स्तुतिः ।</p>
+<p>मन्येते यास्ककात्थक्याविन्द्रस्येति तु भागुरिः ॥१०॥ याहक और कात्थक्य का मत है। परन्तु भागुरि इन्द्र की ही स्तुति मानता है। इस विषय में यास्क और कान्धक्य का समान मत है। यह बात ध्यान में रखनी चाहिए कि उल्तूखल भी यज्ञ का ही पदार्थ है ।</p>
+<p>(१३) यास्क</p>
+<p>आब हम एक ऐसे नैरुक का इतिहास लिखते हैं, जिस के विषय में कई बातें सुनिश्चितरूप में ज्ञात हैं, जिस का प्रन्थ भी अब तक विद्यमान है और जिस के प्रन्थ के भाष्य भी उपलब्ध हैं। प्रश्न उत्पन्न होता है कि क्या यास्क ने भी अपना निधएटु आप बनाया था ? हमारा मत है कि हां, प्रस्तुत निघण्टु यारक प्रणीत है। परन्तु दुर्गप्रमृति विद्वानों का मत है कि प्रस्तुत निघएटु याहरू से बहुत पहले होने वाले ऋषियों की क्रति है।</p>
+<p>निधरद्रकार के विषय में दुर्ग का पूर्वपत्त</p>
+<p>निषराटु यास्क-प्रस्ति नहीं, प्रत्युत प्राचीन ऋषियों का रच। हुआ है, इस बिषय में अपने निरुक्तभाष्य की भूमिका में दुर्ग लिखता है---</p>
+<p>(१) तस्यैषा गवाचा देवगल्ग्यन्ता पञ्चाध्यायी सूत्रसंप्रहः । सा च पुनरियं सातात्कत वर्भभगे महाविभव उपदेशेन मन्त्रार्थमुप- श्रुत्य श्रुतर्षिभिरवरशक्ति हो बेल्यमबेदय तद्तु जिन्न त्वया वाक्यार्थ- सामर्थ्यादभिधयानुश्रीयोश्रीय मन्त्रार्थावबोधाय जुन्दोभ्यः समा- हत्य समाहत्य समासाता ।</p>
+<p>उसी निरुक्त का गौ से आरम्भ करके देवपत्नी के अन्त तक पांच अध्यायों में सूत्र ग्रेड है। उस पद्याध्यायी निषएट का संग्रह श्रुतार्षियों ने किया।</p>
+<p>पुनः वह १।२०॥ के भाष्य में लिखता है ---</p>
+<p>(२) ते..... इमं प्रन्थं गवादिदेवपत्न्यन्तं समास्नातवन्तः ।</p>
+<p>अर्थात्-उन्हीं ऋषियों ने इस निघण्टु का समाम्रान किया ।</p>
+<p>आगे चल कर वह फिर निरुक्त ४। १८॥ के भाष्य में लिखता है-</p>
+<p>(३) पतस्मिन् मन्त्रे 'त्रकूवारस्य दावने' इत्ययमनयोः पद्यो- रनुकमः । समाम्नाये पुनः 'दावने म्नकूपारस्य' इति मन्त्रपाठव्यति- कर्मे जानुकमः । तेन कायते अयेरेवायम्विभिः समास्नायः समास्नातो इन्य एव चायं भाष्यकार इति । एको हि समास्नानं भाष्यं च कुर्वन् प्रयोजनस्याभावादेकमन्त्रगतयोः पाठानुक्रमं नाभङ्द्यत् ।</p>
+<p>अर्थात् - ऋ० ४।३६/२॥ मन्त्र में अकुपारस्य दावने ऐसा पदों का कम है। निघएटु में दावने अकूपारस्य यह मन्त्रपाठ के विपरीत अनुकम है। इसने ज्ञात होता है कि दूसरे ऋषियों ने यह समाम्राय वनाया है और यह भाष्यकार यांस्क दूसरा है। एक ही निघराटु और निरुक्त को बनाता हुआ विना प्रयोजन मन्त्रगतपाठ के अनुकम को न तोड्ता ।</p>
+<p>निरुक्त १। १४॥ के भाष्य में दुर्ग लिखता है---</p>
+<p>(४) वाजगन्ध्यम् इत्येतदपि पर्मेकस्मित्रेत्र</p>
+<p>निगमे ।निरुक्तम् । केवलं समासायानुकमविपर्यासः । वाजपस्त्यम् । वाजगन्ध्यम् । इत्येष समासायानुकमः । निगमे पुतः अश्याम वाजगन्ध्यं सनेम वाजपस्त्यम् इति।</p>
+<p>अर्थात्---- अट० धार्दा १२॥ में दो पदों का और कम है आँर निघएटु में और कम है।</p>
+<p>समासायः समासातः पर भाष्य करते हुए स्कन्द-महेश्वर लिखता है-</p>
+<p>(१) समासायशब्देनात्र गवादिर्देवपत्न्यन्तः</p>
+<p>शब्दसमह उच्चते न वेदः । समाम्रातः सम्भूयाभिमुख्येनाम्नातोऽभ्यस्तः । प्रन्थीकृत्य पूर्वाचार्यैः पठित इत्यर्थः ।</p>
+<p>अर्थत् - यह निघरट् समाम्नाय प्राचीन आचार्यों ने एकत्र किया था।</p>
+<p>रोथ का पूर्वपत्त</p>
+<p>यास्कीय निरुक्त के प्रथम सम्पादक जर्मनदेशोत्पन्न रोथ परिडत ने अपने निरुक की भूमिका में लिखा था---</p>
+<p>Moreover, of the two remaining books which stand unquestioned in Indian literary history as evidences of Yaska's learning, his authorship of one, Nighantu..... must be denied and the only wonder is that this was not sooner recognised.</p>
+<p>अर्थात्-पदापि भारतीय वाङ्मय के इतिहास में यह निर्विवाद है कि यास्क ने ही निरुक्त और निघण्डु बनाए, तथापि यास्क ने निघएडु बनाया, यह नहीं माना जा सकता ।</p>
+<p>इस से आगे वह उन प्रमाणों में से कुछ प्रमाण देता है, जो हुर्ग ने दिए हैं ।</p>
+<p>सत्यवत सामश्रमी का पूर्वपत्त</p>
+<p>सत्यवत सामश्रमी ने अपने निरुक्त लोचन में लिखा है कि यास्क निघएद कर्ता नहीं है । सत्यवत के प्रमाण भी प्रायः गही हैं, जो दुर्ग के हैं ।</p>
+<p>दूसरे पूर्वपत्ती</p>
+<p>प्रो॰ कर्मकर का भी यही मत है कि प्रस्तुत निघरादु यास्क की कृति नहीं है। दुग की युक्तियां दे कर वे अपनी बात को सिद्ध करने के लिए कई श्रीर हेतु देते हैं। उन हेतुत्रों में से दो नीचे लिखे जाते हैं---</p>
+<p>1-The authorship of Nighauter, Proceedings and transactions of the first Oriental Conference</p>
+<p>Poona, 1922, pp, 62--67,</p>
+<p>अर्थात् - निघरट आदि निरुकान्तर्गत ही हैं। यह जो पत्राध्यायी निघराटु है, यह भगवान् यास्क रचित ही है।</p>
+<p>यास्केनैव कृतः लिखने से पता लगता है कि मधुसूदन दुर्गादि के पूर्वपत्त का ध्यान करके ही बल देने के लिए एव शब्द का प्रयोग करता है।</p>
+<p>२----मधुसूदन से बहुत पहले होने वाला वेइटमाधव ऋ० ७| ≈७।४॥ की व्याख्या में लिखता है--</p>
+<p>तत्रैकविंशतिर्नामानि काचिद् गौर्बिभर्तीतिपृथिवीमाह । तस्या हि यास्कपठितान्येकविंशतिनामानि ।</p>
+<p>अर्थात् --- पृथिवी--त्राची गोशब्द के यास्कपठित २१ नाम हैं ।</p>
+<p>यास्कपठित कहने का यही अमिप्राय है कि गौ के ये २१ नाम यास्क ने अपने निघएटु में पढ़े हैं । अर्थात् यह निघएटु यास्क प्रणीत ही है ।</p>
+<p>इससे निश्चित होता है कि जो परम्परा इन पूर्वोक्त आचार्यों को विदित थी, तदनुसार यास्क ही इस निघएटु का कर्ता था । यह परम्परा दुर्ग को भी ज्ञात थी, इसी लिए उसने इनके खएडन करने का यन किया । अब दुर्गावस्थापित प्रधान हेतुओं की परीचा होती है ।</p>
+<p>दुर्ग निरुक्त ४। १८॥ के भाष्य में जिखता है कि-</p>
+<p>निघण्टु में दावने । ऋकूपारस्य । इस कम में दो पद पढ़े गए हैं 🕴 इसके विपरीत निरुक्त में जो निगम हैं उसमें इन पदों का कम आकृ पार स्य दावने ऋ० ५! ३ ६ । एक ही प्रन्थकार निगमान्तर्गत कम को नहीं तोड़ सकता, अतः निघरटु का कर्ता कोई और होगा।</p>
+<p>श्रव विचारने का स्थान है कि दुर्गानुसार जिस ऋषि या जिन ऋषियों ने यह निघण्टु बनाया था, क्या उन्हें निगमान्तर्गत कम का पता नहीं था। यास्क की अपेचा वे वेदों के अधिक पण्डित थे। जो आच्चेप दुर्ग ने यास्क पर किया है, वह उनके सम्बन्ध में अधिक बल से किया जा सकता है। यदि पदों का कम-विपर्यास भूल ही है, तो प्राचीन ऋषियों की अधिक भूल है। देखो निघएट में जो आकूपारस्य पद पढ़ा गया है, वह ऋग्वेद में एक ही स्थान पर आता है। वह मन्त्र है ऋ॰ ४।३६।२॥ अकूपारस्य के व्याख्यान अभिप्राय अकृपारस्य के निर्वचन से ही है। अतः उसने यही मन्त्र पढ़कर इस पद का निर्वचन दिखा दिया ।</p>
+<p>दावने पद ऋगेद में २४ से भी अधिक वार आया है। यास्क उसका अर्थमात्र देता है। प्रनीत होता है किमी प्राचीन निघण्डु में ये दोनों पद उसी कम से पढ़े गए थे, जैंसा इस निघण्टु में है। उस निघण्टु के कर्ता ने अपने निरुक में दावने पद के व्याख्यान में कोई और निगम पढ़ा होगा। परन्तु यास्क ने निघएटु का कम तो उभी से ले लिया और व्याख्या में एक ही मन्त्र पर्याप्त समभा</p>
+<p>यदि कोई कहे कि उन आदि ऋषियों के ध्यान में जिन्होंने यह निघएटु बनाया था ऋग्वेद की किसी शाखा का ऐसा मन्त्र था, जिसमें पदों का कम दावने अकृपारस्य होगा, तो यह भी नहीं बनता । यत्क के पास निश्चय ही वह सब सामग्री थी, जो शाखा-प्रवर्तक ऋषियों के पास थी यास्क जब दशतयीष शब्द का प्रयोग निरुक्त में करता है, तो इसका यही अभिप्राय हैं कि वह ऋग्वेद की दशमण्डजात्मक सारी ही शाखाओं से परिचिन था</p>
+<p>यास्कीय निघराटु में नूचित् । ४।१९॥ तथा वाजपस्त्यम् । वाज- गन्ध्यम् अ२॥ अदि जो पद हैं और इनका यास्ठपठित ऋ० ६ १२० १॥ तथा त्र १ १ १ १ १ भी निरुकस्थ निगमों से जो कमविपर्यास है, उसका भी ऐसा ही समाधान समझना चाहिए । वस्तुतः यास्क के मन में कन की इतनी प्रधानता नहीं थी, जितनी दुर्ग को अभीष्ट है।</p>
+<p>दुर्ग की भ्रान्ति का कारण</p>
+<p>दुर्ग की आन्ति का कारण निरुक्त १।२०॥ का निम्नलिखित पाठ है ---</p>
+<p>उपदेशाय ग्लायन्तो ऽवरे बिल्मग्रहणायेमं ग्रन्थं समास्नासि- षुर्वेदं च वेदाङ्गानि च ।</p>
+<p>इसका अर्थ करते हुए दुर्ग लिखता है-</p>
+<p>रमं ग्रन्थं गवादिदेवपत्न्यन्तं समाम्नातवन्तः ।</p>
+<p>अर्थात-इस प्रन्थ का जिसमें गौ से लेकर देवगत्न्यः तक शब्द हैं, समाम्रान किया । से स्पष्ट प्रतीत होता है कि जिन ऋषियों ने निघरटु बनाया, उन्हीं ऋषियों ने निरुकादि वेदाङ्गों का भी समाम्रान किया । श्रतः उस श्रादि निषरुटु पर निरुक्त भी बन चुका था। पुनः यास्क को उसका व्याख्यान करने से क्या लाभ । ऐसी अवस्था में समासायः समास्नातः स व्याख्यातव्यः वचन का दुर्गोक अर्थ भी सङ्गत नहीं होता । वह समाम्राय तो व्याख्यान हो चुका था, पुनः उसके व्याख्यान करने का क्या प्रयोजन ।</p>
+<p>निरुक्त १।२०॥ का सत्यार्थ</p>
+<p>वस्तुतः निरुक्त १।२०॥ में इमं ग्रन्थं का अभिप्राय निघरटु सामान्य से है। अर्थात् इमं प्रन्थं का द्योतक निघरटु शब्द यहां जातिपाची है । श्रीर क्योंकि बहुत से निघरु गौ शब्द से आरम्भ हो कर देवपत्न्यः तक समाप्त होते थे, अतः किसी पुराने व्याख्यान में इ.मं ग्रन्थं का गवादिदेवपत्न्यन्तं अर्थ देखकर दुर्ग को अम हो गया कि बस इसका अभिप्राय इसी निघरदु से है। निरुक्त ४।१८॥ की दृत्ति में दुर्ग स्वयं लिखना है कि शाकपूरिए के निघरटु का आरम्म भी गौ शब्द से था। सम्भव है उसके अन्त में देवपतन्यः पद ही हो। इसी प्रकार अन्य निघरुटु प्रन्थों की वार्ता भी होगी</p>
+<p>प्राचीन ग्राचायौं के निघएटु</p>
+<p>इस विषय पर पूर्व पृ० १६२-१६४ तक यद्यपि पर्याप्त लिवा जा चुका हैं परन्तु दुर्ग के अपने शब्दों में कुछ और लिखना निष्त्रयोजन न होगा ।</p>
+<p>१---- निरुक के तमिन समाम्तायं की इति में दुर्ग लिखता है----</p>
+<p>तं च यो ऽसमास्नातश्छन्दस्ये गवस्थितो ऽगवादिरन्यैर्वा निरुक्तैः समाम्नातस्तमिमं च निघएटव इत्याचत्तते अये अप्याचार्या इति वाक्यशेषः !</p>
+<p>अर्थात्-तं शब्द का एक यह भी अभिप्राय है कि जो निघएटु दूसरे नैरुकों ने एकत्र किया।</p>
+<p>श्रब तनिक विचारिए कि यदि दूसरे नैरुक्त निघएटु बना सकत थ, और हम भी इस समय बाह्मणों की सहायता से नए निघएटु बना सकते हैं, तो क्या यास्क एक निघएटु नहीं बना सकता था । नहीं, नहीं, स्वप्न में भी ऐसा विचार करना हेय है, हां ग्रतिहेय है।</p>
+<p>२---निरुक ३ १३ ॥ की र्वात्त में दुर्ग लिखता है--- पठवन्त इत्येवं मन्यन्ते ।</p>
+<p>त्रार्थात् --निघण्टु २ ११ ॥ में जो कुछ नाम और कुछ आख्यात एकत्र पढ़े गए हैं, वह पूर्व आचार्यों के प्रमाण से पढ़े गए हैं, ? ऐसा कई निरुत- व्याख्याकार मानते हैं।</p>
+<p>दुर्ग को इस पत्त के मानने में कोई आपत्ति नहीं ।</p>
+<p>दुर्ग से पुराने निरुक्त व्याख्याकारों के इस वचन से, जो भाग्यवश दुर्ग ने उद्धत किया है, यह निश्चित हो जाता है कि इस निघरट से पहले कई आचार्य और निघएटु बना चुके थे उन्हीं की शैली देखकर इस निघएटु के बनाने वाले ने भी नाम और आख्यात एक ही गण में एकत्र पढ़ दिए।</p>
+<p>जब इस निघरदु से पहले दूसरे निघरदु बन चुके थे, तो निस्सन्देह यह निघरु प्राचीन ऋषियों की कृति न रहा । यदि यह उन्हीं प्राचीन ऋषियों की कृति होता कि जिनका निरुक १ २०॥ में उल्लेख है, तो निश्वय ही इसके विषय में यह न लिखा जाता कि इस निघरटु में पूर्वाचार्यों के प्रमारा से नाम और आख्यात एकत्र पढ़े गए हैं।</p>
+<p>३ - फिर तान्यप्येके समामनन्ति ७। ११ ॥ की वृत्ति में दुर्य लिखता है—</p>
+<p>नैरुक्तास्तान्यपि गुणपदानि वृत्रांहोमुकप्रभृतीनि</p>
+<p>प के अग्न्यादौ देवतापदसमाम्नाये पृथकृथक्समामनन्ति । देवतापदसमाम्नाय या निघरदु के दैवतकारड में पृथक् पृथक् एकत्र करते हैं।</p>
+<p>१---तुलना करो, इस इतिहास का भाग दूसरा, १० १३३-१३६<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">5</a></sup></p>
+<p>इससे भी स्पष्ट विज्ञात होता है कि नैरुक्त लोग अपना अपना निघणटु आप बनाते थे। फिर नैरुक यास्क ने प्रस्तुत निघरटु बनाकर उसी पर आपना निरुक्त रचा, ऐसा मानने में क्या दोष</p>
+<p>अब देखिए सत्यवत आदि के लेख को । मधुसूदनसरस्वती को निरर्थक ही 'भ्रान्तिवादी वेदान्ति' लिखने वाला सत्यवत लिखता है---</p>
+<p>महाभारतीये मोत्तधर्मपर्वणि 'शिपिविष्ट'-नामनिर्वचनप्रसङ्गे ये त्रयः स्ठोकाः ( ३४२ ग्र० ६६, ७०, ७१ स्ठो०) दृश्यन्ते, तैश्च बायते यास्करुतमेवैतन्निरुक्तम् ।</p>
+<p>अस्त्येव हात्र निघर्टुभाष्ये शिपिविष्ट-निवचर्नश्च द्विविधम् । तत्रैव किञ्चिदुत्तरं द्वाभ्यां श्ठोकाभ्यां (३४२ ग्र० ८६, ८७ श्ठो०) निघण्टुकर्त्तनाम च प्रकटितम् । तथा हि -</p>
+<p>वृषो हि भगवान् धर्मः ख्यातो लोकेषु भारत।</p>
+<p>निघएटुकपदाख्याने विद्धि मां वृपमुत्तमम् ।</p>
+<p>कपिर्वराहः श्रेष्टश्च धर्मश्च वृष उच्यते ।</p>
+<p>तस्माद् वृषाकपिं प्राद्व कश्यपो मां प्रजापतिः । इति</p>
+<p>श्वस्त्येव ह्यत्र निघएटौ दैवतकाएडे दुस्थानदेवताख्यानेपु वृषाकपिरिति ।</p>
+<p>अर्थात्---सत्यवत का सारा बल इसी बात पर है कि महाभारतानुसार निधरटु के पदों के आख्यान में कश्यप प्रजापति ने वृषाकृपि शब्द पढ़ा है और क्योंकि प्रस्तुत निघरुदु के देवतक। रड में उषाकपि शब्द पढ़ा हुआ मिलता है अतः यह निघरदु प्रजापति कश्यप प्रगीत है ।</p>
+<p>हम अभी लिख चुके हैं कि निघएटु प्रत्थ अनेक थे। क्या यह निधय से कहा जा सकता है, कि इस निघण्टु के सिवा चुषाकपि राब्द और किसी निघराटु के दैवनक राड में नहीं पढ़ा गया होगा। नहीं, कदापि नहीं। निरुक शांशी में उद्धृत औंपमन्यव के वचन से पता लगना है कि औंपमन्यव के श्रथवा उससे भी पुराने किसी निघरटु में शिपिविष्ट। विषयु । यह दो</p>
+<p>१ -- निग्क १२।२६,२७॥ विब्गु के नाम पढ़े गए थे। यदि यह दो नाम इतने पुगने निघरुदु में पढ़े जा सकते हैं, तो वृषाकपि नाम भी पढ़ा जा सकता है। इससे यही निश्चय होता है कि प्रजापति-कश्यप ने इसे अपने निघराटु में पढ़ा होगा, और दूसरे निघराटकार भी इसे अपने निघण्टुओं में पढ़ते होंगे । इतने लेखमात्र से यह निर्ग्रंय नहीं हो सकता कि प्रस्तुन निघएर प्रजापति-कश्यप प्रणीत है।</p>
+<p>प्रो॰ कर्मकर का तीमरा हेतु निम्नलिखित है --</p>
+<p>निघएटु २।१६॥ में तळित् के दो अर्थ दिए हैं । यास्क उनमें ने अन्तिक को ही उचित अर्थ मानता हुआ प्रतीत होता है। यदि वह निघर हु का भी बनाने व.ला होना तो तळिन् का वधार्थ न लिखना ।</p>
+<p>निषण्ड २1१६॥ के ३३ वधकर्मा धातुओं में वियातः । आखरडल । तळित्। ये नीन नाम पढ़े गए हैं। कौत्यव्य के निरुक्त-निघण्ड में भी हिंसा वाची ३१ पदों में आखरडल और तडित् दो नाम पढ़े गए हैं। कौरसब्य तडित् को अन्तिक नामों में भी पढ़ता है। प्रतीत होता है, प्राचीन परिपाटी के अनुमार ही यास्क ने भी ये नाम वधकर्मा धातुओं में पढ़ लिए हैं। इनके वहां पढ़ने का अभिप्राय इनके धात्वर्थ की ओर निर्देश करने का है। यास्क निरुक २। १०॥ में इत बात का विशेष ध्यान रखकर कहता है ---</p>
+<p>ताळयतीति सतः ।</p>
+<p>अर्थात्-ताडन करने रें। ही तडित् नाम हैं। अतः तळित् का अन्तिक- नाम गौंग है। विद्युत् अर्थ में भी ताडन कमें पाया जाता है। यास्क ने वधकर्मा भानुओं में ताल्हि आख्यात पढ़कर इन बात को और भी स्वष्ट कर दिया है। जिस धातु में तळित् बनता है, उसी से ताल्हि बनता है। अतः धातुओं में नाम पह कर उसके यौगिक रूप का विशेष दिखाना ही प्रयोजन है।</p>
+<p>प्रो० कर्मकर का चौथा हेतु हास्यजनक है। वे लिखने हैं कि निघण्ड में व्याप्तिकर्मा सात धातु पढ़े गए हैं। उन में दो नाम हैं। निघराडकार ने इन्हें भी भूल से धातु ही समभा था, और यारक ने उस भूल को दूर किया है।</p>
+<p>इसका अभिप्राय तो यह है कि निघएउकार बड़ा ही मूर्ख था। वह इतना भी नहीं जाग सका कि नाम और आख्यात में क्या भेद है। यह निघण्ड- कार की अच्छी स्तुति है। वया यास्क को भाष्य करने के लिए ऐसे ही निक्रष्ट निघरट्कार का प्रन्थ मिला था।</p>
+<p>इन नामों के धतुत्रों में पढ़ने का भी वस्तुत: वही प्रयोजन है, जो पहले कहा गया है।</p>
+<p>सत्यवतसामश्रमी के दिए हुए महाभारत के श्लोकों से यह निर्णय करना कठिन है कि प्रजापति कश्यप ने ही प्रस्तुत निघराड बनाया, ऐसा पूर्व विस्तृत रूप से लिखा जा चुका है। इस के खरडन से पं० राजाराम और प्रो० सिद्धेश्वर वर्मा के विचारों का भी खण्डन जानना चाहिए</p>
+<p>निघएद के यास्क-प्रखीत होने में यास्क का प्रमाख</p>
+<p>यदि यास्क स्वयं कह दे कि यह निघराड मेरी कृति है, तो इस से बढ़ के इस विषय का निर्णायक और कोई प्रमारा नहीं दिया जा सकता। भाग्यवश यास्क ने इस विषय में अपना लेख किया है। इस लेख की उपस्थिति में दुर्ग, रोथ, सत्यवत, राजाराम और कर्मकर आदि के लेख बहुत कम मूल्यवान् हें, नहीं, उनका कोई मूल्य रहता ही नहीं। देखिए यास्क क्या लिखता है---</p>
+<p>त्राधीताभिधानैः संयुज्य हविश्वीदयति-इन्द्राय वृत्रन्ने । इन्द्राय वृत्रतुरे। इन्द्रायांहोमुचे । इति । तान्यप्येके समामनन्ति । भूयांसि तु समाम्नानात् । यत्तु संविज्ञानभूतं स्यात्प्राधान्यस्तुति तत्समामने । अधोत कर्मभिर्ऋषिर्देवताः स्तौति वृत्रहा । पुर- न्दरः । इति । तान्यप्येके समामनन्ति । भूगांसि तु समा- म्नानात् । ७।१३॥</p>
+<p>अर्थात् -- कई नैरुक विशेषगों सहित इन्द्र आदि देवता पदों का समाम्रान करते हैं। परन्तु फिर भी उन के समाम्नान करने से अनेक विशेषण बच जाते हैं । परन्तु जो प्रधान स्तुनिवाला ( श्रमि त्रादि ) देवना-नाम है, उस का में समाम्रान करता हूं। कई आचार्य कर्म से प्रसिद्ध देवता-नाम निघरटु में एकत्र पढ़ते हैं । यथा वृत्रहा इत्यादि । परन्तु वे भी सब का समाम्रान नहीं कर सके ।</p>
+<p>इसी वचन के व्याख्यान में दुर्ग लिखता है कि---</p>
+<p>श्रहं तु न समामने।</p>
+<p>में उन आचायें जैसा समाम्राय नहीं बनाता । यास्क ने जैसा निरुक में लिखा है, वस्तुतः वसा ही उसका यह निघण्टु है। यास्क के इस लेख से बढ के इस विषय में अन्य किसी का प्रमारा नहीं हो सकता। वह स्पष्ट स्वीकार करता है कि यह समाम्नाय उसका अपना बनाया हुआ है।</p>
+<p>श्रव रही बात प्रो॰ बेलवेल्कर की प्रो॰ महोदय का मत है कि निघरादु के चतुर्थाध्याय में जो पद पढ़े गए हैं, वे ऋज्ञात या संदिग्ध ऋर्थ और व्युत्पत्ति वाले हैं । संदिग्ध अर्थ वाले मानकर ही किसी वा दिन्हीं प्राचीन ग्राचार्य वा श्राचार्यों ने ये पद एकत्र किए थे।</p>
+<p>निघराड के चतुर्थकाराड का क्या स्वरूप है, इस विषय में यास्क निरुक्त १।२०॥ में स्वयं लिखता है---</p>
+<p>एतावतामर्थानामिदमभिधानम्</p>
+<p>अर्थात्---चतुर्थकाएड में अनेकार्थवाची एक-एक पद पढ़ा गया है।</p>
+<p>फिर निरुक्त चतुर्थाध्याय के त्रारम्भ में जहां से उन पदों का भाष्य त्रारम्भ होता है, वह लिखता है—</p>
+<p>म्रथ यान्यनेकार्थान्येकशब्दानि तान्यतोऽनुक्रमिष्यामोऽनव- गतसंस्कारांश्च निगमांस्तदैकपदिकमित्याचत्तते । व्याख्यान करेगे । और अनवगत संस्कार वाले निगम भी पढ़ेंगे । इस को ऐक- पदिक कहते हैं।</p>
+<p>इसी निरुक्त-वचन की वृत्ति के अन्त में दुर्ग लिखता है---</p>
+<p>श्रनेन नाम्नान्ये ऽप्याचार्या 'श्राचत्तते'।</p>
+<p>अर्थात्-इस काएड का ऐकपदिक नाम पहले आचार्यों को भी अभि- मत था।</p>
+<p>इस से स्पष्ट ज्ञात होता है कि पहले निघरटुकार भी अपने अपने मन्थों में यह ऐकपदिक काएड पढ़ते थे, और अपने अपने निरुक्तों में उस का यही नाम रखते थे। ऋब प्रश्न उत्पन्न होता है कि क्या उन प्राचोन आचायों के निघरटु प्रन्थों में भी इस ऐकपदिक काराड में यही पद पढ़े जाते थे, या भिन्न मज पद होते थे? हमारा विचार है कि प्रत्येक निरुक्तकार अपनी दृष्टि स</p>
+<p>श्वात्रम् को यास्क निघराटु २।१०॥ में धननामों में पढ़ता है। पुनः वह इसी शब्द को निषयु ४।२॥ में पढ़ता है। इसकी व्याख्या निरुक्त ५।३॥ में हैं । वहां यास्क श्वात्रम् इति चि्तप्रनाम यह किसी प्राचीन निघण्टु का प्रमाख देता है। इससे ज्ञात होता है कि श्वान्मम् का धननाम पढ़कर भी यास्क के हृदय में यह बात ऋड्वित थी कि जैसा प्राचीन नैरुक पढ़ चुके हैं, इस पद का चिप्रार्थ भी है। अत: उसने अभीष्ट अर्थ की सिद्धि के लिए यह पद चतुर्थाध्याय में दोबारा पढ़ा</p>
+<p>प्राचीन नैरुकों ने अपने ऐकपदिक काण्डों में थे सब शब्द नहीं पढ़े थे, जिन्हें यास्क पढ़ता है । इस निषएु ४।२॥ में शिपिविष्ट और विष्णु दो नाम पढ़े गए हैं। इनमें से विष्णु तो पहले भी निघण्टु ३।१७॥ में यज्ञ नामों में पढ़ा गया है, परन्तु शिपिविष्ट पद अन्यत्र नहीं पड़ा गया । यारक निरुक्त ४। आ में बताता है कि किसी प्राचीन आचार्य ने ये दोनों पद विष्णु के नामों में पढ़े थे सम्भवतः वह त्राचार्य त्रौपमन्यव था। इससे हम जान सकते हैं कि यद्यपि शिपिविष्ट का अर्थ भी यास्क से पहले ज्ञात था, परन्तु व्युत्पत्ति आदि के दर्शाने के लिए यास्क ने इसका ऐकपदिक में पाठ कर लिया इस एकपदिक कारड में और भी ऐसे अनेक पद पड़े गए हैं, जिनका कि यास्क से पहले नैरुकों को निश्चित अर्थ प्रतीत था वा थे। अतः प्रो० बेलवेल्कर का यह अनुमान कि ऐकपदिक कारण्ड के सब पद संदिग्धार्थ त्रादि जानकर किन्हीं प्राचीन आचायों ने एकत्र कर दिए, मान्य नहीं । ये पद तो यास्क ने अपनी दृष्टि से एकत्र किए हैं। वह इनका अनेकार्थ और निवचन अपने मत में दिखाना चाहता था । बस इतना ही उसका अभिप्राय है ।</p>
+<p>पूर्वोक्त सारे प्रसङ्ग को ग्राद्यन्त पढ़कर यह स्पष्ट हो जाता है कि प्रस्तुन निघण्टु यास्क-प्रगीत है।</p>
+<p>निघरादु का स्वरूप</p>
+<p>इस निघरटु में पांच श्रध्याय श्रीर तीन कारड हैं । पहले तीन नैघरडक काराड, चौथा नैगमकाराड और पांचवां दैवतकाराड कहाते हैं। इस समय तक जितने भी निघण्ट मुद्रित हो चुके हैं, उनमें से डा॰ स्वरूप का संस्करण सर्वोत्तम है। उस संस्करण के देखने से पता लगता है कि इस निघरटु के दो पाठ हो चुके हैं, एक है लघुपाठ श्रौर दूसरा बृहत् ।</p>
+<p>यह निघराड निरुकान्तर्गत ही है । दुर्ग और स्कन्द आदि के भाष्यों में निरुक्त के प्रथमाध्याय को षष्ठाध्याय कहा गया है वे निघरटु के प्रथम पांच अध्यायों से आरम्भ कर के आगे प्रति अध्याय की गणना करते हैं। सूचम दृष्टि से देखा जाए तो यही प्रतीत होता है कि निघएड भी निरुक्त कहलाता था। और प्रत्येक निरुक्तकार इसे रच कर आगे व्याख्यान आरम्म करता था।</p>
+<p>यास्कीय निरुक्त</p>
+<p>श्रव हम यास्कीय निरुक्त का संचिप्त वर्णन करेंगे । इस निरुक्त के १२ अध्याय हैं । आजकल परिशिष्ट रूप में दो अध्याय और मिलते हैं, परन्तु पूर्व काल में इन परिशिष्टों का अधिकांश बारहवें अध्याय के अन्तर्गत ही था। नीचे ऐने कतिपय प्रमाण दिये जाते हैं, जिन से निर्णय हो सकता है कि ये अध्याय नवीन नहीं हैं---</p>
+<p>पश्चाध्यायरूपकाएडत्रयात्मक पतस्मिन् ग्रन्थे परनिरपेत्त- तया पदार्थस्योक्तत्वात् तस्य ग्रन्थस्य निरुक्तत्वम् । तद्ववाख्यानं च समाम्रायः समाम्नात इत्यारभ्य तस्यास्तस्यास्ताद्भाव्यमनुभव त्यनुभवतीत्यन्तैद्वादशभिरध्यायैर्थास्को निर्ममे।</p>
+<p>अर्थात्---इस पञ्चाध्यायी निषण्टु को भी निरुक्त कहते हैं । और उस का व्याख्यान समाग्नायः समाग्नातः से आरम्म करके तस्यास्तस्या- रताद्धाव्यमनुभवति, अनुभवति १२ अध्याय तक यास्क ने बनाया।</p>
+<p>इस वचन से एक तो यह प्रतीत होता है कि सायगा निघगटु को भी यास्त्रकृत मानता है। दूसरे यह भी जाना जाता है कि सायणानुसार निरुक्त की समाप्ति तस्यास्तस्या स्ताद्भाव्यमनुभवति. अनुभवति पर होती है । यह पाठ आजकल के निरुक्तों के अनुसार १३। १३॥ है, परन्तु सायगा के पाठ में यह बारहवें ऋध्याय के ऋम्तर्गत ही था।</p>
+<p>तारडयब्राह्मण ४।=।३॥ के भाष्य में सायण लिखता है---</p>
+<p>तथा च यास्कः । ग्रुकातिरेके पुमान् भवति । शोणितातिरेके स्त्री भवति । द्वाभ्यां समेन नपुंसको भवति ।</p>
+<p>यह पाठ निरुक्त १४।६॥ में मिलता है । अर्थात् यह पाठ उस पाठ से श्रागे है, जहां पर कि सायरा निरुक्त की समाप्ति मानता है। तारडय भाष्य में सायगा ने इसे यास्क के नाम से पढ़ा है। इससे अनुमान होता है कि निरुक्त के परिशिष्ट का जो चौदहवां श्रध्याय है, वह भी मायएा के समय में विद्यमान था।</p>
+<p>२----- प्रजुवंद १ माण्णा के भाष्य में उवट लिखता है----</p>
+<p>न हेषु प्रत्यत्तमस्त्यचृषेरतपसो वेत्युपकम्य भूयोविद्यः प्रशः स्यो भवतीति चाभिधायाह तस्माद्यदेव किञ्चानूचानोऽभ्यूहत्यार्षं तद् भवतीति । अतो अपमर्थों यो प्रन्थ इति विद्वद्भिरादरणीयः ।</p>
+<p>उवट ने जो पाठ यहां उद्धृत किया है, यह निरुक्त १३।१२॥ में मिलता है। इस से ज्ञात होता है कि निरुक्त का तेरहवां अध्याय उवट के समय में विद्यमान था।</p>
+<p>३ - वररुचि अपने निरुक्त समुच्चय के आरम्भ में लिखता है-</p>
+<p>निरुक्तप्रक्रियानुरोधेनैव मन्त्रा निर्वक्रव्याः । मन्त्रार्थज्ञानस्य च शास्त्रादौ प्रयोजनमुक्तम्-योऽर्थन्न इत्सकलं भद्रमश्नुते नाकमेति ज्ञानविधूतपाप्मा इति। शास्त्रान्ते च-यां यां देवतां निराह तस्यास्तस्यास्ताद्भाव्यमनुभवतीति च।</p>
+<p>यां यां देवतां वचन निरुक १३।१३॥ में मिलता है । सायरा भी निरुक की समाप्ति यहीं मानता है। परन्तु वररुचि के मत में एक बात विचार- राीय है। यो ऽर्धन मन्त्र निरुक की प्रथम पंकि नहीं। निरुक के आरम्भ में तो यह अवश्य है। क्या इसी प्रकार ताद्वाव्यमनुभवति निरुक्त के अन्त में होते हुए भी निरुक्त की अभितम पंक्ति नहीं । यह देखना चाहिए ।</p>
+<p>४---- स्कन्द-- महेश्वर निरुक १। २०॥ के भाष्य में यां यां देवतां</p>
+<p>१ --- यह सारा पाठ हमने मुम्बई, बनारस, और अपने कोश से शोध कर दिया</p>
+<p>है मुम्बई और बनारस के संस्करण में यह पाठ बड़ा अशुद्ध छपा है १३|१३॥ तक है।</p>
+<p>५---संवत् ६३० के समीप का उद्गीथ ऋ० १०/७१/४॥ के भाष्य में यां यां देवतां निरुक्त १३। १३॥ को उद्धृत करता है।</p>
+<p>विद्यापारप्राप्त्युपायोपदेशो मन्त्रार्थनिवचनद्वारे । देवता- भिधाननिवेचनफलं देवताताद्धाव्यमित्येष समासतो निरुक्तशास्त्र- चिन्ताविषयः ।</p>
+<p>वद्यति हि-यां यां देवतां निराहः ।</p>
+<p>वच्यति हि-“क ईषते तुज्यते कः’ इति ।</p>
+<p>वच्यति हि--स एष महानात्मा सत्तालत्तराः .....।४</p>
+<p>उदाहरिष्यति च--'ग्रयैतं महान्तमात्मानं' अधिकृत्य 'क ईषते तुज्यते' इति । *</p>
+<p>इन पांच स्थानों में से पहले स्थान पर निरुक ११।१२-१३॥ को, दूसरे स्थान पर निरुह्त १३।१३॥ को, तीसेर स्थान पर पुनः निरुह्त १३।१३॥ को, चौथे स्थान पर निरुक्त १४। ३॥ को और पांचवें स्थान पर निरुक्त १४। भा और १४।२६॥ को दुर्ग उद्धत करता है।</p>
+<p>इन प्रमाणों से स्पष्ट होता है कि दुर्ग के अनुसार निरुक्त की समाप्ति निरुक यां यां १३। १३॥ पर ही होती है। परन्तु उसने निरुक्त १४ १२६॥ तक को यास्क की कृति माना है। सम्भव है, आजकल के परिशिष्ट के ये भाग दुर्ग के काल में यां यां से पहले हों। परन्तु इसमें सन्देह नहीं कि दुर्ग निरुक्त के परिशिष्टों के ऋधिकांश को यास्क का बनाया हुआ ही मानता है। वदयति</p>
+<p>१---- निरुक्तमाच्य १।४॥</p>
+<p>३---- निरुक्तभाष्य ३ २ ९॥</p>
+<p>४--- निरुक्तमाध्य ७ । ४॥ हि लिखने से उसका अभिप्राय यही है कि उसकी दृष्टि में सब अध्यायों का कर्ता एक ही आचार्य है।</p>
+<p>६ - दुर्गादि से भी बहुत पुराना बृहद्देवताकार बृहद्देवता के अष्टमाध्याय म लिखता है----</p>
+<p>न प्रत्यत्तमनूषेरस्ति मन्त्रम् ॥ १२६॥</p>
+<p>यह वचन निरुक्त १३।१२॥ के आधार पर लिखा गया है। निरुक्त का वचन निम्नलिखित है----</p>
+<p>न ह्येपु प्रत्यत्तमस्त्यनृषेरतपत्नो वा</p>
+<p>बृहद्देवता के अनेक वचन निरुक्त के आधार पर लिखे गए हैं। उन सबको बृहद्देवता के सम्पादक परलोकगत प्रो० मैकडानल ने एकत्र किया है। 9 परन्तु मैकडानल की सूची में पूर्वीक स्थल का निर्देश नहीं है ।</p>
+<p>मिरुक के तेरहवें अध्याय के वचन जब इतने पुराने प्रन्थों में मिलते हैं, तो इस अध्याय को नया सममाना बड़ी भूल है। यह अध्याय यास्क- कृत है, इसमें कोई सन्देह नहीं । चौदहवां अध्याय भी दुर्ग के काल से बहुत पहले का होगा अतः डा० स्वरूप का निम्नलिखित लेख विश्वास योग्य नहीं-</p>
+<p>The commentary of Durga, written before the addition of the parisistas.</p>
+<p>अर्थात्--दुर्गभाष्य परिशिष्टों के मिलाए जाने में पहले लिखा गया था।</p>
+<p>दुर्ग तो स्वयं परिशिष्टों को उद्धत करता है । निघरदुमाध्य बारह अध्यायों में ही समाप्त होता है, अतः दुर्ग लिखना है---</p>
+<p>इयं च तस्या द्वादशाध्यायो भाष्यविस्तरः ।</p>
+<p>परन्तु इससे आगे अतिस्तुतियां हैं। व या तो पहले बारहवें के अन्त में होंगी या त्रारम्भ से ही परिशिष्ट रूप से जोड़ी गई होंगी</p>
+<p>परिशिएगत अतिस्तुतियां प्राचीन निरुक्तों का भी अङ्ग थीं</p>
+<p>यास्क ने ही ये अतिस्तुतियां नहीं पड़ीं। उससे पहले आचार्य भी</p>
+<p>१ - बहुद्वता ए० १३६--- १४५</p>
+<p>२--- निरुत्तमाग्य १।१॥ निरुक की समाप्ति पर इन्हें पढ़ते थे। इसीलिए यास्क लिखता हूं ---</p>
+<p>श्रथेमा श्रतिस्तुतय इत्याचत्तते 🕫</p>
+<p>इस पर दुर्ग लिखता है ---</p>
+<p>म्रन्ये ऽप्याचार्या एवमेवैता म्राचत्तते कथयन्ति ।</p>
+<p>अर्थात्-दूसरे आचार्य भी इन्हें अतिस्तुतियां कहते हैं ।</p>
+<p>स्कन्द-महेश्वर ऋध्याय १३ के भाष्यारम्भ में लिखता है ---</p>
+<p>यथा प्रतिज्ञातं समास्नायो व्याख्यातः । इदानीं पूर्वाचार्याणां मतानुवृत्तितत्परतया अथेमा अतिस्तुतय इत्याचत्तते ।</p>
+<p>अर्थात्-पूर्वाचार्यों के मत का अनुकरण करके ये अतिस्तुतियां पढ़ी जाती हैं।</p>
+<p>इसमे आगे यास्क लिखता हे-</p>
+<p>सोऽग्रिमेव प्रथममाह</p>
+<p>इस पर दुर्ग की वृत्ति है ---</p>
+<p>स इति स्तोता असावाचार्यः 'अग्निमेव' अधिकृत्य प्रथममाह।</p>
+<p>मः के अर्थ में स्वन्द-प्रहेश्वर ने लिखा है---</p>
+<p>सोऽतिस्तोता पूर्वाचार्यो वा</p>
+<p>हम इस का यही ऋर्ध सममते हैं कि अतिस्तुतियों में पहले आचार्य भी आगिन को प्रथम पढ़ते थे, अतः यास्क ने भी ऐसा ही किया ।</p>
+<p>यास्कोद्घृत प्रन्थकार</p>
+<p>उन बारह नैम्कों के सिवा जिन का वर्णन पहले हो चुका है, यास्क शाकटायन, कौंत्स, शाकल्य, और शाकपूरिएपुत्र का भी स्मरए। करता है। इन के अतिरिक्त वह अनेक वैदिक ऋषियों के नाम भी लेता है।</p>
+<p>त्रार्चाभ्याम्नाय</p>
+<p>त्रादित्य शब्द पर भाष्य करते हुए निम्क २। ३ ॥ में यास्क लिखता है-</p>
+<p>अदितेः पुत्र इति वा। ग्रल्पप्रयोगं त्वस्य। एतदार्चाभ्या- म्नाये सूक्रभाक्।</p>
+<p>१---निरुक्त १३।१॥</p>
+<p>यहां जो आवभियाम्नाय शब्द है, उस का अर्थ करने में परिडत लोग बड़ी क्लिष्ट कल्पना करते हैं। उन का अर्थ है भी असत्य, अतः इस का सत्यार्थ लिखा जाता है ।</p>
+<p>दुर्ग की भूल</p>
+<p>अपनी वृत्ति में दुर्ग लिखता है-</p>
+<p>म्रार्चाभ्याम्नाये । ऋचो यस्मिन्नाम्नाये म्रभि उपर्युपर्याम्ना- ताः सोऽयमार्चभ्याम्नायो दाशतयः ।</p>
+<p>इस से प्रतीत होता है कि दुर्ग के अनुसार इस शब्द का अर्थ ऋग्वेद है ।</p>
+<p>स्कन्द-महेश्वर की भूल</p>
+<p>स्कन्द अपनी निरुक-टीका में लिखता है---</p>
+<p>म्राचीभ्याम्नाये । ऋचां समूह म्रार्चम् । श्रभ्याम्नायत इत्य- भ्याम्नायः। ऋच एव यजुषा ब्राह्मण्न चामिश्रा श्राम्नायन्ते श्राभि- मुख्वेन यस्मिन्तलावार्चाभ्याम्नायः । तस्मिन् ऋग्वेद इत्यर्थः । ग्रन्ये ऋचाभ्याम्नाय इति पठन्ति ।</p>
+<p>त्र्यर्थत्-स्कन्द का भी विचार है कि इस शब्द का अर्थ ऋग्वेद ही है। परन्तु सारे ऋग्वेद में ऐसा एक भी सूक्त नहीं जिस सारे का देवता आदित्य हो । निरुक्त के दुर्ग से प्राचीन भाष्यकार मानते थे कि आर्चाभ्याम्नाय में एक सम्पूर्ण सूक्त ऐसा है जिस का देवता त्रादित्य हैं । दुर्ग ने पहले शब्द का ऋगुद्ध ऋर्थ समम लिया, श्रोर पुनः उन का खण्डन किया जो सारे स्कत का श्रादित्य देवता मानते थे । वह लिखता है ---</p>
+<p>अन्ये तु मन्यन्ते । आदित्य इत्येतदेवाल्पप्रयोगम् इति तत्र त्वेतद्विरुद्धयते सुक्रभागिति।</p>
+<p>जब दुर्ग ने एक वार निश्चय कर लिया कि इस शब्द का ऋर्थ ऋग्वेद है, तो उसने देखना आरम्भ किया कि क्या ऋग्वेद में कोई ऐसा सुक्त है जिसका देवता आदित्य हो । जब उसे ऐसा सुक्त न मिला तो उसने तत्सम्बन्धी निरुक्त के सारे पाठ का ऋथे बदला। और प्राचीनों के व्याख्यान के बिरुद्ध लिखा,</p>
+<p>१-डा॰ स्वरूप च मिश्रा पढ़ते है। होगा अब प्रश्न होता है कि इस शब्द का सत्यार्थ क्या है ?</p>
+<p>श्रार्चाभ्यासाय एक शाखा है</p>
+<p>एक वर्ष से उछ अधिक समय हुआ, जब मैं निरुक्त के इस पाठ का वार- वार विचार करता था । एक रात्रि मैंने काशिका के चतुर्थाध्याय के तीसरे पाद का पाठ किया । सूत्र १०४ की ब्रत्ति पड़कर मेरी प्रसन्नता की कोई सीमा न रही । मैंने पहले भी कई वार यह पाठ पढ़ा था, परन्तु यह बात कभी सूमी न थी। काशिका में लिखा है----</p>
+<p>श्चालम्विश्चरकः प्राचां पलङ्गकमलावुमौ ।</p>
+<p>ऋचाभारुणिताएडवाश्च मध्यमीयारतयोऽपरे ॥</p>
+<p>आलिम्बनः । पालिङ्गनः । कामलिनः । आर्चाभिनः । आरु- शिनः। ता शिडनः।</p>
+<p>अर्थात्- ऋचामेन प्रोक्तमधीयते आर्चामिनः । तेषामाम्रायः आर्चाभ्या- मायः । ऋचाभग्रांक सहिता आदि के पढ़न वाले आर्चाभिन, उनका आसाय आर्चाभ्यामाय । उस आर्चाभ्यामाय में आदित्य देवता का एक रूम्पूर्ण सुक्त था ।</p>
+<p>प्रतीत होता है कि आचभियासाय या आर्चानियों की संहिता दुर्ग और स्वन्द को नहीं मिल सकी, अतः उन्होंने एक क्लिप्ट बल्पना की। दुर्ग का अनुकरण करने वाले पं० राजाराम, पं० रामप्रपन्न, पं० सीताराम, डा० स्वरूप आदि ने भी यही भूल की । दुर्ग का अर्थ तो अत्यन्त हास्यजनक है। 'ऋचाएँ जिसमें अपर-अपर एकत्र हों, वह द्याचाभ्यामाय ।' यहां श्रभि का उपर-उपर द्रथे बहुत भद्दा है ।</p>
+<p>इस बात के जानने के अगले ही दिन मेने सारी वार्ता पं० राजाराम पं० चारुदेव आदि को सुनाई । उन्होंने अत्यन्त हर्षित होकर कहा, कि वस्तुत: यही इस शब्द का सचा अर्थ है</p>
+<p>यास्कोद्धृत श्रन्य प्रन्थ</p>
+<p>श्राचीभ्याम्राय के सिवा यास्क निरुक्त १०१४॥ में काठकम् और हारिद- विकम् को उद्धृत करता है। ऋग्वेद के लिए वह दशतयीषु शब्द का प्रयोग करता है। इसका अर्थ है 'ऋग्वेद की सारी ही शाखाओं में।' इनके अतिरिक्त जिन वैदिक प्रन्थों के प्रमाण गारक ने दिए हैं, उनमें से अनेकों के</p>
+<p>निरुक्त में प्राचीन प्रन्थों के झन्वेषण योग्य प्रमाण</p>
+<p>निरुक में कुछ ऐसे भी वचन हैं, जो दूसरे प्रन्थों के प्रतीत होते हैं, परन्तु उन के विषय में हमसे पहले लेखकों ने ऐसा सन्देह नहीं किया। कदाचित् उनके मूल-स्थानों का पता लग जाए, इस अभिप्राय से वे नीचे दिए जाते हैं---</p>
+<p>प्रथनात्पृथिवीत्याहुः । १।१३॥</p>
+<p>तृतीयमृच्छतेत्यूचुः । ३१९७॥</p>
+<p>पाशा ग्रस्यां व्यपाश्यन्त वसिष्ठस्य मुमूर्षतः ।</p>
+<p>.....पूर्वमासीदुरुञ्जिरा ॥</p>
+<p>निश्चय ही किसी बा किन्हीं प्राचीन अनुकमणियों के ये पाठ हैं। वे अनुकमणियां श्लोकबद्ध होंगी क्योंकि ये वचन भी श्लोकों का ही भागमात्र हैं ।</p>
+<p>यास्कीय निरुक्त के दो पाठ</p>
+<p>जो निरुक्त सम्प्रति मिलता है, निघरादु के समान वह भी दो पाठों में विभक्त हो चुका है। उनमें से एक है बृहत्पाठ और दूसरा है लघु। दुर्ग की वृत्ति प्राय: लघुपाठ पर ही है । ऋध्यापक राजवाड़े दुर्गवृत्ति के संस्करएा की भूमिका में लघुपाठ को गुर्जरपाठ और बृहत्पाठ को महाराष्ट्रपाठ कहता है। उमका लेख निम्नलिखित है---</p>
+<p>गुर्जरपाठो महाराष्ट्रपाठाद्विश्वसनीयो दुर्गाचार्येख प्रायः स्वीकृतश्च । गुर्जरपाठस्य खरडविभागो महारष्ट्रपाठस्य खरङ- विभागाद्भिन्नः ।</p>
+<p>श्चर्थात्-गुर्जरपाठ महाराष्ट्रपाठ की अपेत्ता अधिक विश्वसनीय है। दुर्गाचार्य भी प्रायः इसी को स्वीकार करता है। गुर्जरपाठ का खण्डविभाग भी महाराष्ट्रपाठ के खण्डविभाग से भिन्न है</p>
+<p>निरुक्त के ये दोनों पाठ कब से बने, यह कहना अभी कठिन है। निरुक्त के भावी संस्करणों में मालाबार के कोशों की सहायता भी लेनी चाहिए। तब इस विषय पर त्राधिक प्रकाश पड़ने को सम्भावना होगी ।</p>
+<p>बृहद्देवताकार के ध्यान में निरुक्त का लघुपाठ ही होगा। वह वृहद्देवता श्रध्याय २ में लिखता है---</p>
+<p>रुद्रेश सोमः पृष्णा च पुनः पूषा च वायुना ॥ ४॥</p>
+<p>बृहदेवता के इस श्लोकार्ध का कोई विशेष पाठान्तर भी नहीं है। बृहद्देवता का यह पाठ निरुक्त के लघुपाठ के आधार पर लिखा गया है---</p>
+<p>पूष्णा रुद्रेग च सोमः । वायुना च पूषा ७१०॥</p>
+<p>निरुक का बृहत्पाठ निम्नलिखित है---</p>
+<p>पुष्णा रुद्रेण च सोमः । श्रझिना च पूषा ।</p>
+<p>बृहद्देवता में वायुना पाठ के मिलने से यहां प्रतीत होता है कि बृहद्देवता- कार के मन में लघुपाठ का ध्यान था। ऋध्यापक मैकडानल ने इस बात का संकेत अपनी टिप्पणी में किया है---</p>
+<p>In associating Vayu (not Agni) with Pusan the BD. here agrees with the shorter recension of the Nirukta.</p>
+<p>निरुक्त में वेदार्थ के पत्त</p>
+<p>वेदार्थ करने के जितने पत्तों का निरुक्त में उन्नेख है वे नीचे लिखे जाते हैं-</p>
+<p>श्रधिदेवतम्</p>
+<p>श्रध्यात्मम</p>
+<p>ग्राख्यानसमय:</p>
+<p>ऐतिहासिकाः</p>
+<p>नैदानाः</p>
+<p>नैरुकाः</p>
+<p>परिव्राजकाः</p>
+<p>पूर्वे याज्ञिकाः</p>
+<p>याज्ञिका:</p>
+<p>इनके सिवा एके, अपरे और आचार्याः कहकर भी वई मत दिए गए हैं, परन्तु वे नैरुकों के अन्तर्गत हो सकते हैं।</p>
+<p>इन्हीं पत्तों को देखकर निरुक्त ७।२॥ के भाष्य में स्कन्द-महेश्वर लिखते हैं---</p>
+<p>सर्वदर्शनेषु च सर्वे मन्त्राः योजनीयाः । कुतः । स्वयमेव भाष्यकारेण सर्वमन्त्राणां त्रिप्रकारस्य विषयस्य प्रदर्शनाय अर्थं वाचः पुष्पफलमाह इति यज्ञादीनां पुष्पफलत्वेन प्रतिज्ञानात्।</p>
+<p>अर्थत्---नैरुक, ऐतिहासिक आदि सब दर्शनों में सब मन्त्रों का व्याख्यान करना चाहिए भाष्यकार याहरू स्वयं ऐसी प्रतिज्ञा करता है</p>
+<p>यास्क-रचित श्रन्य ग्रन्थ</p>
+<p>रुद्राध्याय के भाष्य में भट्टनास्कर मिश्र लिखता है ---</p>
+<p>नमस्काराद्ये कं यजुर्नमस्कारान्तमेकं यजुरिति यास्कः ।</p>
+<p>यास्क का यह मत इस निरुक्त में नहीं मिलता सम्भवतः यह मत यास्क की सर्वानुकमणी में भिलेगा । उस सर्वानुकमणी का पता हमारे मित्र डा॰ कृहनन् राज ने लगाया है । वह सर्वानुकमणी निदानसूत्रान्तर्गत छन्दो- विचिति के भध्यकार पेट्राशास्त्री अपरनाम हृषीकेश ने बहुधा उद्धुत की है। उसने उस सर्वानुकमणी के १८ प्रमाण दिए हैं। उनसे निश्चित होता है कि यह सर्वानुकमणी तैत्तिरीय संहिता की थी। यास्क का रुद्र सम्बन्धी मत भी यज्वेंद म सम्बन्ध रखता है, अतः वह इसी सर्वानुकमणी में होगा।</p>
+<p>क्या निरुक्त त्रौर सर्वानुकमणी का कर्ता एक ही यास्क है</p>
+<p>प्रश्न होता है कि क्या निरुक्त और सर्वानुकमणी दोनों का कर्ता एक ही यास्क है। हमारा विचार है कि हां, एक ही यास्क है। बृहद्देवता में यास्क का नाम लेकर १६ वार उपका मत दिया गया है। वह मत बहुधा इस निरुक्त में नहीं भिलता । परन्तु कुछ स्थानों पर ठीक मिल भी जाता है । अत: यदि यास्क दो होते, तो बृहद्देवताकार दोनों को प्रयक्-प्रथक् वताने के लिए कोई विशेषण व्यवस्य देता । बृह्देवताकारोद्धृत यास्क का जो मन इस निरुक्त में नहीं मिलना, वह सर्व, नुकमणी में अवश्य मिलेगा और यास्क का बृहद्देवता में बताया हुआ जो मत इस निरुक्त से कुछ विरुद्ध है, वह शाखा-भेद के कारण हो सकता है। निरक में ऋग्वेद को मुख्य मानकर सब कुछ लिखा गया है और तैत्तिरीयों के अकरण में देवता आदि का भेद हो सकता है । यास्क की सर्वानुकमणी और बृहदे- वता में याहक के मत आदि की विशेष विवेचना अध्यापक राज के लेख में देखनी चाहिए। 1</p>
+<p>यास्क को उद्धृत करने वाले प्राचीन प्रन्थकार</p>
+<p>१-पिङ्गलनाग अपने छन्दःशास्त्र में लिखता है-</p>
+<p>उरोब्हतीति यास्कस्य । ३ । ३० ॥</p>
+<p>अर्थात् -- न्यद्भसारिणी को ही यास्क उरोवृहती कहता है ।</p>
+<p>सर्वानुकमग्गीकार यास्क लिखता हूं----</p>
+<p>द्वितीयश्चेत् स्तन्धोग्रीवी कौण्टुकेः ।</p>
+<p>उरोब्हती वा स्यात्।</p>
+<p>इस में ज्ञात होता है कि पिङ्गल ने यास्क की सर्वानुकमणी को ध्यान में रखकर पूर्वोद्धृत सूत्र रचा होगा ।</p>
+<p>यास्क की सर्वानुकमणी में गद्य भाग के श्लोक भी होंगे। डा॰ राज ने दो श्लोक भी दिए हैं।</p>
+<p>कात्यायन की सर्वानुकमणी के समान यास्क की सर्वानुकमणी में भी पहले छन्दों का वर्शन होगा।</p>
+<p>उवट जब यास्क के छन्दःशास्त्र का वर्गान करता है, तो उस का अभिप्राय इसी सर्वानुकमणी के पूर्व भाग से होगा 13</p>
+<p>२ -- शैं।नक अपने ऋक्प्रातिशाख्य में लिखता है-</p>
+<p>न दाशतय्येकपदा काचिदस्तीति वै यास्कः । सूत्र ९९३।</p>
+<p>यास्क न यह बात अपनी सर्वानुकमग्री के पूर्वभाग में लिखी होगी ।</p>
+<p>दूसरी ओर अगनी सर्वानुकमणी में यास्क शानक का स्मरण करता है--</p>
+<p>द्वादशिनस्त्रयोऽए।वराश्च जगती ज्योतिष्मती ।</p>
+<p>सापि त्रिष्टुबिति शौनकः ।</p>
+<p>१-यास्क की तैत्तिरीय सर्वानुकमणी, अंग्रेजी में लेख ।</p>
+<p>२---डा० राज का नवम प्रमारा, पृ० २१६</p>
+<p>३ ----देखो इस इतिहास का दूसरा भाग, पृ० २४०। भी पका होता है।</p>
+<p>यास्क रचित कल्प</p>
+<p>हारलता पृष्ठ ५ पर लिखा है —</p>
+<p>कल्प इति ज्योतिष्टोमाद्यनुष्ठानपद्धतियांस्क-वाराह-</p>
+<p>बौधायनीयाद्याः ।</p>
+<p>इन सब प्रमाणों से पता लगता है कि यास्क-प्रणीत प्रन्थ निम्न- लिखित हैं---</p>
+<p>१---निघण्ड</p>
+<p>२----निरुक्त</p>
+<p>३----याजुष--- प्रवानुकमणी</p>
+<p>आशा है कि यहा करने पर सर्वानुकमणी और कल्प मिल सकेंगे।</p>
+<p>यास्क का काल</p>
+<p>महाभाष्य से पहुंल के वाङ्मय के इतिहास के पता लगाने का अभी तक बहुत कम प्रयत्न हुआ है । औतस्त्रों के अनेक नाष्य है, जो इस काल से पहले के होंगे। आश्वलायन श्रांत का देवस्वामी भाष्य, कान्यायन श्रीत का भर्तृयज्ञ और पितृभूति-भाष्य, भीमांसा पर देवस्वामी का भाष्य, और उपवर्ष भाष्य, वेदान्त सूत्रों पर टङ्क और द्रभिड के भाष्य इत्यादि प्रन्थों का काल निश्चय करने के लिए अभी तक अगुमात्र भी प्रयास नहीं हुआ। इन में से कई प्रन्थ वुद्ध के काल से भी पहले के ठहरेंगे</p>
+<p>अभी अभी अध्यापक रामऋष्ण कवि ने सूचना भेजी है कि भर्तृहरि की मीमांसा हत्ति के कुछ भाग मिले हैं वे शबर से पहले के हैं हम ने वत्ति अभी देखी नहीं । यदि कवि महाशय का निर्णय ठीक है, तो भर्तृहरि बड़ा प्राचीन प्रन्थकार होगा । वह भर्नृहरि अपने महाभाष्य के व्याख्यान में एक</p>
+<p>१---इस इतिहास का दूसरा भाग, पू० २३६--२५२<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">6</a></sup> प्राचीन होगा । श्रीतसूत्रों के भाष्यकारों के काल का निर्णय हम इस इतिहास के अगले भागों में करेंगे। इस प्रसङ्ग में इतना लिखने का यही प्रयोजन है कि प्राचीन प्रन्थकारों का काल जानने के लिए अभी बड़े परिश्रम की आवश्यकता है। योरुप के अध्यापकों ने शीघ्रता में जो कुछ लिख दिया है, वह प्रमाख नहीं माना जा सकता । त्रातः यास्क त्रादि के काल के विषय में भी हम आभी तक कुछ नहीं कह सकते हमारा विश्वास है कि महाभारत के लगभग तीन शताब्दी के अन्दर ही यास्क हुआ होगा</p>
+<p>महाभारत में यास्क का वर्शन।</p>
+<p>सब से पहले सत्यवन सामश्रमी ने अपने निरुक्तालोचन में महाभारत के निम्नलिखित श्लोकों की त्रोर विद्वानों का ध्यान त्राकार्षत किया था---</p>
+<p>यास्को मामुषिरव्यग्रो नैकयब्रेषु गीतवान्।</p>
+<p>शिपिविष्ट इति हास्माद् गुहानामधरो हाहम्॥७२॥</p>
+<p>स्तृत्वा मां शिपिविष्टेति यास्क ऋषिरुदारधीः ।</p>
+<p>मत्प्रसादादधोनष्टं निरुक्तमभिजग्मित्रान् ॥७२॥१</p>
+<p>यह सत्य है कि महामारत में बहुत प्रदेप हुन्ना है, परन्तु जिस स्थान पर महाभारत में यास्क का उत्नेख है, उस से आगे ही गालव का वर्णन भी मिलता है। इस प्रसंग के नवीन होने का कोई कारण नहीं, अतः यास्क बहुत पुराना व्यक्ति ही है।</p>
+<p>१---शान्तिपवे श्रध्याय २४२।</p>
+<p><em>Scan pages 154–216 of the <a href="https://archive.org/details/wg830">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p162-1">
+<p>ग्रस्वप्रजः । ग्रस्वप्रशीलः । .....। पद्कारानभिमतत्वात् म्रम्यथा ब्याख्याते---स्वप्रजम्मानो न भवन्तीत्यस्वप्रजाः ! तै. सं. શરારકા</p>
+<p>अर्थात्----अस्वप्रजः का अर्थ है “जिसे स्वप्न न आवे ।” परन्तु पदकार के भनुसार जा: से पूर्व भवप्रह है, भतः उस के भनुसार इस का अर्थ है ‘‘जो</p>
+<p>१-कीम का कृष्णायजुर्वेदानुवाद भूमिका पृ॰ ३० ।&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>--- तैत्तिरीयसंहितापदपाठः सस्वरः वैषनाथशास्त्रिणा नारायणशास्त्रिणा</p>
+<p>च परिशोधितः कुम्मघे ये प्रकाशितमा । सन् १८१४।&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>श्रांर फिर चौथा निरुक्त बनाया। रथीतर ने चैंथा निरुक्ते बनाया।</p>
+<p>त्रान्तिम श्लोक का पूर्वार्ध बड़ा अष्ट प्रतीत हो ॥ है । क्या उसका निम्न- लिखित पाठ हो सकता है-</p>
+<p>१--दुर्ग ने निरुक्त = ४॥ में यह वचन उद्धृत किया है ।&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>- ब्रह्माग्ड पूर्वभाग ३४ देश वायु ६० ६४॥</p>
+<p>३---वायु ६ १ २॥</p>
+<p>४- विष्णु ३ ४ २३, २४॥&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>-दावने अक्रुपारस्य के सम्बन्ध में इमने भी यही लिखा है कि यह कम</p>
+<p>यास्क ने पूर्वाचार्यों का अनुकरण करते हुए रखा है। देखो पृ० १००।&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>- भर्तृहरि के सम्बन्ध में चीनी यात्री इत्सिङ्ग के लेख पर हमें आरम्भ से ही</p>
+<p>सन्देह है। देखो इस इतिहास का दूसरा भाग, पू० २५६।&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. तृतीय अध्याय / सामवेद के भाष्यकार">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. तृतीय अध्याय / सामवेद के भाष्यकार
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. सप्तम अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. सप्तम अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

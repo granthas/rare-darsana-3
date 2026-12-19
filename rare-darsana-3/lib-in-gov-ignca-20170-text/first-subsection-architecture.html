@@ -1,0 +1,456 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-20170-text/first-subsection-architecture.html">
+<link rel="prev" href="third-part-the-system-of-the-particular-arts.html">
+<link rel="next" href="chapter-i-independent-symbolical-architecture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. FIRST SUBSECTION / ARCHITECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-first-subsection-architecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. FIRST SUBSECTION / ARCHITECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophy of fine art (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-vol-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF VOL. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-part-the-system-of-the-particular-arts.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. FIRST SUBSECTION / ARCHITECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="first-subsection-architecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. FIRST SUBSECTION / ARCHITECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-first-subsection-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 FIRST SUBSECTION / ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-independent-symbolical-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER I / INDEPENDENT SYMBOLICAL ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-classical-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER II / CLASSICAL ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-romantic-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER III / ROMANTIC ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subsection-ii-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SUBSECTION II / SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-principle-of-genuine-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER I / THE PRINCIPLE OF GENUINE SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-ideal-of-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER II / THE IDEAL OF SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-different-types-of-presentment-material.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER III / DIFFERENT TYPES OF PRESENTMENT, MATERIAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subsection-iii-the-romantic-arts.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SUBSECTION III / THE ROMANTIC ARTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-art-of-painting.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER I / THE ART OF PAINTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-music.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER II / MUSIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-first-subsection-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 FIRST SUBSECTION / ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-first-subsection-architecture">Chapter 2: FIRST SUBSECTION / ARCHITECTURE<a class="headerlink" href="#chapter-2-first-subsection-architecture" title="Permanent link">&para;</a></h1>
+<h2 id="21-first-subsection-architecture">2.1 FIRST SUBSECTION / ARCHITECTURE<a class="headerlink" href="#21-first-subsection-architecture" title="Permanent link">&para;</a></h2>
+<p>actual art and find therein the rea/ beginning of art. With this particularity, however, in so far as it purports to bring before us the objectivity of the Idea of the beautiful and art, we have presented to us at the samie time in its notional “1 Sea a éof aéity of what is particular. For this reason we now, in the sphere of the specific arts, begin our examination of the same with the art of building this must not merely be accepted in the sense that architecture asserts itself as the art which, by virtue of its notional definition, is first presented to us as such an object of inquiry, but we may equally accept asa result, that it is also in relation to its existence the art first to be considered. In supplying, however, an answer to the question, what the mode of origin was, which fine art, relatively to its notion and realized form, has received, we must exclude the experience of history no Jess than reflections, conjectures, and ordinary conceptions, which merely have reference to objective history, and are so readily and in such variety propounded. Tn other words, men are ordinarily actuated by an impulse, to bring pefore their mental vision anything in its original mode of appearance for the reason that the beginning is the simplest mode, under which the fact asserts itself. And connected with this impulse we have present behind it the covert conviction that the simple mode of appearance informs us of the fact in its notional significance and real origin, and the further amplification of such a beginning to the actual point in the process which only really concerns us is further with a like readiness conceived under the trivial mode of thought, that a process so understood has gradually brought art forward to the crucial stage abéve indicated. A beginning, however, of this simplicity is, if we look at its content, something which, taken by itself, is so unimportant, that for pl thought it can only appear as wholly accidental, albeit it is for the ordinary consciousness only just in such a way that the origin can be readily grasped. For example, we have the ,a5.an explanation of the origin of the art of painting, told ‘us of a. maiden who followed the dim outline of the shadow of her sleeping lover. In the same way we have sometimes a cave and sometimes a hollow tree adduced as the point of departure in the art of building. Beginnings of this kind are s0 intelligible in themselves that further comment on the fact appears unnecessary.' In particular the Greeks tnvented many charming tales to explain the origins not merely of fine art, but also ethical institutions and other conditions of life, all of which satisfied the primary need to make such beginnings visible to the fmagination. Such beginnings are not substantiated by history, and yet they do not aim at making the manner of orgin intelligible directly a5 a process involved in the mefien, but purport to confine their explanation to the field of objective history.</p>
+<p>DIVISION OF SUBJECT</p>
+<p>We have, then, in such a way to establish the beginning of art from its notional significance, that the first problem of art is made to consist in giving form to that which is essentially objective, the ground, that is, of Nature, the external environment, and by doing so to make that which if without ideal import to conform both to significance and form, both” of which still remain external to it, for the reason that they are not either the form or significance inherent in the objective material, The art, which has set before it this<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">1</a></sup> task is, as we have seen, an architecture which has already discoyered its first elaboration under the modes of sculpture, Or painting and music," If we now direct our attention to the most primitive origins of the art of building, we find at the earliest stage that we can accept for such a beginning the hut, regarded as the human dwelling, and the temple, as the exterior enclosure of the god and his community. With a view to defing this commencement more closely a dispute has been taised with reference to the nature of the mavferia/ employed for building, whether, that is to say, it originated in buildings of wood, which is the opimion of Vitruvius, and is supported by Hirt in a similar reference, or rather from those of stone. This contrast of original material ts no doubt of importance, for it does not merely concern its external quality as one might at first sight suppose, but father the architectonic character of fundamental forms; for instance, the kind of decoration united with it is essentially bound up with this external material. We may, however, entirely set aside the distinction asa purely subordinate aspect of the matter rather referable to what is accidental and empirical, and devote our attention to a point of more importance. In other words, in dealing with houses, temples, and other buildings we are confronted with the essential condition, to which we attribute the fact that buildings of this kind are merely means which presuppose an external end. Hut and house of God alike presuppose those who dwell in them, and for whom they have been erected, tien and the images of gods. Man is also prompted by a desire to leap and sing; he requires the mediacy of human speech; but speech, leaping, shouting, and singing are not as yel poetry, the dance and music. And when<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">2</a></sup> within the architectonic adaptaton of means to ends in order to satisfy specific needs, in part referable to daily life and in part to the religious cultus or the state, the impulse in the direction of artistic form and beauty asserts itself, we find at the same time a dreision apparent in the kind of building above mentioned. On the one hand we have man, thinking man, or the image of the god as the essential eizeet, for which, from the other point of view, architecture merely supplies the means of environment and covgring, With such a divided point of view we are unable to constitute our beginning, which is in its nature the émmediate, and simple, not a relativity or essential relation of this sort; rather we must look for a point of departure, where a distinction of this kind does not yet arise.</p>
+<p>In this respect we have already at an earlier stage stated that the art of building corresponds to the syméolic type of art, and in a unique degree gives realization to the principle of the same as particular art because architecture generally is adapted to suggest the significances implanted in it purely in the external framework of the environment. . If the distinction, then, above referred to between the object of the external cover independently presented in the living man, or the temple's image, and the building regarded as the fulfilment of such an object, is to be absent from our earliest stage, we shall have to look about us for buildings which Precisely, as works of sculpture, do stand up in independent self-subsistence, which in short carry their significance in themselves rather than in. some other object ot necessity. ‘This ig a point of the highest importance, which I have never found raised hitherto, although it goes to the root of the matter, and alone is capable of disclosing the manifold nature of external forms, and of supplying a thread to conduct us through the maze of architectonic configuration, A self. subsistent art of building of this kind will also to a samilar degree differ from sculpture on this ground, namely, that it, a8 architecture, does not create images, whose significance is that which is essentially spiritual and personal, and which itself intrinsically possesses the principle of an approriated embodiment throughout adequate to its ideal import, ut builds wp works which, in their exterior form, can merely give an impress of the significance in a symbolic way. And for this reason this type of architecture, both in ead #8 to its content and its presentation, is really of a 5 lic type. All that we have said with reference to the principle of this stage of art applies equally to its mode of presentation. Here, too, we find that the mere distinction between buildings of wood and stone is not sufficient, in so far as the same ints to 2 means of limiting and enclosing a defined space ior a gpecific religious or other human purposes, as is the case with dwellings, palaces, and temples. Such a space may be obtained. either by hollowing out essentially solid and stable masses, or conversely, by preparing walls and roofs to enclose it. We can make our beginning of the art of building with neither of these alternatives, which we should consequently define a5 an inorganic form of sculpture; such a type no doubt piles up independently stable images, but while doing so does not in any way make the end of free beauty and the manifestation of Spirit in the bodily form commensurate with the end it pursues, but in general terms sets up a purely symbolic form, which purports in itself to indicate and express a particular idea. Architecture is, however, unable to remain standing at such a point of departure. Its function indeed consists just in this, namely, to build up external Nature as an environment which emanates from Spirit itself through the fates of art under the forms of beauty, and to build it for the independently present life of mind, that is mankind, or for the images of the gods that are set up and clothed by man in objective form, and to build up the same as that which no longer carries its significance in itself, but discovers the same in another, that is man, and his necessities and objects of family and State-life, culture and so forth, and by so doing surrenders the self-subsistency of such buildings.</p>
+<p>Regarded under this aspect we may assume the advanat of architectuge to consist in this, that it suffers the above indicated distinction between end and means to ap in separation, and constructs for man, or the individual human form of gods, which is the work of sculpture, an architectural dwelling, palace, or temple analogous to the significance of the same.</p>
+<p>And, thirdly, the termination* unites both phases in the process, and appears within this aspect of division ast the same time self-subsistent. These points of view present to us, as the classification of the entire art of building, the following heads of division, which essentially comprehend the notional distinctions of the matter in question no Jess than the historical development of the same.</p>
+<p>trst, we have the genuine spmdedie or self-sudbsistent type of architecture,.</p>
+<p>Secondly, there is the classical type, which gives independent form to spiritual individuality, divesting on the other hand the art of building of its self-subsistency, and degrading it in the intent to set up an inorganic environment under the forms of art, for the spiritual significances which are now on their part independently realized.</p>
+<p>Thirdly, romantic architecture, in other words the so-called Moorish, Gothic, and German, in which, it is trie, houses, churches, and palaces are also merely the dwellings and places in which civic and religious needs and activities are concentrated; which, however, conversely are also shaped and raised without let or hindrance for the express object of emphasizing their self-subsistency.</p>
+<p>Although on the grounds already advanced architecture in respect to its fundamental character remains of a symbolic type, yet the artistic types known as the truly symbolic, classical, and romantic constitute the closest means of defining it, and are here of greater importance than in the other arts. For in sculpture the classical, and in music and painting the romantic, penetrates so profoundly to the entire root-basis of these arts respectively, that for theelaboration of the type of the other arts,’ to a more or less degree, but little room is left for other aspects. And, finally, in poetry, though it is the fact that it gives the most complete impress in its art-products of the “entire series of art-types, we shall find it necessary to make our classification not by means of the distinction between symbolic, classic, and romantic ry, but according to the specific differentiation applicable to poetry as a particular art in epic, lyrical, and dramatic poetry. Archi-</p>
+<p>' ‘That is final ' antic ft r</p>
+<p>Lomita Se tecture is, on the other hand, art in its immediate relation to the,external medium, so that in this case the essential differences consist in this, whether this external matter receives its significance intrinsically, or is treated as a means for an object other than it, or finally asserts itself in this subservience as at the same time independent. The first case is identical with the symbolic type simply, the second with the classical, the real significance attaining here an independent presentation, and in doing this the symbolic is attached as an environment wholly external to it, a type which is exemplified in the principle of classical art. The union of these two types is iaaident with the romantic, in so far, that is, as romantic art makes use of the exterior medium as a means of expression, yet withdraws itself into itself out of this reality, and is consequently able once more by doing so to let objective existence stand forth in self-subsistent embodiment.</p>
+<p><em>Scan pages 44–50 of the <a href="https://archive.org/details/in.gov.ignca.20170">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p45-1">
+<p>He means that as.an explanction they are obvious provided the facts are trae, which he then points out in such cases is not 0,&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Tam not sure I fallow the sense here. 7 presume the meaning is that, a4 aetjemed/y considered, we have to commence with an architecture to-which other arts are already subservient. The process of elaboration has already been carried beyond mere architecture. And in this sense he calls sculpture an elaboration (dustd{ideng) of architecture. But the addition of painting and music 25 such elaboration is, to say the least, an unnecessary obscurity. Such an elaboration of a primitive form of music is suggested lower down. But the conception appears to me rather confusing.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="third-part-the-system-of-the-particular-arts.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</div>
+</div>
+</a>
+<a href="chapter-i-independent-symbolical-architecture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. CHAPTER I / INDEPENDENT SYMBOLICAL ARCHITECTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. CHAPTER I / INDEPENDENT SYMBOLICAL ARCHITECTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

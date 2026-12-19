@@ -1,0 +1,634 @@
+
+<!doctype html>
+<html lang="te" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-329568-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>గ్రంథ ప్రణేతా - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+గ్రంథ ప్రణేతా
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">సాంఖ్య వేదాంత ప్రాసాదీయ భాష్యముక్తాఫలే (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+నృసింహ సాంఖ్య దర్శనమ్
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+గ్రంథ ప్రస్తావన
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+గ్రంథ ప్రణేతా
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+గ్రంథ ప్రణేతా
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+గ్రంథ ప్రణేతా
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+సాంఖ్య వేదాంత ప్రాసాదీయ ప్రస్తావన
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. సాంఖ్య వేదాంత ప్రాసాదీయ భాష్య ముక్తాఫలే
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. నృసింహ సాంఖ్యదర్శనమ్
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+రాజ్ఞీ నృసింహ మహాగ్ని చిద్విరచిత గ్రంథములు
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+గ్రంథ ప్రణేతా
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">గ్రంథ ప్రణేతా<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">గ్రంథ ప్రణేతా<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>గ్రంథ ప్రణేతా (గ)ంథ ప్రణయన కాలికః) గ్రంథరచనా కొలు. (క్రీ. శ. 1941) ՝ չ ռջուսնուորնարկաններներինում նչուննարներներնություններներունը, ինքաննուրտներնեններումը, իրնաններիներումը, իրնաններությունըներումը, իրնաններումը, իրնաններումը, իրնաններությունըներումը, իրնաններումը, իրնաններությունընե</p>
+<p>రో ఉద్దారి సౌమారా సినిగారు ఉప్పారాసాగాయ్యాలానికి వారియానిసింది హింది ուրը, ուսեներությելը ներաներություն, ուսես են երկրորիները առաջությունները</p>
+<p>Սայլընա Ապարունիններըընեն՝ Կոուսուսուստաններըընեն՝ Ապարում՝ «Արորում՝ Ապարունի հենդումնեները։ and and a support</p>
+<p>Winning Containing</p>
+<p>చి: వంగల సీలారామయ్యగారి ధర్మ≍త్ని</p>
+<p>చి! సా:! పంగల రత్నాంబగారు</p>
+<p>గ్రంథ ముద్రణ ధనప్రదాత్రి. ու շորց ուսուցելունեն է ընդնոնկերությունը, Յուրոնկերուններ, Յուրոնկերությունը, Յուրոնկերուններ, Յուրոններ, Յու စို်။ ဆုံဇာဏာဘွာ့စီ အာ့ လာစီ) နာင္လာင္ရာ တည္တဆုိသွန္မွားဆဲလာ ၊</p>
+<p>ద్వజరాజసభామధ్యే ప)కి యాస్కార్య తే ముహు: 11 1.</p>
+<p>స్య: - సూత్రార్: బోధాయనాడ్యై-దార్భారిక్యాహానయే ‘‘యస్య పేదశ్చ పేదీచ’’ ఇత్యాదినా యద్దార్పా)హ్మాం సరూపితంతద్దానయే–పురాయా ప)కి)యా ‘‘యోదుర్బా) హ్మణస్సామం పిపా సేత్ ” ఇత్యాది శు)త్యుద్దిష్ట పా)యశ్చిత్రాదియా రాస్కారితా - సా-ముహుం బానుపున్యేన-ద్వజరాజసభామధ్యే-పతత్పదం “ ఓషధ యస్సంవదం తే” ఇత్యాది శు సిశ్వద్దిష్ట కథాం సూచయతి. స్మార్య తే అస్మాభిగితి శేవు. న తేన వడ్యమాణస్యానుశ్రవికత్వముపవస్నం. శ్లో 11 బ) హృత్తీర్పిప్లి తారాజయడు జాద్య కిలావతి: 1</p>
+<p>పురేనాశాస్త్రవాతాం తతోస్థమ కాంతాం రసాయనై: 12.</p>
+<p>బ్యా:- కలావతః సామస్య బిహ్మ శ్రీః తస్యద్వజరాజత్వాత్ ద్విజా 2వసధర్మా సూపా యా.శ్రీ రాజయిక్రణా క్రయారో గేణ అద్య కలా నిర్జీతా; తాం పురేవ ప్రాగివ స్కో బ్రహ్మ శ్రీః సోమకాస్ రాత్ మత్స్యరూపిణా హరిణా 22నీతాహి తద్వత్. రసాయం నై జరావ్యాధి ధ్వంసిభి: చందో)దయ హేతుభూత ప్రభాసతీర్థ స్నానా దిభి: స)భాసతీర్ధ స్నానాదినా చంద్రస్య అభ్యుదయోజాత ఇతి పౌరా ణికీ* ధా ాా)నుసు ధేయా. రసవాదప్ చందో)దయా ఖ్య ఔచ ధాంతర్గత పాగదస్య ప)భాసతీర్థ స్నానంనాను జారణాఖ్య సంస్కార సంస్కృతి రేవ. తధామోక్ర మాశ్వరేణ ‘‘నజలద శలధా కపాక పాశానిస్పృశతిర నాయన లాబుతి పృతిజ్ఞా’’ ఇతి. అత )పిభాసతీర్థ పదం ప)కృష్ణ భాససహిత పవిత)ధర్మవిశిష్ట్ర కలడాత (సువర్ణ) మాటీక తే; కలావత్పదంతు పారదం. తళ్ళోమకాంతాం తాదృశాభ్యుదయవిశిష్ట సోమసంబంధిసి కాంతా మనో వారాశి: తాం; బిహ్మా శియమిత్యర్థిక ఆశాస్క్రహే స్కార్థయామ ఇతి. యద్వా అద్యకలో బ్రహ్మశ్రీ స్వజ శోభారాజయ ఉన్నణా రాజ్యాం మాతేతర త్వాత్ తశ్నంబంధియ ఉన్నస్వమత ప)త్యర్థి శాసనాది రూపం తేన నిర్ణితా కాలస్యకలిజువు త్వాత్ అతో - స్కాదేతో:; శేషం పూర్వత్. శ్లో కెశికాదిజన రాల జన్నినో బిహ్మ తెజసమవాపురంజనా 1</p>
+<p>యాము వాస్య విధి మార్గ దర్శినస్తాన్ను మాద్య రసరాజ కామిసిం 8</p>
+<p>వా:- కౌశికాది జనవాల జన్నినః విశ్వామితా)దిరావానః విధి మార్గ నర్భిసు వేదమార్గానుయాయినస్సంతి యాం బిహ్యశి)యముపాస్య అంజనా బిహ్మాతేజనం వేదానుయాయిభిరవాస్య తేజు కార్యం సృష్టి త్యాది కరణనామధ్యరూప బిహ్మశి)య మత్యదం:అవాపు:. తాం గసరాజకామిసిం ‘‘రస్ పెస:’’ఇతి శు) తే: రసపదేన బ)హో నిచ్య తే తస్స్త కాశమాన త్వా వా)జ కా తశ్వంబంధిస్ కా బుసీ బాహ్మా శ్రీకితియానత్ తాం: య వ్వాగనరాజు సారదు తేన శరణభూ తేన జాయమానాం కామిసిం ‘‘హిరణ్యవర్ధాం’’ ఇత్యాది శ్రీసూక్తాది బ) హృణా వేదభా నేన ప) తినాద్యాం బిన్నాళి) యం అద్యావసరే నుమః తన్నిష్ట విశిష్ట గుణాను స్మరణేశ ప)హ్వీభ వామః అత) ్బ) హె.శ్రీ : కామిస్పదేన్ వ్యపదశ్య తేత స్యా ( లోక కామ్యా ၜႄၟၜႍႄ။ శ్లో 🛚 సోమకాసుర హృతాద్విజన్మనాం సోమకాంతవదనాపురారమా।</p>
+<p>సోమకాంతక సమాహృతాచయా సోమయాగ</p>
+<p>విధ మే</p>
+<p>జ్వజన్మాసు 4. శ్లో⊪ వేదయాతృదయయా ద్యులో≮త స్పాదరం భువ ముఫా</p>
+<p>గతాపునః। సాదరం నుదళునే మనోగతా మొదమూన</p>
+<p>సుమునో రఫోద్దతా॥ 5.</p>
+<p>వ్యా:- యా సోమకాంతవదనా సోమేన సోమరాజేన కాంతం సుందరం వదనం ప)కి)యా పా)రంభోయస్యాస్గాని ద్వజననాంగమా బ) హృ.శ్రీః పురాశ ల్పే సోమకాసురహృతా సోమకర కో 2 పహృతా. అత) సోమకాసుర పదన్యాయంభావు:- పేదమంతా)ణా మపార్ధ కర ణేన యహ్సేమ ప)తినిధిర్ద్రహ్య తే స సోమకం, కుత్సి తార్థోయం గాపి త్వయా. అస్య సోమస్య యాజ్ల్ల ప్రతిబంధ హేతుత్వాత్ అసుకత్వ ముపపన్నం భవతి ఇతి. తతః సోమకాంతకసమాహృతా సోమకస్య తన్నామక దైత్యస్య అంతకోమృత్యుభూతో మత్స్యర్థూపీ హరిః తేన సమాహృతా పునస్సమాసాదితాచ; ద్విజన్మసు బా)హ్మణేషు విష యే పేదమాతృదయయా గాయతీ)కరుణయా సోమయాగ విధయే సోమకల్ప ప్రచారాయ ద్యులోకతః సూర్యలోకతః పుసస్పాదరం భువ ముహగతా హూదమానసుమనోరథోడ్డతా సంతోషాభిమా నాది దేవతారూ పయానేన ఔద్ధత్య యుక్తా సాతాదృశీ నో உస్మా కం మనోగతా మనసి స్వరూ పేణావిర్భూతా సతీ దరం భయం నుదతు ‘‘ దైనేస్పుతా హరసి భీతి మాశేష్ జంతో బా ఇతి స్మరణాత్. బా)హ్మణేషు దయావశంవదా గాయతీ) పట్టిరూక మాస్లాయ ద్యు లోకత స్నామమా హరదిత్యత) “తృతీయ స్యామితో దివిసామఆసీత్తం గాయ తా)్య హరత్” ఇతి శు)త్యుక్తా కథా ఒను సంధేయా 1 అత్రిస్థ ఓథోధ్ల తాపదేన వృత్తనాను స్రార్యాంత్. ఇతి.</p>
+<p>ఇతి శ్రీ బా) హృణ మహాసభాధ్య కే “పై ద్యవల్లభ” రాజ్ఞి మహాగ్నిచి ద్వేంకటాచలపతి ప)సాద కృతిష్యఖలభారత వర్షీయ వర్ణాశ )మ స్వరాజ్య సంఘ పోడశ మహాధి వేశన ప్రయుక్త మదం పై జ్ఞానికో పన్యాసరూపం శుభాశంసనమ్.</p>
+<p>---- బెజవాడ, క్రీ. శ. 27_12-1946.</p>
+<p>భాష్య ముక్తా ఫలో సోద్ఘాతే ః</p>
+<p>శ్లో శాబా ద్బలవతీసంఖ్యా ఛందోమూల మియంయాశి: 1- “సువంబా “స్రియంబా” ద్యాశ్చ్ ప్రయోగా వైదికా (1) అపి గ అవ్యాకరణ సిద్ధాయే (2) ఛందసా సాధుతాం గలా: (3) ఛాదనా చ్చంద్ర ఇత్యు కంత ద్వవృత్యా తదాత్నతా। వేదస్యాప్య భవల్లో కేసమ్య గాలోచ్యతామిదం॥ అపిచి. “అపిమాచంమచంకుర్యా చ్ఛందో భంగం నకార యేట్ "’ ఇ త్యేష నియమస్తావత్ ఛందో భంగ భీయా కృతః కించ: ___ భాష్య వ్యాఖ్యానకర్తారో స్యాహు న్యాదియ (1) “ తి) యంబకం సంయమినం దదర్శ” (ర్థముతంతం) ఇత్యాని లాకికాళ్చ. (2) ఛందనా = “ఇగూది పూరణి” (పింగళ్ ఛందస్సు ఆ 8. 2 నూ.) ఇత్యాదినా. (8) ‘‘ఛాదయంతీతి ఛందాంసి పరోత్ పి)యా ఇవహిదేవాం 1 ప)త్యక్ ద్వషం?’</p>
+<p>ఇతి (బృహదారణ్యకం) క్వచిత్ । ఛాందసత్వాను దోషే లే) త్య సశబ్ద్య నావ్వం వరాచు: ‘‘ సావిద్యా నాం తితీయాణం గంభీరంకావ్య సాగరం။ (కావ్యాదర్యం) ఇతిజాగ ్రైవాగతి ఛందః ఫా శ్ర్మ్య బోధిస్ 1 తన్నా ద్బలవతీసంఖ్య శాబాదపి గరీయసీ తయా(4) వేదాంత వాదాంస్తు కించిద్వా 2 తి)వివృ ణ్రైహే I పామాణ్య నుణసంపత్యా సహ సాధు మనో హరం ။</p>
+<p>వేదే తావత్ ప్రతిమంత్రిం జ్ఞేయాంశాశ్చత్వోవిద్యంతే; ఋషిః___ఛదః – దేవతా – బా)హృణం – ఇతి. తేషు బుషి ర్నామ మంత)కర్తా (మంత)ద) స్టేత్యర్థికి) ఛందోనామ సంఖ్యా విశేష నిష్పన్న గణరూపం గాయత్రావిది నామప్రసిద్ధం. మంత్రాధిష్ఠాన చైతశ్యం దేవతా, సూర్య – వరుణ ఇత్యాది నామ్రజనిద్దా. మంత్ర Xత శ్జారప)తివాదకం బా)హృణం ‘‘చొత్వావా అవాగ్ం రూపా ణి మేఘో – విద్యుత్ – స్థనయిత్ను: – వృష్టి:” ఇత్యప్ శాస్టార్లబోధకం బా)హృణం ; ఇత్యాది. అతి) ద్వితీయ చతుర్ధేద్వే మంత్ర చై తన్యప్రతిపత్రి సాధనేభవత్. పవమేతచ్చేళుప్రయస్య ప్రతిమంతి మవశ్య విజ్ఞేయతాం విధ తే ; తదభావే ప)త్యవాయం చ.</p>
+<p>యధా: — “యోహవా అవిది తార్షేయఛందో దైవత బాహు အိုန္ကလ္ေခ်ာက္က ထားအစိုက္ရားအေရာစ္မွာ ဆက္ခံခ်ားသူ အေနာက္က အေနာက္က အေနာက္က အေနာက္က အေနာက္က အေနာက္က အေနာက္က အေနာက వాపద్య తే ప్రవామాయ తే పాపీయా కాభ పతి తన్నా దే తాని మం తే) మం తే) విద్యాత్” (ఛందోగ బా) హృణం) ఇతి, ప్రత్సిన్వం కి)యా సాధకం భవలి. తాడృశ కిరియార్ధత్వం వేదస్య - తదభావే చానర్థ క్యం సూతి)తం జైమని నా “ఆమ్నాయస్య క్రియార్ధ త్వాత్ - ఆసేర్థక్య మతదర్థానాం” ఇతి. వతత్నూ తొరిద్ద విమర్శ సి భామ్య కారాం పున: పా)మాణ్యే తావత్ మోడ్రూ పఫలనదర్ధావజోధకత్వం ముఖ్య పాతు ముదాహరంతి మాడ్ శా స్రైశబ్దస్య. త ఇద్ద సంఖ్యాయాం వత్యేమాణ విధానేన.</p>
+<p>యాథా:- అత ద్వితీయం యత్ ఛందః తదకురాది</p>
+<p>Xrə రూపం. తెలా) ఓ రాణాం సంయో నే సుబంతాది శబ్ద నిష్పత్తి రృవ (4) సాంఖ్య వేదాంత పా)సాదీయ వేదాంతపా దానిత్యర్థి. తువా మావా గాయ ల్ర్యాది ఛందోనామ భేదస్తు సంఖ్యాభేదమా తే) జైవ సంపద్య తే. తద్య థా: — ‘‘ సర్వ చైతన్య రూపాం లాం’’ఇత్యేత తృదద్వయం గాయతీ) ఛందో భవతి, ఆష్టా కరత్వాత్ "అష్టాశ్రా గాయతీ)" ఇతి శు) తేం. అతి కదద్వయస్యాస్తి కొ టార్థః; సమస్త స్ట్రజాతిస్థంయు చెచ్చిత్రం తోడే వరూ సంయాస్యాసాంత చృబ్దవా చ్యాం ఇతి. వవమే వ “ శ్రీంహీం క్రీం ఐం సాం ఓం హీ)ం శ్రం.” ఇత్యకురాణ మష్యప్రత్యాత్ గాయ్త్రిచందస్యం. కం త్వెత్ వర్ణ సంయోగా తృద నిష్పత్య భానః; అత్ ప్రకటార్ధాభావః; పరంత్వస్తి గుప్తార్థం ‘‘ఈంకారాయ స్వాహా’’‘‘హీంకార వంజరశుకీం’’ ఇత్యాది ని* మాగమ నిర్దిష్టో 2. కి.ర సంకేతితో రహన్యా ర్ధ: గురుముఖై క వేద్య: H_2. – O. ఇత్యాదపత్. వవం పృకటార్ధ పృతి పాదితం మంత) చెతన్యం గుప్తార్థ బోధకేన ఛదనా సర్ణీయంతే. యాహా: --- మంత్రిస్య వర్ణా యద్య మైత దాగాయిత్రీగణసంబంధితి విది ార్పా తస్యార్థం బిహ్మా సంవత్సర త్వేశ్ (బి) హృహ్హనే పయోగి సోమ లతాకృత్యాది సాధనత్వాన) నిర్ణేయణ. య ద్యాకాజన తనాతి) శ్రుప్ గణ సంబంథీతి జాల్వా కొతి) సంపత్పర త్వేస్ (శస్తా) స్తారి సంసత్పర లేవి సాధనపర త్వేస), యదిద్వాడశ తదా జగతీగణ సంబంధీతి జాల్వా పైశ్యసంపత్పర త్వేన (కృషివాణిజ్యాది భోగసాధనాగ్ల పర త్వేసి) నిర్ణేతన్యికభౌతిక గణపత్. తద్యభా: ------- తయా ర్వర్గయా ర్విద్యమాన మూల ద) వ్యాణా మస్తి ధర్మాభది. తద్యథా: స్వర్ణగణ గత సువర్ణం తావత్ ద్రవరాజ (అక్యారిజ యూ) మధ్యే విలీనం స్యాత్రామూ)దీతర సర్వ ధాతవ ఇవ; రజతం వినా. రజతగణగత రజతం ఫునః సతి)కామ్లో (నైటి)క్ ఆసిడ్) మధ్యే విలీ సంసా క్రత్రామా )దీతం సర్వ ధాతవ ఇవ; వినా సువర్ణం, వవముక్త గణ ద్వయ గత వస్తుధర్మా భిద్యం తే వనమేవ భిన్నభిన్న ఛందోధర్మా వేదితవ్యాం. తథాచ శూ)యతే “అప్రా వుపదథాతి అప్రాశ్రా గాయతి) గాయతే) జైవై నం ఛందనా చినుతే య ద్యే కాదశ తె)ము భేన; యద్వాదశ జాగ తేశ ఛందోభి రేపై నం చి త్త దేవ మంత) చైతన్యం (నిర్ణీత మంత) చైతన్యం) ఇత్యుచ్య తే. అజ్జాత చె తశ్య మంతో) న తత్ఫల మాహ్నే తీతి స్నర్యం తే. “మం లా)ర్థం మంత) చైతన్యం యోసజానాతి మానవు. శతలక్ష జిపే నాపి *సిద్ధిం పా) స్పుయాత్ర్యా చిత్. " ఇతి. వవం సంఖ్యా భేదేన ఛందో భేద నిష్పత్తి: తయా కార్య భేది: ‘‘ దశా ఓ గా ఏరాట్ విరాజ్యేవానానై ద్యే పతితిషతి’’ ఇత్యాని ఫలభేదశ్చ భాతికనియాయ(సైంటిఫిక్ రూల్) దిశాపి నిశ్చీయతే. దృశ్యతా మస్యదీ యాయు ర్వేద తత్వ వివేకే ఆణూశ్పెల్తి విధిః (ఎలక్ట్రా)్న్ థియర్)</p>
+<p>వతావతో క్ర విమర్శ నేన నుంతా)ర్థదానే శబ్దితుల్యా సంఖ్యా తదధికావా భవతీతిహి గమ్య తే. తథాసతి ప)త్య మొది ప)మాణేష్య యుంకిమలు కురుత ఇతి కేషాం చిజిజానాయాం; థీమ తాం సస్ఫు తీఈన ; శాబ్దవవాంత రృవతీతి. యద్యపేయం తార్కి కై గ్రణేషుగణ్య మానా - పైయాకం జైస్తు శాబాంగభూత ; లింగ - వచన - విధకృంతర్గత వచన త్వేన గణ్య తే. తథాపి సా.సి స్వతం తా) శబ్దనత్ య థాశబ్ది శా) హృణ త్వేశ్యం ఆా)ర్థం పృతివాదయతి తథా సం ఖ్యాపి చెండ స్టేశ్ చై తన్య నిర్ణయం కురు తే పవ యాచార్యో పహిత ఫలవదర్ధావ * తో సంఖ్యాశబ్ద యో గుల్య బల త్వేశ పా) మాణ్య మపి తుల్యమేవ. తద్బాధకం ఛండశ్యాడ్రం పృథ నేవా స్త్రి కార్యకరణ మివ శేబ్దస్యం. వేదాంగత్వం చోఢయో సృాగానం.</p>
+<p>సంఖ్యాస్పాతంత్ర్యం కించిదిన నిరూష్య తే శ్లో శాస్టానుబంధినీ సంఖ్యా సవికల్పాభ వేదలం 1 స్వతంత్రా నిర్వికల్పాచ భాసతే నుద్ద బుద్ధివల్ ။ త ద్యథా: - సమత్వం విషనుత్వాచ పుంట్రీలకుణ ముచ్చతే ၊ సంఖ్యాయా నిర్విశల్పాయా గూఢార్థ శ్చేమ కేశ్వియం ၊ ఏకా యా (1) స్నామగత్యాతు సంయోగా: షోడశస్కృతా: 1 వతే తి)కో</p>
+<p>(1) సామగతి = “ద్వా ద్వా సాయ్నాం వర్షేత” (పిం. ఛ, 2-8 ఇతి నూత) దిశా ద్విద్వియో గేన ఏనం ప్రస్తారకరణం "</p>
+<p>&lt;math display="block"&gt;begin{array}{cccccccccccccccccccccccccccccccccccc ణా స్పంజాతా: స్ర్రీయాపా విషమాయతః။ చాందా): ; రాదా)స్తు తద్వత్ స్యు: ఏకాయా: పాదసంపద: (చతూరూపాయా:) (2)పా)జా పత్యా ఛండస్ క్ర గత్యానిమృన్నరూపిణి పుం యోగాణ ద్వాద్శే వైత స్నభునా జ్ఞగదుదృవః ။ వేదే స్రస్తార వవైషః సర్వచ్చందో హృదీరిత్ 1 తద్వశా దేవగాయత్సాదీని ఛందాంసి జజ్ఞి రే తన్న యా పేదరాళిస్తు శబ్దాళి వాళరి । తన్నాత్సంఖ్య శబ్యాస్తు ాస్తు ప్రకటాభేదతి: 1 శ్రీర్దీతి సంఖ్యాయా: ప్రవృత్తి శ్చేహ (వేదాంతే) కథ్యతే။</p>
+<p>కించ: - అశ్రాణాంతు పంచానాం పం కిచ్చంద స్పై మారితం [వృధి వ్యంతరిశ్రం... ఈంక్షన్ల్ స్పృణోతీతి’’ (ైత్రేతియా పనిషత్) ఇత్యాదిషు] ఛందసు పంచసంఖ్యాతి హేతు: శబ్దస్య చాడిరా: 1 ఛందశ్శ స్టాభిధాభా గాదృశ్యే తే నిగమే హ్యాతి: " తావేవ సాంఖ్య యా ాఖ్యా తయాం పార్థక్య మాహతే। బాలో ; సహితథాధీగి పశ్వీశతానుశాసనం । ‘‘ సాంఖ్య యోగా పృథగ్బాలాః ప్రవదంతిన సండేతా:”(గీత _ 5 అ. 4 జ్లో.) ఇతి.</p>
+<p>యూగశజే నాత)శాబం పిమాణం గణ్ తేయథా । శబో వేదు: ; సకి)యార్థు ; సకి)యా కౌశలం భ వేత్ 1 (రి) యోగ్ 2 తోయం శాబ్దమేవ ప)మాణం స్మర్య తేబుడై: 1 ఇత్యతో 20తరృ వే దేషా సంఖ్యాశబ్ద ప్రమాణకే । ఈ వృశీ నిర్విత్స కేవలజ్ఞాన రూపిణీ 1 తదజ్ రం సాధయేద్ది కేవలజ్ఞాన గోచరం။</p>
+<p>ఛందో మూలం సంఖ్యా. తజ్జన్యం సాంఖ్యం జ్ఞానం. జ్ఞానిక సాధ్య మాడు. తన్నాన్నడా స్రే సంఖ్యాపవాబివ్లి పితి పాదకత్వం నేతర స్వేతి శ్రీమద్భాష్య కారాభిసంధిః ။</p>
+<p>శ్లి జాల్లి జిల్లా సిజ్ఞానాత్ నివర్హైకత్వ సంవిదం దత్వా తత్వాధి జిజ్ఞాహికి సంఖ్యా మాయ్య కల్పతే !!</p>
+<p>త ైథె వ</p>
+<p>(2) సా)జాపత్యా×తిః = ‘‘చతురశ్చతురః పా)జాపత్యాయాః’’ (పిం. ఛ. 2-11) ఇలి నూత్)దిశాచతుశ్చతుర్యోగన ప)స్థార కరణం။</p>
+<p>(3) యోగు = “యోగు కర్యసుకాశలం” (గీత 2 ఆ 50 ఫ్లో) బ) హృశబ్దాపి బ) హృతత్వా వజాధకం అఫ్టాలిత్యాత్ ద్వయారం ధ్య సంఖ్యాజ్ఞానం విశిష్యతేత తెత్రాత్ వాచో నివర్తం లే నె గత్యం విసినర్తే తన్నాత్ శ్రేషత్రీ సంఖ్యా శాబ్దాత్ తత్వా వబుద్దాయి. విఫినా కార్య నిష్పత్తో సంఖ్య భేదోహి కారణం. దృశ్యతామత) దృష్టాంత స్వాణూత్పతి వినిద్దయంకి (ఎలక్రా)న్ థియరీ). ఏకైక సం ఖ్యా ప)కృతి: జగత(1)స్పనుణా భ వేత్ ။ యది నా నిర్విశల్పాన్యాత్ (2) నిర్ఘాతా బ) హ్మాబోధినీ (పరతత్లోన్ సన్యాసికి). ద్వైతా ద్వతమత ద్వంద్వం సంఖ్యాజ్యంహి దృశ్యతాంకి న ప్రమాశం భ వేత్సంఖ్య యుద్య ద్వతం నే సిద్ధ్య శిశ్రీత్ కార్య వైశిష్యం సంఖ్యా శేజేం సంగతా కేనలా ఓర్ సంయుకా కురుతే చుదసాంగణం “వా మేవా ద్వితీయం బిహ్కా’’ ఇతి శు)తె; శ్రో జి బిహ్మాశ్లో యథాశబ్ద పిమాంం గణ్యతే తథా జనకమిత్యద్వితీయంచే త్యేషా సం နာ္ရွ္ရွီး - ဆုဝင္လည္း။ အခ်ို။</p>
+<p>ము దాన్వరూ పం శ్లో అంగహారోయధాంగంస్యాత్ సంగీతే భానబోధకం ।</p>
+<p>రేఖామయం వర్ణజాతం శబశాస్ )యథాతధా။</p>
+<p>ముదా)మం తే) ధ్యేయవస్తు బోధికో పాసనావిధా ।</p>
+<p>యయా శ్రీ దట్టిణామూర్తి: శిష్యేభ్య సత్వానూహ సా</p>
+<p>ဆား အာဆီခံ ၁၀ဆ္က စာဝက်န္ရ ခ်င္တာဂ်ီထားကို အားလို႔စား၊</p>
+<p>అన్వర్గ సంజ్ఞాచిమా)పం బ)హ్మాతత్పూచయత్యలం။</p>
+<p>విద్రం పూర్ణం ఖమిత్యాది శజేభ్యో బుధ్య తేచయత్ 1</p>
+<p>ఛిదా)దిబోధనే ప్యేపాలో కేతావత్ప)యుజ్య తే॥</p>
+<p>ఏవం ఛేను స్తనో దో బధ కారిణీ ఛేనుసంజ్జి తా I</p>
+<p>జాలిసి (పముఖాస్సర్వా విశ్ఞేయా పవేమవహిక</p>
+<p>ఇతి శ్రీ “వైద్యవల్లభ” రాజ్జీ వేనకటాచలపతి ప్రసాదమహా గి చిత్కృతిమ భౌష్యయాక్తాఫలో హోద్దారి: 🛙</p>
+<p>ససుణా = 11. ఇతి</p>
+<p>(2) わです = 1° q31</p>
+<p>(భాసం రాచార్య కృత లీలావతీ పద్దత్యా) శ్చంత్యశ్చ శేషవిధా (x x 0 = అవ్య క్రం; ఆత) శేషపడేం రాశిభిన్న మనాతం ాా)హ్యం-తర్విధౌ తర్భుణనవిధా-చింత్రోభవతి ఆవ్య కం భాజీతి భావగి కూ శ్యే సణ కే జాతే ఖం హారశ్చేత్పన సదా రాశికి అవికృత పవశ్శీయం sqrt{5times0} = 5; త థైవఫేనోనితః (5—0 = 5); ఖయాతః (5+0 = 5) II ఇతి</p>
+<p>వా శొస్త్య రీ ల్యా పు న రే వం:---</p>
+<p>ఆనంతగణిత రూపాణి</p>
+<p>పూన్లగణిత రూపాణి</p>
+<p>0+a=a</p>
+<p>00+a=00<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">2</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">3</a></sup><sup id="fnref:p16-4"><a class="footnote-ref" href="#fn:p16-4">4</a></sup><sup id="fnref:p16-5"><a class="footnote-ref" href="#fn:p16-5">5</a></sup><sup id="fnref:p16-6"><a class="footnote-ref" href="#fn:p16-6">6</a></sup><sup id="fnref:p16-7"><a class="footnote-ref" href="#fn:p16-7">7</a></sup><sup id="fnref:p16-8"><a class="footnote-ref" href="#fn:p16-8">8</a></sup></p>
+<p>しんのしえきっか.</p>
+<p>---: ప్రతద్రింథ విషయే 2 స్కరేశి కేందా )ణామాశము: :---</p>
+<p>భో! భో! విదితే మే నైత తైత)భవతాం సౌక్రమాం పిడు నాం దుర్వా కాసారసంసారసాగం నిమజ్ఞనో నృజన క్లోను బాను బిలి జనతోది ధీగ్షయ్ పరమ కారుణి కాంపరేసు శ్వరావ తార భూ తాం్ళ్రీ శంకర భగవత్పాదాచార్యా: ప్రస్థాన త్రియభాష్యమకార్ష్టరితి 1 తదగ్గ్గ్గ దురవగాహతయా౽౽త్మతత్వ జిజ్ఞాసూనా మత్యంత సుఖబోధాయ రాజ్జీత్యు సనామ్ పారితాన్నవాయే ర్వేంకటా చల్లి సినాదనామ ಯ ಜಿಭಿ: ನಾಂಖ್ಯ ವೆದಾಂತ ನಾ)ನಾದಾಖ್ಯ: ಕತ್ಪನ ಸ್ರೀಥ್ ವಿಶಬಿತಃ । సచాయ మామూల మాడం మయావిమృశ్యావలోకితః । అస్మికా గ్రింథే సుబోధోవయోగినః వేదాంతశాస్త్రామారేణ బహవోవచ యా స్పంజే పేణ ప) తిపాది తాం । అతి 👌 నృసింహ సాంఖ్య దర్శ నానునో థేన పూర్ణ జరిణామవాదు సమగ్రింప్రతిపాదితు 1 సంత్యత్ర మాతృకారహస్య ప్రతిపాదకాం ఆగమ శా.స్త్రవిషయాశ్చ । తదర్ధా ధ్య భారణాభ్యా ముపాసకానా మత్యం తో పయోగతి విభాష్ తశ్రీభవంత స్సహృదయా స్సుహృదయా ఆముష్కిళ ఫల సంహదకం మహాంతం గ)ంధకర్తు) క్లేశం సఫలయంత్వితి జ్ఞాపయతి బుధజన విధేము కేరూరు గా)మవా స్త్రవ్యానసంస్థితు తించింతాలం కార శాస్త్రనిష్ణాతం మరువాడ్ పనామక శంభన్న శాస్ట్రి, అమలా</p>
+<p>పుర శౌఖానగర బుచ్చమ్యాగ) హార వా స్తర్యం 1</p>
+<p>చిత)భానువత్సర కా ర్జీక శు ౧ర మందవాసరః.</p>
+<p>క్రీస్తుశకం 1942 నవంబరు 21. ేపి. సం.</p>
+<p>ేప. పం.</p>
+<p>ఆసాను</p>
+<p>సాథు</p>
+<p>205 ావ్యముక్తాఫలోపోద్చా తే.</p>
+<p>ణోరస్మామపో</p>
+<p>ణే : పరిణామ</p>
+<p>حذو</p>
+<p>ಹ್ ಕೆ</p>
+<p>వృక్యా</p>
+<p>ేహాతు వివర</p>
+<p>వృత్యా</p>
+<p>సాష</p>
+<p>సౌష</p>
+<p>ణ భూమికా</p>
+<p>ర్యం</p>
+<p>ర్య two</p>
+<p>ఆతఃప్రచా</p>
+<p>ఆతః పూ జ్య</p>
+<p>పాదోక్ర వివ</p>
+<p>لأرشع</p>
+<p>ष छैं- रू6</p>
+<p>శేబేనా</p>
+<p>ర్ స్య సి)</p>
+<p>535</p>
+<p>పకె వ mathbf{5}</p>
+<p>కొరాంత సోయం</p>
+<p>తాగ పరిణామఃప్రామా</p>
+<p>సగుణా=(1ి ఇత–నగుణా=</p>
+<p>నత్పతీయగుణా =<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">9</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">10</a></sup></p>
+<p>సానం</p>
+<p>ఆసాధు</p>
+<p>ేపి. పం.</p>
+<p>ఆసాభు</p>
+<p>నిర్వాహా</p>
+<p>నర్వాహా</p>
+<p>స్పృతే</p>
+<p>20g</p>
+<p>×35-1.33</p>
+<p>సరా</p>
+<p>ඞංකාර්</p>
+<p>బింగురి</p>
+<p>కర్మ,</p>
+<p>కర్మ;</p>
+<p>స్టేప</p>
+<p>500</p>
+<p>ఇవ లేత మో</p>
+<p>ఏవంచి</p>
+<p>ຊະອີ</p>
+<p>సిద్ద్య</p>
+<p>సిధ్య</p>
+<p>5)5) 25</p>
+<p>వానురోధ</p>
+<p>ພົງສູງ ອີ້ຊູ</p>
+<p>హారకనా</p>
+<p>ఫల గా</p>
+<p>బ)వృత్యా</p>
+<p>ప)వృత్యా</p>
+<p>హ్రీయ<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">11</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0006.jpg" alt="Page 6 of the scan: a picture, a plate or a page with little text." loading="lazy" width="591" height="898">
+<figcaption><strong>Scan page 6.</strong> Page 6 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0019.jpg" alt="Page 19 of the scan: a picture, a plate or a page with little text." loading="lazy" width="591" height="898">
+<figcaption><strong>Scan page 19.</strong> Page 19 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–19 of the <a href="https://archive.org/details/in.ernet.dli.2015.329568">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>- a = -a infty - a = infty&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>div a = 0 infty div a text{ or } 0 = infty&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>- 0 = 0 infty^{-1}infty = infty&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-4">
+<p>times 0 - 0&#160;<a class="footnote-backref" href="#fnref:p16-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-5">
+<p>div infty = 0 a text{ or } 0 div infty = 0 left( begin{array}{c} infty div infty infty times 0 end{array} right) = underbrace{</p>
+<p>&lt;math display="block"&gt;frac{(1+1)}{0timesinfty} = Theta_{mathcal{S}_{mathcal{S}_{mathcal{S}_{mathcal{S}}}}} ఇత్వనంతగణిత రూపాణి</p>
+<p>ఇతిపూగ్గ గణితో రూపాణి</p>
+<p>చిహ్న పరిభా షా&#160;<a class="footnote-backref" href="#fnref:p16-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-6">
+<p>ధనచిహ్నం</p>
+<p>— ఋణచిహ్నం X గుణ నచిప్నం</p>
+<p>÷ సౌగహార చిహ్నం&#160;<a class="footnote-backref" href="#fnref:p16-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-7">
+<p>వర్ష చిహ్నా మెస్)పరి నూ క్యాంకం&#160;<a class="footnote-backref" href="#fnref:p16-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-8">
+<p>ఘన చిన్నా మనో)పరి నూమ్యాకు = తుల్టాచిహ్నం (ఏశ్ త్పౌర్యం, గత రాశిద్వయ పరశ్వర</p>
+<p>తౌల్యం ద్యోతయతి. అవ్య కం = అత్సావ్య క్రపదేన ఏక ద్వాణి సంఖ్యా వా-అనంతం నా- భాగంవా గమ్యతే. ఆకఏవావ్య క మేకర్. ແຈ້ ຜ່າວອີ ພິສາງດ 0 ຫຼັດ ພິສາງາ</p>
+<p>ఇతి చిహ్నా చెరిభా మా:____&#160;<a class="footnote-backref" href="#fnref:p16-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>విక్రల్ఫా == గభూ</p>
+<p>mathbf{22}</p>
+<p>ସ୍ଥିପ୍ର قورتي بين را ا</p>
+<p>నిస్ చ</p>
+<p>వికోభ ເຈາດເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່າ ເຊັ່</p>
+<p>సిఫ్య</p>
+<p>సిద్ధ్య తత్రోవన్నార్గి .24 ళో‼ ఇలి.</p>
+<p>నియాపణ</p>
+<p>మివరణ</p>
+<p>తస్యాం</p>
+<p>3750 [Skt.] సావనాయాం</p>
+<p>ప)మాణ వెక</p>
+<p>ల్యా హెవవ తాం) ఆనువ</p>
+<p>ఆనుప ష్య ముక్రాఫరే.</p>
+<p>కేవలం</p>
+<p>ేకేవలం</p>
+<p>హిర</p>
+<p>యాణ వెకల్యం) శ్చుర్ధం</p>
+<p>పూర్ణం</p>
+<p>ద్వయతా&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>2 భూయు</p>
+<p>భూపి</p>
+<p>ప సి</p>
+<p>యస్యా</p>
+<p>og to im</p>
+<p>జీవసంబ</p>
+<p>జీవస్య; 2222</p>
+<p>ಜನ್ಮಾಸ್ತಿ. 5°S e</p>
+<p>5225g</p>
+<p>ఆత్మనా</p>
+<p>ఆత్మ నాను 3002)</p>
+<p>ອວາລອາ</p>
+<p>ఆనుమానాధి ఆనుమాని కాధి</p>
+<p>ති්ා න</p>
+<p>mathbf{26} es de Sare</p>
+<p>(4) 9 7 5 3 5</p>
+<p>828 క్నికి</p>
+<p>ప్పహె</p>
+<p>ప్యభా నిమిత్త</p>
+<p>నిమిత్త స్ఫాసీయా</p>
+<p>స్థానీయం</p>
+<p>ఉపభో</p>
+<p>6555&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3</p>
+<p>కర్మపరిణామ</p>
+<p>అవిద్యా</p>
+<p>کھ۔ہے۔</p>
+<p>పంచనిగా,</p>
+<p>చతుద్ధీ</p>
+<p>శంక్య 66 న</p>
+<p>ৰতইতুহ</p>
+<p>xoays</p>
+<p>సంఖ్యా</p>
+<p>శు)తభ్యం”</p>
+<p>శు)తభ్యిం</p>
+<p>ాకేతు</p>
+<p>ally led</p>
+<p>హ్మేక</p>
+<p>يمردل</p>
+<p>500 3</p>
+<p>ేహ్మావ</p>
+<p>( مالم</p>
+<p>ర్యోదితనా స్ట్రీతిన</p>
+<p>శ్యాపి</p>
+<p>యేవ</p>
+<p>నా స్టీన</p>
+<p>a. Zzzag</p>
+<p>ාාම</p>
+<p>କ୍ଷ</p>
+<p>త్వాత్త</p>
+<p>మాక ల</p>
+<p>స్ఫ సింహ సాం</p>
+<p>మ్మ క_పూర్ప</p>
+<p>సాంఖ్యా</p>
+<p>షట్ర-స్యఆవద్యా</p>
+<p>ఖ్యదర్శసం</p>
+<p>త)భాష్యం</p>
+<p>భూషు కొచతుర్దీ.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: గ్రంథ ప్రస్తావన">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+గ్రంథ ప్రస్తావన
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: సాంఖ్య వేదాంత ప్రాసాదీయ ప్రస్తావన">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+సాంఖ్య వేదాంత ప్రాసాదీయ ప్రస్తావన
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

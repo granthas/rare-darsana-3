@@ -1,0 +1,641 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-19644-text/part-i-buddhism-in-the-pali-canon.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-ii-the-sources-and-limits-of-knowledge.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PART I: BUDDHISM IN THE PALI CANON - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#part-i-buddhism-in-the-pali-canon_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PART I: BUDDHISM IN THE PALI CANON
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhist philosophy in India and Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PART I: BUDDHISM IN THE PALI CANON
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-i-buddhism-in-the-pali-canon.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PART I: BUDDHISM IN THE PALI CANON
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-i-buddhism-in-the-pali-canon_1" class="md-nav__link">
+<span class="md-ellipsis">
+PART I: BUDDHISM IN THE PALI CANON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-sources-and-limits-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II: THE SOURCES AND LIMITS OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-philosophy-of-spirit-and-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV: THE PHILOSOPHY OF SPIRIT AND NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-doctrine-of-causation-and-the-act.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V: THE DOCTRINE OF CAUSATION AND THE ACT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-path-of-salvation-the-saint-and-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI: THE PATH OF SALVATION, THE SAINT, AND THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-place-of-buddhism-in-early-indian-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII: THE PLACE OF BUDDHISM IN EARLY INDIAN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-developments-in-the-hinayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II: DEVELOPMENTS IN THE HINAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-doctrine-of-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER IX: THE DOCTRINE OF REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-psychology-of-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER X: THE PSYCHOLOGY OF CONSCIOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-theory-of-action-and-buddhology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER XI: THE THEORY OF ACTION AND BUDDHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-the-philosophy-of-the-mahayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART III: THE PHILOSOPHY OF THE MAHAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-the-negativism-of-the-madhyamaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XIII: THE NEGATIVISM OF THE MADHYAMAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-the-idealistic-negativism-of-the-vijnanavada.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XIV: THE IDEALISTIC NEGATIVISM OF THE VIJNANAVADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-the-doctrine-of-the-absolute-in-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XV: THE DOCTRINE OF THE ABSOLUTE IN BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-the-buddhist-trikaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XVI: THE BUDDHIST TRIKAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-the-doctrine-of-salvation-bodhisattvas-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XVII: THE DOCTRINE OF SALVATION, BODHISATTVAS, AND BUDDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-buddhist-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART IV: BUDDHIST LOGIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-i-buddhism-in-the-pali-canon_1" class="md-nav__link">
+<span class="md-ellipsis">
+PART I: BUDDHISM IN THE PALI CANON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="part-i-buddhism-in-the-pali-canon">PART I: BUDDHISM IN THE PALI CANON<a class="headerlink" href="#part-i-buddhism-in-the-pali-canon" title="Permanent link">&para;</a></h1>
+<h2 id="part-i-buddhism-in-the-pali-canon_1">PART I: BUDDHISM IN THE PALI CANON<a class="headerlink" href="#part-i-buddhism-in-the-pali-canon_1" title="Permanent link">&para;</a></h2>
+<p>THE PERSONALITY AND DOCTRINES OF THE</p>
+<p>BUDDHA</p>
+<p>1. The Problem and the Sources Tue most attractive and influential expositions of Buddhism in England and Germany present us with a simple and effective picture of an Indian sage, who spent a blameless life in the years 568 to 485 n.c. engaged in the development of a remarkably sane and modern ethical doctrine. This sage turned aside from idle metaphysical speculations; if he held views on such topics, he deemed them valueless for the purpose of salvation, which was his goal as it was that of his contemporaries, and declined to discuss these issues generally. But he had emancipated himeelf from the theory of the existence of any permanent entity in the nature of a soul, such as it was understood by his contemporaries; he had abandoned an ego-centric position, and found greater truth in the conception of constant change under a law of causality, thereby effecting a Copernican revolution in the tendency of philosophical thought. This realization of the unreality of the self led him to a wise and reasonable ethical system; the end! of man, Nirvina, consists not in strivings, inevitably painful, for the sake of a self which has no real existence, but in the eradication of passion of every kind, which brings man to supreme bliss, attainable and attained only on this earth, a view free from the delusion of a life of perpetual happiness after death, This portrait of an early rationalist, introducing the blessings of common sense into a world which knew nothing better than the mysticism of the Upanisads, or something still more crude, is unquestionably faseinating. ‘Surely a notable milestone in the history of human ideas,’ an enthusiast has said, ‘that a man reckoned for ages by thousands as the Light not of Asia only but of the World,’ and the saviour from sin and misery, should call this little formula [the doctrine of the chain of causation] his Norm or Gospel, or at least one aspect of that Gospel.’ The exponents of this view are far too well informed to ignore the difficulties in their theory, above all the perplexing fact that a rationalist should have assumed as self-evident the reality of a process of transmigration not less real because it is not the transmigration of an ordinary soul; but their faith can remove mountains, and there are diverse ways of escape. The Buddha could not disregard the ordinary terminology of his time®; his teaching had to be expressed in the terms of his day, and accommodated for practical purposes to ordinary intelligences ; the new wine had to be poured into old bottles. Or again, when the crudities of the Buddha’s views become painful to modern rationalism, recourse may be had to the subtle irony which distinguishes Buddhist utterances and presents a key which, skilfully turned, is fitted to open any locked door of Buddhist doctrine. Or, more frankly, we may accept the view that the Buddha himself was a true rationalist, and absolutely declined to accept the dogma of transmigration, conscious that to do so would be to stultify, as in fact it does, his teaching and reduce his followers to painful intellectual straits, Further, we must admit, however reluctantly, that the masses of Asia, who have sean in the Buddha the Light of the World, have not done so because of his rationalist doctrines, his chain of causation, which they have understood as little as do we, or even his wise advice to still passion. They have adored him, because they have regarded<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">1</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">2</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">3</a></sup> » him as the God of Gods, and believed that by devotion to him they shall attain eternal salvation, consisting of perpetual bliss. It is necessary, then, for believers in a primitive rationalism to admit that in some manner the simple humanity of the wise teacher has been overlaid by a divinity not his own, one moreover which on his own theory he would have treated as wholly absurd. This is a remarkable fate for a rationalist, and it is idle to claim to render it plausible by quoting the ease of Krana. There is not the slightest ground beyond conjecture for the belief that the character of Krsna developed from a devout teacher mentioned once in the Upanisads to the interesting and popular divinity familiar to India, Supporters of this view rely on the parallel of the Buddha, and in both cases the contention is one which must be established, if at all, on its own merits without the insecure support of the other. In Krsna’s case every consideration of probability points to the view that he was a tribal god who gradually attained the rank of a universal deity'; but the modes of attaining divinity are diverse, and the case of the Buddha should be discussed in the light of the evidence of the relevant texts and not on the basis of dubious and uncertain analogies. Now it is admitted that the evidence for the rationalistic theory of the Buddha depends on the texts of the Pali Canon of the school of the Vibhajyavidins, undoubtedly the most précions record of Buddhism preserved to us. ‘The pious respect attributed to the antiquity and authority of these texts by devout Buddhists is a5 natural as it is Inudable, But it is strange to find that western criticiam, ruthless in probing the claims of its own sacred scriptures, has treated the Pali Canon with a respect so profound as to regard with open hostility* any attempt to apply to these sources of information the same dispassionate scrutiny which is demanded from the researcher into the history of Christianity, The problem, it must be realized, is not whether, given the texts and the orthodox tradition regarding their origin and authenticity, it is possible, by a liberal use of constructive imagination, to<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup> make the tradition harmonize more or less tolerably with the obvious facts revealed in the texts themselves, The issue is whether the texts, fairly interpreted, yield a result compatible with the traditional account of their origin and date. Nor is it legitimate in such an examination to adopt the view that what can be shown to be possible really happened. Nothing is more fallacious than the belief which transforms what is conceivable inte what is actual. We must accept the limitations which the stute of our sources often imposes upon us, and be content, when we have attained a position in which decision is impossible, to recognize that this and nothing else is the legitimate and scientific conclusion to be recorded,</p>
+<p>Faith, it would seem clear on normal principles of interpretation, is decisively out of place in Buddhist traditions of the origin of their scriptures, when it is realized that the primary source, the Cullavagga, XI and XII, a chapter appended to the Vinaya Pitake, gives an account which is frankly incredible.' We are asked to believe that the Vinaya and the Dhamma were rehearsed ina Council held immediately after the death of the Buddha, when in the Dhamma, i.e. the Sutia Pitaka, itself appear references to a date posterior to the Buddha's death, and the Vinaya can be analysed into sets of rules, an ancient commentary upon then, and « further careful elaboration based on the rules and the comment If our faith in tradition is thus shattered at the outset, it becomes hard to ask us to accept as valid the legend of a second Council held a hundred years later at Vaicalt, which condemned ten errors of discipline of the Vajjian-monks and at which, the Cullavagga tells us, the Vinaya was once again recited. The Sinhalese sources, beginning with the Dipavavisa (c. a. p. 400), show their inferior value by further embroidering the story; the excommunicated Vajjiputtakas hold another great concourse of their own, while at the Council of the orthodox both the Dhamma und the Vinaya are recited. When the northern sources are<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">5</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">6</a></sup> compared, the confusion and obscurity deepen, and it is impossible, with any regard to the value of evidence, to come to any conclusion whatever regarding it, which can claim to be more than a mere hypothesis. Yet upon belief both in the fact of the Council and of its date—say not later than 377 2.c.—is based the leading argument for the date of the Vinaya Pifaka. That text, it is urged, must have been completed before the condemnation of the ten points at the Couneil, or these points would have been disposed of, directly or indirectly in the text, and not left to the Cullavagga, The argument, however, breaks down hopelessly in view of the facts ; the tenth of the breaches: of discipline, the acceptance of gold and silver, is clearly condemned in the Vinaya, and the majority, if not all, of the other matters can be shown to be “ condemned more or less clearly in that text. It may, indeed, as legitimately be concluded that the compilers of the Vinaya, as we have it, were aware of the errors in question and took trouble to secure that they were not left unprovided against. At any rate a purely negative conclusion is alone possible. The evidence for an early date of the Stffa Pitaka is still less satisfactory. Reliance is specially placed by supporters of an early date on the Bhabrn edict of Asoka, in which he recommends seven passages or topics of the law for the study of his eoreligionists. Ingenuity has identified all seven with certain passages of the Suffa Pitaka, but there is a lamentable lack of unity in these identifications, as was only to he expected when terms so vague as all but one of the names are concerned.’ Even in that case, the instruction of Rahula on falsehood, it is abaurd to claim that Asoka knew the text as we have it in the Majyhima Nikaya, All that we do know from this passage of Asoka’s records, as from their general tone and expression, is that Buddhist texts were already in existence, probably of the type preserved in the Sutta Pitaka, and proof of such a fact is hardly necessary, Yet these conflicting identifications are still apparently taken as serious evidence that the Suffa Pitaka had come into existence, such as we have it, before Asoka’s date,<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">7</a></sup></p>
+<p>This conclusion is strengthened, in the opinion of those who hold it, by the tradition, not recorded until the fifth century A.D, in the commentators Dhammapala and Buddhaghosa, that the Kathavatthu in the Abhidhamma Pitaka was composed by Tissa, son of Moggalt, at the court of Asoka at Pataliputra in the middle of the third century a.c.' As such ao tradition contradicts the view, asserted then to be current, that all the Canon was held to be the work of the Buddha, it is urged that the tradition must have been of overwhelming weight so as to overcome the seruples of the commentators. But the commentators escape the difficulty by accepting the authorship of the Buddha and ascribing a subordinate role to Tissn, and it is adelusion to imagine that their mention of that sage must have been based on tradition. For he is part and. pareel of the Third Buddhist Council held, according to the Ceylonese tradition, under Asoka, approximately in 247 u.c,, and of that Council, at which the Abhidhamma Pitaka took final shape according to the same authorities, we have no other information. It is incredible that it ever took place without receiving some mention in the numerous records of Asoka; the efforts of those? who try to find a place in Asoka’s reign for the Council at such 4 time as to explain his silence are mistaken attempts to justify a tradition, the antiquity of which is wholly uncertain, but which is first recorded six centuries after the event whose happening it asserts, The desire to anve the credibility of the Council has indeed led Mr, Vincent Smith to a paradox; he admits eandidly that the Ceylonese date, sixteen or eighteen years after the consecration of Asoka, must be erroneous, since, if it had then met, it must have been recorded in the seventh Pillar Edict which reviews all the internal measures taken up to that date by the sovereign for the promotion of the law of piety. He admits further that any attempt to reconstruct a narrative of the actual proceedings of the Council is hopeless, in view of the conflict of traditions, and he recognizes? that the Council of Vaicaht is a<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">8</a></sup> figment, Yet, in face of these facts, he throws over the Ceylonese date in an effort to preserve the Council. Unless Asoka’s Council is formally revealed to us by an inscription yet to be discovered, the only verdict of scientific history must be that the Council was a figment of the pious or fraudulent imaginings of a sect, which desired to secure for its texts, and especially for the new Abhidhamma, a connexion with the greatest of Buddhist sovereigns, and that the northern tradition does well to ignore the Council entirely. Tissa himself, son of Moggalt, bears a suspicious aspect !; his name seems to be reminiscent of Upatissa, aling Sarjputta, and Moggullana, the dearly beloved disciples of the Buddha, and independent authority for his existence there is absolutely none. His legend may be founded on the existence of some teacher of eminence in Asoka’s time; a Moggaliputta is mentioned on a Stopa at Sanchi,* a fact which absurdly has been hailed as evidence of the historical existence and activity of Tissa. Equally absurd is his identification® with the Upagupta of the northern tradition, for we have copious information regarding that sage and not a word of the alleged Council, so that we are asked to assume that the northern legends preserved faithfully his reputation, but omitted the most important happening of his life. Nothing more definite can be learned from the Milindapajiha, on which, however, much stress has been laid in support of the antiquity of the Tripitaka, on the score that practically the whole of the Pitakas were known and regarded as a final authority when the work was produced, that is in the north-west of India about the time of the Christinn era, ‘The fatal defect of this argument," which its author has unhappily still overlooked, is that the quotations from the Pitakas which establish his thesis are confined to Books IV to VII and to passages in the earlier books which are<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">9</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">10</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">11</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">12</a></sup> patent additions! much later than the main body of the text; the date even of the latter is uncertain, and may be considerably later than the Christian era. We come to firmer ground when we find in the inscriptions at Sanchi* the terms dhammakathika, ‘ preacher of the Law’, suldtikini, ‘one who knows a Suttanta’, pefahi, ‘one who knows a Pitaka’, and, most important of all, pacanekayika, ‘one who knows the five Nikayas’: The term pefaki is dubious in sense; it might mean ‘one who knows the Pilakas’, whether two or more, but it is more probable that only one Pitaka is meant, and that in this period that name, unknown to the Canon, was applied to the five Nikayas, as indeed it is certainly applied in the work Petakopadesa, while Suttanta was specifically applicable to the dialogues. The date of these records, therefore, becomes of real importance; it may conceivably be the second century n.c., but it is quite possible that it should be placed a century later.” We have, therefore, moderately secure ground for thinking that in the two centuries after Asoka the Sutta Pitaka of the Pali Canon was coming into being, and in the same period we may place the redaction of the Vinaya Pitaka, in the composite form in which we have it, thus avoiding the absurdity of supposing that Asoka know these great collections and yet managed to avoid ever mentioning them, It is needless to say that there is nothing in Indian history to make us doubt this result; if Asoka’s empire was brief in duration, Buddhism went on developing and flourishing, receiving, it is clear, patronage from the Greek and Caka invaders until it received once more imperial patronage from the Kusiina Kaniska, probably at the close of the first century a.p. The date suggested is rather strengthened by the fact that under Kaniska there is evidence of literary activity in dealing with the seriptures of the Sarvistivadin school, which may, therefore, have been coming into form much in the same period as the texts which we have in the Pali Canon.*<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">13</a></sup> The evidence of the Chinese translations! as well os of the fragments in Sanskrit and various languages used in Central Asia, * which have been recently discovered, shows the existence of a series of texts, the Dirghdgama, the Madhyamdgamea, the Samyukfigame, the EXotlanigama, parallel with the four Pali Nikiyas, and of several texts, Sthaviragathi, Udana, Dharmapada, Satranipata, Vimdnavasiu, Buddhavaica, which are found in the fifth Pali Nikaya. There is also conclusive evidence of strong similarity in the Pratimoksn rules of the Vinaya, and we are justified in seeing the growth of a common tradition in India in the period immediately succeeding Asoka, which is preserved in varying purity in our texts.</p>
+<p>Within the Nikayas themselves it is impossible to establish any very definite chronological strata, The division is artificial: into long texts, called Suttas in a terminology which differs from the use of Brahmanical texta; middle sized texts; texts united by subject matter—understood very vaguely; and texts grounded on a numerical basis in accordance with the regrettable practice of Buddhism, late and early, to form groups of ideas on the basis of number. There is some ground for treating this last Nikaya as younger than the other three + but while the Sasmyutta Nikdya may be suspected of being late, it is impossible to assert 4 that the Digha is as a whole the oldest source of our knowledge of Buddhism. What is clear from the enormous amount of common material, both verse and prose, is that the Nikiiyas, as we have them, are redactions of floating material, in which old and new are commingled ; it is unnecessary to go further and postulate ona master mind for the redaction of each Nikaya*; the theory is open to the objection that it requires too much subjective judgement to discover<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">14</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">15</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">16</a></sup><sup id="fnref:p24-4"><a class="footnote-ref" href="#fn:p24-4">17</a></sup> the master mind, even measuring its mastery on the Buddhist standard of relevancy, The texts of the Nhuddaka Nikaya still less admit of reference to any one period ; they contain old matter and new, even within the limits of one and the same text. That we have in the Uidna or Itiouttaka the actual words of the Buddha is wholly implausible, and old as the Suttanipafa is reckoned, we find already the Buddha surrounded with an elaborate mythology. The Jalaka book is a strange conglomerate of old and new verses with new prose; some of its tales, as we know from Buddhist sculpture and a stray citation or. two, go back to the Asokan epoch or shortly after; as folk-lore its contents are often of undeniable age, but as Buddhist fables their antiquity is uncertain, The case of the Abhidhamma Pitaka is far worse than that of the Sutta and Vinaya Pilakas. These two texts know nothing of such a Pitaka; the division recognized is that of Dhamma, i.e. Sutta, and Vinaya with Matika, ‘lista’ as the third, the germ, doubtless, of the actual Abhidhamma.' None the less the most grandiose claims have been advanced for the Abhidhamma books, Mrs. Rhys Davids* claims that the Dhammasafigani is to be dated about 385 8. c., basing the assertion on the internal evidence of form and content as compared with the Nathavatihv (247 8, ¢.). Professor Walleser® denies the validity of the argument, but resorts to the view that the Dhammasaigani is the Dharmasazigraha of Cariputra among the northern Abhidhamma texts, and is referred to by Asoka as the Upatisa-pasine, Upatissa being the other name of Sariputta; the suggestion is impossible of credit, and it is certain that the Dharmasutigraha is wholly different from the Dhammasangani. A useful antidote to these extravagant estimates is afforded by Professor Rhys Davids’ who places the four Nikayas at the period assigned to the Dhammasangeni and brings that text down later than the late texts of the Kiuddaka Nikaya. He himself,” however, asserts that in the subjects of which it treats and its atyle the Mathdvattiu, the latest text of the Pitaka, accords perfectly with all we know or expect of Asokan India, but the assertion is idle and is unsupported by any evidence, On the -<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">18</a></sup> contrary the work shows the clearest signs, as Mrs, Rhys Davida' eandidly allows, of much addition, which has deprived it of coherence or order. The admission is necessary in view of the obvious confusion of the work, and it deprives of all point the only serious attack made on Minayeff's criticism of the traditional origin of the Kathdvatthw; the inclusion in the text of a heresy known to have been held by the Vetulyakas in the second century 4.p. in Ceylon and later does not prove that the work was only begun then, but it indicates that in all probability it was still open to additions in the second century a.p, and later, Moreover the theory that it is the latest of the Abhidhamma books is without foundation ; it ignores three of them, Diidfukatha, Puggalapaiifatti, and Yamaka, The scholastic character of these works suggests that they are divided by no small space from the other Pitakas, and are very possibly younger than the older portion of the Milindapafiha,* which refers to the Abhidhamma only in passages certainly Inte, The lateness of the Abhidhamma is confirmed also by the Ceylonese tradition itself. When it tells of the Great Couneil held by the heretical Vajjiputtakas, it says that they rejected the Abhidhamma books, along with the Patisambhida and the Niddesa and portions of the Jii/aka from the fifth Nikaya, and the Parivdra appendix of the Vinaya. Now it is not disputed that the Pafisambhidd and Niddesa, which are really commentaries or Abhidhamma, are late, that the Jataka is full of late matter, and that the Parivire is not original; weare confirmed, therefore, in the view that the Abhidhamma has no claim to the antiquity asserted for it, This is supported by the undeniable fact that, while the Sutta and Vinaya Pifakas have parallels in other schools, based ona common tradition, the Abhidharma of the Sarvastivadins, of which we now have information,’ utterly disagrees with the Pali Abhidhamma. As this Abhidhamma existed at the time of the Council of Kaniska, it is doubtless to it and not to the Pali Abhidhamma that we have to refer the term Trepitaka,’ which<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">19</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">20</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">21</a></sup> appears in an inscription of this time, and we are left to conjecture a date for the Pali Abhidhamma. All that can be said is that in the third century a.p. the Abhidhamma Pitaka seems to have been studied in Ceylon,’ and that in the commentators of the fifth century we find the Abhidhamma Pitaka treated as authoritative, as also in the late additions to the Milindapafiia, But we are without means of judging precisely at what date the cld Matikis were formed into our present texts, possibly after the Christian era. The place of the production of the Pali Canon is uncertain ; it comes to ua as that of the Vibhajjavidin school of the Mahfiyihira of Ceylon; and its connexion with Ceylon is recognized in Sanskrit texts, But that is not to say that the Pali Canon was redacted in Ceylon ; we need credit the Ceylonese tradition of the early conversion of the people to Buddhism as little as we do any other part of its legends. We may, therefore, treat the Canon as the work of an Indian school, and note the Ceylonese tradition recording its reduction to writing’ under Abhaya Vattagimani, perhaps at the close of the first century n.o,, as perhaps applicable to the two older Pitakas, though not necessarily in their present form in detail; certainly not in the case of the Jntaka book. It is a different question whelher the Ab/hidhamma Pifaka was a product of Ceylon ; there is nothing to prove its northern origin, and accordingly the matter must remain open, in view of our almost total ignorance of the facts on which a conclusion of value could be framed.</p>
+<p>Part of this ignorance arises from the uncertainty of the origin of Pali, the language of the Canon. One fatal objection to the orthodox theory, and to the attempts of recent authorities to defend it, is the fact that the language of the Canon is plainly and undeniably a post Asokan literary dialect, assuming much communication between the learned monks of different parts of India” Even if we parallel with the Sangitiparydya of the Sorvistividins ; this suggests that it was the Sarvistividin example which induced the Vibhajjavdding to develop aseparate Abhidharma. For other Abhidhamma matter in the Sutia Pitaka see MN. i, 200 ff.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">22</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">23</a></sup> assumed that the Canon was established by Asoka, we would have to ddmit that it has been radically altered in form, and it would be absurd to claim that the alteration in form had taken place without change of substance. The complexity and artificiality of the language as it stands are shown by the extraordinary diversity of the suggestions as to the vernacular which must lie at the basis of Pali, Oldenberg! found it in the region south of the Deeean; Rhys Davids,* on historical grounds, in Avanti; Franke,’ on linguistic considerations, in the tract whose centre was Ujjayint; while Grierson,’ accepting Windisch’s contention in favour of the Indian tradition which makes Magadht the basis of Pali, finds that Pali is the literary form of the Magadht language, the then Koine of India, as it was apoken and as it was used as a medium of literary instruction in the Taksagila University, the vernacular of Taksagila being Paigact Prakrit, whose home he places in the north-west though Konow ® locates it about the Vindhya region; or again it is held that Ardha-Magadhr underlies our Pali texts. The obvious deduction is that Pali came into being, such as we have it, by a slow and complex process oceupying some centuries, and variations of place.</p>
+<p>2, The Conelusions attainable</p>
+<p>Tf we adopt, as we must if not precluded by obligations of faith, the conclusion that the Pali Canon came into its present shape long after the death of the Buddha, the question presents itself whether any effective result can be achieved in selecting parts of the Canon as earlier and more authentic than othera The results attainable® in this regard are from our point of view of negligible importance; the fifth Nikiya contains miscellaneous Cf Grammont, Md. Léci, pp. 058 Rhys Davids (SBE. xxxvi. 209) suggests i eee origin of the Parivdra.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">24</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">25</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">26</a></sup><sup id="fnref:p28-4"><a class="footnote-ref" href="#fn:p28-4">27</a></sup><sup id="fnref:p28-5"><a class="footnote-ref" href="#fn:p28-5">28</a></sup> matter, some old in part at least, like the Suttanipata, Uddna, Thera- and Theri-githas, Dhammapada, and [tiewtiaka, some new like the Peta and Vimana-vatiiu, the Buddiavaise, Apadana, and Cariydpilaka; the Abhidhamma is clearly «a late and deliberate working over of the Dhamma in its technical aspect. But the bulk of the Sufta Pitaka and the Vinaya Pifaka represents the same stage of ideas; they may have been redacted contemporaneously, and any attempt to trace strata of diverse ages involves a determination on other grounds of what elements should be early and what should be late, On the theory of Buddhist rationalism, we ean decide that all the supernatural element is secondary, but we are faced with the insistent question whether we have any right thus to proceed. Granted that a preacher of a gospel of pure reason may be deified by some accident, it is at least certain that it is much more easy to deify an inspired seer who deems himself to be an embodiment of the divine, and that India in particular has been specially prone to accept as real such embodiments, If we reason a priori, and Iny aside our natural desire to modernize and to find reason prevailing in a barbarous age, we should rather expect to find that the Buddha was one who was indeed human, but who at the same time felt himself to be, and was regarded by his followers as, something far superior to humanity, a great divinity in the eyes of his followers, a deity even to those who were not of the chosen circle. The conclusion is doubtless embarrassing to rationalism, but, if we are content to seek historical truth, we must be prepared to shed our personal predilections and to accept the conclusion which evidence indicates. The ease for this view is greatly strengthened by the niture of the texts of the Pali Canon. The Vibhajyavadins were plainly prepared to rationalize as far as practicable ;! as opposed to other schools they minimize the supernatural element in Buddhism, and the salient fact is that even in the records of these would-be rationalists we find abundant proof that the orthodox and prevalent view of the Buddha made him far removed from ordinary humanity.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">29</a></sup> In the Mahapadana Suttanta' of the Digha Nikaya we have in the fullest and most eategorical form the declaration of the transcendental character of the Buddha, He is no mere mortal reformer, but a sage whose divine insight enables him to pierce back to the ninety-first Aeon ago when the Buddha Vipassin came to earth to be followed in the thirty-first Aeon by Sikhin and Vessabhu, and in this Aeon by Kakusandha, Kopaigamana,* and Kassapa, and finally by Gotama himself, Theirs is no mortal birth ; they descend in full consciousness amid surpassing radiance throughout the universe into their mother’s womb, in which they abide in happiness, completely visible to their mothers for ten months before birth. At birth gods receive them, streams of water fall to bathe them, they stride seven paces proclaiming their preeminence, the worlds are illuminated; their mothers bear them standing and without defilement, but die on the seventh day. The infants bear already the marvellous marks, thirty-two in number, which mark them out as Great Males, destined either to become Emperors of the World or Buddhas, the flat feet, the dustless skin, the long tongue, the mole between the eyebrows, and the turban-like protuberance on thehead. Each passes through the same stages of worldly life, of enlightenment, of teaching and attainment of Nirvana, No two Buddhas can coexist, and it is the privilege of the Buddha to extend his life to the full length of an Aeon; shame on Ananda who in heedlessness failed to accept the hint repeatedly pressed upon him by Gotama, and to beg his master to exercise this power, instead of passing away at the age of eighty, like 1 mere man.’ Gotama’s adversaries are much more than human ; the legend of the varied temptations by Mara,‘ the god of death or the desire which leads to death, is not to be explained away as metaphorical or the fruit of a poetic faney ; to the Buddha himself as to his followers we may easily believe the experience was as real as anything else in the world; does not our own age<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">30</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">31</a></sup> suffer from the puerilities of spiritualistic phenomena of far inferior order? The divine nature reveals itself again in the transfiguration of the Buddha's colour on the night in which he attains supreme insight and on that on which he passes away, and in the earthquakes which mark the various stages in a Buddha's career.' His powers include that of assuming diverse forms at pleasure; he can discourse to assemblies of nobles, Brahmins, householders, and wanderers and to the hosts of the Guardian Gods, the Thirty- Three Gods, of the Maras, and the Brahmas, and none of these can say Who indeed he was."| The Buddha is the first of beings, lord and controller of the whole world and those that are within it, Mira, Brahma, men and gods, ascetics and Brahmins,’ At his mere word the demon of the eclipse, Rahu, slinks away, releasing the moon which had appealed to the Buddha for safety." The great voice of the Buddha penetrates countless universes, and he rebukes the graceless Udayin when he mocks Ananda for the awe which this peculiarity in the master inspired.° The Milindapaiha® frankly styles him the sovereign god of gods (derdtideva), and the Canon makes a simple Arhant above the gods (atidevapatta). Significant is the Buddha's reply to the Brahmin Dona, who had viewed with amazement the thousand-spoked wheels which adorn the feet of the Blessed One, Questioned as to his identity he denies that he is god, or Gandharva or Yaksa’ or man; like a lotus born in the water which rears its head above the water and is no longer defiled by the water, he has left the world and its defilements, and isa Buddha." Gotama in fact neither has the appearance of 4 man, nor will he admit that he is a man. If he dies, he does so voluntarily, laying aside the possibility of prolonging his life; miracles mark his death and his funeral, and his relics form forthwith the object of eager veneration. The evidence might be accumulated, but it is sufficient to remark that there is nothing to set against it; the Pali Canon contains no hint that even the greatest of Buddhist rationalists 1 DN. ii, 104 (cf. SBB. iii, 293, n. 1): 109, * DN, ii. 100, 2 AN, ii, 23: SN. i. 67, ‘SN. f. 60. * ARK. 7. 227 £ questioned the supernatural character of the Buddha. The intellectual standard of the miliex in which the Digha Nibiya was compiled is sufficiently proved by the admission into the Canon of the Patika Suttanta, in which the Buddha appears as a magician of a trivial and vulgar kind! The Mahiisudassana and Cakkavattisthanida Suttantas among others indicate how full the minds of the Buddhists were with the legend of the sun god, and the solar disk is the obvious source of the later doctrine of the wheel of the law or norm; the concept of the Great Male reminds us of Narayana, who is identical, or identified, with Visnu,* and, more distantly, of the primeval male by whose dismemberment in sacrifice the gods crented the world." It is significant that the Jatilas, or fire-worshippers, were among those early converted, by the aid of a series of miracles of moderate interest ;* they had, it is clear, no fundamental difficulty in transferring their adoration to another form of divinity, but it is idle to suppose that they would have abandoned their faith for a cold rationalism. It was the age of the growth of the great gods, Civa and Visnu in their various forms, “and the Buddha's success was due to the fact that he either had claims to divinity, or his followers attributed it to him and won general acceptance for the view. It is conceivable that divinity was thrust upon him against his will, but every ground of probability supports the plain evidence of the texts that he himself had claims which necessarily conferred upon him a place as high as the rank of the greatest of gods, The Buddha treats Brahma, regarded as the highest of the gods, and all the hosts of heaven, with a cool supereiliousness which is explicable more easily on the ground of his conscious divinity than as an outcome of a rationalism, which certainly his disciples did not understand, Given the psychological conditions of the times, it would have been a miracle had the Buddha been capable of the rationalism imputed to him, and it is unhistorieal to neglect the clear<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">32</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">33</a></sup></p>
+<p>How far is it possible to ascribe to the Buddha the philosophical views which we find in the Sutta Pifaka? The elaborations of the Abhidhamma are obviously not his, but the Suttas themselves are far from presenting a single coherent doctrine. They exhibit many streams of thought, here and there welded into a fairly effective whole, but sometimes merely put together roughly without serious attempt at harmonization. We realize that the Buddhist doctrine as we have it has passed through a long period of development,' and the Canon represents a compromise of contending views ; the eight Jhanas, for instance, are compounded of two sets, diverse in origin and in moral tone? Yet there are certain features of Buddhism which are so emphatically presented in the Sutfa Pitaka and later as to impress upon us the view that they represent the views of the great sage himself." He believed, we cannot doubt, in the reality of what the vulgar called metempsychosis, but which he transformed to suit another belief, the non-existence of a substantial permanent soul such as that accepted by the teachers of the Upanisads. He held, as did the thinkers of the Upanisads, a faith in the mysterious power of the act which automatically determined man's life from moment to moment, without divine intervention. He believed, much more decidedly than did the thinkers of the Upanisads, that life in whatever form was a striving which inevitably involved pain, but release from it he found, not in the realization of the unity of the self and the absolute, the doctrine of the Upanisads, but in the appreciation of the truth of pain, its causation, its cessation, and the means of attaining freedom from it, The path to this freedom lay neither in asceticism or in worldly striving, but in a middle way, involving self culture, the restraint of the passions, and the practice of intense meditation. On the positive content, if any, of the state attained by these means the master must have been silent, whatever his personal view; for the texts present us with abundant evidence to this effect and his reticence harmonizes well with the other assured fact that he declined himself to engage in, or permit ' Cf, Franke, ZDMG. Ixiii. 1 ff; Ixix. 455 i: DN., pp. ix, &amp;; Wor. xxix, LH ff,<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">34</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">35</a></sup> to others, speculations on metaphysical questions, which did mot tend directly to the welfare of the individual seeking truth. He was, we may be assured, dogmatic in his utterances ; his insight enabled him, with the aid of his power to recollect the past, to explain the structure of reality to his disciples in such measure as was profitable for their salvation. Doubtless it was this consciousness of insight and memory which impressed on the Buddha himself and on his disciples the conception that he was far above humanity ; this is the simple psychological explanation of a claim which seems more bizarre and unreal to the western world than it ever has seemed in India. The popular appeal of his teaching lay doubtless largely in this fact ; the disciples were not compelled to change their mentality, but only to accept a new object of reverence, and to follow in some measure the dictates of a new creed, on the whole sane and free from the excess of asceticism which has always had attractions for Indian opinion. Hence we may explain the permanence of the fraternity which he founded, in comparison with the evanescence of most of the other groups, formed by teachers who, to judge from the Buddhist texts, made no claim whatever to more than normal humanity. It is characteristic of the Indian thought of the period that the other contemporary movement which succeeded in maintaining itself was Jainism, whose founder likewise had claims to supernatural nature. But, while we may accept these broad outlines as representing with approximate truth, on the strength of the available evidence, the teachings of the Buddha, it is clearly impossible with the materials at our disposal to develop in detail his position, or to consider how he strove to combine views, far from according, at leust when closely probed. We can follow in many points the disputes of the schools, but it is impossible to say how far in each aspect they represent the opinions of the master. The point is important, when we recognize how late our texts really are, as contrasted with the view that they are authoritative for the century after Buddhism,’ when they would probably represent the teachings of the Buddha himself.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">36</a></sup></p>
+<p>Moreover, it must be added, that a certain doubt still exists, not indeed as to the historical existence of the Buddha,' but as to his date. The normally accepted date, placing his death in the decade 487-77 n.¢., depends on a correction of the Sinhalese tradition, which strictly interpreted would give rather the date 544-2 p. c for the Parinirvina of the Blessed One? A singularly unhappy attempt has, indeed, recently been made to resuscitate the traditional date, based on the absurd suggestion that there exist actual portrait statues of the Caicunaga dynasty and an implausible interpretation of an inscription of Kharavela of Kalifiga.® But a more serious difficulty inevitably suggests itself: to what extent can we trust the tradition of the Pali Canon which makes the Buddha contemporaneous with Ajatasattu, apart from the question of the true date of that monarch? Is it not possible that the synehronism is fictitious, a view which would rid us of the unpleasant spectacle of the Buddha conversing amicably with a parricide? We have, of course in the Upanisads the name of Yajhavalkya associated with that of Janaka of Videha, and no one probably would care to insist on the contemporaneity. We have, moreover, some positive evidence of confusion in the records, for the history of Jainism renders it probable that Mahavira died in 468 B.c.,4 that is, after the death of the Buddha, while the Canon is absolutely clear in asserting that Mahavtra died in the Buddha's lifetime. This is one of many inconsistencies and errors in the canonical statements," and there is thus justification for the doubt expressed by inquirers so different as Franke and de la Vallée Poussin as to the date of the Buddha, though the ease against the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">37</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">38</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">39</a></sup><sup id="fnref:p35-4"><a class="footnote-ref" href="#fn:p35-4">40</a></sup><sup id="fnref:p35-5"><a class="footnote-ref" href="#fn:p35-5">41</a></sup><sup id="fnref:p35-6"><a class="footnote-ref" href="#fn:p35-6">42</a></sup><sup id="fnref:p35-7"><a class="footnote-ref" href="#fn:p35-7">43</a></sup></p>
+<p><em>Scan pages 16–35 of the <a href="https://archive.org/details/in.gov.ignca.19644">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p17-1">
+<p>Mrs. Rhys Davids, Buddhism, p59. Atruo Buddhist (Aung, Compendia, pp. 283-5) follows authority, not reason, ? But see Poussin, Nirrina, p. 168,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Cf. Mra. Rhys Davids, Mudd, Peych., p. 21: [Skt.] 1903, p. 500+; Com. peicion, p. 278.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>Rhys Davids, [Skt.] ii, 88, 160, 168; ef, Poussin, [Skt.] 1002, ii, 250,&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>See Keith, Jndion Mythology, pp. 128 f., 187 Mf. ? Winternitz, Ind, Bit, ii, 357 ff. Walleser’s views [Skt.] pp. 16 f,) are Bravely affected by his erroneous identification of the Pali and Northern Abhidharnia texts.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See Minayell, Recherches eur te Howsdhinne, cha, fi. and iii; Kern, tnd, Busddh,, pp. [Skt.] Franke, [Skt.] 1908, pp. 1 ff; Poussin, 1A, xxxvil. 2 (,; contra Ohouherg, VP. pp. xxv i; 2DMG, ii. 618 if.; of. Smith, [Skt.] 1901, pp. HO i; Marth, [Skt.] alii. 74, See also Franke, [Skt.] pp. xii. Mm&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Cf Franke, [Skt.] xxi. 203 1; Smith, LA. xxxii, O66 ff&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Winternitz, Ind, (att. ii, 18; D. Kosambi, TA. xli. 87 f+ Smith, Asolo? p. 157; [Skt.] 1915, p. 905; TA. xlviil. 8 Pe] B ‘Mra, Rhys Davids, Pointe of Controrersy, tp. xxx Mf Contrast Poussin, Korddhiome (1898), p. 66, mn. 4,&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Smith, op, cit., pp. 65, 217; but see Fleet, [Skt.] 1010, p, 438, *JRAS. 1901, pp. 443 ff. Giciger's defence of the Ceylonese resords [Skt.] Ixiii, 410 1.) is ineffective ; see Franke, [Skt.] pp. xliv. [Skt.] There is not the slightest evidence that they ever rested on any ancient tradition and they abound in admitted absurdities.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Kern, Budtdh,, ii, 352: Walleser, [Skt.] pp. 238. To Sariputta, he it noted, tradition ascribes now. 23 and 4 of the Digha, which are in effect Abhidhamma texts; m0 [Skt.] iv, 1957&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Marshall, Guide &amp; Sinchi, p, 137.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>Waddell, Proce. [Skt.] 1500, p. 70. See Barth, [Skt.] xlii. 73,&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>SEE. IL. ix, x.; still maintained in [Skt.] IV, vil. f, despite the new facts,&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Wintornite, Fad, Liv, ii. 140, Lit. TEL ii. 98 : [Skt.] xl! BS f: TA, xxi. 295 f.; [Skt.] IL xii. f. ee omy dating of Waddell [Skt.] 1914, Dp. 138: ff.) ia incorrect ; ef, F, i f. ae Lévi, Tung Poo, MOT, pp. WA; [Skt.] HO, pp. 1017 M@; [Skt.] 1014,&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>See Anesaki, Trans. As. Soc. Japan, xxxv. (1908.) ? See references in Winternitz, Ind. Litt, ii. 186 £, 874; A. F. R. Hoernlo, Monuscrip! Kemains of Buddhist Liferahers (1916,)&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Cf. Lévi, Les Saintes Eoriturts du Bowddhiome (1909); [Skt.] 1918, ii, 495 i. Oldenberg, [Skt.] 10912, Sel ff. The relative priority of Finaya and Sutta Filakas is uncertain; ef. Kern, Ind. Buddh., p, 2; Winternitz, Fd. Litt, ti. 17; Franke, [Skt.] 1908, pp. 8 1, 68 @ ; [Skt.] iii, 75 £.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>Winternitz, Ind. Litt, ii, 60, 265, * Franke, [Skt.] Ixix, 456,&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-4">
+<p>Franke, [Skt.] Ixviii. 478 M.; [Skt.] xxix. 14 M@ for the Majjhima; Festechrift Windisch, pp. [Skt.] on the Sutinnipita ; [Skt.] pp. iv. ff&#160;<a class="footnote-backref" href="#fnref:p24-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Geiger, PD., pp, 118 f. 1 Paych. Ethics, pp. xvill, f, [Skt.] pp. 20 ff. * CHI. i. 197, * [Skt.] IT. xi.; [Skt.] i. 1M,&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Ports Aoorterkll xrxi; ef. Poussin, ERE, iv. 184.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>Earth, [Skt.] xiii,&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>Takakusu, [Skt.] 194-5, pp. 67 [Skt.] A Dharmagupta Abhidharma also existed. [Skt.] 1916, ii, 20, 38, “EI. viii. 176. It tsimportant to note that [Skt.] no. 83, Safigitl Suttanta, is&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Hardy, Eastern Monachism, pp. 156,&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>This record is not favourable to the theory that Pitakn moans box for [Skt.] (Bihler, Jind, dlph., pp. [Skt.] Cf [Skt.] xxxv. 24, n. 1. &gt; See Lavi, [Skt.] 1918, fi. 496 ff. (Geiger’s reply (Fili, pp. 1 if.) is ineffective.)&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>WP., p. liv. 1 [Skt.] i. 187; of. Buddhist India, pp. 140i,&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>PAN und Sanskrif, p. 138.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>Bhandarkar Commem, Essays, pp. 117 1; Windisch, Actes du [Skt.] Congréa Tnternational dea Orienfaliates, 1.277. But see SEA, 1913, pp. 1003 if.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-4">
+<p>-ZDMG. Ixiv. 114 @. Paicict is altributed to the Sthaviras by Wassilieff, Bouddhiome, p. 268; of. Lacdte, Hrhatkathd p. 44.&#160;<a class="footnote-backref" href="#fnref:p28-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-5">
+<p>See references in Winternitz, Ind. Lit, il. 61, 58, 805: Rhys Davids, Butith, Eael,, pp. 1S if,&#160;<a class="footnote-backref" href="#fnref:p28-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Cf, Barth, [Skt.] sli. 67; Poussin, Bowddhisme, Enules et Mattrinx (1899), Pp. 42; Bouddiinme, pp. 216 1; of. ERR. i, 95, } Waddell's reading, Mahipadhina, i.e, Buddha as supreme being [Skt.] 1914, p, 674), is implausible. ? His human reality is not proved by Asoka's reference, Smith, Asoka, p. Sa.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>[Skt.] ii. 115 ff.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Windisch, Mira tnd Boldha; Burlingame, HOS, xxviii, [Skt.] “pp. 351; [Skt.] xxxvi. 405, n. 1. T He ia no styled ; MIN, i, 886, "AN, il. 873 Korn, Ind. Buddh,, p. Gi: testimony of the Canon of the least supernaturalist of all the schools,&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>[Skt.] iv, If. 1 Hopkins, Epic Mythotogy, pp. 2G, B08. RV. x. ), 'MV.i.16 0, The Ajivakas, once counted as adorers of Nariyana, cannet ) be reckoned: Bhandarkar, LA. xi, 256 if&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The scant mention of either (Venhuin [Skt.] ii, 259; SN. 1. 62; Siva, i, 55) is ne proof to the contrary.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>See below, ch. vi, [Skt.] 2.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>Poussin, Houdadhiane, ch. i; Beeckh, Auddhianus, i, 100 if.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Sostill Rhys Davids, CHI. i, [Skt.] On the illiteracy of early Buddhism, seo Windisch, [Skt.] pp. 2 [Skt.] Oldenberg, [Skt.] 1017, pp. 143 ff. traditional date is insufficient to justify its rejection out and out?&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Cf Franke, [Skt.] Ixix. 456; Poussin, Bowddhisme, p. 47, 0, 2.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>See o.g. Floot, [Skt.] 1912, pp, 239 ff, Rhys Davide (CHI. p, 172) shows prodent reserve,&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>Jayaswal, [Skt.] iv. 304 A; v. 88 fT } see. R. Chanda, LA. xlvill. 25 if.; l4 f.; B.C. Majumdar, ibid., 29 ff; 197 f.; K. 8, Sankara Alyar, TA. xlix, 48 M7.&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-4">
+<p>See Charpentier, TA. xl. 118 f, 125 £, 167 f.; CHI. i, 156; Jacobi, [Skt.] XLV. xiii. ff,&#160;<a class="footnote-backref" href="#fnref:p35-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-5">
+<p>[Skt.] iil, 117, 200 f.; MN. ii, 249 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p35-5" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-6">
+<p>Admitted ovin by so convinood a believer aa Winternitz, fuel, Litt, ii, 00, Of Barth, [Skt.] xlii, 77: Franke, [Skt.] xxiv, 1 ff; [Skt.] Ixili, 3 i,&#160;<a class="footnote-backref" href="#fnref:p35-6" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-7">
+<p>The alleged relies of the Baddha in the Piprahvi Stopa and ina casket of Kaniska (seo ref. in Franke, [Skt.] p, O04, n. 2; [Skt.] 1900, pp. 1056 ff.) do not help to establish either his date or reality, for the invention of relics fa world-wide.&#160;<a class="footnote-backref" href="#fnref:p35-7" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-ii-the-sources-and-limits-of-knowledge.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER II: THE SOURCES AND LIMITS OF KNOWLEDGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER II: THE SOURCES AND LIMITS OF KNOWLEDGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

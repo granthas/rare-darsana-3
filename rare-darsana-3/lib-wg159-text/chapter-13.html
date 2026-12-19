@@ -1,0 +1,515 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg159-text/chapter-13.html">
+<link rel="prev" href="chapter-12.html">
+<link rel="next" href="chapter-14.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. सेवातत्त्व - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1935 Tatva Vichar Ishwar Tantra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रसंख्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. तत्त्वविचार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. श्रीकृष्णभक्ति-रस-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. श्रीरामतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. श्रीशिवतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. श्रीशक्ति-उपासना-तत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. योगतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. नाममहिमातत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भक्तभावतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भगवद्भजनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. साधनतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-13.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. सेवातत्त्व
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 सेवातत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. सुखदुःखतत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शरणागतितत्त्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. कर्मतत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 सेवातत्त्व
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11">Chapter 11: सेवातत्त्व<a class="headerlink" href="#chapter-11" title="Permanent link">&para;</a></h1>
+<h2 id="111">11.1 सेवातत्त्व<a class="headerlink" href="#111" title="Permanent link">&para;</a></h2>
+<p>मेवातरव</p>
+<p>808</p>
+<p>त्या ही मुन्दर गाव है । सूत्रों अनन्य भक्तकी यही पहचान हैं। अतएव मनुष्यमात्रकों सचा लेवक वननेका यह करना<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">1</a></sup></p>
+<p>तन्वविचार 8.92 तुल्रसीदासजीने जैसा संतके हृदयका वर्णन किया है, सच्चे सेवक- का हृदय भी वैसा ही होता है--- संतहृदय नवनीतस्रमाना । कहा कविन, पै कहा न जाना ॥ निज परिताप द्रवइ नवनीता । संत द्रवइ पर ताप पुनीता ॥</p>
+<p>( श्रीराम॰ उत्तर॰ )</p>
+<p>सेवासे क्या लाभ है ?</p>
+<p>कहा जाता है कि सेवा करनेसे अन्तःकरण ख़ुद्ध होता है। अन्तःकरण शुद्ध होनेका अर्थ है सेवामावसे और सेवाकार्यसे अन्तःकरणमें दिनोंदिन उत्तरोत्तर दया, निष्कपटता, प्रेम, उदारता, सरलता, निर्मीकता, तेज, त्याग, उत्साह आदिकी वृद्धि तथा पाप, पक्षपात, खार्थ, निर्दयता, छल, निन्दा, भय, आलस्य, प्रमाद, लोभ, मोह आदिका नाश होना । यही अन्तःकरणकी ञ्चद्धि है । किस प्रकारसे उपर्युक्त सद्गुणोंकी प्राप्ति तथा दुर्गुणोंका नाश होता है, इसका स्पष्टीकरण विस्तारभयसे यहाँ नहीं किया जाता है; पाठक खयं ही विचार लें।</p>
+<p>साधारणतः लोग सेवाका अर्थ केवल दूसरोंको भोजन या वस्न देना, रहनेको स्थान देना, द्रव्य देना या ग्रुश्रूषा करना इत्यादि समझते हैं। यद्यपि ये समी सेवाके कार्य हैं, तथापि सेवा- के अनेक परदे हैं जो समझनेयोग्य हैं। उनका स्पष्टीकरण अपनी बुद्धिके अनुसार पाठकोंके सम्मुख उपस्थित किया जाता है।</p>
+<p>सची सेवा</p>
+<p>संक्षेपमें कहा जा सकता है कि जिस कार्यको करनेसे दोनोंका ( अर्थात् जिसकी सेवा की जाय उसका तथा सेवकका )</p>
+<p>सेवातन्व</p>
+<p>803 हित हो और उन्हें सुख मिले और जिसमें किसी प्रकारके खार्थ- की गन्ध भी न हो तथा जिसमें कोई हेतु या अभिमान न हो, वहीं सची सेवा है। सेवाकी ऐसी व्याख्या क्यों की जाती है ? वात यह है कि जिसकी सेवा की जाती है उसको उससे सुख न मिले वल्कि दुःख होता हो तो वह सेवा नहीं कही जा सकती, उसे तो पीडा पहुँचाना ही कहना ठीक होगा । इसी प्रकार जो सेवा सेवक कष्ट सहता हुआ दुःखपूर्वक करता है वह सेवा भी प्रशंसनीय नहीं होती, क्योंकि ऐसी अवस्थामें सेवक किसी भी कारणसे वाच्य होकर विना प्रेमके सेवा करता है। यदि वह प्रेमप्रवंक सेवा करता तो देखनेवाले दूसरेकी दृष्टिमें प्राणान्तक कष्ट- को सहते हुए भी वह खयं किछिन्मात्र भी दुःखका अनुभव न करता, वल्कि परमानन्दको ही प्राप्त होता तथा सेवाके हित प्राण- का भी वरिदान करनेमें अपना अहोभाग्य समझता । इस विषयमें एक आख्यायिका शास्त्रोंमें आती है----</p>
+<p>राजा रन्तिदेव विख्यात दानी थे। वे सदा दानमें अपना धन देते रहते थे । वे इतने बड़े दानी थे कि खयं भूखों रहकर भी पासके अन्नको भूखेको दे डालनेमें तनिक भी नहीं हिचकिचाते थे। एक बार दान करते-करते राजा रन्तिदेवने अपना सब धन दानमें दे डाला और आप परिवारसहित मूखों मरने लगे । इस प्रकार अड़तालीस दिन व्यतीत हो गये, भूख-प्याससे उनका<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">2</a></sup> आ पहुँचा । राजाने प्रीतिपूर्वक उसे मोजन कराया और वचे हुए अननो अपने परिवारमें वॉटकर वे अपने हिस्सेका अन मोजन करनेके लिये बैठे । इतनेहीमें एक भूखा शृद्ध अतिथि आ गया । राजाने अपने हिस्सेसे उसे मोजन कराया और वह तृप्त होकर चला गया । इसके पश्चात् एक दूसरा अतिथि बहुत-से कुत्तोंको साथ ळेकर आया और वोला—‘हे राजा, मैं और मेरे कुत्ते भूखे हैं, कुछ खानेको दीजिये ।' राजाने वचा हुआ अन्न उसे सम्मान- प्रवेक देकर प्रणाम किया । अत्र राजाके पास केवल जलमात्र वच रहा, वह उसे पीकर अपनी प्यास वुझाना ही चाहते थे कि इतने- में एक चाण्डाल वहाँ आ पहुँचा और गिड़गिड़ाकर कहने लगा कि ‘महाराज ! मैं वहुत ही थका-माँदा हूँ, मुझे पीनेके लिये थोड़ा- सा जल दोजिये।'</p>
+<p>इस दीनतापूर्ण वचनको सुनकर राजाने वह वचा हुआ जल भी उसको पिटा दिया और भगवान्से यह प्रार्थना की----</p>
+<p>न कामयेऽहं गतिमीइवरात्परा-</p>
+<p>मष्टदिंयुक्तामपुनर्भवं</p>
+<p>प्रपद्येऽखिलदेहमाजा-</p>
+<p>आर्तिं</p>
+<p>मन्तःस्थितो येन भवन्त्यद्वःखाः॥</p>
+<p>(माग० ९।२१।१२)</p>
+<p>अर्थात् ‘मैं परमेश्वरके निकट अणिमादि अप्ट सिद्धियोंसे युक्त गति अथवा मुक्तिको कामना नहीं करता । मेरी यही प्रार्थना है कि मैं ही सत्र प्राणियोंके अन्तःकरणमें स्थित होकर दुःख भोग करूँ जिनसे उनका दुःख दूर हो जाय।’ इसके वाद राजाको त्रिभुवनपति भगवानूने अपना दिव्य दर्शन दिया । भगवान् ही इस प्रकार विभिन्न रूप धारणकर रन्तिदेवकी परीक्षा कर रहे थे। उस प्रकार सचा सेवक सेवामें कप्ट नहीं मानता, बल्कि जितनी ही अधिक कप्टप्रद सेवा होती है उतना ही अधिक वह अपनेको धन्य समझता है।</p>
+<p>जो सेवा स्वार्थसे की जाती है वह सची सेवा नहीं है, क्योंकि खार्थसे सेवा करनेवाला जहाँ खार्थ नहीं देखता वहाँ सेवा- में तत्पर नहीं होता और खार्थ सिद्ध हो जानेके वाद उसका सेवाभाव भी नहीं रहता । ये हमारे सम्बन्धी, कुटुम्बी हैं, या साध-महात्मा हैं, अधवा ये काम पड़नेपर हमारी सहायता कर सकते हैं, इस प्रकारके हेतु भी सेवामें प्रशंसनीय नहीं हैं। इस प्रकार- को सेवा संकुचित होती है। इसे निर्विशेष अहैतुकी सेवा नहीं कह सकते।</p>
+<p>सेवकके हृदयमें सेवाके उपरान्त यदि यह भाव उत्पन्न हो कि मैंने अमुककी सेवा की है अथवा उपकार किया है तो इस प्रकारका अभिमान सेवाको तुच्छ वना देता है। भक्त नरसोजी महाराज कहते हैं---</p>
+<p>वैष्णवजन तो तेने कहिये जे पीड़ पराई जाणे रे।</p>
+<p>परदःखेउपकारकरे, तीये मन अभिमान न आणे रे॥</p>
+<p>सचा सेवक सेवा करके अपनेको उपकृत मानता है और जिसकी सेवा करता है उसको उपकारक मानता है । सेवाकार्यमें भी भाव ही प्रधान है । सेवककी मावना जितनी ही ऊँचो होगी,</p>
+<p>तच्वविचार 308 सेवा भी उतनी ही उच्च कोटिकी समझी जायगी । यों तो संसारमें वेतनभोगी सेवक अनेक प्रकारकी छोटी-वडी सेवा करते हैं. पर उससे उनके हृदयमें उपर्युक्त दिव्य गुणोंका आविर्माव नहीं होता और न उन्हें परमानन्दनी प्राप्ति ही होती है। सच्चे सेवकर्मा निम्न- लिखित विशेषताएँ हैं----</p>
+<p>१-वह अपनेको कभी खामी नहीं मानता ।</p>
+<p>२-- वह जीवमात्रकी सेवा करना अपना कर्तव्य समझता है ।</p>
+<p>3-सेवा करके पश्चात्ताप नहीं करता ।</p>
+<p>४-सेवा करके दुखी नहीं होता ।</p>
+<p>५-सेवा करके अभिमान नहीं करता ।</p>
+<p>६-सेवा करके वदटेमें कुछ भी नहीं चाहता ।</p>
+<p>सेवामें जितना ही अधिक त्याग होता है, सेवा भी उतनी ही अधिक मृल्यवान् होती हैं। किसीको प्रसन्न करनेके लिये जो सेवा होती है वह तो दिखौआ, नकली सेवा है।</p>
+<p>सेवा किसकी करनी चाहिये</p>
+<p>जो किसी प्रकारसे आर्त्त या दुखी हैं, जिन्हें सहायता या सेवाकी आवश्यकता है, अयवा जो सेवा करनेसे असन्तुष्ट नहीं होते उनकी सेवा अवस्य ही करनी चाहिये। जो सेवा कराना</p>
+<p>नहीं चाहते पर सेवा करनेपर प्रसन्नता या अप्रसन्नता भी नहीं</p>
+<p>प्रकट करते उनकी भी सेवा करनी चाहिये ! पर जो सेवा नहीं</p>
+<p>कराना चाहता और वलात् की हुई सेवासे असन्तुष्ट होता है, वहाँ</p>
+<p>सेवातन्व</p>
+<p>81919 उसकी आज्ञाका पालन करनाही सेवा है। क्योंकि वह आदर्श पुरुष होता है, उसका व्यवहार जगत्के लिये शिक्षाप्रद और अनुकरणीय होता है, उसे आदर्शसे हटानेका प्रयत्न करना अनुचित है। सेवक और सेन्यमें भाव-विलक्षणताके कारण कमी-कभी ऐसा होता है कि सेन्य ही सेवककी कोटिमें आ जाता है और सेवक सेव्य वन जाता है। जैसे कोई सत्पुरुप, जो सेवा कराना नहीं चाहता और खयं सेवा करना अपना कर्त्तव्य समझता है, जो सेवाके रहस्यको अच्छी तरहसे जानता है और अपने आवश्यक कार्योको खयं ही करता है, उससे यदि कोई सेवक सेवा करानेके लिये विशेष आग्रह या हठ करे और सेवा न करानेसे इसके दिल्में दुःख हो तो (यद्यपि इस प्रकारका दुःख होना सर्वथा अनुचित है) ऐसी स्थितिमें केवल सेवककी प्रसनताके लिये ही अनिच्छासे उसकी सेवाको अंगी- कार करना सेन्यको सच्चे सेवककी कोटिमें छा देता है क्योंकि इसमें अन्यके सुखके लिये वह अपने सुखका त्याग करता है। ऐसे उदाहरणोंमें सेवक भी तत्त्वतः सेव्य वन जाता है क्योंकि वह अपनी प्रसन्नताके लिये ही आग्रहवश सेवा करता है । यही भाव- वैचित्र्य है !</p>
+<p>શ્ર</p>
+<p>#1000</p>
+<p>सर्वं परवशं दुःखं सर्वमात्मवर्शं सुखस् । (मनु० ४। १६०)</p>
+<p>ट-पतंगादिसे टेकर देवतातक जगत्के समस्त जीवसुख-दुःखके उल्झनोंमें फँसे हुए हैं। जिधर देखिये</p>
+<p>उधर ही सभी इसी चक्रमें अमित हैं कि हमें सुख</p>
+<p>मिलें, हम सुखी होवें, हमें दुःख न मिलें, दुःखोंसे</p>
+<p>हमारा विल्कुल छुटकारा हो जाय। परन्तु फल यह</p>
+<p>हो रहा है कि सुख तो मिल्ता नहीं है, उलटें लोग दुःख-ही-दुःखके समुद्रमें गोते खा रहे हैं । यह वड़ा ही आश्चर्यमय खेळ है कि जिसे हम सुख समझते हैं और सुखरूप जानकर अपनाते हैं वही फिर दुःखकी म्रिं दिखलायी देने लगता है। हा ! मन्दभाग्य जीव ! इस मृगतृष्णामें पड़कर तैंने वहुत समय त्रिता दिया, पर तुझे सचे सुखकी बूँद भी न मिली । गोखामीजीने सच कहा है-</p>
+<p>ऐसेहि जनम समूह सिराने।</p>
+<p>प्राननाथ रघुनाथ-से प्रभु तजि सेवत चरन विराने ॥</p>
+<p>सख-हित कोटि उपाय निरंतर करत न पाँय पिराने।</p>
+<p>सदा मलीन पंथके मल ज्यों कवहुँ न हृदय थिराने ॥</p>
+<p>यह दीनता दूरि करिवेको अमित जतन उर आने।</p>
+<p>तुलसी चित-चिंता न मिटै विनु चिंतामनि पहिचाने॥</p>
+<p>(विनयपत्रिका)</p>
+<p>सांसारिक जीवन सुख और दुःख इन दो वस्तुओंके अन्दर ही सीमाबद्ध हो रहा है। हमारे सम्पूर्ण उद्योग, परिश्रम या किया- का परिणाम स्वेच्छासे या अनिच्छासे जो कुछ भी होता है उसको</p>
+<p><em>Scan pages 176–183 of the <a href="https://archive.org/details/wg159">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p176-1">
+<p>भाहिये । प्रायः हमन्त्रेन सेक्वक स्थानने खामी वननेको ही उत्सुक रहते हैं, नयोंकि हमारी चाह ही ऐसी होती है। 'सब खोग हमें आराम पहुँचायें, एम खुर्या वर्न रहें, दूसरोंके दुःखकी हमें कुछ में परवा नहीं: सब हमारी सेवा करें, हम किसीकी सेवा करना नहीं चाहते; जगतमें सब भौग हमारे हिये ही बने हैं और सारा संसार हमारे लिये ही हैं; पर हम किसीके लिये नहीं हैं।' यही खामीपनचे, भाव हैं। सन्चे सेवकके भाव इससे बिल्कुछ भिन्न होते हैं, वह किसीसे कभी सेवा करानेका भाव खममें भी नहीं रखता । बलात्कार यदि कोई उसकी सेवा करे तो इससे उसे व्यथा होती है. पर वह खयं अन्यकी सेवा करके आनन्दका अनुमव करता है। ऐसे सेवकको सेवा करनेमें चाहे कितने ही कष्टोंका सामना क्यों न करना पड़े, सेवाके हेतु प्राणविसर्जन ही क्यों न करना पडे: फिर भी उसे लेशमात्र भी कष्ट नहीं होता, वल्कि आनन्द-डी-आनन्द होता है। इस प्रकारकी सेवा वह निर्विशेषभाव- से करता है । तात्पर्य यह है कि सेवा करते समय, ‘अमुक हमारे सम्त्रन्वी हैं, प्रेमी हैं; अमुक व्यक्ति वनी है, साध-महात्मा है' इत्यादि हेतु उसके सामने नहीं होते । मनुष्यसेवाकी तो वात ही क्या, वह तो पशु-पक्षी आदिकी मी सेवा करके अपनेको धन्य मानता है। उसका हृदय सदा दयासे पूर्ण होता है। किसीका दुःख उससे सहन नहीं होता, अपनी शक्तिके अनुसार वह सदा दूसरोंके दुःख दूर करनेमें यह्नशोळ रहता है । पूज्यपाद गोखामी&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>शरीर अवसन्न हो गया, परन्तु उनके हृदयकी प्रसन्नतामें कोई कमी न आयी । उनचासवें दिन राजाको कुछ मोजनकी सामग्री मिली । वे भोजनकी तैयारी कर ही रहे थे कि एक भूखा ब्राह्मण अतिथि&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-12.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. साधनतत्त्व">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. साधनतत्त्व
+</div>
+</div>
+</a>
+<a href="chapter-14.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. सुखदुःखतत्त्व">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. सुखदुःखतत्त्व
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

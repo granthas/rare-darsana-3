@@ -1,0 +1,421 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-ernet-dli-2015-483477-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>भूमिका - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sankhya Tatva Manorama (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सांख्य तत्त्व मनोरमा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+भूमिका
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ततोय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपसंहार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+सन्दर्भ प्रन्थसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">भूमिका<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">भूमिका<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>प्राचीन वैदिक साहित्य तथा उपनिषदों में सांख्य के भावी अव्यक्त का संकेत मिलता है । इससे यह बात सुस्पष्ट हो जाती है कि विकसित तथा व्यवस्थित सांख्य दर्शन की पृष्ठभूमि में विद्यमान विचार, जिससे उसका भावी स्वरूप निर्धारित हुआ, अत्यन्त प्राचीन है। परवर्ती उपनिषद् तो सांख्य से भली-भाँति परिचित है ही; मनुस्मृति, महाभारत, पुराण आदि में इस दर्शन की बड़ी प्रतिष्ठा है। सांख्यकारिका एक महान् ग्रन्थ है और आधुनिक विज्ञान के सन्दर्भ में इसकी बड़ी महत्ता है । यही कारण है कि अध्ययन के समय ही हमारा विशेष झुकाव सांख्य दर्शन की ओर रहा । हमें यह बात बराबर खटकती रही कि जिस परमर्षि कपिल के आप्तज्ञान की प्रशंसा श्रुति कर रही है, पुराणों में जिन्हें साक्षात् विष्णु का अवतार कहा गया है; उसके कथन में इतनी असंगतियाँ कहाँ से आयी ? इसी भावना से हमने शोध का विषय ‘सांख्य का द्वैतवाद’ चुना और उस पर पी-एच० डी० की उपाधि प्राप्त की ।</p>
+<p>हम अपने शोध कार्य से इस निष्कर्ष पर पहुँचे कि सांख्य के सही स्वरूप को अब तक प्रस्तुत नहीं किया गया है । इसका कारण यह है कि सांख्य के आधार ग्रन्थ ‘सांख्यकारिका’ की अब तक जो टीकाएँ लिखी गई हैं, वे कारिकाकार की मूल भावना के अनुकूल एवं युक्ति संगत नहीं हैं । यही सोचकर हमने सांख्यकारिका की हिन्दी व्याख्या लिखने का संकल्प किया। सांख्य तत्त्व ज्ञान के लिए प्रवृत्त हुआ है । सांख्य की तत्त्व मीमांसा पर अब तक जो विचार प्रस्तुत किये गये थे, वे अस्पष्ट एवं भ्रामक थे । तत्त्व और प्रमेय के सूक्ष्म भेद के रहस्य पर अब तक कोई नूतन प्रकाश नहीं पड़ा था और उसी रूप में सांख्य का अध्ययन एवं अध्यापन सहस्रों वर्षों से चला रहा है । सांख्यकारिका में कारिकाएँ मोती की लड़ियों की भांति पिरोई गई हैं, और इस दर्शन की सुन्दर, स्पष्ट, निश्चयात्मक एवं मनोरम झाँकी प्रस्तुत करती हैं। इसलिए हमने इस ग्रन्थ का नाम ‘सांख्य तत्त्व मनोरमा’ रखा है ।</p>
+<p>प्रथम अध्याय में हमने सांख्य के ऐतिहासिक विकास क्रम पर प्रकाश डाला है। अध्याय के प्रारम्भ में हमने वैदिक साहित्य से सांख्य का पूर्ण सामञ्जस्य स्थापित करने का प्रयास किया है । सांख्य का सृष्टि विषयक सम्बन्धी विचार का संकेत इस साहित्य में नहीं मिलता । उपनिषदों का तत्त्व ज्ञान सांख्य से मेल खाता है परन्तु उसका मृष्टि विषयक सिद्धान्त सांख्य के प्रतिकूल है । यहाँ हम स्पष्ट कह देनां चाहते हैं कि सांख्य में सृष्टि वास्तविक है, सत्य है परन्तु साथ ही साथ इस दुःखमय जगत् से छुटकारा दिलाने वाले उपाय या साधन को जानने की जिज्ञासा भी सांख्य का मूल विषय है।</p>
+<p>वैदिक साहित्य के साथ ही साथ हमने मनुस्मृति, महाभारत, पुराण, गीता, चरक संहिता, सुश्रुत संहिता, ज्योतिष, व्याकरण तथा बौद्ध-जैन सम्प्रदाय के ग्रन्थों में भी सांख्य विचारों को ढूढ़ने का प्रयास किया है। अलवीरुनि आदि के लेखों से भी सांख्य की प्राचीनता एवं प्रासाणिकता पर प्रकाश पड़ता है। यह सत्य है कि विशुद्ध सांख्य की उपलब्धि इन ग्रन्थों में नहीं होती फिर भी सांख्य की सार्वभौमिकता एवं प्राचीनता के सम्बन्ध में सन्देह नहीं किया जा सकता।</p>
+<p>हमने परर्माष कपिल को सांख्य-द्रष्टा माना है। ऋ० १०।२७।१६, ब्वे० उ० ५।२ तथा सांख्यकारिका की ६९ वीं कारिका के आधार पर हमने अपने कथन को प्रमाणित किया है। महाभारत, गीता, रामायण तथा पुराणों में परमर्षि कपिल से सम्बन्धित उद्धरणों को भी हमने उपस्थित किया है। प्राचीन सभी उद्धरणों से मात्र कपिल की सर्वज्ञता एवं ज्ञानवत्ता पर प्रकाश पड़ता है। उनके ऐतिहासिक व्यक्तित्त्व की खोज निष्प्रयोजन प्रतीत होती है। परमर्षि कपिल का काल क्या था? इस सम्बन्ध में हमने पं० उदयवीर शास्त्री, कालीपद भट्टाचार्य, प्रो० आद्या प्रसाद मिश्र आदि विद्वानों के विचारों को उपस्थित किया है तथा यह निर्णय दिया है कि वैदिक ऋषि कपिल के काल का निर्धारण नहीं हो सकता ।</p>
+<p>परम्परा यह मानती है कि परमर्षि कपिल-प्रणीत एक षष्टितन्त्र ग्रंथ था, जो अब लुप्त हो गया है । हमारी दृष्टि में षष्टितन्त्र कोई ग्रन्थ विकेष नहीं अपितु सांख्य का पर्याय है । रिचार्ड गार्वे, प्रो० ए० वी० कीथ प्रो० हिरियन्ना, डॉ० रामकंकर भट्टाचार्य आदि विद्वानों का यही मत है । जबजंगला में इसका स्पष्ट संकेन है-एते षष्टिः पदार्थाः, तदर्थं शास्त्रं ्रिटतन्त्र जित्युच्यते ( का० ५१ ) । ऋषयो मन्त्र द्रष्टारः से परमर्षि कपिल सांख्य के द्रष्टा हो सकते हैं परन्तु वे किसी ग्रंथ के कर्त्ता कदापि नहीं हो सकने। आचार्यो ने आसूरि पञ्चशिखादि सांख्याचार्यो की परंतरा का ७०वीं कारिकागत “शिष्य परंपरया” पद का अर्थ मौखिक रूप से है। इतना अवश्य है कि महाभारत आदि में वर्णित इन सांख्याचार्यो के जीवन- क्त से सांख्य की अविच्छिन्न परंपरा पर प्रकाश पड़ता है।</p>
+<p>सांख्य पर इस समय उपलब्ध ग्रंथ तीन हैं- ईक्वरकृष्ण-कृत सांख्य- कारिका, तत्त्व समास और सांख्यसूत्र । सांख्यकारिका सांख्य का सर्व प्राचीन प्रामाणिक ग्रंथ है। इससे पूर्व सांख्य व्यवस्थित दर्शन के रूप में न आ सका था। प्रो० ए० वी० कीथ, डॉ० राधाकृष्णन्, प्रो० हिरियन्ना, लोकसःत्य तिलक आदि विद्वान् इसे ही सांख्य का प्रामाणिक ग्रन्थ मानते हैं। इसमें मात्र ७० श्लोक हैं। यह ई॰ पूर्व प्रथम शताब्दी की रचना है। उपलब्ध सांख्यकारिका में ७० के स्थान ७२ कारिकाओं का संकेत मिलता है । हमारी दृष्टि में तन्त्र तथा षष्टितन्त्र से सम्बन्धित ७०वीं तथा ७२वीं दो कारिकाएँ प्रक्षिप्त हैं। हमने ७०वीं कारिका के संबन्ध में गौड़पाद के विचारों को अधिक प्रामाणिक माना है । सांख्यकारिका पर मुख्य रूप से छः टीकाएँ लिखी गयी हैं, जिन्हें माठरवृत्ति, युक्ति दीपिका, गौड़पाद भाष्य, जयमंगला, सांख्य तत्त्व- कौमुदी और सांख्यचंद्रिका नाम से जाना जाता है। आचार्य माठर सर्व प्राचीन व्याख्याकार हैं। माठरवृत्ति में कुछ अंश बाद में जोड़े गये हैं। वादरायण व्यास ने सांख्य के खंडन में इसी टीका का आश्रय लिया है। प्रायः सभी आचार्यों ने मुख्य स्थलों के विवेचन में माठरवत्ति का ही आधार लिया है। वाचस्पतिमिश्र की तत्त्व कौमुदी न्याय से प्रभावित होने के कारण सफल टीका नहीं है। नारायण तीर्थ और गौड़पाद सांख्यचंद्रिका तथा गौड़पादभाष्य के रचयिता हैं। युक्तिदीपिका तथा जयमंगला के रचयिता का असंदिग्ध नाम अज्ञात है । इनके अतिरिक्त मुडुम्बहर स्वामी ने भी एक टीका 'सांख्यतच्वसन्त' लिखी है।</p>
+<p>तत्त्व समास अपने स्वरूप से बहुत छोटा है, जिसकी छः टीकाएँ लिखी गई हैं । कुछ लेखकों के नाम अज्ञात हैं । तत्त्व समास की टीकाओं में क्रमदीपिका सबसे प्राचीन टीका है। सांख्य दर्शन कें आधारग्रंथों में सांख्य सूत्र सबसे अर्वाचीन है। पं० उदयवीर शास्त्री इसे कपिलकृत सष्टि-<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> कीथ, लारसन आदि पाक्ष्चात्य तथा प्रो० आद्या प्रसाद मिश्र, डॉ० रामशंकर भट्टाचार्यं आदि सांख्य के समकालीन भारतीय व्याख्याकार हैं ।</p>
+<p>द्वितीय अध्याय में सांख्य सिद्धांतों पर प्रकाश डाला गया है। सांख्य का अर्थ विद्वानों ने ज्ञान और गणना किया है। हमारी दृष्टि में सांख्य का अर्थ व्यक्त, अव्यक्त एवं ज्ञ का सम्यक् ज्ञान है, जो सांख्यकारिका से प्रमाणित है। इसके पश्चात् जगत् के आदि कारण प्रकृति का विवेचन हमने सांख्य कारिका के आधार पर किया है । तत्पश्चात् अव्यक्त की त्रिगुणात्मकता को सिद्ध करके उसकी सिद्धि की है, जिसमें वर्णित पाँच सबल हेतुओं की हमने स्वतन्त्र व्याख्या की है। जो अन्य टीकाओं में उपलब्ध नहीं है। अव्यक्त के सलिलवत् परिणाम की व्याख्या भी हमारी सर्वथा नवीन है। व्याख्याकारों की दृष्टि में प्रकृति, प्रधान तथा अव्यक्त एकार्थक है । हमारी दृष्टि में प्रकृति प्राणियों के शारीरिक संघटन एवं अव्यक्त उनकी मूल प्रवृत्ति का परिचायक है। प्रधान पद उस मनुष्य की प्रवृत्ति से सम्बन्धित है, जिसे कैवल्य प्राप्त करना है । इसलिए प्रधान को हमने कैवल्यार्थक प्रवृत्ति का वाचक माना है । यद्यपि तीनों में तत्त्वतः अभेद है । बाद में हमने वैदिक साहित्य एवं महाभारत पूराणों में प्रकृति के स्वरूप को बतलाया है।</p>
+<p>सांख्य के महत्वपूर्ण सिद्धान्त सत्कार्यवाद की स्थापना में हमने स्वतन्त्र एवं रचनात्मक विचार प्रस्तुत किया है। अपने समर्थन में हमने कुछ वैज्ञानिक तथ्यों को भी उपस्थित किया है। हमारी दृष्टि में सत्कार्य का अर्थ है--महदादि २३ कार्य सत् है। इनकी न तो उत्पत्ति होती है और न विनाश । व्याख्याकारों ने सत्कार्य का अर्थ उत्पत्ति के पूर्व कार्य का कारण में सत् होना किया है, जो नितान्त असंगत है। कार्य और व्यक्त के सूक्ष्म भेद को भी हमने बतलाया है । महदादि कार्यों की विभिन्न शरीरों में अभिव्यक्ति ही व्यक्त है। व्यक्त अनित्य हैं, अनेक हैं, जबकि कार्य (महदादि) सत् है तथा मात्र तेइस हैं। अब तक कार्य और व्यक्त को एक ही माना जाता रहा है। सत्कार्यवाद के प्रतिष्ठित होने के बाद हमने त्रिगुण का विवेचन किया है तथा विज्ञान भिक्षु की मान्यता को संगत नहीं माना है।</p>
+<p>सांख्य दर्शन में पुरुष स्वरूप अब तक विवादास्पद बना रहा है। हमने इस समस्या का समाधान ढूढ़ा है । हमारी दृष्टि में पुरुष विशुद्ध चैतन्य स्वरूप, अगुण, निष्क्रिय एवं अपरिणामी है। वह कर्ता या भोक्ता नहीं है। पुरुष का स्वरूप बतलाने के बाद हमने वैदिक साहित्य तथा महाभारत इस ओर संकेत किए गए हैं। सहाकारत पुराणों में पुरुष का विशुद्ध रूप नहीं मिलता। वास्तव में पुरुष का जितना विशुद्ध रूप सांख्यकारिका में मिलता है वैसा अन्यत्र नहीं । पुरुष स्वरूप के बाद हमने ईश्वरवाद पर प्रकाश डाला है तथा पुरुष से ही इसे विकसित माना है। आचार्य माठर ने भी पुरुष को ही परमात्मा कहा है। हमारी दृष्टि में अवतारवाद या ईश्वर का सगुण रूप सीमित है। भारतीय दर्शन में बौढ़ों की प्रतिक्रिया स्वरूप यह ब्राह्मणवादी व्यवस्था की देन है । ईश्वर कभी भी देहधारी जीवात्मा के रूप में पृथ्वी पर अवतरित नहीं होता। दिव्य आत्माएँ ही यश, वल, समृद्धि, पराक्रम, ज्ञान आदि षडैश्वर्य से युक्त हो पृथ्वी पर ईश्वर कहलाती है। यह सत्य है कि सांख्य का पुरुष उपासना का विषय नहीं बन सकता, इससे सम्प्रदाय नहीं बन सकते और धार्मिक प्रभाव निष्प्रभावी हो सकता है। सांख्य का ईश्वर घटघटवासी, सर्व प्रकाशक तत्त्व है, वह कर्म फलदाता, नियन्ता एवं सृष्टि- कर्ता नहीं हो सकता।</p>
+<p>सांख्य प्रमेय प्रधान शास्त्र है। प्रमेयों का ज्ञान प्रमाणों से होने के कारण इस शास्त्र में प्रमाणों की चर्चा आवश्यक हो जाती है। सांख्य में प्रत्यक्ष, अनुमान तथा आप्तवचन त्रिविध प्रमाण माने गये हैं। प्रमेय, पुरुष, प्रकृति, महत्, अहंकार, मन सहित एकादशेन्द्रियाँ, पञ्च तन्मात्र तथा पञ्च महाभूत हैं। हमारी यह मान्यता है कि पञ्च महाभूतों का ज्ञान प्रत्यक्ष से, पञ्च- तन्मात्र से प्रकृति तक का ज्ञान अनुमान से तथा पूरुष का ज्ञान शब्द या आप्तवचन से होता है। श्रुति ही शब्द प्रमाण है। अब तक किसी आचार्य ने ‘पुरुष’ को शब्द प्रमाण का विषय नहीं कहा है। स्वर्ग, अपवर्ग, उत्तर, कुरु, नन्दन वन आदि सांख्यीय प्रमेय नहीं हैं। जबकि आचार्यों ने इन्हें शब्द प्रमाण का विषय कहा है।</p>
+<p>भोग एवं कैवल्य जीवात्मा के स्वार्थ हैं, न पुरुष के और न ही प्रकृति के । इसी आधार पर हमने जीवात्मा की सत्ता सिद्ध की है जो संघात रूप प्रकृति एवं संघात से परे पुरुष का संयोग है । जीवात्मा की अनेकता को प्रतिपादित करने वाली युक्तियों की हमारी व्याख्या स्वतन्त्र एवं मौलिक है, जिसका अन्यत्र कहीं भी संकेत नहीं है। इससे पूर्व आचार्यों ने चिद्रप पुरुष की सत्ता सिद्ध की थी तथा उसी का बहुत्व स्थापित किया था। परम्परा पुरुष बहुत्व एवं पुरुषेकत्व के आधार पर सांख्य एवं वेदान्त में भेद मानती है । हमारी दृष्टि में यह धारणा नितान्त असंगत है। आचार्य माठर को पुरुषैकत्व ही संकेत है । हमारी दृष्टि में सांख्य एवं वेदान्त ( उपनिषद् ) में मूल भेद यह है कि सांख्य में सृष्टि सत्य है, वास्तविक है, जबकि वेदान्त में सृष्टि एवं प्रलय के विचार में विक्वास किया गया है।</p>
+<p>पुरुष-प्रकृति संयोग की हमारी व्याख्या प्रभावशाली एवं मर्म स्पर्शिनी है, जिस ओर आचार्यों का घ्यान नहीं गया । पंगु-अंधवत् संयोग की हमने युक्ति संगत व्याख्या प्रस्तुत की है, जो परम्परागत विचारों से बिल्कुल भिन्न है। प्रायः ऐसा माना जाता रहा है कि प्रकृति स्वतन्त्र है, फिर कैसे पुरुष से उसका संयोग होता है तथा सृष्टि होती है ? यह भावना निराधार है । आचार्य माठर ने प्रकृति को सबका मुल कारण होने से स्वतन्त्र कहा है । साथ ही साथ उन्होंने प्रकृति को ब्रह्म का पर्याय कहा है । इस प्रकार पुरुष और प्रकृति दोनों ब्रह्म के ही रूप सिद्ध होते हैं, जिन्हें निर्गुण एवं सगुण रूप में जाना जा सकता है। अब तक आचार्यों ने पुरुष-प्रकृति संयोग से सुष्टि की उत्पत्ति की व्याख्या की है, जिससे हमारा मत भिन्न है । यहाँ हमारा यह कहना है कि जहाँ जीवन है वहाँ पुरुष प्रकृति संयोग समझना चाहिए तथा यह संयोग सर्वत्र पंगु-अंधवत् है । पुरुष-प्रकृति के अन्योन्याश्रय सम्बन्ध से आइन्स्टीन के सापेक्षवाद पर प्रकाश पड़ता है। इसी सन्दर्भ में हमने विकास- वाद पर प्रकाश डाला है और परम्परागत विद्वानों के मतों को असंगत ठहराते हुए स्पष्ट रूप में अपना मत दिया है कि सांख्य में सृष्टि कब हुई ? क्यों हुई ? कैसे हुई ?-- इन प्रश्नों को उठाना उसकी प्रवृत्ति के विपरीत है।</p>
+<p>सांख्य में पुनर्जन्म का आधार लिंग है, जो भावों से अनुरव्जित होकर नाना योनियों में संसरण करता है। भावों का सम्बन्ध कर्म-संस्कार से है। सूक्ष्म शरीर और लिंग में भेद है। सूक्ष्म शरीर लिंग का आश्रय है, वह भोग भी कर सकता है । परन्तु लिंग अपार्थिव होने के कारण भोग में असमर्थ है । हमारी दृष्टि में गीता का पुनर्जन्म सिद्धान्त स्पष्ट नहीं है । हमारी यह मान्यता है कि पूरुष या आत्मा का पूनर्जन्म से कोई सम्वन्ध नहीं है।</p>
+<p>दुःखत्रय की आत्यन्तिक निवृत्ति के उपाय की व्याख्या करना सांख्य का मुख्य लक्ष्य है। ये दुःख, जन्म, जरा तथा मरण हैं, आध्यात्मिक, आधि- भौतिक तथा आधिदैविक रूप नहीं। इन दुःखों का भोक्ता जीवात्मा है न पुरुष न प्रकृति । कैवल्य की प्राप्ति मानव शरीर से ही सम्भव है । सांख्य में कहा गया है 'व्यक्त, अत्यक्त तथा ज्ञ' के सम्यक् ज्ञान से विशुद्ध ज्ञान उत्पन्न होता है तथा इस विगुद्ध ज्ञान से कैवल्य प्राप्त होता है। सम्यक् जबकि विशुद्ध ज्ञान में यह भाव मिट जाता है। इस प्रकार अहंभाव की समाप्ति ही विग्रद्ध ज्ञान का उत्पन्न होना है। यह ज्ञान लाखों में किसी विशिष्ट व्यक्ति को ही हो पाता है तथा उसी को कैवल्य प्राप्त होता है। उस विवेकी मनुष्य को सांख्य में पुमान् कहा गया है । आचार्य माठर का भी यही कहना है कि विद्वान् मोक्ष प्राप्त करता है। यहाँ अन्य व्याख्याकारों की तुल्लना में हमारी दृष्टि अधिक स्पष्ट एवं निश्चयात्मक है। पूर्व आचार्यों ने यह स्पष्ट रूप में नहीं कहा है कि दुःख कौन भोगता है तथा कैवल्य किसे प्राप्त होता है। अन्त में हमने सांख्य गत समस्याओं पर प्रकाश डाला है। उपलब्ध सांख्यकारिका में कोई असंगति या समस्या नहीं हैं। आचार्य माठर के प्रमादवश कुछ समस्याएँ अवश्य सांख्य में दीख पड़ती है तथा वाचस्पति मिश्र ने इन समस्याओं को और गंभीर बना दिया है।</p>
+<p>तृतीय अध्याय सांख्यकारिका की व्याख्या से सम्बंधित है। प्रथमकारिका की व्याख्या में हमने दुःखत्रय का अर्थ जन्म, जरा तथा मरण रूप तीन दुःख किया है । द्वितीय कार्रिका में अविशुद्धः पद को हमने माठरवृत्ति के अनुसार संगत माना है, जिसका अर्थ हमारी दृष्टि में शुद्धतर है, यह पद उपाय गत है। अन्य टीकाओं में अविशुद्धि पाठ है, जिसका अर्थ व्याख्याकारों ने हिंसा से दूषित होने के कारण अपवित्र किया है । तृतीय कारिका में प्रमेयों का परि- गण किया गया है। चतुर्थ में प्रमाणों का नामकरण, पञ्चम में परिभाषा तथा छठी कारिका में प्रमाणों से प्रमेयों के सिद्ध होने की बात कही गयी है। चतूर्थ कारिका गत सर्वप्रमाण सिद्धत्वात् तथा छठीकारिका की हमारी व्याख्या द्रष्टव्य है । सातवीं कारिका में विद्यमान वस्तुओं की अनुपलब्धि के आठ कारणों पर प्रकाश डाला गया है तथा आठवीं में प्रकृति सत्ता पर प्रकाश डाला गया है। इसमें सरूप एवं विरूप पदों की हमारी व्याख्या सर्वथा नवोन है। नवीं कारिका में सरकार्यवाद के सिद्धान्त को स्थापित करने वाली युक्तियों की हमने स्वतंत्र व्याख्या की है। दसवीं कारिका में व्यक्त और अव्यक्त के सम्बन्ध में कहा गया है। ग्यारहवीं कारिका में व्यक्त, प्रधान, पुमान् एवं पुरुष एक ही साथ आए हैं। १२ वीं एवं १३ वीं में त्रिगुण का विवेचन हुआ है तथा चौदहवीं में अव्यक्त के त्रिगुणत्व रूप को सिद्ध किया गया है। १५ वीं में अव्यक्त की सत्ता सिद्ध करके १६ वीं में उसके सलिलवत् परिणाम की व्याख्या की गई है, जो सर्वथा नवीन है। १७ वीं कारिका में हमने जीवात्मा की सत्ता सिद्ध करके १८ वीं में उसका बहुत्व स्थापित किया है। यहाँ व्याख्याकार अधिक भ्रान्त हैं। १९ वीं में पुरुष विद्यमानता में उसे प्रकाशित होने की बात कही गयी है। हमारी यह व्याख्या सर्वथा नवीन है। ६१ वीं में प्रकृति की सुकुमारता का वर्णन कर ६२ वीं में पुरुष को बंधन-मोक्ष से परे बतलाया गया है । ६३ वीं में ज्ञान से मोक्ष होने तथा ६४वीं में विशुद्ध ज्ञान के स्वरूप को बतलाया गया है । ६५वीं में विवेकी मनुष्य की जगत में स्थिति तथा ६६ वीं में प्रकृति एवं उसके पारस्परिक सम्बन्ध का वर्णन है। ६७ वीं में जीवन्मुक्त तथा ६८ वीं में विदेह- मुक्ति का वर्णन है । ६९ वीं में सांख्यद्रष्टा परमर्षि कपिल का उल्लेख करके ७० वीं में सांख्य शास्त्र प्रणेता ग्रंथकार ईश्वरकृष्ण के नाम का उल्लेख किया गया है ।</p>
+<p>निष्कर्ष रूप में यही हमारी धारणा है कि सांख्य के साथ न्याय नहीं हुआ है । ग्रन्थ के अन्त में भारतीय दर्शन के समन्वयवाल तथा भारत में दर्शन की वर्तमान स्थिति पर प्रकाश डाला गया है । हमारी यह मान्यता है कि इस समय जो भारतीय दर्शन का रूप विद्यमान है वह बौद्ध धर्म और ब्राह्मण धर्म के परस्पर क्रिया प्रतिक्रिया का परिणाम है। बौद्ध धर्म के अभ्युदय के कारण ही हमारी वैज्ञानिक प्रगति शिथिल हो गयी और समाज में अकर्मण्यता का भाव व्याप्त हो गया । भारतीय दर्शन का अध्ययन एवं अध्यापन जिस रूप में चला आ रहा है, इसे और जारी रहना देश एवं हिन्दू जाति के हित में नहीं है। इस समय दर्शन मात्र पांडित्य का प्रदर्शन रह गया है, लोक मंगल की कामना का भाव उसमें से बिल्कुल निकल चुका है । हम डंके की चोट पर कहना चाहते हैं कि आचार्य शंकर जैस। प्रतिभावान विद्वान् लोकनायक व्यक्ति इस धरती पर अवतरित नहीं हुआ था । उनके बाद के आचार्य अब विद्वान रह गये हैं। हिन्दू समाज के निर्माण में उनकी रचनात्मक भूमिका नहीं दिखाई दे रही है। इस समय ऐसे प्रतिभावान, र्धामिक महापुरुष की आवश्यक्ता है जो अपने विचारों एवं व्यक्तित्व से हिन्दू समाज में व्याप्त विषमताओं को दूरकर उन्हें एक मञ्च पर ला सके ।</p>
+<p>6.is</p>
+<p>सांख्य दर्शन का इतिहास</p>
+<p>वैदिक साहित्य एवं सांख्य</p>
+<p>वेदे अर्थात् ज्ञान मानवीय मन द्वारा ज्ञेय उच्चतम आध्यात्मिक सत्य का सर्व स्वीकृत नाम है। ये हमारे ऋषियों द्वारा दृष्ट सत्यों के साक्षात्कार के उद्गार हैं, जिनकी तुलना विश्व के किसी भी ग्रन्थ से नहीं की जा सकती । वैदिक ज्ञान तर्क द्वारा प्रकट किया जाने वाला विषय नहीं अपित्र आत्मा की अन्तर्इ ष्टि का विषय है। वेदों का अपौरुषेयत्व ही इनकी महिमा का प्रति- पादक है। वेद की मूल संहिताएँ जो हमें आज उपलब्ध हैं, हमारे ऋषियों की वैदिक स्फूर्ति के परिचायक हैं। इनमें निहित आदेश एवं शिक्षाएँ समसामयिक घटना चक्रों से सदा अप्रभावित एवं त्रिकाल विषयक हैं । वेद२ ज्ञान के वे मानसरोवर हैं, जहाँ से ज्ञान की विमल धाराएँ विभिन्न मार्गों से बह कर भारत के ही नहीं, अपितु समस्त जगत् के प्रदेशों को उर्वर बनाती हैं । सभी शास्त्र अपनी उत्पत्ति के लिए वेदों पर आश्रित हैं तथा अपनी प्रामाणिकता के लिए इन्हीं की दूहाई देते हैं। इसीलिए इन्हें सर्व शास्त्रयोनि स्वरूप कहा गया है । मैक्स्म्यूलर3 कहता है :---</p>
+<p><em>Scan pages 12–19 of the <a href="https://archive.org/details/in.ernet.dli.2015.483477">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>तन्त्र मानते हैं। किन्तु उन्हें विद्वानों का अणुमात्र भी समर्थन नहीं मिला है। इस पर पाँच टीकाएँ उपलब्ध हैं। सांख्य सूत्रों के व्याख्याकारों में अनिरुद्ध एवं विज्ञान भिक्षु मुख्य आचार्य है। सांख्य सूत्र-वृत्ति तथा सांख्य-प्रवचन भाष्य इनकी रचनायें हैं। उपर्युक्त ग्रन्थों के अतिरिक्त सांख्य-संग्रह, सांख्य-&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: विषय-सूची">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+विषय-सूची
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. प्रथम अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. प्रथम अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

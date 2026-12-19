@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg233-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. कानपुर का द्वितीय शास्त्रार्थ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. कानपुर का द्वितीय शास्त्रार्थ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1918 -Kanpur Ka Pratham Shashtrarth Puran Vaidik Hai (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+कानपुर का मथम झास्त्राथे
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. कानपुर का द्वितीय शास्त्रार्थ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. कानपुर का द्वितीय शास्त्रार्थ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 कानपुर का द्वितीय शास्त्रार्थ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. कानपुर का तृतीय शास्त्रार्थ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 कानपुर का द्वितीय शास्त्रार्थ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: कानपुर का द्वितीय शास्त्रार्थ<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 कानपुर का द्वितीय शास्त्रार्थ<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>कानपुर का द्वितीय शास्त्रार्थ</p>
+<p>विषय—“श्राद्ध”।</p>
+<p>* श्रोहरि: #</p>
+<p>জিকা 😽</p>
+<p>रोख 9 अपरैल सन् १६१८ को हमारे उत्सव</p>
+<p>पर आर्यस्पणजाकी चिही आई थी किहमारा</p>
+<p>उत्सव ता० १८ अपरेल से ता० २० तक</p>
+<p>155</p>
+<p>होगा हम आपको निमंत्रित करते हैं आप</p>
+<p>उन तारीखों में शास्त्रार्ध करने के लिये</p>
+<p>अवश्य पधारें। नियम आप जो चाहें सो।</p>
+<p>किन्त ना० ५ अपरैन को जब पुराण का शास्त्रार्थ हो गया और उलमें आर्यलमाज पराजय पर पहुंचा तब हम को अनुमान हआ कि आर्यसमाज में भी कोई न कोई सज्जन समझदार होंगे और वे अब शास्त्रार्थ का नाम न लेंगे। परन्तु ऐसा न हुआ। आर्यसमाज के किसी भी पुरुष ने इस पर विचार नहीं किया। किंतु अपने मन में यह अनुमान करके कि सम्मव है ता० ७ अप्रैल को पुराण चिषय में हारा हुआ आर्यसमाज इस शास्त्रार्थ में चिजय पा जावे, ऐसा समफ कर उसने अपने नगर कीर्तन के दिन एक विज्ञापन बांदा। उस विज्ञापन में लिखा हुआ था कि सनातनधर्म ने अब तक भी करवट नहीं बदली। इसे पढ हम शास्त्रार्थ के लिये उद्यत हो गये।</p>
+<p>जिस समय हम शास्त्रार्थ के लिये उनके पेंडाल में गये, और हमने मूर्तिपूजा का विषय रक्खा उस समय आर्यसमाज के छनके छुट गये, वह घवरा गया, बहस करने लगा कि मुर्तिपुजा पर शास्त्रार्थ क्यों हो आइ पर क्यों न हो ।हमने फिर निवेदन किया कि मूर्तिपूजा पर हो क्यों न रक्खा जाय । इसके ऊपर आर्यसमाज को नरफ से कहा गया कि मूर्तिपूजा के ऊपर हमारे पण्डित तैयार होकर नहीं आये। इस पर हमको बड़ो हँसी आई कि जो लोग रात को विषय देख प्रातःकाल शास्त्रार्थ करते हैं। वया ये भी आर्यसमाज में विद्वानु बनने का दावा करते हैं। आज तक जिन्होंने यह नहीं समभा कि वास्तव में वेद मूर्तिपूजन का खण्डन करता है या मण्डन, जो आज तक बिना देखे आग्रह बश ही मूर्तिपूजन का खण्डन वेदों में समभते रहे हैं वे रात भर में पूर्ण बिद्वान् हो कर शाद्त्रार्थ पर आजावेंगे इस कारण हमने समाजी भाइयों की विशेष इच्छानुसार मुर्तिपूजा विषय को दूसरे दिन के लिए रस, इस दिन उन्हीं के निर्वाचित विषय 'श्राद्ध का शास्त्रार्थ' स्वीकार कर लिया।</p>
+<p>यदि आर्यसमाज का यह सिद्धान्त होता कि समाज की तरफ से कोई भी पण्डित उठकर मुतिपूजा पर ही शास्त्रार्थ कर लेगा तब तो ऐसे मन्तल्य रहने पर आयंसमाज धर्म पर रह सकता था किन्तु ब्रजमोहन भा ने तो आर्यसमाज के उत्पर वह जादू कर रक्खा था जिससे आर्यसमाज कानपुर वजमोहन भा को ही तार्किक, विद्वान् और व्याख्यानवाचस्पति समभ बैठा था और रोप आर्य पण्डतों को समफ लिया था कि ये तो मामूली लोग हैं अन्य शास्त्रार्थ ब्रजमोहन का करेंगे और ब्रजमोहन का उस दिन मूर्नियूजा के शास्त्रार्थ पर तैयार नहीं थे इस कारण उन्होंने मूर्तिपुजा विषय को दूसरे दिन के लिये रक्खा ।</p>
+<p>इस शास्त्रार्थ में आर्यसमाज की तरफ से गुरुकुल बुन्दा- बन के मुख्याधिष्ठाता पं० नारायण प्रसाद आदि आदि कई एक उपदेशक उपस्थित थे और सनातनधर्म की तरफ से महाराज आ पै० कल्दूमलजी के प्रसिद्ध संस्कृत पाठशाला के पण्डिताय राण्य पंक विश्वम्भग्दत्त जो व्याकरणाबार्य तथा काइस्ट बर्स स्कूल के संस्कृत प्रधानाध्यापक पं० चन्द्रशेखरजी अस्नि- होजी आहि २ कानपूर के कई एक प्रसिद्ध २ विद्वान् पधारे थे आर्यसमाज की तरफ से वजमोहन भा और सनातन धर्म की तरफ से पं० कालूराम शास्त्री शास्त्रार्थ को तैयार हुये। यह शास्त्रार्थ ता० १६ अपरैल सन् १६१८ को दिन के साहे आठ बजे से साढे दश बजे तक (१२ मिनट में लिख कर तीन मिनट में सुनाना ) इसी रोति से होता रहा । शास्त्रार्थ में किसी का लेख घटाया बढ़ाया नहीं गया ज्यों का त्यों रक्खा है।</p>
+<p>भवदीय</p>
+<p>विष्णुदयाल मिश्र।</p>
+<p># श्रीहरि: #</p>
+<p>कानपुर का दितीय ज्ञास्त्रार्थ 🛠</p>
+<p>विषय-"आद्र"।</p>
+<p>ता० १६ अप्रैल सन् १६१८ ई०</p>
+<p>-&gt;-nanoco</p>
+<p>आर्यसमाज (प्रथम वार)</p>
+<p>*3 43 43 43 43 43 43 43 43 43 43 43 43</p>
+<p>ज शास्त्रार्थ श्राद्ध विषय पर होना है। हम</p>
+<p>श्राद्ध जीवितपितरों का मानते है और</p>
+<p>हमारे भाई मृतक पितरों का श्राद्ध मानते हैं।</p>
+<p>इस सम्बन्ध में निवेदन यह है कि आद</p>
+<p>मृतकों का हो ही नहीं सकता क्योंकि उसमें भोजनादि से मृतकों की तृप्तिहोना आवश्यक हैं और यह सम्भव ही नहीं जब कि उनको कर्मानुसार जन्म ग्रहण करना होता है। यदि आप कहें कि सबका जन्म नहीं होता तो किन २ का नहीं होता यह भी साध्य कोटि में है। इसके अतिरिक्त पितर शब्द मृत पुरुषों में घटता ही नहीं। निरुक्तकार का कथन है।</p>
+<p>पितां पाता वा पालयितावा ।</p>
+<p>अर्थात पिता पालन करने वाले को कहते हैं पितर शब्द पितृ का बहुबचन है। अतः सिद्ध है कि पालने करना मृत पुरुषों में घट ही नहीं सकता पाळन करना जीवितों में ही घट सकता है।</p>
+<p>देखिये यज्ज्वेंद अ० १६। ८६ में स्पष्ट लिखा है।</p>
+<p>ये समानाः समनसो जीवा जीवेषु मामकाः ।</p>
+<p>तेषां श्रीमंघि कल्पतामस्मिन लोके शतं समाः ॥</p>
+<p>इस में पितर का जीवित ही होना सिद्ध हैं और भी देखिये अधर्व १८ कां० ४ अ० ७८ 'खधा पितृम्य: पृथित्रिषदुभ्यः' इस में पृथिवीख पिनरों का स्पष्ट वर्णनहैं।अतः सिद्ध हो गया कि आद जोवित पितरों का ही हो सकता है और वही बेद प्रतिपाद्य है।</p>
+<p>(हः) व्रजमोहन भा।</p>
+<p>4, t3 t3 t3 t3 t3 t3 t3 t3 t3 t3 t3 t3 t3</p>
+<p>सनातनधर्म (प्रथमवार)</p>
+<p># +3 +3 +3 +3 +3 +3 +3 +3 +3 +3 +3 +3 +3</p>
+<p>भोजनादि से तृप्ति क्यों नहीं होती क्या आप उसी क्षण में तृप्ति मानते हैं। वेद कहता है कि पितरों की तृति होती है. ये यहां आकर भोजन करते हैं--</p>
+<p>“ये निखाता ये परोप्ता॰” इस्यादि ।</p>
+<p>A ये निखाता ये परोता ये दग्धा ये चोद्धिताः।</p>
+<p>सवास्तानम् आवह पिद्रन्हविषे अत्तवे ॥ ३४ ये अन्निदाधा ये अनन्निदग्धा मध्ये दिवः स्वधया मादयन्ते त्वं तान्वेत्थ यदिते जातवेदःस्वथयायशं स्वधिति जुपन्ताम् ॥३५</p>
+<p>ये दोनों मन्त्र अथर्व वेद के १८ वें काण्ड में एक साथ लिखे हैं जिनका अर्थ नीचे लिखता हूं देखिये-</p>
+<p>अर्थ-(ये) जो ( निखाताः ) गाहे गये ( ये ) जो ( परोप्ताः) बन में छोड़ दिये गये (ये) जो (दग्धाः) जला दिये गये (येच) और जो ( उद्धिताः ) शरीर सहित खर्गवासको गये ( अग्ने ! ) हे अग्नि! ( तान् सर्वान् ) उन सब (पितृन् )पितरों को (हबिषे) हवि (अत्तवे) भोजन करने को ( आवह ) पितृ कर्म में बुलावो ॥३४</p>
+<p>(ये) जो ( अग्निदग्धाः) अग्नि में दग्ध हुऐ हैं ( ये ) जो ( अनग्निदग्धाः ) अग्नि में दग्ध नहीं हुये (दियः ) चुलोक के मध्ये ) मध्य में (स्वधया ) अमृत रूप अन्न से ( मादयन्ते )</p>
+<p>( fecquit yy 00 ) पसन हैं ( जातवेदेः ) हे अग्ने ! (त्वम् ) तू ! यदि ) जो (तान् ) तिनको (वेत्थ) जानता है तो वे तेरे द्वारा ( स्वधया ) स्वधा से (स्वधितिम्) पितृ सम्बन्धि (यज्ञम्) यज्ञ को ( जुबन्ताम्) सेवन करें ॥ ३५</p>
+<p>ये निखाता इत्यादि दो मन्त्रों का यह अर्थ है जो कि हम ने ऊपर लिखा है इसो अर्थ को सायण आदि भाष्यकार लिखते हैं कहने की बात और है किन्तु यह अर्थ ऐसा है कि जिसको वदल कर कोई दूसरा अर्थ नहीं कर सकता। पं० तुलसीरामजी मेरठोय ने बहुत चाहा कि हम कोई ऐसा अर्थ करें कि जिस से मृतक पितरों का श्राद उड़ जावे बहुत कुछ सोवने पर भी वे इतकार्य न हुऐ और उन्होंने जो इन मन्त्रों के अर्थ किये हैं वे अर्थ ये हैं पं० तुलसीरामजो के अर्थ को पढिये-</p>
+<p>पदार्थ-(ये निखाताः) जो दय गये (ये परोप्ताः) जो इधर उधर पड़े रह गये ( ये दग्धाः ) जो केवल जुंक गये(येच) और जो (उद्धिताः ) ऊपर उड गये (अग्ने ) अग्नि ( तान्सर्वान)<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">1</a></sup></p>
+<p>पितर मृतकों को भी कहते हैं-</p>
+<p>▲“विधध्वे भागे पितरो वसन्ति ”।В</p>
+<p>ये समानाः “० जो मन्त्र दिया इसमें पितरों को दी लक्ष्मी</p>
+<p>( ये अग्निदग्धाः ) जो केवल अग्नि में फुंके ( अनग्निदग्धाः ) और जो अग्नि में भी नहीं फुंके ( दिवः मध्ये ) आकाश के मध्य में हैं ( जातवेदः ) अग्ने ( तान् ) उनको ( यदि ) जब (त्वम् ) त् ( वेत्थ ) जानता प्राप्त होता है तब वे (स्वधया ) स्वधा कह कर दो हुई आहुति में ( मादयन्ते ) प्रसन्न होते अर्थात् सहन छोड कर अच्छी दशा को प्राप्त होते हैं अतः वे (स्वधया ) उसी आहुति से (स्वधितिम्) पैतृक (यज्ञम्) यज्ञ को जुपन्ताम्) सेवन करें॥ 34</p>
+<p>▲ विधूर्व भागे पितरो वसंतः स्वाधः सुधादीधिति मामनंति. यह सिझान्त शिरोमणि का बचन है और स्वामी दयानन्दर्जी ने सिद्धान्त शिरोमणि को प्रमाण माना है देखिये सत्यार्थप्रकाश ।</p>
+<p>R वसंत: । c ये समानाः समनसः पितरो यमराज्ये ।</p>
+<p>तेषांख्लोकः स्वधा नमो यह्नादेवेषुकल्पताम् । यजु० १९ । ४५</p>
+<p>अर्थ-अपसव्य और दक्षिण मुख हो कर यजमान एक बार की प्रार्थनाहे। इस से पूर्व मन्त्र में “यमराज्ये” 🛆 पदं पडा है यम- राज्य में मृतक ही पितर जाते हैं । यम का वर्णन वेदों में बहुत आया लिये हुए घून को जुहू से दक्षिणाग्नि में होमता है उसका मन्त्र- प्रजापति ऋषि अनुष्टुपु छन्द पितर देवता।</p>
+<p>भा०- (ये) जो (समानाः) जाति स्पादि से समान मर्यादा वाले (समनसः) एकान्तः करण वा तुल्य मनवाले हमारे (पितरः) पितर ( यमराज्ये )यमलोक में वर्तमान हैं ( तेषाम् )उन पितरों के (लोक:) लोक में ( स्वधा ) स्वधानाम ( नम: ) अन्न दूष्टि गोचर हो ( यज्ञः ) यज्ञतो (देवेषु ) देवताओंके तृप्त करने में (कल्पताम् ) समर्थ हो। वित्नेत्र यमे परिददात्यथो वितृलोकमेव जयति। श० १२ 1 ८ 1 १ 1 १६ 1 ४५</p>
+<p>ये समानाः समनसो जीवाजीवेषु मामकाः।</p>
+<p>तेषा ७ श्रीमंयिकल्पतामस्मिंहीकेशत ७ समाः ॥ ४६</p>
+<p>(ये) जो (जीवेषु) प्राणियों में (समानाः) समदशा ( समनसः ) मनस्वी ( माभकाः ) मेरे सपिएड ( जीवाः ) पितर हैं। (तेपाम्) उनकी (धीः) लक्ष्मी (अस्मिन्) इस (लोके) भूलोक में ( शतम् ) सौ ( समा: ) वर्षों तक ( मयि ) मुभ में ( कल्पतास् ) आश्रय करे ॥ ४६</p>
+<p>A यम को बलि देने का जो हमने मन्त्र लिखा है वह ऋग्वेद है। “वैवस्वतं लंगमनं यमं राजानं हविषादुवस्य’ यहां पर यम को सर्य पत्र बतला दुवि दिलाई है और अथव बेद इन दोनों में आया है नीचे देखिये।</p>
+<p>यो ममार प्रथमो मर्त्यानां यः प्रेयाय प्रथमो लोकमेतम ।</p>
+<p>धैवस्वतं संगमनं जनानां यमं राजानं हविषा सपर्यते ।</p>
+<p>अथर्घ० १८ : ३ ! १३</p>
+<p>अर्था- [ यः ] जो [ मर्त्यानाम् ] वाणियों में [प्रथमः] पहिले [ममार] मरता है [य:] जो [ एतम् ] इस [ लोकम् ] लोक को [ प्रथमः ] पहिले [ प्रेयाय ] लेजाता है [ जनानाम् ) जनोंके [ संगमनम् ] संयमन करने वाले [ वेवस्वतम् ] सूर्यपूत्र [ यमम् ] यम [राजानम्] राजा को [हविषा] हवि से [सपर्यत] मत्कार किया जाता है।</p>
+<p>यही मन्त्र झग्वेद में इस प्रकार आया है-</p>
+<p>वैवस्वतं संगमनं जनानां यमं राजान हविषा द्वस्य ।</p>
+<p>Æo.मं० १० अ० १ सू० १४ म० १</p>
+<p>अर्थ--( संगमनम ) प्राणिमात्र का संयमन करने वाले ( वैवस्वतम् ) सूर्यपुत्र ( यमम् ) यम ( राजानम् ) राजा को हवि से परिचरण करो। H स्वधा पितृभ्यःषुधिविषदुभ्यःस्वधापितृभ्योऽन्तरिच् सदुभ्यः स्वधा पितृभ्यो दिविषदुभ्यः ।</p>
+<p>अन्तरिक्ष दिव् में मृतक हो पितर रह सकते हैं।</p>
+<p>मनु ने मृतक का थ्राद्ध लिखा--</p>
+<p>“पिता यस्य° निवृत्तः स्यात”</p>
+<p>वेद भी “ ये निखाता ०” मन्त्र से मृतकों का श्राज्ञ बतलाता</p>
+<p>B स्वधा पितृम्यः पृथिविषदुभ्यः ॥७८॥ स्वधा पितृभ्यो अन्त- रिक्ष सदुभ्यः ॥७१॥ स्वधा पितृम्यो दिविषदुम्यः ॥८०॥</p>
+<p>अथ-जो पितर पृथिवी में किवास करते हैं में यह अन्न उनको देता हूं ॥ ८ ॥ जो पितर अन्तरिक्ष में रहते हैं मैं यह अन्न उनको देता है ॥७६॥ जो पितर ( दिवि ) स्वर्ग में रहते हैं में यह अन्न उनको देता हू !'८०॥</p>
+<p>० पितायस्य निवृत्तःस्याजीवेद्यापि पितामहः ।</p>
+<p>पितः सनाम संकीर्त्यं कीर्तयेत्प्रपितामहम् । मनु० ३ । २२१</p>
+<p>पं० राजागमजी ( प्रोफेसर डी० ए० वी० कालेज लाहौर ) का अर्थ--जिसका पिता मर गया हो और पितामह जीता हो वह पिता का नाम बोल कर प्रपितामह का बोले। है। स्त्रामी दयानन्दजी ने खनकों के लिये ही जलदानादि लिखा है। “अपसञ्च हो दक्षिण की तरफ मुख कर ‘ओं पितर: क्षेत्रध्वम् मन्त्र पढ कर जल जमीन में छोड दें"। नामकरण में अमावास्या के स्वामी पितर और मधा नक्षत्र के स्वामी पितरों के नाम की आहुति लिखों हैं।</p>
+<p>(ह०) कालराम।</p>
+<p>Latin Ho Stie His Shi Main Ho &amp; Soin How How How How How How How</p>
+<p>आर्यसमाज (द्वितीय वार)</p>
+<p>and a stand and the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand of the stand o</p>
+<p>आपने मेरे उत्तर में कहा है कि मृतकों की तृप्ति होती है और उसमें ( ये निखाता ये परोप्ता ये दग्धा ये चोद्धिताः ) आदि मन्त्र दिया है किन्तु इस मन्त्र में मुनकों के श्राद्ध की सिद्धि</p>
+<p>पिनाचेनः स्यात्यितामहो जीवेत्पित्रे पिण्डं निधाय</p>
+<p>पितामहात्पराभ्यां द्वाभ्यां दद्यादिति ॥</p>
+<p>कठशाखा का काठक श्रीन सुत्र।</p>
+<p>अर्थ-जिसका पिना मर गया हो और पिनामह जीवित हो तो पिता का पिंड रख कर पितामह को छोड कर पितामह से जो ऊपर के पितर हैं उन के दो पिंड रक्खे। कुछ भो नहीं होती। इस मन्त्र में जो ‘‘निखाता” आदि पद पडे हैं वह आत्मा से कुछ भी सम्बध नहीं रखते यथा गीतायाम् "नैनं छिन्दन्ति शस्त्राणि" आदि । इसके अतिरिक्त</p>
+<p>चितर क्या गाड़े भी जाते हैं। इस मन्त्र का ठीक अर्थ यह है कि"हे अग्ने परमात्मन जो पृथिवी में कंदादिक पैदा होते हैं और जिन्हें हम बोते हैं और जो दग्ध भूने हुये पदार्थ हैं उन सब को खाने के लिये ( आवह ) प्राप्त कराइये ।</p>
+<p>इस सम्बध में एक निवेदन और भी है और वह यह कि आप पितर किसको कहते हैं।</p>
+<p>यदि आप आत्मा को पितर कहें सम्भव नहीं। स्पष्ट लिखा हे नैव स्त्री न पुमान इत्यादि । यदि कहिये कि शरीर का नाम पितर है तो यह भी सम्भव नहीं क्योंकि वह नष्ट हो जाता है रहता नहीं यदि आप कहें कि शरीर विशिष्ट आत्मा को पितर कहतेहैं तो भी सम्भव नहीं क्योंकि वह सम्बन्ध विशेष मृत्युके बाद रहता हो नहीं । इस युक्ति से श्राद्ध जीवित पितरों का ही हो सकता है क्योंकि वहां आत्मा और शरीर का सम्बन्ध कायम रहता हैं।</p>
+<p>द्वितीय एक बात और भो विचारणीय है वह यह कि मान लीजिए एक पिता के चार या थोडो देर के लिए पुराणों के अटलर हजारों पुत्र हैं और वे पृथक स्थानों में श्राद्ध करें तो विकारे उस पितर की क्या दशा हो निश्चय हो उसे विविध खानों में एक हो समय पहुंचने के लिये ऐरोप्लेन भी सहायक म हो सकोंगे। आपने जो लिखा है कि अन्तरिक्ष में अनक पितर ही रह सकते हैं यह भी ठोक नहीं है शनपथ में म्पण्ट लिखा है “षड़ झूतवः पितरः” यही अर्थ महीधर ने भी किया है और आचार्य सायण ने पितर का अर्थ रश्मी भी किया है अब आप का कथन कि पितर ही अन्तरिक्ष में रह सकते हैं यह अयुक्त चिद्ध हो गया। आपने मेरे कथन "पिता पाता वा पालयितावा" का कुछ भी उत्तर नहीं दिया जिसमें निरुक्तकार ने पिता का अर्थ केवल पालन करने वाला लिखा है और यह मृतकों में घटता ही नहीं। उत्तर न देना अप्रतिभा निम्रह स्थान है !</p>
+<p>(ह०) व्रजमोहन भा। in the all in the other all in the a</p>
+<p>सनातनधर्म (द्वितीय वार)</p>
+<p>We . We she she she she she she she she she sh</p>
+<p>"ये निखाता" इसमें शरीरों की चार दशा दिखाई हैं जिन के शरीरों की यह दशा हैं उनको हवि खाने के लिये बुलाने 🛦 की प्रार्थना ईश्वर से हैं। “आवह” का अर्थ ले आना होता है। गमन और प्राप्त्यर्थ धातुवों के पोछे आङ लगाने से उलटा अर्थ होता है"नयति आनयति' इत्यादि । आपत्ति में पितर गडते भी हें जैसे घोर संग्राम में। तुम जो कर्म करते हो जो अगले जन्म में मिछेंगे उनका किससे सम्बन्ध हो सूक्ष्म शरीर और जीव दोनों के मेरठ से सम्बन्ध है। जीधित पितर के ८ लडके एक कलकसा दसरा पेशावर इत्यादि में तो जीवित पितर कैसे आद में आवेंगे। सुनक पितरों का वायु का शरीर होता है जो लक्षों कोश से २ मितट में यहां आतं हैं वे हजारों कोश भी दो मिनट</p>
+<p>A निमन्त्रितान्हि पिनर उपनिष्टन्ति नान्द्रिजान ।</p>
+<p>वायुवचानुगच्छन्ति तथासीनानुपासते । मनु० ३ । १८६</p>
+<p>पं० राजाराम ( प्रोफेसर डी० ए० वी० कालेज लाहौर ) का अर्थ-क्योंकि पितर उन निमन्त्रित ब्राझणों के पास आ जाते हैं वायु की तरह उनके साथ चलते हैं और उनके पास बैठते हैं।</p>
+<p>न्यायदर्शन के भाष्य में वात्स्यायन मुनि लिखते हैं कि-</p>
+<p>आप्यस तैजस बायव्या लोकान्तरे शरीराणि।</p>
+<p>अर्थ-लोकान्तर में जल, अग्नि वायु के शरीर होते हैं। में जा सकते हैं। मुश्किल आपको है।</p>
+<p>उदन्वतीB चौरवमा पीलुमनीति मध्यमाः ।</p>
+<p>ततीयाह प्रचौरिति यस्यां पितर आसने !!</p>
+<p>इस मन्त्र में और "विध्रध्वंभागे" इसमें और "अन्तरिक्ष सदम्यः" इन सब से पिनरों का चन्द्रमा के ऊपर भाग में रहना सिन्न है अतएव मृतकों का ही आज में प्रहण है जीवितों का नहीं।</p>
+<p>मन कहते हैं कि ब्राह्मणों का खाया भोजन पितरों को मिल</p>
+<p>B उदन्वती द्यौरवमा पीळमतीति मध्यमाः ।</p>
+<p>ततीवाह प्रद्यौरिति यस्यां पितर आसते ॥</p>
+<p>अध्येत १८ । २ । ४८</p>
+<p>अर्थ-प्रथम जो आकाश है उसका नाम उदन्वती है । इसमें जल जमता है इस कारण इसका नाम उद्न्वती है ! मध्यम आकाश को पीछुमती कहते हैं इसो में सुर्यादि यह स्थित हैं इसी कारण इसका नाम पोलुमती है। सबसे ऊपर अन्तरिक्ष का तृतीय भाग सूर्यादि के प्रखर प्रकाशवाला होने से प्रदा कहलाता हे वह पितृलोक है जिसमें पितर निवास करते हैं। जाता है “यस्यास्येन” ▲ इति । यह भोजन मृतकों को ही मिछता है न कि जीवितों को। पिता पाछने वाले का नाम ठीक है।</p>
+<p>(ह०) कालुराम।</p>
+<p>आयसमाज (तताय वार)</p>
+<p>आपने 'ये निखाता' आदि मनत्र से शरीर की चार अवस्थायें मानी हैं। इससे यहां सिद्ध होता है कि इस मन्त्र का सम्बन्ध आप भी शरीर की स्थिति पर्यन्त ही मानते हैं। उसके पश्चात कुछ भी सम्बन्ध इसका रोप नहीं रह जाना । यदि शरीर ही को आप पितर मानें तो जलाने आदि में पितृवात का पाप आप पर पड़ेगा। हमने जो युक्त अर्थ किया उस पर आप ने कोई दोष नहीं दिख- लाया । आङ् पूर्वक वह धातु का अर्थ आप प्राप्त कराना कहते हैं</p>
+<p>» यस्यास्येन लदाश्चन्ति हव्यानि त्रिटिवोकसः ।</p>
+<p>कञ्याति चैव पितरः कि भूतमधिकं ततः । मनु० १। ६५</p>
+<p>यं॰ राजारामजी ( प्रोफेसर डो॰ ए० वी॰ काळेज लाहौर) का अर्थ-जिसके मुख से देवता सदा हव्य और पितर काव्य साते हें उससे अधिक (। और ) कौन भूत ( हो संकता ) है । हमारे पक्ष में भी यही है। यहां कन्दादिकों को पितरों को प्राप्त कराने की परमात्मा से पार्थना है। आप पितरों को वायुह्त केवल बतलाती हैं किन्तु उनको कर्मानुसार जन्म लेना होता है इस में आप भूल गये।</p>
+<p>दूसरे जन्म का प्राप्त पितर वायु रूप कसेहो सकता हैं और उसे भोजन केसे प्राप्त कराया जा सकता है हम लोगों में दो चार पूत्रों के लिये सर्वत्र आद करने की आजा नहीं है जिल्लू जिल पुत्र के समाप वह पिनर होगा वही उसका आद करेंगा आपने प्रमाण में "उदयन्ता" इत्यादि मन्त्र पेश किया किन्तु इसमें पितर से मानगों का महण है।</p>
+<p>अब इस बनलाने हैं कि पितर किन को कहते हैं--</p>
+<p>चेतप्रदानादाचार्यं पिनरः परिचत्तने । मन०</p>
+<p>इसमें पितर से आचार्य का ब्रहण किया है और देखिये यत्र० १६ । १५ 'मानो वधीः पितर' प्रोत मातर' म्पष्ट कहा है । पितरंमावधीः । यहां मृतकों का मारना सम्मव ही नहीं।</p>
+<p>देखिये मनु भगवान कहते है---</p>
+<p>जनकश्चोपनेताच यहच विद्यां प्रयच्छति।</p>
+<p>अन्नदाता भवत्राता पञ्चैते पितरः स्मृताः ॥</p>
+<p>शतपथ में भो पितर शब्द से म्हतक पितरों का कुछ भी प्रहण नहीं है वहां पर ऋतुवों को पितर कहा है।</p>
+<p>आपने संस्कार विधि का जो उदाहरण दिया है 'ओं पितरः शत्यध्वम' इसमें सून शब्द भो नहीं है प्रत्युत वहाँ भा जीवितों से ही ताल्यर्थ है।</p>
+<p>ऑग ईग्विये यज्,० २१ अ० ६३ वां सन्त्र---</p>
+<p>आलोगा मां अरुणीनाम्बर्ग्यराय</p>
+<p>धनंदाशुषे मत्यीम् । पुत्रै हा वितरस्तस्थ</p>
+<p>चरचः प्रयच्छत इहोजं दध्यात ।</p>
+<p>यहां भर पितरों से प्रार्थना है कि आइवे ऊन के ठाल आसनों पर दिराजिएँ । आप सम्पत्ति के देने वाले हो, सन्तान के लिये एंश्वर्य का भाग हो तथा यह में बठ घारण कराओ क्या कभी घत पित्रों का सी आमनों पर वेठना सम्भव है।</p>
+<p>मनुम्मुनि का आपने प्रमाण दिया है पहिले तो यह सबका सब हमें माननाय हो नहीं इतने पर भो मनुस्छाने का हो आप जिकर हो न करते तो अच्छा था क्योंकि मतुस्मृति से श्राद मानने पर वह सारी प्रक्रिया सूत्रर आदि मारने को करनो पडेगो। क्या आप उसे स्वीकार करते हैं देखिये मनू० अ० ३ श्रो० २१७ से २७२।</p>
+<p>(ह०) व्रजमोहन आ।</p>
+<p>M = Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Doog &gt; d Do</p>
+<p>🗄 सनातनधर्म ( तृतीय वार ) 🗄</p>
+<p>えんろいんしんろいんしんのが</p>
+<p>शरीरों को पितर नहीं लिखा किन्तु जिनके शरीरों की यह वशा हुई है। आप इस मन्त्र के अक्षरों का अर्थ करदें और ईश्वर के द्वारा बुलाना लिखा उलको समभाइये। कर्मानुसार जन्म, क्या कर्मान्सार पितर पित्लांक में नहीं जाते यह उनका प्रकरण हे जो पितृलोक को गये।</p>
+<p>निरुक्त और मन का सामान्य बचन है। जीवित को भी षितर कहते हैं और मृतक को भी और जो अपने को अन्न वस्त्र दे उसको भी।</p>
+<p>परन्तु श्राइ मनु ने मरे का लिखा उसका आप कुछ उत्तर न दे सके यह कहा कि हम मानते ही नहीं। सत्यार्थप्रकाश में आज विषयके ५० से अधिक श्रोक मन् के हैं उन्हें निकाल दीजिये । क्या मोठा ब्राह्य और कटु त्याज्य ।</p>
+<p>^ "अधोमृनाः एितृषु सम्मवन्तु" वेद मृतक पितर का आइ मानता है। संस्कारतिधि में अमावस्या का स्वामी पितर जिसे आप जीवित बनलाते है वह कहां रहता हैं पता बतलाओं । 'ओं पितरः शुम्प्रध्वम्' में यदि जीविन का तर्पण है तो अपसब्य क्यों ? दक्षिण को नगफ सुख कयों ! क्या समस्त पिनर नवाब हेदरावाद के गज्य में जौकर हो गये? सव पुत्रों को जोदिन श्राद्ध नहीं लिखा इसमें वेद प्रमाण बनलाओं ?</p>
+<p>इनना शास्त्रार्थ हुआ परन्तु आपने वेद से जीविन पिनरों का श्राइ न बतलाया अतएव आप का पक्ष गिर गया। पितरों के स्वामी यम को चलि देना लिखा इसका क्या उत्तर है ?</p>
+<p>यें अग्निदग्धा ये अनग्निदग्धा मध्ये दिवः</p>
+<p>L अधामृनाः पितृषु सम्मवन्तु॥</p>
+<p>अधर्वे० १८ 181 १८</p>
+<p>अर्थ-नीचे लोक में म्हुनक मनुष्य पितरों में जाकर मिलने हैं।</p>
+<p>अपेमं जावा अध्यन् गृहेभ्यस्तं निर्वहत परिमामादितः ।</p>
+<p>मृत्युर्वमस्वासं।इ दूतः प्रचेताअख्न पितृभ्यो गमयाञ्चकार ॥</p>
+<p>अथर्च १८ । २ । २७</p>
+<p>स्वभया सादयन्थे । त्वं नान्वेन्ध यदिने जातवेद हति।</p>
+<p>इस मन्त्र में एतक पितरों को तुलाया गया।</p>
+<p>अपेवं जीवा अरूभन गृहं भ्यम्तन्नि हत्परि ग्रामादिनः । सृत्युर्धमस्यासीदन प्रयेना अस्तन पिनभ्यो गमयाञ्चकार ।</p>
+<p>इस मन्त्र में मृतक वितरों का यम के यहां जाना लिखा उसी यम को बलि लिखा।</p>
+<p>"असीनाoh" में मृतक पितरों को आसन है जीविनों का नाम नहीं।</p>
+<p>A आसानासो अरुणं'नामुग्रधे रविन्वतत्राष्ट्रवि मन्याय ।</p>
+<p>पूर्वेभ्यः पिनरस्तस्य वस्वः प्रयच्छन नइहां ईन्ह्यान ।</p>
+<p>अर्थ- हेरितरो ( अरुणोनाम् ) अरुण वर्ण ऊन के आसना अथवा सूर्य की किरणों के ( उपस्थे ) उत्तर वा गोद में ( आसी- नासः) ई.ठे हुर्य तुम ( दाश्ये ) हांव के दाना ( मत्यांय ) यजमान में ( रायम् ) धन को ( अत्त ) धारण करो</p>
+<p>मांत का आज उन देशों के लिये है जहां अन्न बिठकुठ नहीं होता : अस वाले देश के लिये लिखा है कि--</p>
+<p>आनन्मायेव०</p>
+<p>(ह०) कालराम।</p>
+<p>आर्थनमाज ( चतुर्थ वार )</p>
+<p>ፖለቲ ፕ ሩ አንፖር አንድር አንዲኒ እንዲዝንጽ ሐንፖር እንዲ አንየ ሩ - አ. ተርጉ - ሩር ክ- ተርጉ - ተርኮ - ተርኮ - ተርኮ - ተርጉ</p>
+<p>आप ने “ये निखाता” आदि मन्त्र के लिए लिवा है कि अक्षरों का अर्थ कीजिए । परडाजी ! अक्षरों का अर्थ नहीं हुआ करता। अर्थ शब्दों का हुआ करना है। ओर शब्दां का अर्थ हम पहिने का चुके हैं। अप ने लिखा है कि जीवित पितरों को परमात्मा केने प्राप्त कराता है। किंतु वहां हमने कन्द फलादिकों ( तस्य ) उन के (पुत्रंस्यः ) पुत्रों के लिये ( वस्तः ) धन को ( प्रयच्छन ) हो ( ते ) वे तुम ( इह ) इस यज में ( ऊर्ज ) रख को ( दधात ) स्थापन करो ।<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">2</a></sup> को परमात्मा के द्वारा प्राप्त होना लिखा है आप इस विषय को हमारे पहिले पत्र में फिर पढिये। मनु को हम उतना ही मानते हें जितना कि वह वेदानकुल है।</p>
+<p>आपने कहा है कि हमने जीवित पितरों के लिये कोई प्रमाण नहीं दिया, विदित होता है कि आप ने हमारे दिये "आसीनासो" आदि मन्त्र को पढा ही नहीं।</p>
+<p>आप ने जो दक्षिण दिशा के लिये आपत्ति की है उसका प्रहत विषय से कुछ भो सम्बन्ध नहीं हैं। देखिये आप के मान्य अन्य ऋषि पञ्चमी में कुतिया और वैल का कैसा सम्बाद है। श्ण कान्त वर्च मह्यं याहरां कृतवान् वधुः । इत्यादि</p>
+<p>इस में कुतिया ने बैठ से कहा है कि ऐसे आद से क्या प्रयोजन जो खारे ब्राह्मण और हम मां बाप को दंडे लगे।</p>
+<p>पहिले पत्रों में हमने आप से प्रश्न किया था कि आप पितर कहते किसको हैं अर्थात शरीर को आत्मा को अधवा अर्रत विशिष्ट अल्मा को, आपके मतानुसार तीनों पक्षों में दोप आता हैं। आप ने जो पूछा कि कंमों का सम्बन्ध किससे हैं और आप ने उसे सुक्ष्म शरीर और जीव के सम्बन्ध से माना है हमें भो यह स्वोकार है परन्तु शरीर और जीव मिल कर पिता माना नहीं बना करते यह सभी जानते हैं।</p>
+<p>आप ने एक वाक्य "विश्वध्वं भागे" इत्यादि डि्या है उसका आपने पता भी नहीं दिया। इस के अतिरिक्त पिनर शब्द के अनेक अर्थ हैं और उन्हें हम सिद्ध भी कर चुके है। पितर का अर्थ सूर्य रहिम भी है और उनका निवास स्थान चन्द्रमा है अतः यह वाक्य भी हमारे ही अनुकुल हो गया है इसके अनिरिक्त आप को श्राज़ शब्द का अर्थ भी करना चाहिये। अत सत्यं चीयते अनगामा अद्रा अद्रया कृत आद्रम्</p>
+<p>यहां पर न तो विशेषतः भोजन का सम्बन्ध हे और न सृत वितरों का। जो जोई भी कर्म उपर्यक्त लक्षण युक्त हो वही आद है। इलके अनिरिक्त पत्र आद करेगा और फल प्राप्ति आप उसके पिता को मानते हैं। ऐसा करने से इतहानि और प्रकृताम्यागम तीप आप १र पडेगा।</p>
+<p>और भी देखिये अनुशासन पर्व में एछिष्टिर के पुछने पर भीष्मपितामह ने बतलाया है कि मृत श्राइ निमि राजा के समय से चला है। अब इसके पहिले मृतक आद न करने से पहिले पुरुषों को क्या दशा हुई होगा।</p>
+<p>'आसोना' से मुनक विनरों को आप आसन देना मानने हैं किन्तु यह सर्वधा असम्मव है। क्या आपने कहीं मृत पितरां को आसनों पर वैठे देवा।</p>
+<p>मांस का विचान उन देशों के लिये हैं जहां अन्न नहीं होना इसके लिये आप को मनुरो का प्रमाण देना चाहिये था विना प्रमाण के आप का कथन मान्य नहीं। अहा सब ही जगह प्राप्त हो सकना है यह भी प्रत्यक्ष है।</p>
+<p>आप ने जो “अर्घाम्ताः पितु” आदि मन्त्र दिथा है उस को कोई पना नहीं फिर उसका उत्तर क्या दिया जाय। अल में जनना यह जान कर प्रसन्न होगी कि आप ने आर्यसपाज का पक्ष मान लिया है अर्थात् यह कि पितर का अर्थ जीवित माता विना भा है।</p>
+<p>( ह० ) जजमोहन भा।</p>
+<p>近のかってもうのかってもうのですが</p>
+<p>🕀 सनातनधर्म ( चतुर्थ वार</p>
+<p>気のものうのこうのうのうのうの気</p>
+<p>अक्षरमय ही शब्द होता है। अर्थ फिर कपोल कलियत सायण विरुद्ध किया। तर्पण में दक्षिण को तरफ मुख करना प्रकरण विरुद्ध वतलाते हैं क्या सूर्तिपूजा का शास्त्रार्थ है ? कुतिया की कथा को प्रमाण मान कर ही आर्यसमाज आज छोड बैठा है। इसले छोडें तो सनातनधर्मी छोडेंगे। आप के पास जोवित श्राद्ध का क्या प्रमाण है।</p>
+<p>"एवमपसब्येन च त्रींस्त्रीन अलीन्ट चात्पित्रभ्य:</p>
+<p>यह स्वामी दयानन्द जीका लेख है इस से मृतक आद्ध सिद्ध टैं "स्वधायिम्य: 1" इस मन्त्र से म्वामी द्यानन्दजी ने एक कौछ (श्रास) पितरों को देना लिखा है कौछ में जीवित पिनरों का पेट नहीं भर सकता यह मलकों को अन्न देना है।</p>
+<p>P स्वामी दयानन्द कृत सुन्शी नवलकिशोर प्रेस में छपो पद्धाहायत्रविधि में लिखा है जिसकी भाषा एह है कि अपसन्य होकर पितरों को तीन २ अञ्जुलि जल दे नीन अञ्जुलि जलदान अवसव्य होकर देवा मृतक के लिये जलदान है जीवित के लिये नहीं ।</p>
+<p>A संस्कारविधि में "ओं पितृभ्यः स्वधायिभ्यः स्वधा नमः" इस से दक्षिण की तरफ बलि रखना लिखा है और स्वामी दयानन्द जी ने इस सन्त्र का पता यह दिया है यजु० ३ अध्याय ।</p>
+<p>। 'सानगाय यमाय नमः' मन्त्र खे म्यामां त्यानन्द्रजी ने मृतक आह बतलाया है जिसका समाज के पास कोई उत्तर नहीं। हमने 'वैवस्वतम्' मन्त्र लिखा आप ने छुवा नहीं ।</p>
+<p>आसन पर मरे हा बंठते हैं और मरे ही आते हैं 'प्रेहि २ ० मन्त्र देखिये।</p>
+<p>हमने जो मन्त्र दिया वह अधर्व के १८ काणड का था आप जान कर टाल गये उल में आप की पोल खुलनो थी। सुर्थ</p>
+<p>। यहाय सोमः पत्रते यहाय कियते हरिः ।</p>
+<p>यमंह यज्ञो गच्छत्यांग्नदुनो अरंकृतः ॥</p>
+<p>अध्यर्भव १८ । २ । २</p>
+<p>यम के अर्थ मोम किया जाना यम के वाग्ने हरि किया जाता और मन्त्र द्वारा अग्निइत हो यज्ञ से यम के प्रति हवि ले जाता है। e देहि प्रेहि पश्चित्रिः पूर्याणैर्धनाने पूर्वे पिनगः परंताः ।</p>
+<p>उमा राजानो स्वयया महन्ती यमं प्रश्यसि वरणं वहंवम् ॥</p>
+<p>372109618148</p>
+<p>(येन) जिस मार्ग से (ते) तेरे (पूर्वे पितरः) पूर्व पितर ( परेताः ) मर कर गये उन २ ( पूर्याणैः ) यम निर्मित शगीरयान गरिम पिनग हैं यह कहीं नहीं लिखा। षड् ऋतु पितर भोजन को नहीं आले दिव्य शरीर वाले पित् लोक को गये हमारे परना आते हैं।</p>
+<p>* प्रैनान्पितंच निदि श्य भोड्यं यत्प्रियमात्मनः । अद्रया दीयते यद्य नच्छाद्धं परिकीनिंतम ।</p>
+<p>वाप ने इस भान देख को आधा जिखा आधे में आप का पक्ष गिर गया। संस्कार विधि के अप्रावस्था के स्वामी पितर का पता नहीं 'ये निखाताव' का कोई ठीक अर्थ नहीं । जीवित पिनर का एक लडका आहू करे इस में कोई प्रमाण नहीं। हमारे "आन- लया येंग कलालें' का कोई उत्तर नहीं।</p>
+<p>(हव) कालराम। रूप ( पथिभिः ) मार्गों से ( प्रेहि २) जावो वहां ( स्वधया मद- न्तो ) स्वधा नाम अन्न सं प्रसन्न होते ( उमाराजानो ) दोनों प्रकाशमान राजा ( देवम् ) देव ( यमम् ) यम को ( च ) और ( वरुणम् ) वरुण को ( पश्यसि ) देखोंगे।</p>
+<p>» शाठ्यायन मुनि कृत आद कल्प का यह प्रमाण है और कल्प तेव का अंग है।</p>
+<p>श्रीहरि:</p>
+<p>兴湖 माइ ठन-माहमाइ 一</p>
+<p>Contraction of the second second</p>
+<p>- COLONE STEPHENELL</p>
+<p>(१) आर्यसमाज ने प्रथम पत्र में जीविन हितु आज मण्डन और मृतक पितृ श्राद्ध खण्डन की प्रतिज्ञा की थी जब चार्गे पत्र समाप्त होने को आये तब नक आर्यचमाज से न तो मुलक पितरों के आद का सण्डन ही हुआ और न जावित आद मण्डन। लाचा र होकर आर्यसमाज ने आज का एक ऐसा लक्षण बनाया कि जिस लक्षण से श्रदा से होने वाले सभा. उत्सव, धर्मशाला वनवाना, कालेज खुलवाना, किसी पीडन ना वकील के साथ जाकर पेशाब करवा लाना आदि आदि संसार के समस्त कार्य श्राद्ध हो गये जिससे सुनक और जाविन दोनों हो श्राद्ध उड गये। अपने पक्ष का अपने आप खण्डन कर देना यह बादां का प्रमाद (वेहोशा ) है। अपने हो सिद्धान्त का कि जिसके मण्डन करने को खडे हुए हैं अपने आप गिरा देना रससे अधिक पराजय दूसरा नही हे यह अदुसुत प्राजय आयेसमाज का प्रथम पराजय है।</p>
+<p>(२) मालम होता है कि आर्थसमाज लोगों से महाभारत ठानने के लिये जाविन पितरों का श्राद्ध मानना कहता है और वास्तव में किसी भी आर्यसमाजी ने आज तक अपने जोबित पितरों का श्राद्ध और तर्पण नहीं किया यदि किया होता या इनको करना इए होता तो सभा के चोच में इस प्रकार वजमोहन भा जायित पिरा श्राज का खण्डन न करते। वास्तव में आर्य- समाजी लोग नास्तिक हैं और दिखाने के लिये आस्तिक बनना चाहते हैं। जब ये जीविन पिनरों का श्राद्ध करते ही नहीं तो फिर उसका मण्डन कैसा ? जोवित पितरों का आद तर्पण "ओं ब्रह्मादया देवास्तृत्यन्नाम्" म्यामी दयानन्द के इस लेख के अन्कृळ सत्यार्थप्रकाशमें लिखा जो आज तक न किसी समाजी ने किया है, न आगे को कोई समाजी करेगा। स्वामी दयानन्द के लिखे जीविन श्रादका खण्डन कर देना स्वामी जी के सिदान्त को पैरों के नांचे रोंद्ना है। दुनियां के समस्त धर्म अपने अपने आसार्य तथा पूर्व पुरुपाओं का अपमान नहीं करते किन्त यह चिरुक्षणता आयेखमाज में ही है कि जो स्वामी दयानन्दजी को बात बात में नीचे गिराया जाता है। वास्तव में ब्रजमोहन भा आर्यसमाज के ऊपर यह प्रकट कर देना चाहते हैं कि मैं स्वामा दयानन्द जो सं आंधक विद्वान हं अब तम किसी भी आर्य पण्डित को मेरे बराबर न समभो। इस खदगर्जी को आगे रख स्वामी दयानग्द के लेख का अपमान करना यह आयंसमाज रेलवाजार के लिये लज्जाजनक बितीय पराजय है।</p>
+<p>(३) व्रजमोहन मा ने "श्रद्धयारुतं श्राइम्" यह जो श्राद का लक्षण लिखा है इसमें कपट है। श्रीत कल्प में जो आद का लक्षण किया है उसकी यह पूंछ है पूरा लक्षण हमने मूल मेंदिला दिया है। अपना पक्ष गिरता देख विजय के लोभ से ब्रजमोहन भा नेसंसारकी आखों में घूठ फोकोई यह आयेसमाज केलिये लज्जाजनक तृतीय पराजय है। यदि यहां पर मध्यस संस्कृतका विद्वान होता और उसको फैसुले का अधिकार होता तो वह निःसन्देह समाज के पराजय के शब्द अपने मुख से सुनाता</p>
+<p>(४) आर्यसमाज ने जीवित पितरों के आद्ध में "ये समाना" मन्त्र दिया था उसका कुछ भी अर्थ कहकर बतलाया न था कि इस मन्त्र में जोवित पितरों का आद्य है। सनातनधर्म ने प्रथम पत्र में दिखलाया कि इसमें तो यह प्रार्थना है कि पितरों को दी हई लक्ष्मा सौ वर्ष तक हमारे गास रहे। कोई भी जीवित पितर एक रोज भोजन खाकर इतनी लक्ष्मी नहीं दे सकता फिर इसके पूर्व मन्त्र में ‘‘यमराज्ये’’ पद पडा है यम के राज्य में झतक ही पिनर जाते हैं। हमारे इस छेख पर आर्यसमाज ऐसा मौन हुआ कि हमने बार बार आर्यसमाज को याद दिलाया किन्त किली पत्र में भी इसका उत्तर नहीं दिया उत्तर न देना मानना रूपमा जाता है अतएव यह आयेलमाज का चतुर्थ पराजय है।</p>
+<p>वजमोहन भा ने इस मन्त्र पर ऐसं। हार मानी कि फिर वे कुछ न लिख सके। शाखार्थ में तो क्या अब भी वे कुछ नहीं लिख सकते। वे तो क्या समस्त दो लाख आर्यसमाजी सात जन्म धारण करने पर भो इस मन्द्र में से मुनक पितरों का श्राह नहीं हटा सकते। यह एक ऐसी हार है कि जिसके ऊपर आर्यसमाज सर्वदा के लिये मौन रहेगा। यदि यह शास्त्रार्थ शास्त्रार्थ की रोति पर होता तो इसी मन्त्र पर समाप्त होजाता।</p>
+<p>(५) आर्यसमाजने "पिता पाता वा पालयितावा" निरुक्त को प्रमाण देकर यह सिद्ध किया कि पालन करने वाले को पिता कहते हैं और वह जीविन में ही घट सकता है अतएव जीवितों को आज होता है। हमने इसके ऊपर हितीय पत्र में लिखा है कि पिनर जीविनों को भी कहते हैं और सनकों को भी कहते हैं किन्त श्राद मनकों का लिखा है जिसका तम्हारे पास कुछ उत्तर नहीं फिर आर्यसमाज ने आचार्य और पिना आदि पांच व्यक्तियों को विनर बनलाया। हमने कहा कि यह वचन सामान्य बचन है। हमको यह स्वीकार है कि जीतिनों को भी पिनर कहने हैं। किन्तु जिनका आद्य किया जाता है वे वन्द्रमा के उत्पर के भाग पितलाक में रहते हैं। आर्यलमाज ने अपने पत्र में लिख दिया कि एण्डिनजी ने जाहिनां का पिनर मान लिया । इतआर्यसमाज से पछते हैं कि जीवितों को क्या सनाहनवर्म पितर मर्चदा में नहीं मागना और क्या इस बात के ऊपर यहस है कि पितर जीविनों का कहने हैं या मुनकों को । त्रिपय आद का है, निर्णय नो यह करना है कि आज किसका होना चाहिये। शास्त्रार्थ के विषय को छोड कर व्यर्थ समय बिनाना और शास्त्रार्थ के विषय पर कछ सान कहना यह आयममाज का पंचम पराजय है।</p>
+<p>(६) आर्यसमाज ने तीसरा प्रमाण यह दिया कि "स्वधा पित्रम्यः पृथिविपदुभ्यः” इससे सिद्ध है कि पृथिवों में रहने वाले जीवित ही पिनरों का आद्ध होता है। इसके उत्तर में हम ने इस मन्त्र के आगे के दो मन्त्र और दे दिये “स्वधा पितभ्यो अन्तरिक्ष सद्रभ्यः” “स्वधा पितृभ्यो दिविषदभ्यः” हमने दिख- लाया कि ये तोनों मन्त्र अधर्व में एक साथ लिखे हैं इनका अभियाप यह है कि जो पितर जन्म लेकर प्रथिवी :पर आगये हैं और जो अन्नपिक्ष लोक में और जो खर्ग में हैं यह खधा में उनको देना हूं। अन्तरिक्ष और स्वर्ग में जोविन पिनर वहीं जाते. छनक हो जाते हैं इस कारण यह स्वधा झनकों के लिये है इन सन्त्रों में गुनकों का ही आहू है। इन मन्त्रों के। देख कर ब्रज- माहन का जी वृद्धि टिकान न रहा और रेसे लेख लिखने आर- म्म किये थिः जिन से स्वामी दयानन्द के सिद्धान्तों पर कुठार चले। इन दोनों मन्त्रों को सुन कर उत्तर दिया कि अन्तरिक्ष और स्वर्ग में रहने वाले जितर ऋतु हे इस बात को महीधर, सायण आदि भाष्यकार लिखते हैं।</p>
+<p>इस के ऊपर हमारा विचार यह है कि आर्यसमाज वहुन घवरा गया कुछ का कुछ लिखने लगा। महीधर के नाम से इस मन्त्र के पिनगों को ऋत् बनलाता है। ये मन्त्र अथर्च वेद के हैं और अधर्व पर महीधर ने भाष्य नहीं किया। मनमाना जो में आया सो लिखना, कुछ भी विचार न करना, यह आयेस- माज का पण्ठ पराजय है। क्या व्रजमोहन का तथा और कोई आर्यसमाजी प्रलय तक इन मन्त्रों पर महीधर भाष्य दिखला सकता है यदि नहीं दिखला सकता तो क्यों न समभा जावे कि व्रजमोहन भा ववरा कर चेहोशी की बातें करते हैं।</p>
+<p>( ७ ) फिर व्रजमोहन भा ने जो यह कहा कि सायण भी इस मन्त्र पर मृतुओं को देवता मानता है इन मन्त्रों पर सायण भाष्य मौजद है उन्होंने दिव्य शरीर वाले पितृलोक में गये हुये हमारे पूर्व पुरुपाही इन मन्त्रों के माध्य में पितर लिखे। क्या कोई आर्यसमाजी, एक नहीं समस्त आर्यसमाजी, इकटठे होकर सो वर्ष में भी दिखला सकते हैं कि इन मन्त्रों पर सायण ने ऋतओं को पितर माना है। यदि आयेसमाजी ऐसा नहीं कर सकते तो फिर जब व्रजमोहन भा धर्म को निलावलि देकर शास्त्रार्थ में झूठ बोटे तब यह क्यों न कहा जावे कि रंतवाजार आर्यसमाज को सत्य बोलने वाला एक भी परिडत शास्त्रार्थ के लिये न हिला। मुंठों से विजय पाने का साहस करना आर्यस- माज की भूल है। झूठ बोल कर संसार को धोखा देना यह आगेसमाज का सप्तम पराजय है।</p>
+<p>(८) फिर आर्यसमाजी व्रजमोहन भा ने यह भी बतलाया कि शनपध भी ऋतुओं को पिनर मानता हूँ ये मन्त्र अथर्च वेद् के १८ वें काणड के हैं और अधर्व चेद का प्रातपथ ब्राह्मण हो नहीं, इन मन्त्रों के उत्पर शतपथ है ही नहीं । यजुर्वेद के द्वितीय अध्याय के ३२ में मन्त्र में शतपथ ने पड़ सतुओं को पितर माना है कहां का मन्त्र और कहां का शतपथ "कहीं को ईट कहीं का रोडा भान- मनी ने कुनवा जोडा" क्या इस धोले के उत्पर आर्यसमाज कान- प्र तनक भोलजितन होता । यह आयेसमाज का अष्टम पगलम है।</p>
+<p>( : ) अन्तरिक्ष और स्वर्ग में वसंतादि छः ऋत रहते हैं वेद डन्हीं को पितर भावता है। इस लेख से स्वामी दयानन्द का 33 देवताओं का सिद्धान्त त्रजमोहन भा ने चकनाच्र कर दिया। स्वामी दयानन्ट आग, हवा, पानी, बिजली आदि ३३ देवता मानते हैं। नेतीस से भिन्न इन्द्र, वरुण, कुवेर, आदि आदि किसी भी देवता को देवता नहीं मानते, और न वे जीवित पितरों से भिन्न किसी को पितर मानते हैं। आज व्रजमोहन भा स्वामी दयानन्द के एक सिद्धान्त को पीसने के</p>
+<p>( 802 ) लिये षड ऋतुओं के देवताओं को पितर मानते हैं ! क्या यह स्वामी दयानन्द के सिद्धान्त का लुलुमखुहा खरडन कर के अपने को स्वामी दयानन्द से विहान साचित करना नहीं है ? दयानन्द के एक सिद्धान्त का खरडन करना यह आयेसमा- ज का नवम पराजय है।</p>
+<p>(१०) अब हम आर्यसमाज से पूछने हैं कि अन्तरिक्ष और स्वर्ग में पड़ ऋतु रूप पितर कैसे रहत हैं ? क्या वे वहां पर एक दिन में छहां ऋतु अपना २ दृश्य दिखात हैं ? जब रूंसार में नसंतादि कम से आते हे नब वे वहां रहते हैं या नहीं फिर ऋतु तो आर्यसमाज के मत में समय का कहने हैं क्या यह निग- कार समय शरीर घाएण करके स्वगांद में रहना है और इस को आर्यसमाज अधर्व वेद का कहा स्टभा (कव्य ) खाने को देता है और ये उस कव्य को गड़ २ म्बा जाने हैं इस को आर्य- समाज रेळवाजार ही मानना है या दूसरा फोई आयेसमाज भो मानता है ? इन निर्ध्व बातों को आगे रखना आयसमाज का दशम पराजय है।</p>
+<p>(११) फिर पड़ ऋतु रूप पितर भोजन को आते हैं यह वेद के किसो मन्त्र में नहीं लिखा । इसको हमने लिख दिया कि पड सून नामक पितर भोजन को नहीं आते. हमारे पूर्व पुरुपा विनुलोक में गये हुये दिव्य विनर आने हैं। इसके ऊपर आर्यस- माज ने कुछ भी उत्तर नहीं दिया और न आगे को दे सकना है आयसवाज का मंह बन्द होना यह ग्यारहवां पराजय</p>
+<p>(१२) डिनांय पत्र मं आर्यसमाज ने म्वामी दर्शनानन्द वाला प्रश्न उठाया कि नुझ पिनर किस को मानते हो यदि शरीर को विनर मानने हो ता शरीर दाह करने पर पित्रघात का पाव लगेगा और यदि तुम जीव का पितर मानते हो तो जीव न किसी की माना है न पिना क्योंकि न वह पुरुष है और न स्त्रा और यदि शरीर विशिष्ट आत्मा को पितर मानते हो तो यह सम्बन्ध जीवित सवय तक हो रहता है मरने पर छुर जाता है।हमनेइसका उत्तर दिया कि शमाशम कर्न का सम्बन्ध किस के साथ है जिस प्रकार आत्म विणिण्ड सुक्षेत्र शागेर के साथ कर्म का सम्बन्ध हैं इसो प्रकार वितु सम्बन्ध आत्मा विशिष्ट सक्ष्य शरीर के साथ कर्म का सम्बन्ध है इसी प्रकार पितृ सम्बन्ध आत्मा विशिष्ट सुस्म शरीग के साथ हैं। आर्यसमाज ने इसको दो वार दोड़राय किन्तु विशेष कुछ न कहा जिनना प्रथम कहा था उत्ता ही</p>
+<p>( 808 ) बार बार कहा। यह कहा कि सुख्म शरीर विशिष्ट आत्मा से पुत्र उत्पन्न नहीं हो सकता जिस प्रकार पुत्रोत्पन्न नहीं हो सकता इसी प्रकार कर्म भी नहीं हो सकता शास्त्र ने जैसे कर्म सम्वन्ध माना हे उसी प्रकार पुत्रादि से पिट सम्बन्ध शास्त्र ने कहा किर इसको आयंसमाज ने अपने आप ही छोट दिया। किसी त्रिपय का उनाना और फिर आप ही छोड देना निमह स्थान है यही आपेसमाज का बारहवां फाजम है।</p>
+<p>( १३) फिर ब्रजमोधन का ने लिखा कि यदि एक मनुष्य के वांच सात ५ र हों या प्राणों के कथनानुसार हजारों पत्र हों और ने सद एकदम आद्द करें तो फिर वह पितर समस्त आतों में फिस प्रकार जावेगा। इस के उत्तर में हमने कहा कि फितरों के लाग के शरार होते हैं जो पितर लक्षों कोश पितृळोक से दो जिनर में प्रथिवी में आ जाते हैं वे पितर दो मिनर में सहस्त आहों के स्थान में हजारों कोश दो मिनट में हो पहुंच लकते हैं। आफन हैं नुम्हारे लिये, कि एक पुत्र पेशावर में रहना है, दसरा कठकला, तीसगा हैदरावाद में और इन सब ने किया श्राञ्च तो जीविन पिनर सब जगह एक ही दिन में भोजन करने कैसे जावेगा इस के ऊपर ब्रजमोहन भा ने कहा कि हमारे यहां समस्त पुत्रों को श्राइ करने की आज्ञा नहीं है जिसके पास पिता रहे वहीं पुत्र श्राझ करें । इसके उत्पर हमने कहा कि इसमें वेद का प्रमाण दीजिये, यह कहां लिखा है कि एक हो पत्र श्राद करें। इस के उत्प आर्यममाज को लेखनी बन्द हागरं हार कर आगे न बढ़ा यह आयेममाज का तर- हवां पराजय है।</p>
+<p>( ?8 ) आर्यलमाज ने तृतीय पत्र में "आसीनासो अरुणीना मुगरूथे' मन्त्र लिख इससे सिद्ध करना चाहा कि श्राद्ध जीवित पितरों का हो होता है, और इसी मन्त्र से यह दिखलाया कि पितरों को उनके आसनों पर बैठना लिखा है इमने उत्तर दिया कि इस मन्त्र में मनक विनगें का ही आसनों पर बैटना है। रसके उपर आयंसमाज ने कहा कि आपने बैठे देखे हैं। हमने नहीं देखे नो क्या हुआ बेद नो कहना है। इस मन्त्र के पूर्व मन्त्र 'त्वमग्न ईडितो"में लिखा हे कि हे अग्ने ! म्नुति किया हुआ तू हब्य कव्यों को शुद्ध करके स्वधा के साथ पितरों को पहुंचाता हैं। अग्नि इंश्वर अथवा भौतिक अग्नि के द्वारा स्वधा शब्द के साथ हवि पिनरों को पहुंचाना मृतकों में ही घट सकता है। "आसीनासो" मन्त्र के आगे "अझिष्वात्ताः पितर एह गच्छत" इस मन्त्र में उन पितरों को बुलाया गया है कि जिनके शरीर अग्नि ने उत्तम रीति से सहम किएं हैं। फिर इनके आने के मन्त्र ‘‘उपहुना नः’’ इन मन्त्र में आये हुए पिनरां का स्वागन के साथ बेठना लिखा है फिर 'येन: पितः पितगे' इस मन्त्र में पितृपति यमराज के साथ पितरों से हवि प्रहण करने का आर्थना की है। यम को साथ लेकर हवि की प्रार्थना करना मनकों में ही घट सकता है। हम और कहां तक कहें अथवं चेद के धम अठा- रहवें काण्ड के लैकडों मन्त्रों में मृतक आड़ की विधि उलम रीति में खिद्ध होती है। इनना जानकर या न जानकर एह मन्त्र को के रह अमनां पर चैठने के हेनू से जाविनों में घटाना कौत न्यायलंगत कह सकता है ? फिर जब हमने कहा कि मलक पिनरों का हो आसतां पग्वेटना लिखा है। तब इमारे इतना कहते हां आर्यसमाज ने चेद को छांड दिया। वेद का छांड देना आर्घसमाज का चौदहवां पराजय है।</p>
+<p>(१५) जव आर्थममाज को वेद ने किसी प्रकार की सहायता न दी, जब ब्रजमोहन का बेद से मृतक पिनरों के श्राद का खण्डन और जीनिन पिनगें के श्राह का मण्डन न कर मके नव युक्ति पर उनरे, कहने लगे कि नुमने मृतक पितर आसन पर घेठे कभी रंखे हैं। वेद को न मानना, केवल आँख से देख कर मानना यह सिद्धान आस्तिकों का नहीं किन्तु नास्तिकों का है। आंख से विना देखे भो चैदिक छोग चेद से प्रतिपाद्य चरुत्ओं को मानते हैं। आज तक किसी भी वैदिक पुरुषने ईश्वर तथा जीव को आँख से नहीं देखा तथापि बिना देखें भी सभी वेद मानने वाले ईश्वर जीव की सला को मानने हैं फिर नहीं मालम ब्रज- मोहन भा आँख से विना देखें बेंद में कहे हुये मृतक पिन से का आखत पर येडना क्यों नहीं मालने ! यहां पर व्रजमोहन का मज़ज्य के ऑल से देखे को प्रमाण सालते हैं चेंद को प्रमाण नहीं नानने ; वेद को प्रमाण न सानना यह आयंसमाज का पंद- हवां पराजय है।</p>
+<p>(१६) इनके बाद आर्थममाज ऋषिपंचमी में से कुलिया और बैल को कथा को आगे रख कर कहने लगा कि यहाँ पर साक साफ दिखा है कि मोजन तो ब्राह्मण खा गये और हम जो श्रादकर्ता के मां बाप है सुंखें हो रह गये और इमको डंड पडे। इस के ऊपर हमने कहा कि क्या इस कुनिया की कथा को ही प्रमाण मान आर्यसमाज श्राज्य छोड बैठा है ? इस से यदि श्राद्ध छोड़ेंगे तो सनातनधर्मी छोडेंगे। पहिछे शाखार्थ में जिन प्राणों</p>
+<p>( 205 ) को अमान्य और म्राप्ट कहां जाता था आज उन्हीं प्राणों को प्रमाण मान कर उन्हों की एक कथा से झतक आज का करडन किया जाता है ! गरज पडने पर प्राणों को प्रमाण मालना आर्यसमाज का सोलहवां पराजय है।</p>
+<p>( १८ ) जब बेद से जावित पितरों का आह सिद न होकर मतको जा सिद्ध हो गया तब उस घेद्सित महक आद को पुराण से खर्डन करना, पुराण को हेदसे उच्च अणी में रखना यह आयेंसमाज का मजहवां पराजय हैं।</p>
+<p>(१८) खामां दयानन्दजो ने सत्यार्थावकाश में लिखा है कि जिस प्रकार विष मिला भोजन त्याज्य होता है उसी प्रकार पुराण का सवीश त्याज्य हैं। त्रजगोहन का ने पुराण को प्रमाण मान खासी द्यानन्द के इस सिदाल्त को मिथ्या सिद्ध कर अपने को स्यावां दयानन्द में अधिक विद्वान होने का प्रयतन किया हे आतः यह आर्यसमाज का अटारहवाँ परा- जय है।</p>
+<p>(१६) फिर अष्टविपंचमी की कथा में यह भी तो लिखा है कि वार्तालाप होने के अनन्तर बैल और कुतिया को उत्तमोत्तम</p>
+<p>( 305 ) भाजन दिये गरे। जब ये दोनों पेट भर कर उत्तमोत्तम भोजन म्या चुके फिर कौन कहना है कि श्राइ के दिन ये दोनों भूखें रहे। आधी कथा को पहना और आधी को दवा जाना यह संसार की आंगों में घुठ फोंकता वजमोहन का डारा आयंसमाज का उन्नीमवां पराजय है।</p>
+<p>(२०) इसके आगे ब्रजमोहन का ने लिखा कि भोष्म ने गजा युधिष्ठिर बहा कि निमि गजा से मनक आद बला है। हमने मनक आह बंद से दिखलाया है और आर्यसमाज ने भी जोदित आह येद से हो सिद्ध करना उठायां था किन्त यह उस में इनकार्य न होकर अब पुराणों पर आया है और हम अमो तक मतक शास का मएडन और जीवित आद का खरडन वेट् से दिखा रहे हैं। यदि वास्तव में मृतक श्राइ राजा निमि से चला है नो फिर बेद राजा के बाद के बने उहरेंगे क्यों कि म्वामा दयानन्द्रजा ने लिखा है कि जिसका जिक किसी पुस्तक में हो यह पुस्तक उसके बाद की बनी है। इस प्रकार वेदों को नवान सिद्ध करना आयेंसमाज का वीसवां पराजय है।</p>
+<p>(२१) नहीं मालूम वजमोहन भा प्राणों से मृतक श्राद का</p>
+<p>( 220 ) खएडन किस प्रकार करते हैं। जिस महाभारत की कथा से भा जी मनक श्राद का खएडन करते हैं उसी महाभारत में उन्हों युधिष्ठिर और भोष्म के द्वारा मृतकों का श्राद्ध करना लिखा है। जिस समय पाण्डु मर गये उस समय के लिये महाभारत में लिखा है कि- ततः कुन्ती च राजा च भीष्मर्च सह बन्धभिः । ददः आहं ततः पारहाः स्वधास्त्रसयं तदा ॥१॥ कुरूर्च विष्ठमुख्यांरच भाजयित्वा सहस्रशः । रत्नोमान्विप्रमुखेश्यः तथा यामवर्ण्तथा ॥२॥</p>
+<p>महा भा० आ० वर्च अ० १६ ८</p>
+<p>अर्थ-वैशम्पायन जी कहते हैं क्रितिमके पीछे कुन्नी, घृतराष्ट्र, भीष्म तथा बान्धवों ने सिलकर राजा पार्ड का स्वधा और अमृतमय आद किया ॥१॥ तथा अपने कुल के कौरवों के। और हजारों श्रेष्ट ब्राह्मणों को जिमाकर उनको रत्नों के हेर तथा अच्छे २ ग्राम आदि की दत्तिणा दी ॥२॥</p>
+<p>( 888 )</p>
+<p>जिन सीचम ने मृतक श्राद्ध की अनित्यता सुनाई और जिन राजा मुधिप्रिर ने धादु की अनित्यता को जान लिया फिर चे दोनों खुद ही आह करें, जग यहां पर भी तो कुछ वृद्धि ब्रज- मोटन भा को लडानी चाहिये थी कि जो आद को मानता हो नहीं वह आद को कैसे चरेगा। इन दोना के द्वारा आद का हाना म्पूर प्रकट करता है कि आद बंदिक है।</p>
+<p>निमि से पुनक शाद का आगम्भ होना वही वनलावेगा कि का तो जिसने महाभारन न पढ़ा हो और था जो हुउ रूप भूत के वम में पहकर धर्माधर्म को लिलाइलि दे चुका हो। महाभारत में लिमि को कथा इस प्रकार लिखा हे---</p>
+<p>स्वायं मुवोऽजि कोरत्य परमर्णिः प्रतापवान् ।</p>
+<p>तस्य वंशे महाराज दत्ताचेय इति स्मृतः ॥४॥</p>
+<p>दत्तः त्रेयस्य पुत्रोऽसृझिमि नाम तपोधनः ।</p>
+<p>निमेर्चाप्यभवत्पुत्रः श्रीमाल्नःम श्रियावृतः॥५॥</p>
+<p>पूर्णे वर्षसहस्रान्ते सकृत्वा दुष्करं तपः।</p>
+<p>कालधर्मपरीतात्मा निधनं समुपागतः ॥६॥</p>
+<p>( 999 ) निमिस्तु इत्वा शौचानि विधिदृण्टेन कर्मणा। संतापनगमत्तीवं पुत्रशोकपरायणः ॥७॥ अथ ऊरवापहार्याणि चतुदँश्यां महामतिः । तमेव गरायन् शोकं विरात्रे प्रत्यवृध्यत ॥=॥ तस्यासीत्वतिवृद्धस्य शोकेन व्यथितात्मनः। मनः संहृत्य विषये युद्धिविंस्तारगामिना ॥१॥</p>
+<p>भा०-हे जनमेजव ! स्वयंभू ब्रह्मा के पुत्र अत्रि ऋषि प्रनापी हुये उन्हों के वंश में द्त्तात्रेय हुये हैं ॥४॥ दत्तात्रेय के तिमि नामक पुत्र हुआ और निमि के तेजस्वी कान्तिवान् श्रीमान् नामक पुत्र हुआ ॥४॥ उस श्रीमान् ने एक महस्र वर्ष तप किया तप करके मृत्यु को प्राप्त हा गया ॥ ३॥ उनके पिना निमि ने शौचादि किया की और विधि (ब्रह्मा) के दिखलाये इस पुत्रशोक रूप कर्म से तीव्र शोक से दुखित हो गये ॥ आ चतुर्दशी की आदादि किया कर सो गये पातःकाल जब उठे तब होरा आया ॥=॥ शोक से दुखित हुआ जब उसकी बुद्धि ठीक हई .....।।१।।</p>
+<p>यह कथा पूर्व को है आगे को कथा में राजा ने इसी पश्चा- साप पर कहा है कि मैंने जो आज्ञ कियायह विधि रहिन है करना चाहिये था अनावस्या जा किन्तु प्रशोक में वेहोश होकर कर दिया चनुईशी को अब इसके ये दा श्लोक है जो समाजी पेश किया करते हैं कि "तत्क्रत्वान् " इनका अर्थ यह है कि राजा धर्मसं- कट में पड बड़ा दुखित हो पश्नालाप करने लगा और विचार करने लगा कि ऐसा पूर्व में किसो ने गा नहों किया इस अविधि को सन पेसा न हो कि ब्राह्मण मुझे शाप दे दें। यह लेख महा- भारत का है। व्रजमोहन का ने अपने मन से यह बतलाया कि मनक आज खजा जिति से चला। जो बात कया में नहीं उसको अपने आप मिथ्या कल्पना करके आगे रखना निःसन्देह घोखा देना यह आयसमाज का इझीसवां पराजय है।</p>
+<p>(२२) उतथ्य और ममता की कथा को आगे रख पहिडे शाखार्थ में जिस महासारत को भ्रष्ट वतलाया जाता था आज उसी महाभारत को प्रमाण मान उससे मनक श्राज्ञ की अनि- त्यता सिद्ध को जाती है। जो महाभारत ता० ७ अपरैल सन्? ११८ को अमान्य और भ्रष्ठ था आज टाई हफ्ते के अन्दर हो वह आर्यसमाज को वेद से अधिक प्रामाणिक होगया। रोज २ नित नये रंग बद्छना, काम पडने पर महाभारत को प्रमाण मानना यह आयंसमाज का बाईसवां पराजय है।</p>
+<p>(२३) चत्रथं पत्र में ब्रज्याहन का ने एक तर्क और उठाया वह यह कि आद कर्म करे पुत्र और फल मिले जिता को। हम वेद के आगे तर्क को कोई चांज नहीं समझते इस कारण हमने उसका उत्तर नहीं दिया, इससे कोई मनुष्य यह न समभ बैटे कि खनानन धर्म के पास इसका कोई उत्तर हो नहीं था किन्तु हम अपने सिडान्त के अनुसार हो चले । हमारा तो यह सिद्धान्त है कि यदि तक से चेद कटे तो तर्क फुठा-चेद सद्या। हम समफ छेते हैं कि तक में इतनी शक्ति नहीं जो वेद के सिद्धान्त तक पहुंच सरे। फिल्तु ब्रजमोहन भा नेयहां पर तर्क सं बेद सिजान्त को काटने का साहस किया है इससे यदि हम रेलवाजार आर्य- समाज को वेद विरोधी नास्तिक समाज कहें तो क्या कोई अत्युक्ति है ! तर्क को आगे रख कर मान्य ईश्वरोय ज्ञान वेद को मिथ्या सिद्ध करने का साहस करना यह आयेसमाज का तेईसवां पराजय है</p>
+<p>(२४) यदि कोई सजन यह कहे कि सनानन धर्म के पास इसका कोई उत्तर नहीं ऐसे सज़नों के तोप के लिये हम कुछ दिग्दशंन कराते हैं देखिये--- अकर्तरपि फलोपभोगोऽज्ञाद्यवत् १। १०४</p>
+<p>अर्थ--कर्ता में भिन्न को भी कर्म के फल का भोग होता है अब की भांति से।</p>
+<p>सांख्यदर्शन इतना ही लिख कर नहीं रह गया, आगे देखिये- प्रकृतिवास्तव च पुरुषस्याध्याससिद्धिः २ । ५</p>
+<p>यद्यपि वास्तव में प्रकृति हो सुष्टि रचना करती है तथापि सुष्टि करने ( रचने ) में नाम ईश्वर का होता है ।</p>
+<p>व्याकरण में एक सुत्र है--- स्वरितजितः कर्त्रभिप्रायं कियाफले १।३। ७२</p>
+<p>स्वरित स्वर इत हो जिसका और अकार अक्षर इत हा जिसका ऐसे घातू से आत्मने पद हो यदि किया फल कर्तागामां हो तो</p>
+<p>( 398 ) जहां पर किया फल कर्त्ता से भिन्न में जाता है वहां पर इन धातुओं को परस्मेंपद होता है।</p>
+<p>जिस समय पशुओं में रोग आता है उस समय रोग के हर करने के लिगे एक यह बतलाया है उसका मन्त्र नीचे लिखते हैं---</p>
+<p>इनाज द्राय तवसेकपर्दिने चयदीराय</p>
+<p>प्रभरामहेसतिः । यथाशमसद्विपदे</p>
+<p>चतुष्पदे विश्वं पुष्टं यामे अस्मिन्नना</p>
+<p>त्रम ॥ यजु० १६ । ४=</p>
+<p>शान्ति करता है एक मनुष्य और रोग दूर होता है साम के पशुओं का।</p>
+<p>संसार में टे्किये-(१) भोजन बनावे रसोइबा और पेट भरना पाल स्वामी को प्राप्त हो, ( २ ) संसार में सिपाही जाकर लड़ते हैं और उस युद्ध का फल राजा को होता है, ( ३ ) ठाकूर गदाधरसिंह ने अपने शारार से दो लाख रुपया कमाया, रूपये का भोग कुछ भी न भोग पाया कि वह मर गये अब उनका रुपया पुत्र ने पाया पुत्र उस रुपये से मुलछर्रे उड़ा रहा है क्या</p>
+<p>बहां पर भी अन्य के कर्म का फल अन्य को नहीं मिला, (४) सेठ जौहरीमल की सृत्यु हो गई क्या करें इसके न तो कोई पत्र ही हैं और न कोई वंशन और रुपया २० लाख नकद छोड गया अब वह रुपया किसका ? शहनशाह का। वाह वाह ! कमावे कोई उड़ावे कोई ( ५ ) गिरघारी ने वम्बई को सरलों ठादी रेटवे कर्मनारियों की गलनी से माल की चोरी हो गई, सेठ साहिव ने नालिश करके नुकसान ले लिया, गलनी नौकरों को और नुक- सान देना पडा रेलवे कम्पनी को, (६) मोहनलाल ने व्यभिवार किया इसी से उसके पुत्र को पैदा होते ही गर्मी का रोग चला। बाप करे बेटा भरे. ( ७) दिली दरवार में हमारे दयालु बादशाह ने पुण्यार्थ ५० लाख रुपया विद्या-फाएड में दिया उसी रुपये से गरीब प्रजा के बच्चे पह रहे हैं, ( ८ ) संसार में कई एक मनु- ण्य दिलतोड पश्चिम से पुस्तकें तथार करते हैं इनके झारा ज्ञान फल प्राप्त होना है उनको कि जो इन पुस्तकों को पडते हैं। महर्षि पाणिनि ने अप्टा यायी अन्य को बनाया उसका फल विद्वान् होना पाणिनि को न तोकर पाठकों को ही होता है। समाजी कहते हैं कि सत्यार्थप्रजाश स्वामी द्यानन्द् ने बनाया, स्वामी द्यानव्दजी ने मुत्त्यार्थप्रकाश में एक स्त्रों के ११ पति लिखे। ११ पति करने लिखे स्वामो द्यानन्द्जी ने और करने पडेंगे आर्यसमाजियों</p>
+<p>( 398 ) की स्त्रियों को। यदि वास्तव में एक के लिये का फल दूसरों को नहीं होता तो ऐसी दशा में ये सियें भी कह उठेंगी कि खामी टयानन्दजी ने जो एक कम एक दर्जन पति लिखे हैं वे हम न करेंगों किन्तु स्वामी दयानन्द ही करें क्योंकि जो कत्ती है वही भर्ता है. ( १ ) एक रोज जाडे के मौसाः में वाबू छज्जू रामजी धूप में बैठे बैठे तेल लगा रहे थे और उनके पास हो एक होना दही रक्म्वा था कि डे इन्होंने अभी बाजार से चार पैसे का मंगवाया है। ये महात्मा तेल भी लगाते जाते है और अपने किसो मित्र से वार्तालाप भी करते जाने हैं। इनको बानों में लगा हुआ देख एक कौआ हुट पडा और उस दही में से एक चोंच भर कर छे गया। यह हाल देख कर बाबू छउज़राम को पश्चात्ताप हुआ और कोध आया, मन हो मन में विचारने लगे कि यदि यह कौआ अब के आवे तो फिर हम इसकेप्राण ही छेन्टें, थोडो देर के बाद जब हाथ में पत्थर छिपा कर बाबू साहब बातों में लग गये कि काक फिर आया। जब इन्हों ने काक को आता देखा तो हाथ का पत्थर बढे जोर के साथ उस काक को मारा ( संसार में कहावत है कि मनुष्यों में नौआ और पश्चियों में कौआ, ये बड़े चालाक होते हैं ) अपनी होशियारी से काक साहंब ता पत्थर बचा गये किल्तु वह पत्थर सामने आते हुए बाब पोलराम को आंख में इनने जोर से चैठा कि दहने फाटक का सफाया हो गया। अब इन बाबू उजमोहन भा से पूछिये कि यहां पर अन्य के कर्म का फल अन्य को मिला या नहीं ? दही खायाकौआ ने और एक आंख से हाथ धोने पडे बाब पोलराम को। जब संसार में एक मनुष्य के कम का फल दूसरे को मिल जाना है तो फिर यहां पर प्रांका फैंसी ?</p>
+<p>शान्त्रों को न पटना और अपने मन से शंकाओं को उठा कर चेंद्र का खगडन करना महापाप है। इसके ऊपर मनू ने लिखा है कि धर्म का निर्णय सर्वदा बेद और धर्मशारुश से करना. क्योंकि इन्हीं दोनों से धर्म निकला है, जो मनुष्य तर्क उठा कर वेद और धर्मशास्त्र का खण्डन करता है सजन लोग उसका गहण्कार करदें, क्योंकि ऐसा करने वाला वेदनिइक नास्तिक हैं। मनू के इस लेख में बंध कर न चलना, धर्मशास्त्र के बिरुद्व आवाध उठाना, आर्यसमाज की नास्तिकता का अकट करने बाला यह चौबीमवां पराजय है।</p>
+<p>यहां तक हमने उन प्रमाणों को दिखलाया कि जो आर्यस- माज ने सनातनधर्म के आगे रक्खें और सनातनधर्म की तरफ</p>
+<p>( 970 ) से इनका उत्तर होने पर आर्यसमाज फिर कुछ भी न बोल सका। अब आगे वे प्रमाण दिखलाये जाते हैं कि जो सनातन धर्म ने आर्यसमाज के आगे रवखे। पाठक ध्यान से पढें।</p>
+<p>(२५) पहिले पत्र में सनातनधर्म ने "वैवस्वतं" इस मन्त्र से पितरों का राजा यम और श्राइ में उसको पितरों के साथ बलिदान देना बतला कर कहा कि यमराज के यहां सृतक ही पितर जात हैं और उन्हों का यह श्राद्ध है, आर्यसमाज के पास इसका क्या उत्तर हैं? इस छेख को देख कर चतुर्थ पत्र तक आर्यसमाज ने कुछ भी उत्तर न दिया। उत्तर न देना शास्त्रार्थमें मान लेना समभा जाता है अतएव घह आयंसमाज का पच्चीसवां पराजय है। क्या कोई आर्यसमाजी भूमंडल पर ऐसा है जो इनका जवाब दे ? प्रतय तक भी कोई आर्यसमाजी दस पर लेखना नहीं उठा सकता फिर आर्यसमाज का घोरतर पराजय न समफा जावे तो क्या समफा जावे ।</p>
+<p>( २६ ) सलाननधर्म ने द्वितीय पत्र में "पिता यस्य निवृत्तः स्यात्” इस मनु के श्लोक से यह दिखलाया कि मन कहते हैं कि जिलका पित। मर गया हो और पितामह जीवित हो तो पिता का पिएड रख कर पितामह के बाप का रज्ये । मनू का यह लेख मृतकों के पिएड रखवा कर मृतक श्राइ सिद्ध करता है। इसको सन कर आर्यममाज ने दम न मारा, चुप होकर बैठ गया। दूसरे के कथन का उत्तर न देना क्या हार नहीं है ? अवश्य है। यह आयंसमाज का छुब्बीसवां पराजय है।</p>
+<p>क्या किसी भी आर्यसमाजों में इसके उत्तर देने की शक्ति है ? यदि है तो इया कर वह अभी पत्तर है।</p>
+<p>(२०) सनाननधर्म ने द्विनीय पत्र में लिखा स्वामी दया- नन्द ने संस्कारपिधि के नामकरण में लिखा है कि "जिस वालक का जन्म मधा नधत्र में हआ हो एक आहति मधा के नाम की और एक आहुनि मधा के खामी पिरारों के नाम की तथा जिस वालक का जन्म अमावस्थ। तिथि में हुआ हो एक आइति अमावस्या के नाम की और दुसरी आइति अमावस्या के खामो पिनरों के नाम को देनी चाहिये"। निःसन्देह ये आहुनियें जोवित पितरों को नहीं हैं। यदि आप इन आहुतियां को जीबित पितरों को मानते हो तो फिर आहुती याने वाले जीवित पितरों का नाम और पता बतलाओं । इतना सुन कर आयंसमाज ने ऐसी मौगता धारण को कि शास्त्रार्थ के अन्त नक नहीं बोला और आगे को जब तक आर्यसमाज जीवित रहेगा बोल न सकेगा।</p>
+<p>( १२२ ) क्या मजे की बात है कि जिन स्वामी दयानन्द की देशोड़ारक और महर्षि आदि की पदवियां दें उनके ही लेख को मिथ्या समभें। यहां पर तो खामा दयानन्द के छेखसे ही मृतक श्राद सिद्ध है। यह आर्यममाज का मलाईमदां पराजय है। खामी दयानन्द के लेख का अपमान करना आर्यसमाज के लिये पाप है ! क्या आर्यसमाज इसके ऊपर पश्चात्ताप करना हुआ प्रायश्चित करेगा ? आज नो आर्यसमाज का प्रत्येक सन्तर्य मर्ख रहने पर भी अपने को स्वामी दयानन्द से विद्वान् मानता है फिर प्रायश्चित्रा केंसा ?</p>
+<p>( २८ ) सनातनधर्म ने कहा कि स्वामी दयानन्द्जी ने संस्कार विधि में अपसब्य हो दक्षिण को तरफ मुख कर "ओं पिटर:शुन्ध ध्वम्” इस मन्त्र को पढ़ जलपुथिवा में छोड़ दो लिखाई निःमन्देह यह तर्पण मृतक पिनरों का है इसके ऊपर तृनीय पत्र में आर्यस- माज ने लिखा कि "ओं पिनर: शुन्यध्वम्" इसमें</p>
+<p>ਸ਼ਰ शब्द भी नहीं हैं प्रत्युत वहां भी जोवितों से ही ताल्पर्य है। इसके डापर तृतोय पत्र में सनातनधर्म ने कहा कि यदि "ओं पितरः शुन्धध्वम्" में जीवितों का तर्पण हैं तो अपसब्य क्यों ? दक्षिण की तरफ मुख क्यों ? क्या समस्त धितर नवाब हैदराबाद के राज्य में मुलाज़िम हो गये हैं जो दक्षिण की तरफ मुख किया जाता है ? इस के ऊपर चतुर्थ पत्र में आर्यस- माज ने कहा कि दक्षिण दिशा को आपत्ति से और प्रकृत विषय से कुछ भी सम्यन्य नहीं, तर्पण का श्राद से कुछ सम्बन्ध ही नहीं। पहिले तो आर्यसमाज ने बतलाया कि यहां पर जीवितों का हो नर्पण है किंतु जब हमने अपसब्य और दक्षिण मुख पर आपति को नव आर्यसमाज कहना है कि इसका श्राइ से कुछ संपन्ध हा नहीं। आयलमाज को इतना भी हाश न रहा कि तृतीय पत्र में हम इस मन्त्र का जीवितों में लिख आये ह फिर अब कैसे लिख सकते हैं कि इसका कुछ सम्बन्ध हो नहीं। मालम होता है कि चत्र्य पत्र के लमय आर्यलमाज आद का शास्त्रार्थ न समक मुनियुता का समक गया है, इसको हमने शाम्त्रार्थ में लिख भी दिया है। अब शाखार्थ के लिये लिखे पड़े मन्ण्य की कोई आवश्यकना नहीं आगे से आर्यसमाज ऐसे पुरुष को खडा किया करें प्रत्येक उत्तर में केवल इतना कह दिया करे कि इसका उससे कुछ सम्बन्ध नहीं है। धन्य है इस उत्तर को और उत्तर देने वाले भग साहब को। स्वामी द्यानन्द के इस तर्पण का उत्तर न उस समय दिया है न आगे को कोई दे सकना है। स्वामी दयानन्दर्जी का लेख ही इनका शत्र होगया है। क्या इसके उत्पर आयंसमाज आगे को भी उत्तार देने का साहस करेगा। यदि नहीं करेगा तो फिर हम क्यों न कहें कि यह आर्यसमाज का अट्राईसवी परा- जय है। यह समाज के लिये छजा की बात है कि म्वामी दयानन्दजी तो सत्र वितरों का नर्पण लिखें और व्रजमोहन भा उस पर बसूरा चलावें फिर आर्यसमाज कानपुर व्रजमोहन भा को बान को सञ्चो माने तथा स्वामी दयानन्द का समस्त छेख झुरु !</p>
+<p>(२६) त्रीय पत्र में हमने "उदन्वनीत्री" इस मन्त्र से दिखलाया कि प्रथम जो आकाश है उस को वेद उदस्वनी लिखता है इसमें जल रहना है इसो से इसका राम उदस्वती है। इसके अवर दूसरा आकाश वात्र्यती है उस में सूर्य चन्द्र स्थिन हैं इस कारण इसको पीळुमनोमाना है। इनके ऊपर तासरा आकाश है जहां पर सूर्यादि का तेज किरण पडतो हैं वेद कहता है कि इस तीसरे आकाश में पितर रहते हैं यहां पर मृतक हो पितर रह सकते हैं अन्वय घेद मृतकों का आह मानता है। इसके ऊपर आयेंसमाज ने कहा कि वहां सूर्य की किरणें रहती हैं उन्हीं का</p>
+<p>( 224 ) नाम पितर है। सूर्य की फिरणों को पितर कहते हैं इसको आर्यसमाज ने केवल लिख तो दिया किंतु प्रमाण नहीं दिया फिर जो “खधा पितृभ्यो दिविषदुभ्यः” इस मन्त्र में खाद्य पदार्थ पितरों को देना लिखा है तो क्या आर्यसमाज सूर्य की किरणों को सोग लगाता है ? यदि ऐसा है तब तो यह मूर्ति पुजक है। वानें तो वहुत सी बनाई किन्तु फल निकला यह कि मुनिपुजन चेद से भिन्द हो गया। स्वामी दयागन्दजी का सिदान्त था कि वेदों में मूर्तियों का पूजन नहीं किन्तु आज ब्रजमोहन ने दिखला दिया कि बेद में सूर्व की किरण को भोग लगाना लिखा है । अध्यतन का प्रत्येक लेख में खामी दयानन्द के लेख को कार कर आर्यसमाज को दिखलाते हैं कि मैं दयानन्द से अधिक दिहान् हूं। कुछ भी हो स्वामी दयानन्द के मूर्ति बएडन सिद्धान्त का उड़ाला यह आयसमाज का उन- तीमवां पराजय है।</p>
+<p>(३०) फिर अधर्च चेद् में इस मन्त्र के आगे "ये नः पितः पितरों ये पितामहा०" इस मन्त्र में दिखाया है कि जो हमारे पिता के पितर हैं और जो हमारे पितामह हैं, जो पित्लांक में गये है, जो पृथिवी को और दी लोक को प्राप्त हो रहे हैं उन</p>
+<p>( १२६ ) पितरों के निमित्त हम अन्न और नमस्कार विधान करते हैं। पहिले मन्त्र में तो सर्य को किरणें पितर बनी थीं अब क्या चन्द्रमा को उजियाली पितर बनेगी और वही बाप दादा हो जावेगां? चेदों के मन्त्रों का अर्थ न करना, आगा पीछा न देखना, और जान वचाने के लिये कुछ का कुछ कह देना यह आयें समाज का तीसवां पराजय है।</p>
+<p>(३१) सनातनधर्म का तरफ सं द्वितीय पत्र में "यस्यान्येन सदाइनंति" मन का प्रसाण देकर दिखलाया गया कि बाहाणों के मुख का खाया हुआ भोजन पिटरों को पहुंच जाता है यह मृतकों में ही घटना है अतपव श्राद मृतकों का ही होना वाहिये इसके ऊपर आर्यसमाज ने कहा कि हम मन् को प्रमाण हा नहीं मानते । क्या मजे की बान है मन को लेकर आर्यसमाज ने आचार्य को पिनर बतलाया और मनु को हो लेकर जनकादि पीच पितर बतलाये किन्तु जब हमने मनु का प्रमाण दिया तब कहा कि हम नहीं मानते। इसके ऊपर हमने कहा कि सत्याधप्रकाश में ५० से अधिक मनु के श्रोक हैं पहिले उनको निकाल डालिये यह नहीं होगा कि कड़वा २ थू मीठा २ हड़व। फिर आर्यसमाज ने लिखा कि मनु को वेदानुकूल होने पर हम प्रमाण मानते हैं। प्रथम तो सत्यार्धप्रकाश में लिखे मन के श्वाकों को कोई आर्यसमाजी सिद्ध करे कि ये वेदानुकुल है। (२) पं० राजाराम ( प्रोफेसर डो० ए० ची० कालेज लाहौर ) ने मन के समस्त प्रहोशों को प्रमाण माना है फिर आप क्यों नहीं मानते (३) मनु का यह आतेक जैसा है वैसा हो अधर्व में ब्राह्मण भोजन का "इममोदनं निटदो ब्राह्मणेषु" मन्त्र आता ै फिर यह श्रोक्र माण क्यों नहीं ? जब कोई उत्तर न सभा तब भा जो ने प्रयाण का अडंगा लगाया अनः 'यह आयसमाज का इक्तीमवां पराजय है।</p>
+<p>(३२) अध्यलमाज ने यह यह भी कहा कि यदि मन के कहने सं सनक श्राड मानोंगे तो फिर मनू में लिखा मांस से शाब कारना होगा। हमने इसके ऊपर बाहा कि मांस से आज उस रेश वाले करेंगे जहां अन्न जिलकुल न सोना हो। इसके ऊपर समाज ने कहा मनु का प्रमाण दो हमने प्रमाण में "आनन्त्यायेव" इस अटोक को लिखा कि मांस से अन्न का धाड उत्तम है यहाँ पर फिर आर्यसमाज का मुंह वन्द हो गया घह आर्यस- माज का बत्तीसवां पराजय है।</p>
+<p>(३३) फिर हमने "अपेमं जीवा अरुधन्" मन्त्र से मृतक धाद बतलाया, आर्यसमाज ने इसको देखा भी नहीं यह आये- समाज का तेंनीसवां पराजय है।</p>
+<p>(३४) हमने अथर्च काण्ड १८ का मन्त्र "अधोमनाः वितृष् सम्भवन्त" प्रमाण देशर छनक पितरों का श्राद्ध बतलाया ! समाज की ओर से व्रजमोहन का ने कहा कि आपने मंत्र का पता नहीं बनलाया हम क्या उत्तर दें। इसी मंत्र का नहीं किन्तु हमारी ओर से शास्त्रार्थ में किसी भी मन्त्र का पता नहीं बतलाया गया फिर यह प्रश्न और मन्त्रों पर क्यों न डठा ? रसका कारण यह है कि इस मंत्र का जब कुछ उत्तर न स्रभा तब पते के बहाने से टाला । सभी परिडन इस बात को जानते है कि मनुस्मृति के अ० ३ और यज्ज्वेंद के अध्याय १६ तथा अधर्ष वेद के काएड १८ में मृतक श्राद्ध का वर्णन है, फिर पता पूछने का क्या काम ! इसले स्राप्ट विदिन होता है कि शास्त्रार्थ करने वाले महाशय नये उम्मेदवार हे इसी से आप को मन्त्र का पता नहीं मिळता । इस मन्त्र का जवाब न देना यह आयेस- माज का चौंतीसवां पराजय है</p>
+<p>( ३५ ) फिर हमने "ये अग्निदग्धाः" मन्त्र देकर दिखलाया कि इस मन्त्र में आहकत्तां ईश्वर से प्रार्थना करता है कि जो ितर अपन में जले और जो अपन में नहीं जले तथा जो स्वर्ग में म्वधा रूप अन्न को खाते हैं, हे परमात्मन त उन सब को जानता है, हमारी हवि के भोका उनको कर । आर्यसमाज ने इस के ऊपर कोई उत्तर नहीं दिया यह आयेसमाज का पैंती सवां पराजय है</p>
+<p>(३:ं) इसके अनन्तर हमने "प्रेहि "प्रेहि" इस मन्त्र से पितरों का यम के यहाँ जाना बतलाया। आयसमाज ने इसका कोई उत्तर नहीं दिया यह आयममाज का छत्तीसवां पराजय है।</p>
+<p>(३७) इसवें अनन्नर हमने यह दिखलाया कि खामी दयानन्द न जो 'पंचमहायज्ञ विधि' बनाई और वह मुन्शी नवल- किशोर के यहां छपी हैं उस में "एयमपसन्येन च त्रीखोन जलीन्दद्यात्पितुम्यः" अपसव्य होकर पितरों के छिंचे तीन तीन अंजलि जलदान देना लिखा है, यह तपर्ण तम्हकों का है। आर्यसमाज ने इसका कोई जवाब नहीं दिया यह आयेसमाज का सैंतीसवां पराजय है। (३८) इसके पश्चात् हमने लिखा कि स्वामी दयानन्दर्जा ने "सानुगाय यमाय नमः" इस मन्त्र से एक त्रास नित्य निकाल कर दक्षिण की तरफ रखना लिखा है। यह आद का अङ यम- राज के नाम की बलि मृतक आज सिद करनी है। आयंसमाज ने इसका कुछ भो उत्तर न दिया यह आयसमाज का अडतीमवां पराजय है</p>
+<p>(३१) हमने यह भां दिखलाया कि स्वामी दपानन्द जी ने "ओं पितृम्यः स्वधायिभ्यः म्वधा तमः" यज्धेद् अ० ३ के इस मन्त्र को पढ कर दक्षिण दिगा में पिनगे के निमित्त एक झाल नित्व रखना लिखा है देखो 'संस्कारविवि'। निःसन्देह यह श्राझ अतक एिनरों का हैं। आर्यसमाज ने इसका कुछ भी उत्तर नहीं दिया । यहां यान नहीं है कि उस समय उत्तर सफा ही नहीं अब कोई दे देगा। हमारा तो दावा है फि जब तक संसार है तव तक कोई आर्यसमाजी हमारे उत्पर लिखे समस्त प्रश्नों में से हो एक का भी उत्तर नहीं दे सकता यह आध्रसमाज का जनतासीसवां घोर तर पराजय है</p>
+<p>( 838 )</p>
+<p>(४०) हमने सदसे प्रथम मनकश्राइसिइ में "ये निखाता ये परोता" मन्त्र दिया इस मंत्र का सीधा २ अर्थ यह हैं कि जिन पितरों के शरीर गाढे गये और जिन जितरों के शरीर पडे रह गये तथा जिन पितरों के शरीर फुंके गये और जिन पिनरों के शरीर फेंक दिये गये हेईश्वर उन पितरों को हवि खाने के लिये नू यहां ठुला ला। इस अर्थ के उत्तर प्रथम आर्य- समाज ने यह आपत्ति की कि क्या पितर गाड़े भी जाते हैं ? हमने उत्तर दिया कि हां, आपत्तिकाल में गाहे जाते हैं, जैसे धोग संग्राम में। आर्थसमाज ने गाड़ने पर आपत्ति नहीं की । गाडने के जिपय पर उत्तर न दे लक्षना घह आयेसमाज का चार्लामवां पराजय है।</p>
+<p>इसा मन्त्र को लेकर कई एक युरोपविचासी अंग्रेजों ने लिखा है कि हिन्दुओं के यहां पहिले मुर्दे गाड़ने को भो चाल थो असलो वात को न समभ कर उन्होंने वाल समझ ली।</p>
+<p>( 8१ ) आर्यसमाज ने मन्त्र का अर्ध किया कि जो कंद भादि मूल भूमि में गाड़े जाते हैं, जो पड़े रह जाते हैं, जो भूंजे जाते हैं और जो फेंक दिये जाते हैं हे ईश्वर खाने के लिये तू उन को प्राप्त कर।</p>
+<p>आर्यसमाज इस मन्त्र के ऊपर इतना घवरा गया कि कुछ का कुछ कहने लगा। हम इस अर्थ की मिथ्या कल्पना ( बनावट ) को आप के आगे रखते हैं आप विचारिये कि आर्यसमाज का अर्थ ठीक है या अनगंल--</p>
+<p>(१) इस मन्त्र का देवना पितर है, जो मन्त्र का देवता होता है उसो का उसमें वर्णन होता है, जब पितर देवता है तो फिर कन्दों का वर्णन इसमें किस प्रकार निकलेगा ? हां, यदि इस मन्त्र का कन्द देवता होता तो उसका वर्णन इसमें होता, देवता के विरुद्ध वेद के किसी मन्त्र का अर्थ नहीं होता यह वैदिक शली है किन्त व्रजमोहन भा ने वेद की शैलां और मन्त्र के देवता दोनों पर आरा चलायः जिसको देख कर आस्तिक वैदिक लोगों को बडा दुःख है।</p>
+<p>(२) पं० तुलसोराम जी ने इस मन्त्र का अर्थ पितपरक करते हुये लिखा है कि जिन पितरों के शरीर गाड़े गये, या पड़े रह गये या फुंके गये अथवा फेंक दिये गये हे अग्निहमार हब्य के पदार्थों को तू उनको पहुंचा दे। ब्रजमोहन भा का अर्थ पं० तलसीराम के अर्थ के एक २ अंग को काट रहा है। हम आर्य- समाज रेखवाजार से पूछते हैं कि क्या पं० तुलसोराम का अर्थ सोलह आने असत्य है ? यदि नहीं तो उनके अर्थ के विरुद्ध इस मन्त्र में कन्टों का वर्णन कैसे आ जावेगा ?</p>
+<p>(३) इस मन्त्र के आगे "ये अग्निदग्धा" मन्त्र में एह कहा है कि जो पिनर अग्नि में जले. और जो अग्नि में नहीं जले जो खर्ग में वेंठे हुये स्वधा का आखादन करते है हेईश्वर हमारे हव्य को तुम उनको सेवन कराओं क्या इस मन्त्र में स्वर्ग में रहना और स्वधा का खाना यह कल्दों में ही घटेगा इसका आर्यासमाज के पास क्या उन्गर है ?</p>
+<p>(४) "ये निखाता" इस मन्त्र में 'पितुन्' विशेषण है और निम्बाता, परोन्ना, दुग्धा चोज़िता ये चार व्यधिकरण विशेषण हैं अर्थात् मौस्क 'पितृन्' शब्द है और ये चारो सिकन हैं, ब्रज- मोहन भा ने 'पिनून्' विशेष्य को छोड़ दिया, विना विशेष्य के विशेषण किसको कहेगा इस कारण आर्यसमाज ने कन्द विशे- प्य अपनी तरफ से मिलाया, जो विशेष्य ईश्वर ने वेद मन्त्र में नहीं डाला उसको आर्यसमाज ने अपनी तरफ से डाल कर ईश्वर की भल को दुरुस्त कर दिया। क्या मजे को यत है कि अपनी तरफ से विशेष्य मिला कर वेद के अर्थ किये जाते हैं और ईश्वर को मुर्ख सिद्ध करके ब्रजमोहन भा अपने आप को</p>
+<p>( 238 ) ईश्वर से अधिक बिहान होना सिद्ध करते हैं. यह शोक है !</p>
+<p>एक आर्यसमाजी कहता था कि इस मन्त्र में पत्थर के कोयलों का वर्णन हैं अर्थास जो कोयले गढे में गाड़े गये या जो पडे रह गये और जो जल गये, जो फैंक विये गये है ईश्वर तू उन कोयलों को रोटी पका कर खाने के लिये हमको ला दे। हमने कहा कि देवता ! इसमें ऐसा कौन सा पद है कि जिसका अर्थ कोयला विद्याप्य करने होष चार विहोपण बनाये जायंगे? उसने कहा कि नुन्हें इस बात से क्या प्रयोजन नम तो सनातन- धर्मी हो, हमने तो आर्यसमाज की प्रतिनिधि के लिये यह अर्थ लिखा है। इमने हॅस कर कहा कि इसको प्रतिनिधि सभा कैसे मान लेगी ? उसने जवाब दिया कि जब आर्यसमाज कानपुर ने त्रजमोहन भा के कहने पर कन्दा अर्थ मान लिया है तो फिर हमारा किया कोयला अर्थ क्यों न माना जावेगा । इन बनावटा अर्थों से व्रजमोहन भा का चेद पर कुटाराघात करना हमको तो दुःखता ही है किन्तु आर्यविद्वानों के फड़ेजे में भी बरमा की भांति छेद करता जाता है।</p>
+<p>(५) फिर अर्थ भी कैसा कि हे ईश्वर जो कन्दे गाढे गये उनको खाने के लिये हमको प्राप्त करदे क्या मजे की बात है। ये तो कन्दा गाड आवें और ईश्वर खोद कर निकाल लावे एवं इन के आगे रखदे। और जो कन्दे भूने गये हैं हे ईश्वर त उनको लादे। नहीं मालूम भाड में से लावे या बेचने वाले के उठा लावे। कहीं से लावे किन्तु इनको ला दे। ब्रजमोहन आ को इतना पता नहीं कि जो कहीं ईश्वर ने भूने हुए कन्दों को उठाया और उसो समय आगया पुलिस का कानिस्टेबिल तब तो ईश्वर चंगी में घर लिया जावेगा, सज़ापाने पर फिर तुम्हें कन्दा कौन ला कर देगा। आगे का अर्थ सुनो जो कन्द पदे रह नचे हे ईएवर खाने के लिये तू उनको ला दे। कहाँ पढ़े रह गये ! और तमने क्लों छोडे ! इसका भी पता बताओ ? तथा जो कन्द फेंक दिये गये हे ईश्वर खाने के लिये तुम उन्हें ले आओ। तुमने क्यों फोर्क ! और फिर अब ईश्वर से क्यों मंग- वाते हो ? क्या ईश्वर तुम्हारा नीकर है जो तुम्हारे कहने से दौडा दोडा किरेगा ? अकसोस तो यह है कि वह ईश्वर सय दिन आर्यसमाज के लिये दौड दौड कर कन्द लावे किन्तु आर्यसमाज इतने पर भी उसकी निराकार ही कहे।</p>
+<p>(६) फिर यह भो तो पता लगे कि वह ईश्वर कन्द बीनकर आर्यसमाजियों के खाने के लिये कर छाता 🖁 ? किसो संस्कार</p>
+<p>( 835 ) में या किसो गुरुकुल में उत्सव के समय' अथवा शास्त्रार्थमें । ये पतान लगा कि देश्वर चुपचाप छिपा हुआ आकर आर्थसमाजियों को कन्द कब दे जाता है और हमको क्यों नहीं देता ? इसका भी उत्तर आर्यसमाज को ही देना होगा।</p>
+<p>(9)फिर आर्यसमाजी लोग ईश्वर से कन्द ले आने की प्रार्थना किस समय करते हैं ! किश यह प्रार्थना पृथ्वी के समस्त आर्यस- माजीकरते हे या अकेले बजमोहन का ही करते हैं ? और भो करते हैं या सब अर्थ बनावटी है।</p>
+<p>त्यादि लेखों से सिह है कि वजमोहनभा का यह अर्थ बना- यटी और निःसार हे वास्तव में "येनिखाता" का कुछ भो उत्तर आर्यसमाज व दे सका और न आगे को दे सकता है अ एतव यह आर्धसमाजना इक्तालीसवां पराजय है।</p>
+<p>विय पाठकवर्ग ? आप समभ सबले हैं कि इस शास्त्रार्थ में आर्य समाज ने वि.स प्रकार नीचा देखा है। अब भी यदि जजमोहन भा तथा अन्य किसी आर्यसमाजी में शक्ति है तो वह इस शास्त्रार्थ के प्रश्नों के उत्तर देने को लेखनी उठावे अन्यथा समभ लिया आवेगा कि आर्यसमाजमत बालू की भीत है' और यथाध में हैं भी ऐसा हो, एवं इसी भय के मारे कोई भी समाजी लेखनी नहीं उठा सकता। . जिनने आर्यसमाजो इस शास्त्रार्थ को पढें उनसे प्रार्थना है कि वे अपने पण्डितों तथा प्रतिनिधि सभाओं को मजवर करें कि वे सब काम छोड़ कर इस पर लेखनी अवश्य चलावें। हमारा बिश्वास है कि इतना लिखने पर भी कोई मजन लेखनों उठाने का साहस न करेगा, फिर उठाने के लिये या उत्तर माँगने के लिये हमारे पास दुसरा और कौन उपाय है।</p>
+<p>हिनीय शास्त्रार्थं समाप्तः</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0066.jpg" alt="Page 66 of the scan: a picture, a plate or a page with little text." loading="lazy" width="467" height="616">
+<figcaption><strong>Scan page 66.</strong> Page 66 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0141.jpg" alt="Page 141 of the scan: a picture, a plate or a page with little text." loading="lazy" width="467" height="616">
+<figcaption><strong>Scan page 141.</strong> Page 141 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 66–141 of the <a href="https://archive.org/details/wg233">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p74-1">
+<p>उन सब ( दितून् ) पितरों को (हविषे) होम के पदार्थ ( अत्तवे ) खाने के लिये ( आवह ) प्राप्त करता है व करावे ॥ ३४&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>आनन्त्यायैव कहपन्ते मुन्यन्नानि च सवशः । मुन० ३। २७२ अर्ध-मुनियों के अन्न से अनन्त काल के लिये तृप्ति होती है।&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: कानपुर का मथम झास्त्राथे">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+कानपुर का मथम झास्त्राथे
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. कानपुर का तृतीय शास्त्रार्थ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. कानपुर का तृतीय शास्त्रार्थ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

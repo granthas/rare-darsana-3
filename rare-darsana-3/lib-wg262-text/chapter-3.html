@@ -1,0 +1,445 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg262-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. हिन्दू नामकी उत्पत्ति - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. हिन्दू नामकी उत्पत्ति
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1926 -Hindutava (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. हिन्दू नाममें क्या है
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. हिन्दू नामकी उत्पत्ति
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. हिन्दू नामकी उत्पत्ति
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 हिन्दू नामकी उत्पत्ति
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. हिन्दुस्थान और म्लेच्छस्थान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. हिन्दवानेकी ढाल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. हिन्दुत्वके तीन लक्षण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. हिन्दुत्वकी परिभाषा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. परिभाषाकी जांच
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. हिन्दूजातिकी शक्ति
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 हिन्दू नामकी उत्पत्ति
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: हिन्दू नामकी उत्पत्ति<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 हिन्दू नामकी उत्पत्ति<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>हिन्दू नामकी उत्पत्ति</p>
+<p>अभी इतना ऐतिहासिक अनुसन्धान नहीं हुआ है कि यह निश्चित रूपसे बताया जा सके कि पडले-पहल आर्य लोग सिन्धु नदीके किनारे कब आकर बसे और कब इन्होंने वहां अपना अग्निहोत्र स्थापित किया । परन्तु यह निश्चित है कि प्राचीन मिश्रवासी और बैबिछनवालोंकी जिस सभ्यताका संसारमें इतना नाम हुआ उस सभ्यताका जब पता भी नहीं था,तभी पवित्र सिन्धुसलिलकी कलकल ध्वनिके साथ यज्ञीय धूमकी सुगन्ध भी प्रवाहित हुआ करती थी और वह तट-प्रदेश वेदघोषसे गूँ जा करता था, जिससे आयों के अन्तःकरणमें आध्यात्मिक ज्योति प्रज्वलित रहा करती थी। ये लोग पराक्रमी थे, वीर थे, सत्या- नुसन्धान करते हुए इन्होंने अत्यन्त गम्भीर तत्वोंका अनुभव किया था। ये लोग ऐसे थे, इसीलिये ये एक महान् और स्थायी संस्कृतिकी नींव डालनेमें समर्थ हो सके। अपने और पड़ोसियों- से, खासकर ईरानियोंसे, जिस समय इनका सम्बन्ध टूट चुका था, उस समयतक ये सातों सिन्धु-सप्तसिन्धुमें फैल चुके थे; और इनमें राष्ट्रीयताकी भावना केवल विकसित हीं नहीं हुई थो, प्रत्युत उन्होंने उसका स्थान और नाम भो निर्द्षि कर दिया था। नदियोंसे घिरे और सींचे जानेवाळे इस देशमें रहते हुए</p>
+<p>हिन्दू नामकी उत्पत्ति और इन स्थायी नदियोंसे सदा ही जीवनी शक्ति प्राप्त करते हुए, इन लोगोंने कृतज्ञताबुद्धिसे अपना नाम भी सप्तसिन्धु रख लिया, जो सप्तसिन्धु नाम संसारके सबसे प्राचीन ग्रन्थ ऋग्वेद्में आता है और जो समूचे वैदिक भारतवर्षका नाम था।</p>
+<p>आर्य लोग रुषिको सदासे ही प्रधान वृत्ति मानते आये हैं। ( सर्वोत्तमंकर्ष- णमाहुरार्याः ), और आर्य कृषक ही थे, इससे स्वमावतः ही इन सात नदियोंके परम भक्त थे और सिन्धुप्रधान थे सातों नदियाँ उनके लिये उनकी राष्ट्रीयता और संस्कृतिके चिह्नस्वरूप ही थीं -- ‘‘इमा आपः शिवतमा इमा राष्ट्रस्य भेषजीः । इमा राष्ट्र- स्य वर्धनीरिमा राष्ट्र भृतोपमाः॥”</p>
+<p>यहांसे आर्य जब और आगे बढ़े तब उन्हें ऐसी ही परमोप- कारिणी नदियाँ अनेक मिलीं, परंतु सप्तसिन्धुओंपर उनकी श्रदा और भक्ति कम नहीं हुई। और कम होती भी कैसे,जब इन्हीं सप्त- सिम्धुओंने उन्हें एक राष्ट्र बनाया था और उन्हें वह नाम दिया था, जिसके द्वारा वे अपनी राष्ट्रीय और सांस्कृतिक एकताको प्रकट करते थे। आज़की प्रत्येक हिन्दू, चाहे वह कहींका हो, कृतज्ञताके साथ सतसिन्धुओंका स्मरण करता और आत्मशुद्धि- के लिये उनका आवाहन करता है। “इमं मे गंगे यमुने सरखति शुतुद्रिस्तोमं सचना परुष्ण्या । असिक्न्या मरुदुवृधे वितस्तयार्जी- कीये श्रु णुह्या सुषोमया ॥ गंगे च यमुने चैव गोदावरि सरस्वति । नर्मदे सिन्धु कावेरि जलेस्मिन् सन्निधिं कुरु ॥”</p>
+<p>ये लोग अपने आपको “सिन्धु” कहते थे, यही नहीं, बल्कि</p>
+<p>हिन्दुत्व हमारे पास इस बातके पक्के प्रमाण हैं कि आसपासके राष्ट्र इन्हें “सप्तसिन्धु” के नामसे ही जानते थे। संस्कृतका “स” भारतीय तथा भारतीयेतर प्राकृतोंमें आकर प्रायः “ह” हो जाता है। उदाहरणार्थ, सप्त शब्द भारतीय प्राकृतोंमें ही हम नहीं हो गया है प्रत्युत यूरोपियन भाषाओंमें भी वह हप्त हो गया है; “सप्ताह” को हिन्दुस्थानमें “हफ्ता” और यूरोपमें “हैप्ताकों” कहते हैं। संस्कृतका “केसरी” शब्द पुरानी हिन्दीमें “केहरी” हो गया है। “सरस्वती” शब्द ईरानी भाषामें “हरहवती” हो गया है और “असुर” का रूपान्तर हुआ हे ‘अहुर” और तो और, हमारे राष्ट्रका वैदिक नाम “सप्तसिन्धु” प्राचीन ईरानियोंके “अवेस्ता” में “हप्तहिन्दु” करके लिखा गया है । इस प्रकार इतिहासके उषः- कालमें ही हम देखते हैं कि हम ''सिन्धु'' याने ''हिन्दू'' राष्ट्रके थे और यह बात पौराणिक युगमें भी हमारे पण्डितवर्गको अच्छी तरह मालूम थी। भविष्य-पुराणमें जहाँ म्लेच्छ-भाषाओंको संस्कृतको हो शाखाएं कहा गया है, वहां यह बात स्पष्ट रूपसे कही गयी है और आगे लिखा है---<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">1</a></sup></p>
+<p>हिन्दू नामकी उत्पत्ति</p>
+<p>ईरानी वैदिक आर्योंको ‘‘हिन्दू’’ नामसे हो जानते थे। एक बात हुई । दूसरो बात यह है कि किसो विदेशी और अज्ञात जातिको हम उसी नामसे जानते हैं जो नाम उनका उन लोगोंमें लिया जाता हो, जिन लोगोंद्वारा हमें उस जातिका परिवय मिलता है। इन दो बातोंसे हम यह कह सकते हैं कि दूर दूरके राष्ट्र भी ईरानियोंके समान हमारे देश और जातिको हिन्दू हो कहते थे। यही नहीं, बल्कि सप्तसिन्धुओंके देशमें जो आदिम जातियां यत्र-तत्र बिखरी हुई थीं, वे भी अपनी अपनी बोलीमें उसी भाषाशास्त्रके नियमसे आर्योंको हिन्दू ही कहती होंगी। इसके पश्चात् वैदिक संस्कृतसे ज्यों-ज्यों प्राइत भाषाएँ उत्पन्न होने लगीं और इन सिन्धुओंके वंशजोंमें तथा जिन आदिम निवा- सियोंको इन्होंने अपने अन्दर मिला लिया, उनके वंशजोंमें उनका प्रचार होने लगा, त्यों-त्यों ये लोग बाहर देशवालोंके प्रभावके बिना ही अपने आपको हिन्दू कहने लगे होंगे। कारण संस्कृत “स” का रूप भारतीयेतर भाषाओंमें जिस तरह “ह” हो जाता है, उसी तरह वह भारतीय प्राकृतोंमें भी “ह” हो जाता है। इस प्रकार प्रन्थान्तर्गत पक्के प्रमाणोंसे यह निर्विवाद सिद्ध है कि हमारा सबसे पहला नाम, यह कहिये कि हमारे पूर्व पुरुषोंने हमारे पालनेमें हमारा जो नाम रखा, वह सप्तसिन्धु या हप्तहिन्दू है और उस समयके समस्त ज्ञात संसारके सब देश हमें इसी “सिंधु” या 'हिं दू" नामसे जानते थे।</p>
+<p>यहांतक हम प्र'थोंके आधारपर ही चले, पर अब अनुमान-</p>
+<p>हिन्दुत्व क्षेत्रकी थोडी सैर करेंगे । आर्योंका आदि वासस्थान कौन था इस विषयमें अभी हमने कोई सिद्धान्त नहीं माना है। परंतु हिन्दुस्थानमें उनके प्रवेशके संबंधमें जो सिद्धांत बहुतोंने मान लिया है,उसे हम स्वीकार कर लें तो खभावतः यह जिज्ञासा होती है कि उन्होंने इस देशको अपनी मातृभूमि मानकर उसके दूश्योंके जो नाम रखे, उनकी उत्पत्ति कहाँसे हुई। क्या ये सब नाम उन्होंने अपनी भाषासे ही नयी शब्दसृष्टि करके रखे ? जब हम कोई नया द्रश्य देखते या किसी नवीन देशमें प्रवेश करते हैं, तब क्या यह बात सच नहीं है कि हम उस दूश्य या देशका वही नाम छेते हैं, जो नाम वहांके लोग खेते हों ? नामके उच्चारणमें अपनी-अपनी उच्चारण-क्षमता या रुचिके अनुसार थोड़ा भेद हो सकता है, पर नाम तो वहीं रहता है जो वहाँके अधिवासियों- द्वारा लिया जाता है। हां, कभी कभी ऐसा भी होता है कि अपने यहाँके पुराने प्रिय नामोंका उपयोग नये देशकी नयी वस्तुओंके लिये किया जाता है, खासकर जब नये उपनिवेश कायम किये जाते हैं। परन्तु यह तभी होता है जब पुराने देशमें वे नाम ज्यवद्वत होते हों जो नये देशकी नयी वस्तुओंको दिये ग्ये। परन्तु इस अवस्थामें भो जिन वस्तुओंके जहाँ जो नाम हैं, उन्हींका उपयोग करनेकी रीति अधिक प्रचलित है। अब सप्तसिंधुके प्रदेशका विचार कीजिये। हम सब यह निश्चितरूपसे जानते हैं कि इस प्रदेशमें अनेक जातियाँ अलग-अलग रहती थों। इनमेंसे कुछने नवागन्तुकोंके साथ अच्छा व्यवहार किया</p>
+<p>हिन्दू नामकी उत्पत्ति और बहुतोंने इस नये देशके नये दूश्य आर्योंको दिखानेमें पथ- प्रदर्शकका काम किया, क्योंकि आर्य इस देशमें नये थे। विद्याधर, अप्सरा, यक्ष, रक्ष, गन्धर्व, किन्नर आदि सभी आय्यों के पूर्णतया शत्र् थे यह बात नहीं, क्योंकि अनेक स्थानोंमें इनके सुखभा- वाद्का वर्णन है। इस प्रकार यह बहुत सम्भव है कि इस देशके आदिम निवासियोंने यहाँको महानदियोंके जो नाम इन्हें बताये, उन्हीं नामोंको संस्कृत रूप देकर इन्होंने खीकार कर छिया। जाति और भाषाको मिला लेनेकी इस प्रवृत्तिका विस्तार हमें आगे बहुत दिखाई देता है-शलकंटकटा, मलय, मिलिंद, अल्लंदा ( अलेकजण्डिया ), सुलूम ( सेल्यूक्स ) आदि शब्दोंको देखिये। यदि यह सच हो कि इस प्रकार अन्य भाषाओंके शब्दोंको संस्कृत रूप देकर अपनी भाषामें मिला लेनेकी प्रवृत्ति पहलेसे चली आती है, तो यह बहुत सम्भव है कि हमारे देशके आदिम निवासी “सिन्धु” नदीको “हिंदू” ही कहते हों और आयों की विशिष्ट उच्चारण-पद्धतिके कारण यह नाम “हिंदू” से “सिंधु” हो गया। इस प्रकार इस देश और इस देशमें रहनेवाली जातिका नाम अत्य त प्राचीनकालसे “हिंदू” ही है--यहांतक कि “सिंधु” जो वैदिक नाम हैं,वह भी उसका उसके पीछेका रूप है। यदि “सिन्धु” शब्द इतना प्राचीन है कि इतिहासकालके अरुणोद्यमें उसका मूल मिलता है तो “हि दू” शब्द उससे भी इतना अधिक प्राचीन है कि प्राचीन गोथाएं भी उसके मूलका पता लगानेमें असमर्थ हैं।</p>
+<p>सिन्धुओं या हिन्दुओं जैसे पराकमी लोग पंचनद या पञ्जाब-</p>
+<p>हिन्दूत्व के अन्दर ही बन्द रहें यह संभव नहीं था। पञ्चनदके आगकी विशाल और उर्वरा भूमि ऐसी पराकमी जातिकी मानो प्रतीक्षा ही कर रही थी। एक एक करके अनेक हिन्दू वंग्न इस सिन्धु- प्रदेशसे निकले। उनका उद्देश्य महान् था और उस उद्देश्यका चिहुन यज्ञोय अग्नि उनके साथ था। वह बि्राल भूमि सघन बनसे परिपूर्ण थी। मनुष्योंकी बसती बहुत कम थी।</p>
+<p>इन्होंने जंगल काटकर साफ किया। इषिका विस्तार हुआ।</p>
+<p>जनपद और राज्य निर्माण हुए। इन कामोंको करते हुए आर्यांने अपनी वैयक्तिक प्रवृत्ति तथा नवीन पुरिस्थितिके अनुसार ऐसो राज- नीति निर्मित और विकसित की, जिसमें केन्द्रीकरणकी व्यवस्था तो थी पर वह वैसी दूढ नहीं थी। समयके साथ-साथ ज्यों-ज्यों नये नये उपनिवेश होने लगे और उनका परस्पर स्थानांतर बढ़ने लगा तथा वे कार्य अनेक उच्च संस्कृति-संपन्न भिन्न-भिन्न जाति- योंका समावेश अपनी संस्कृतिके अन्दर करने लगे, त्यों-त्यों इन भिन्न-भिन्न जनपद्रोंके राजनीतिक जीवनके केन्द्र भी बहुत कुछ सिन्न-मिन्न हो गये अर्थात् प्रत्येक राज्य अपनी राजनीतिका आप ही केन्द्र बनने लगा। नवीन स्नेह-संबंध स्थापित हुए और यद्यपि वे पुराने संबन्धोंको भिटा नहीं सके तथापि उनका प्रभाव बढ़ने लगा और कुछ काल बाद प्राचीन नाम भो बदल गये और नये नाम आये । कुछ लोग अपनेको कुरु, कुछ काशी और, कुछ मगध कहने लगे और मूलवंशका सिन्धु या हिन्दू नाम पहले इन नामोंसे दब गया और धीछे भूल-सा ही गया। यह बात नहीं</p>
+<p>हिन्दू नामको उत्पत्ति कि राष्ट्रीय और सांस्कृतिक एकताकी भावना ही नष्ट हो गयी हो, पर इस भावनाने नये नाम-रूप धारण किये। ऐसे नवीन नाम-रूपोंमें राजनीतिशः सबसे महत्वपूर्ण संस्था “चक्रवत्तीं” की थी। अंतको हिन्दुओंने एक देश और एक राष्ट्र स्थापित करनेका जो महान् उद्देश्य धारण किया था उसकी भौगोलिक मर्यादा स्थापित हो गयी, जब राजकुमार रामचन्द्रने विजयी होकर लंकामें प्रवेश किया और हिमालयसे लेकर समुद्रपर्यन्त समय देश एक राजछत्रके नीचे ले आये। जिस ेदिन विजयका अश्व बेरोक अयोध्यामें लौट आया और आदर्श नृपति राजा रामचन्द्रके सिंहासनपर सार्वभौम राजका श्वेत छत्र लगा तथा केवल आर्यवंशके राजाओंने ही नहीं प्रत्युत दक्षिणके हनूमान- सुग्रीव-विभीषणने भी उनका सार्वभौमत्व स्वीकार किया-वही दिन हमारी हिन्दू-जातिका वास्तविक जन्मदिन था। वास्तवमें वह हमारा राष्ट्रीय दिन था; क्योंकि आर्य और अनार्य दोनों एक होकर एक राष्ट्र बन गये पूर्वके लोगोंने इसके पूर्व जो कुछ प्रयत किये, उन सबका एकीकरण हुआ और राजनीतिशः उन प्रयत्नोंकी पूर्णता हुई। सबका एक लक्ष्य हुआ, एक राष्ट्रीय भंडा हुआ, एक ही उद्योग हुआ जिसके लिये इसके बादके लोग पीढ़ी दर-पीढ़ी जाने-बेजाने लड़ते और अपने प्राणोंको उत्सर्ग करते रहे। एकीमवनकी कोई भी भावना अपने लिये यथाउचित व्यापक और पूर्ण बोधक संज्ञा या नाम पाकर बहुत दूढ़ हो</p>
+<p>हिन्दुत्व जाती है। जिस विशाल एकीभवनके उद्योगमें सिन्धुसे समुद्र पर्यन्त इस संपूर्ण महादेशका समावेश हुआ था और इसे एक राष्ट्र बना देनेका जिसका लक्ष्य था, उसके लिये ‘आर्यावर्त’’ और “ब्रह्मावर्त” पूर्ण बोधक नाम नहीं थे। प्राचीन अन्थकारोंके लेखानुसार आर्यावर्त वह देश था जो हिमालय और विंध्याके बीचमें था-“आर्यावर्तः पुण्यभूमिर्मध्यं विन्ध्यहिमालयोः” जिस अवस्थामें यह नामकरण हुआ उस अवस्थामें यह ठीक भी था; परन्तु जब आर्यावर्तवासिनो आर्य-जातिने आर्य और अनार्य दोनोंको मिलाकर एक राष्ट्र निर्माण कर दिया और नतशिखर विन्ध्याद्रीके भी पार दूर दूरतक अपनी संस्कृतिका प्रचार कर लिया, तब ऐसी जातिके लिये यह नाम बहुत ही अपूर्ण था। आवश्यकता थी एक ऐसे नामकी जो भारतीय राष्ट्रकी व्यापक भावनाका बोधक हो। अत्यधिक रूपमें यह प्रयोजन तब सिद्ध हुआ जब भरत-वंशका समस्त पृथिवीपर राज हुआ। यह भरत कौन थे-यह वैद्रिक थे या जैन थे-अथवा यह कब हुए इत्यादि बातोंके संबन्धमें कल्पना-सागरमें गोते लगाना छोड़ इतना ही जानना हमारे लिये यहाँ पर्याप्त होगा कि आर्यावर्त और दक्षिणापथके लोगोंने अपनी मातृभूमिका यह नाम केवल स्वीकार ही नहीं किया, प्रत्युत इस नामसे अपनी मातृमूमि और अपनी संस्कृतिके साम्राज्यको पुकारनेमें उन्हें स्नेहपूर्ण आनंद आता था। ज्यों-ज्यों दक्षिणकी ओर अन्तरिक्षका पट खुल गया, त्यों त्यों हम देखते हैं कि जातिके गुरुत्वाकर्षणका केन्द्र सप्त-</p>
+<p>हिन्दू नामकी उत्पत्ति सिन्धुओंके प्रदेशसे हटकर गंगा-तटके प्रदेशमं आ गया और सप्तसिन्ध, आर्यावर्त, या दक्षिणापथ-ये नाम दब गये तथा उनके स्थानमें भरतखंड नाम प्रचलित हुआ जो राजनीतिके विचारसे बडा ही भव्य नाम था और जिसमें आसेत हिमाचल समस्त देश- का अन्तर्भाव होता था। हमारे रष्ट्रकी परिभाषा करनेका जो प्रयत्न उस समय किया गया है जब राष्ट्रकी यह भव्य भावना हमारे पूर्वाचार्यांके अन्तःकरणमें उदय हो रही थी, उससे यह बात स्पष्ट हो जाती है। एक राष्ट्रके नाते हमारी स्थितिकी जैसी उत्तम व्याख्या विष्णुपुराणमें है, वैसी अन्यत्र कहीं नहीं मिलती । विष्णुपुराणमें है-</p>
+<p>उत्तरयत्समुद्रस्य हिमादेश्चैत्रे दक्तिणम् ।</p>
+<p>वर्षे तद्भारतं नाम भारती यत्र संततिः ॥</p>
+<p>परन्त यह नवीन भारतवर्ष नाम हमारे पालनेका सिन्धु या हिन्दू नाम बिलकुल ही दबा नहीं सका, न हमसे वह प्रेम ही भुला सका जो उस महा नदी सिन्धुपर हमारा था, जिसकी गोदमें बैठकर हमारे पूर्वाचार्यों और पूर्वजोंने उसके स्तनसे जीवन-रसका पान किया था। सिन्धू-नदीके किनारे-किनारे हमारे जो सीमा-प्रान्त थे उनका नाम अब भी सिन्धुराष्ट्र रहा। और संस्कृत-साहित्यमें सर्वत्र "सिन्धुसौवीर" हमारे राष्ट्रके अन्तर्गत और प्रधान अंगस्वरूप माने गये हैं। महाभारतके</p>
+<p>महान् भारतीय युद्धमें सिन्धूसौवीरका राजा एक</p>
+<p>हिन्दुत्व प्रधान पुरुष था, और भातवंशके साथ उसका अति निकट सम्बन्ध था। सिन्धुराष्द्रकी चतुःसीमा समय-समयपर बदलती रही है तो भी मुलतानसे लेकर समुद्रतक जो भाषा वहाँके लोग बोलते थे और अब भी बोलते हैं उससे वे स्वयं एक जाति माल्रम होते हैं और उनका 'सिन्धी' नाम अबतक यह स्मरण दिलाता है कि जो लोग यह भाषा बोलते हैं, वे सिन्धु हैं और हमारे भारतीय राष्ट्रके अन्दर उनका एक विशिष्ट स्थान है। यद्यपि भरतखंड नामने हमारे राष्ट्रका पालनेका नाम दबा दिया तथापि विदेशीय राष्ट्रोंने इसकी उपेक्षा ही की और हमारे सीमा-प्रान्त प्राचीन नामोंसे ही जाने जाते थे; और हमारे नजदीकी पड़ीसी अवेस्तानुयायी ईरानी, यहूदी, यूनानी तथा अन्य लोग हमें हमारे प्राचीन सिन्धु या हिन्दु नामसे ही जानते थे। वे इस नामका उपयोग केवल सिन्धु-नदीके तट प्रदेशको जनानेके लिये ही नहीं करते थे, बल्कि समस्त देशको इस्री नामसे जनाते थे, जिसमें प्राचीन सिन्धु अन्य जातियोंके साथ मिल्ते-मिलाते फौल गये थे। अवेस्तानुयायी ईरानी हमें हिन्दु जानते और थूनानी कर्कश हकारको त्याग ‘इंडो’ और यूरोनियोंके द्वारा लगभग सारा यूरोप और पीछेसे अमेरिका भी हमें हिन्दू या इंडियन कहने लगा। जो ह्युएन संग हमारे साथ इतने कालतक रहा वह भी हमें “शिन्तु” या “हिन्तु” ही कहता है। कुछ थोडे उदाहरणोंको छोड़कर जैसे पारथियन लोग अफगानिस्तानको श्वेत भारत कहते थे, अन्यथा शायद ही कभी</p>
+<p>हिन्दू नामकी उत्पत्ति विदेशियोंने हमारे पालनेका नाम मुलाकर नये नाम "भारत"का प्रयोग किया हो । आज भी सारा संसार हमें ‘‘हिन्दू” और हमारे देशको “हिन्दुस्थान” ही जानता है, मानो हमारे वैदिक पूर्वजों- द्वारा स्वीकृत नामकी रक्षा कर रहा है।</p>
+<p>पर नामका तो दस्तूर ही यह है कि जिस किसीका नाम हो वह उसकी इच्छापर नहीं बल्कि दूसरोंकी इच्छापर निर्भर करता है। हम अपना चाहे जो नाम रखना पसन्द करें,नाम माना जायेगा वही जो और लोग पसन्द करेंगे। नामका प्रयोजन भी तो यही है। हम अपने आपको बिना नाम और रूपके जानते ही हैं। पर जब हमारा सम्बन्ध दूसरोंके साथ होता है, स्नेह-सम्बन्ध हो या विरोध-सम्बन्ध, तब नामकी जरूरत होती है। इसमें दोका सम्बन्ध होता है। यदि संसार किसी आचार्यका नाम "अष्टावक" और किसी मसखरेका नाम "मुख्ला दोप्याजा" रखना ही पसन्द करता है, तो नामवालेकी चाहे जो इच्छो हो, संसारको तो वही नाम स्मरण रहेगा जो उसने पसन्द किया है। इस तरह संसार हमारा जो नाम रखता है, वह यदि हमारी रुचिके विरुद्ध न हो तो ऐसे नामका अन्य सब नामोंको दबा देना बहुत ही अधिक संभवनीय है। परन्तु यदि संसार ऐसा नाम रखता है, जिससे हमारा पूर्व गौरव और प्रेम सूचित होता है तो ऐसा नाम निश्चय ही हमारे अन्य नामोंको भुलाकर बना रह सकता है। यह बात और इसके साथ वह अवस्था जिसमें बाहरी संसारके साथ पहले-पहल हमारा सम्बन्ध हुआ और पीछे उसके साथ घोर</p>
+<p>हिन्दुत्व विरोध हुआ, इन दो बातोंसे हमारा हिन्दू नाम फिर एक बार आगे आया और इतने जोरसे आगे आया कि प्यारा "भरतखंड" नाम भी उसके पीछे पड गया।</p>
+<p>‘‘हिन्दुस्थान और म्लेच्छ्रस्थान”</p>
+<p>यों तो बौद्ध-धर्मका उदय होनेके पूर्व भी हिन्दुस्वानका अन्य देशोंसे सम्बन्ध था और हिन्दुओंके सार्वभौम उद्योगका इतना विस्तार हो गया था कि हमारे खदेश-भक्त कवि और धर्मशास्त्र- वक्ता अधिकारके साथ यह कह सकते थे कि-</p>
+<p>एतद्रेश प्रस्तस्य सकाशादग्रजन्मनः ।</p>
+<p>स्व स्व चरित्र शिक्षेरन् पृथिव्यां सर्व मानवाः ॥ ( मन् )</p>
+<p>तथापि यहां जिस बातका हम विचार कर रहे हैं, उसके लिये बौद्ध धर्मके उदयके पश्चात् ही भारतके सार्वराष्ट्रीय जीवनका विचार कर्तव्य है। कारण, इसी समयके लगभग राजनीतिक उद्योगके विस्तारकी सीमा हो चुकी थी और देशके अन्दर कोई ऐसा काम बाकी न था जो न किया गया हो : इसलिये स्वभावतः ही इस उद्योगका स्रोत देशके बाहर भी प्रवाहित होने लगा और भारतके बाहरके देशोंसे व्यवहार भी खूब बढ़ने लगा। इसके पूर्व इतने जोरके साथ ऐसा प्रवाह नहीं हुआ था,</p>
+<p><em>Scan pages 20–32 of the <a href="https://archive.org/details/wg262">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p22-1">
+<p>संस्कृतस्यैव वाणी तु भारतं वर्षमुद्यताम् । अन्यखण्डे गता सैव म्लेच्छाह्यानंदिनोऽभवन् । पितृ पैतर भ्राताच बादरः पतिरेवच । सेति सा यावनी भाषा हाश्वश्वास्यस्तथा पुनः । जानुस्थाने जैनु शब्दः मप्तसिन्धुस्तथैव च। हप्तहिन्दुर्यावनीच पुनर्झेया गुरुंडिका॥ (प्रतिसर्ग पर्व अ०५)&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. हिन्दू नाममें क्या है">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. हिन्दू नाममें क्या है
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. हिन्दुस्थान और म्लेच्छस्थान">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. हिन्दुस्थान और म्लेच्छस्थान
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

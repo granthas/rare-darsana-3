@@ -1,0 +1,717 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg175-text/chapter-16.html">
+<link rel="prev" href="chapter-15.html">
+<link rel="next" href="chapter-17.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. बारहवाँ ऋध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1940 -Arya Ka Aadi Desh (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रंथ संख्या– ८०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्राधार पुस्तकों की सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयों का आदि देश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. पहिला अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ढूसरा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तीसरा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चौथा ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पाँचवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ञ्ठवां अव्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सातवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. आठवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. तवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दुसवाँ ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-16.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. बारहवाँ ऋध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चौदहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पन्द्रहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. सोलहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सन्नहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ञ्रठारहवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. उन्नीसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. बोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. इक्रीसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. बाईसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. तेईसवां ऋध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चौबोसवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पचीलवां अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (क)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ख)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (ग)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट (घ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+দনিয়িছ (জ)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्र
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 बारहवाँ ऋध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12">Chapter 12: बारहवाँ ऋध्याय<a class="headerlink" href="#chapter-12" title="Permanent link">&para;</a></h1>
+<h2 id="121">12.1 बारहवाँ ऋध्याय<a class="headerlink" href="#121" title="Permanent link">&para;</a></h2>
+<p>बारहवाँ ऋध्याय</p>
+<p>ভৰা</p>
+<p>तिलक कहते हैं कि ऋग्वेद में उष: ( उपस् , हिन्दी में उपा-प्रातः कालीन प्रकाश ) की प्रशस्ति में जो मंत्र हैं वह संहिता भर में सव से सुन्दर हैं। इनकी संख्या वीस के लगुभग है, यों तो उपा का उल्लेख तीन सौ वार से अधिक आया है। दूसरे विद्वान् भी उपः सम्वन्धी मंत्रों की ऐसी ही अशंसा करते हैं। मेकडॉनेल का मत है कि यह देवता वैदिक काव्य की सब से सुन्दर सृष्टि है और किसी भी दूसरे देश के धार्मिमक साहित्य में इससे सुन्दर छति नहीं मिलती । यह वात यथार्थ है। उषा की प्रशंसा में वैदिक ऋषियों ने बड़ी ही भावुकता दिखलायी है । उदाहरण के लिये हम कुछ मंत्र देते हैं :--</p>
+<p>प्रतिष्या सूनरी जनी व्युच्छन्ती परिस्वसुः ।</p>
+<p>दिवो अदर्शि दुहिता ॥</p>
+<p>( ऋकु ४-५२, १)</p>
+<p>वह माणियों की नेत्री फलों की उत्पन्न करने वाली श्रादित्य की दुहिता उषा अपनी बहिन ( रात्रि ) के उपरिभाग मे ( अन्त में ) अन्धकार का दूर करती हुई देख पड़ती है।</p>
+<p>प्रति भद्रा यहचात गनां सर्गा न रश्मय:।</p>
+<p>श्रोपा अप्रा उरु जयः ॥</p>
+<p>( ऋक् ४-५२, ५)</p>
+<p>वर्षा की धारा की भाति मद्र किरयों देख पड़ती हैं। उषा ने महत्त्तेज को मर दिया है।</p>
+<p>एषा शुम्रा न तन्वो विदानोर्ध्वेव स्नाती हशये नो अस्थात् ।</p>
+<p>श्रप देषो बाधमाना तमांस्युषा दिचो दुहिता ज्योतिषागात् ॥</p>
+<p>( 現明 4-60, 4)</p>
+<p>यह शुभ्रवर्ण सुअलंकिता स्नान करके उठी हुई स्त्री की भाति अपने श्रंगों को दिखलाती हुई आदित्य की लड़की उपा शत्रुरुपी अन्धकार का दूर करती हुई तेज ( प्रकाश ) के साथ आती है।</p>
+<p>उषा से ऋषिगए वरों की भी मुक्तकंठ से याचना करते हैं, जैसे</p>
+<p>ऐषु धा वीरबद्यश उपो सघोनि सूरिपु ।</p>
+<p>ये नो राधांस्यह्या मघवानो यरासत सुजाते घरवसृनृते ॥</p>
+<p>( ऋक ५-७९,६ )</p>
+<p>हे उपा देवि, तुम उन धनवान दानी यजमानों को जो हमको धन देते हैं त्र अन यश प्रदान करो।</p>
+<p>उपा शब्द आय एक वचन से आया है पर कहीं कहीं इसके लिये वहुवचन का भी प्रयोग हुआ है। इन वातों से तिलक यह अनुमान करते हैं कि जिस उपा का ऋग्वेद में उल्लेख है वह ध्रव प्रदेश की ही होगी। नीचे के देशों की उपा के लिये वहुवचन का प्रयोग नहीं हो सकता, फिर उसमें कोई ऐसी विशेषता भी नहीं होती कि कोई उस पर मुग्ध हा जाय। हाँ, ध्रुव प्रदेश का छंवा प्रातःकाल निःसन्देह चित्ताकर्षक होता है। इसके छतिरिक्त कुछ मंत्रों में स्पष्ट रूप से लंबे प्रभातों की छोर संकेत है। हमको इन प्रमाएगे पर आगे चलकर विस्तार से विचार करना होगा। पर इतना कह देना तो अनुचित न होगा कि यह तर्क पुष्ट नहीं है कि ध्रुव प्रदेश को छोड़ कर अन्यत्र की प्रातःकालीन प्रभा मोहक नहीं होती । विघुवत रेखा पर तो प्रातःसायं होता ही नहीं, इससे उत्तर और दत्तिए के देशों में प्रातःकाल और सायंकाल दोनों ही सुंदर होते हैं। सप्तसिन्धव में लगभग दो घंटे का प्रभात होता है। कवि हृदय के लिये इसमें पर्य्यात ज्याकर्षग्र है। भारतीय सापाओं में प्रभात की प्रशंसा बराबर आती है। यदि एतासम्बन्धी चैदिक कविता में कोई विशेषता है तो इतनी ही कि वेदों में प्रातःकाल का सम्बन्ध विशेष प्रकार के यज्ञयागों से है। यही कारए है कि जहाँ लौकिक कविता में सायं- काल का भी वैसा ही रोचक वर्णन मिलता है, वेद मे केवल प्रभात की राखगाथा है। प्रातरचुवाकन्यायेन तस्थैवसमाझायस्य सहसावममोदेतेः शंसेत</p>
+<p>(आहव०६-4,८)</p>
+<p>यदि पाठ समाप्त होने पर भी सूर्य्य उदय न हो तो दूसरे मंत्रों को पढ़कर पाठ चलाये रखना चाहिये।</p>
+<p>ञ्जापस्तम्ब श्रौत सूत्र में तो यहाँ तक कहा है कि यदि पाठ समाप्त होने पर सूर्य्योदय नुहो तो ऋग्वेद के दसो मंडलों को पढ़ डालना चाहिये।</p>
+<p>सर्वा अपि दाशतयीखन्यात ।</p>
+<p>(आप० १४-१,२)</p>
+<p>छाब इस पर विचार करना है। पहिले तो यह बात घ्यान में रखने की है कि यद्यपि इसको आश्विन शास्त्र कहते हैं पर इसमें केवल अश्विनों का ही स्तव नहीं है वरन् अग्नि, उषा, इन्द्र के भी स्तोन्न हैं। अश्विन शास कहने का कारण यही है कि आकाश में अन्य देवताओं से पहिले अश्विनों के दर्शन होते हैं-</p>
+<p>तासामविश्नौ प्रथमगामिनौ भवतः ( निरुक्त )।</p>
+<p>इसलिये यद्यपि पाठ को सूर्य्योद्य तक समाप्त तो करना था पर उसको अर्धरात्रि के बाद आश्विन काल आरम्भ होने पर ही आरम्भ करने की कोई आवश्यकता न थी। मूल में ऐसा कहा भी नहीं है। इसके विरुद्ध भी एक संकेत है । ऐसा कहा जाता है कि एक वार देवों में एक दौड़ हुई, उसमें अश्विन प्रथम आये । यह दौड़ गाईपत्य अगि से आदित्य तक हुई थी। गाईपस्य अग्नि सायंकाल जलायी जातो थी। त्र्यादित्य सूर्य्य को कहते हैं। इससे तो ऐसा प्रतीत होता है कि ध्याश्विन काल अर्थात् आश्विन शास्त्र के पाठ का काल गाईपत्याग्नि के जलाने के समय से लेकर सूर्य्योद्य तक था। एक हजार मंत्रों के पाठ के लिये इतना समय, जो लगमग वारह घंटे के बराबर हुआ, पर्य्थाप्त होना चाहिये। यह हो सकता है कि किसी को तेज पढ़ने का अभ्यास हो। वह कुछ जल्दी समाप्त कर लेगा । जसके लिये श्रौत सूत्रों ने दूसरे मंत्रो को पढ़ने का विधान किया है। एक अच्छे पढ़ने वाले को एक हजार मंत्र स्वर के साथ पढ़ने मे सात आठ घंटे लगने चाहियें।</p>
+<p>अव यदि तिलक की वात मान ली जाय कि आश्विन काल अर्ध- रात्रि के वाद आरम्भ होता है और इस विधान में ध्रुव प्रदेश की रात का जिक है तो पाठ के लिये आधी रात के बाद भी महीने डेढ़ महीने का समय होता है। जहाँ रात चार महीने की होगी, नहाँ आधी रात का वह उत्तर काल जो प्रकाश की पहिली भीनी मलक तक जाता हो, एक महीने से क्या कम होगा । पर एक महीने तक तो कोई भी होता एक वार घी पीकर एक हजार मंत्री का पाठ नहीं कर सकता। एक महीना तो बहुत होता है, दो चार दिन भी 'प्रधिक हैं। ऐसी दशा में यह विधान कि यदि पाठ समाप्त होने तक सूर्य्य के दर्शन न हों तो वृसरा पाठ करना चाहिये निर्श्वक सा हो जाता है। ‘यदि’ का प्रश्न हो नहीं उठता, सूर्य्य का दर्शन कदापि नहीं हो सकता, ग्रतः दूसरा पाठ करना ही पड़ेगा। इन चातो से चह प्रतीत होता है कि यहाँ ध्रुव प्रदेश के लम्बे प्रभात का कोई जिक्र नहीं है, सामान्य रात चौर सामान्य ही प्रभात का उल्लेख है।</p>
+<p>दूसरा प्रमाण तिलक तैत्तिरीय संहिता से देते हैं । इस संहिता (७--२, २०) में एक जगह् सात आहुति देने का विधान है। वहाँ यह विधान इन राच्द्रों में हैं:-- उपमे स्वाहा न्युप्रये स्वाहोदिव्यतेस्वाहोधते स्वाहोदिताय स्वाहा सवर्गाय स्नाहा लोकाय स्वाहा ।</p>
+<p>उपा को स्वाहा, व्युप्टि को स्वाहा, उदिप्यत् को स्वाहा, उद्यत् को स्वाहा, े उदित को स्वाहा, सुवर्ग को स्वाहा, लोक को स्वाहा।</p>
+<p>तैत्तिरीय त्राह्मण के अनुसार 'रातिर्ग उपाः अहर्व्युष्टिः' उपा रात् है, न्युप्टि दिन है। न्युप्टि शन्द और भी कई स्थलों पर आता है। उसका अर्थ है पूरी तरह से खिला हुआ अमात । अतः उपा श्रौर व्युष्टि का अर्थ हुआ, प्रभात का पूर्व रूप और पूर्ण रूप। तिलक कहते हैं कि यदि हम तैत्तिरीय ब्राह्मण की व्याख्या मान कर इन दोना शब्दो का</p>
+<p>आ० १५ म्रथे रात और दिन भी कर छें तो उदेव्यत् ( उदय होने वाली ), उद्यत् ( उदय होती ) और उदित का विभेद तो रह ही जायगा। यह तीनों नाम भी प्रभात के हैं। ध्रुव प्रदेश को छोड़कर अन्य कहीं इतना लंबा सवेरा होता ही नहीं कि वहाँ ऐसा तिहरा विभाग किया जा सके।</p>
+<p>यह तर्क भी आधारहीन है। यह तोनों शब्द उदेव्यत, उद्यत् और उदित उषा नहीं वरन् सूर्य्य के लिये प्रयुक्त हुए हैं । ब्राह्मए का भी ऐसा ही संकेत है। फिर उपा और व्युष्टि दोनों खीलिंग वाचक हैं, उदेष्यत् उद्यत् और उदित पॅ्लिंगात्मक हैं। सुवर्ग और लोक भी सूर्य्य के ही नाम हैं । तैत्तिरीय ज्ञाह्य ने कहा है:-- उपसे स्वाहा व्युप्टये स्वाहोदेप्यते स्वाहोद्यते स्वाहेत्यनुदिते जुहोति। उदिताय स्वाहा सुवर्गाय स्वाहा लोकाय स्वाहेत्युदिते जुहोति।'</p>
+<p>अर्थात् पहिली चार आहुतियाँ सूर्य्योदय के पहिले की जायंगी, शेष तीन सूर्य्योद्य के पीछे । यह वात वहीं हो सकती है जहाँ प्रभात घौर सूर्य्योद्य में लंबा छंतर न पड्ता हो । घ्रवशदेश में एक एक मंत्र पढकर वहुत वहुत देर तक, कई कई दिनों तक, रुकना पड़ता ।</p>
+<p>क़छ और मंत्रो में भी तिलक को उपा के त्रिभिध भेद का तथा प्रभात के लंबे होने का आमास मिलता है । जैसे ऋग्वेद के आठवें भएडल के इकताली स्वें सूक्त के तीसरे मंत्र में कहा है:---</p>
+<p>तस्य वे नीरनु व्रत मुपस्तिस्रो अवर्धयन ।</p>
+<p>वरुए के व्रत की कामना करनेवाली प्रजाने उनके लिये तीन उषाओं को अनुवर्धित किया ( अनुकूल वनाया )। तीन उपा का अर्थ यदि तीन दिन न करके एक ही प्रभात के तीन रूप माने जायँ तब भी कोई कठिनाई नहीं पड़ती। उदेष्यत् उद्यत् और उदित तो सूर्य्य के रूप हैं परन्तु उषा के भी तीन रूप माने जा सकते हैं। ऋकु १---११३,<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">1</a></sup> हुआ पहिला रूप, निकली हुई उषःप्रमा दूसरा रूप और पूरा खिला हुचा तीसरा रूप ( व्युष्टि ) हुचा। श्रौर यह रूप ध्रुवप्रदेश तक विना गये भी देखे जा सकते हैं। उषा से जल्दी निकलने के लिये कहना भी इस वात का प्रमाण नहीं है कि यह शिकायत ध्रुवप्रदेश के लंवे प्रभात से की जा रही है।</p>
+<p>भाचिरं तन्था अपः, नेत्वास्तेनं यथारिपुं तपाति सूरो अचिषा</p>
+<p>( अक् ५-७९,९)</p>
+<p>हे उपा, देर मत करो, नहीं तो जैसे राजा चोर या शत्रु को तपाता है, वैसे ही सूर्व्य तुमको अपने तेज से तपा देगा ।</p>
+<p>ऐसी वात है जो प्रभात से कहीं भी कही जा सकती है । कहीं कहीं जपा के सम्वन्ध में शश्वत् (नित्य, निरन्तर) शब्द का प्रयोग हुआ है. जैसे</p>
+<p>शरवत्पुरोपा च्युवास देव्यथो छाधेदं व्यावो मघोनी ।</p>
+<p>थयो व्युच्छादुत्तरॉ अनु धूनवरामृता चरति स्वधाभिः ॥</p>
+<p>( ऋक् १-११३,१३)</p>
+<p>पुरा ( प्राचीन काल में ) उपा शश्वत् प्रकाश करती थी, आज भी धन- वती उषा जगत् को तमोवियुक्त करे, आने वाले दिनों में भी अन्धकार दूर करे। वह अजरा है, अमृता है, अपने तेजो के साथ विचरती है।</p>
+<p>खव ‘ जपा शखत प्रकाश करती थी ’ का अर्थ यदि यह किया जाय, जैसा कि तिलक कहते हैं, कि बहुत दिनो तक सबेरा रहता था तो फिर आगे के वाक्यो का क्या अर्थ होगा ? क्या यह माना जाय कि ऋषि यह चाहता है कि अब फिर दो-दो सहीने तक सवेरा-और इसी के साथ दोन्दो महीने संग्या तथा चार-चार महीने दिन-रात- रहने लगे ? ऐसी प्रार्थना तो कहीं और वेद भर से देखी नहीं गयी। तव फिर यह क्यों मान लिया जाय कि पहिले वाक्य में पूर्व काल की स्मृति है ? सीधा अर्थ तो यह है कि प्राचीन काल में उपा वरावर, अर्थात् प्रतिदिन, दर्शन दिया करती थी, और उससे प्रार्थना की जा रही है कि भविष्यत् में भी ऐसा ही करती जाय। इसी प्रकार ऋकू १-१९८, ११ में उषा को शाखत्तमा-सबसे वढ्कर शाखत-कहने का यही श्रभिप्राय हो सकता है कि उपा बहुत ही नियमपूर्वक, ठीक समय पर, निकला करती है। सायराने इसका दार्शनिक अर्थ किया है। वह कहते हैं कि उपा कालात्मिका है, काल नित्य है, इसलिये उपा को शश्वत्तमा कहा है।</p>
+<p>ऋग्वेद के अथम संडल के ११३ वें सक्त में उषः सम्वन्धी मंत्र हैं। दसवां मंत्र इस प्रकार है :---</p>
+<p>कियात्या यत्समया भवाति या व्युपुर्याश्च नूनं व्युच्छान् ।</p>
+<p>श्रनुपूर्चाः इपते वावशाना प्रदीध्याना जोपमन्यामिरेति ।</p>
+<p>कव से उपायें प्रकाश करती आ रही हैं और कव तक प्रकाश करती जायंगी ? पहिली वालियों की भांति वर्तमान उपा भी काम कर रही है और प्रकाश करती हुई दूसरों के साथ ( जो श्रभी नहीं निकली हैं ) जा रही है।</p>
+<p>कुछ अंग्रेज विद्वानों ने पूर्वार्ध का अर्थ दूसरे प्रकार किया है। मिकिथ के मत से इसका अर्थ है जो उषा प्रकाश दे चुकीं और जो अब प्रकाश देंगी वह कव तक साथ रहेंगी ? और म्योर की राय में इसका अर्थ है जो उषा वीत गयों और जो ग्रव आयेंगी उनके वीच में कितना ञ्चन्तर है ?</p>
+<p>तिलक कहते हैं कि इनमें से कोई भी अर्थ लिया जाय, सव में से यही वात टपकती है कि सवेरे के वाद सवेरा आता जाता था अर्थात वड़ा छंवा प्रभात था, उससे लोग ऊव गये थे । पर ऐसा अर्थ मानने का कोई कारण नहीं है। सीधा सादा अर्थ तो वह है जो सायण के भाष्य मे व्यक्त होता है। यदि यह प्रश्न है तो उसका रूप यह है: कव से प्रभात होता आ रहा है और कब तक होता जायगा ? अर्थात् सूर्यचन्द्र, दिनरात, कव से हैं, कब तक रहेंगे, दूसरे शब्दों में, जगत् की आयु कव से कब तक है ? या यों कहा जा सकता है, कि प्रश्न के रूप में ऋषि कहना चाहता है कि प्रभात दीर्घकाल से होता आता है और दीर्घकाल तक होता रहेगा ! यह उषा की प्रशंसा है या उषा को देखकर उठा हुआ दार्शनिक विचार। एक और वात है। यह मंत्र अकेला नहीं है। इस सूक्त में और भी उषः सम्बन्धी मंत्र हैं। इनमें पूर्वापर सम्बन्ध होना अनिवार्य है। यह नहीं हो सकता कि वही ऋषि एक संत्र में एक बात कहे झौर दूसरे मे उसकी विरोधी बात कहे। उसी साथ का छठवाँ मंत्र कहता है :---</p>
+<p>चत्राय त्वं श्रवसे त्वं महीचा इप्टरे त्वमर्थमिव त्वमित्ये ।</p>
+<p>विसहशा जीवतासिप्रचत्त उषा अजीगर्भुवनानि विश्वा ॥ हे उषा, तुमने मनुष्यो को पृथक् पृथक् कामो के लिये जगाया है, कोईधनोपार्जन में लगता है, कोई खेती बाड़ी में, कोई आमिष्टोमादि यज्ञ में।</p>
+<p>अव सोचने की वात है कि क्या यह बातें ध्रवप्रदेश के लंबे प्रभात के विषय में कही जा सकती हैं ? क्या वहाँ लोग लंबी रात में चार महीने सोते रहते हैं ? यदि नहीं, तो फिर यह कहना कैसे युक्तिसंगत होगा कि उषा ने उनको विभिन्न कामों से लगने के लिये जगाया ?</p>
+<p>नीचे लिखे मंत्र को तिलक इस संबंध में बहुत महत्त्व देते हैं :---</p>
+<p>तानीदहानि बहुलान्यासन्या प्राचीनमुदिता सूर्यस्य ।</p>
+<p>यतः परि जार इवाचरन्त्युषो दहन्ने न पुनर्यतीव ॥</p>
+<p>( ऋक ७-७६,३ )</p>
+<p>इसका अर्थ यह है कि है उषः, वह बहुत से अहानि थे जिनसे सूर्य के उदय होने के पहिले उपाएं युक्त थीं। उनके साथ वह सूर्य के प्रति इस प्रकार आचरण करती हैं जिस प्रकार कोई स्त्री अपने पति के प्रति करती है ( अर्थात् इधर उधर घूमने वाले पति का भी जिस प्रकार भली स्त्री परित्याग नहीं करती ) न कि यती ( पति से पराङ्मुख स्त्री की भांति ) । यहाँ मैने मूल का ' अहानि ' शब्द ज्यों का त्यों छोड़ दिया है, क्योंकि यही विवाद का मूल है। अहानि आह् घातु से निकला है जिसका अर्थ है चमकना या जलना। इसीलिये अह का अर्थ तेज भी हो सकता है और जैसा कि सामान्य बोलचाल में लिया जाता है, दिन भी हो सकता है। सायरा ने यहाँ अहानि का, जो अह का बहुवचन है, तेज, प्रकाश, अर्थ किया है। यदि यह अर्थ माना जाय तो इस मंत्र का तात्पर्य यह हुआ कि सूर्य के उदय होने के पहिले उषा वहुत से तेजों से युक्त चमक रही थी। तिलक अहानि का अर्थ दिन करते हैं। उनके अनुसार मंत्र कहता है कि सूर्योदय के पहिले उपा कई दिनों तक चम- कती रही। यदि यह दूसरा अर्थ ठीक हो तव तो अवश्य ही यहाँ पर लंबे ध्रुवप्रभात की श्रोर संकेत देख पड़ता है। पर श्रर्थ ठीक न होने के लिये ही पुष्ट कारए मिलते हैं। यह मंत्र भी अफेला नहीं है। इसके साथ भी इससे संवद्ध मंत्र हैं। इसके ठीक पहिले का मंत्र कहता है :--</p>
+<p>केतुरुपसः पुरस्तात्प्रतीच्यागादधि हम्येभ्यः</p>
+<p>ऊँची जगहां से पूर्व दिशा मे उपा का केतु ( उपा का पता देनेवाला तेज ) देख पड़ता है। यह पुरस्तात् ( पूर्व दिशा ) शव्द ही तिलक के सारे तर्क को ढहा देता है, क्योंकि धुव प्रदेश में उपा के दर्शन दत्तिण दिशा में होते है। इसलिये छहानि का अर्थ दिन न करके तेज ही करना चाहिये, जैसा कि सायग ने किया है। ऐसी दशा में यह साधारण प्रभात का ही वर्णन रह जाता है। नीचे लिखा मंत्र भी, जिसमें तिलक ध्रुव प्रभात का इशारा पाते हैं, साधारण प्रभात का ही व्यज्जक प्रतीत होता है :---</p>
+<p>पर भूग्गासाचीरधमत्कतानि माहं राजनन्यकृतेन भोजम् ।</p>
+<p>भ्रव्युष्टा इन्तु भूयसीरुषास भ्रा नो जीवान्वरुग् तासु शाधि ॥</p>
+<p>( 現雨 २-२८, ९ )</p>
+<p>हे राजन् वरुण मेरे सब ऋणों को (अथवा पायों को) दूर करो। मैं दूसरों के अर्जित धन न भोगूँ । वहुत सी उपाए अन्युष्ट हैं । उनमें हम जीवित रहें और भोग पर्याप्त धन से सम्पन रहें।</p>
+<p>यहाँ ‘बहुत सी उषाएं अन्युष्ट हैं’ का अर्थ तिलक यह करते हैं कि एक के वाद दूसरी चाने वाली कई उपाएं, या यों कहिये कि एक लंबी उपा, अभी व्युष्ट नहीं हुई है। इसके पहिले हम बतला चुके हैं कि पूरी तरह से खिले हुए प्रभात को व्युष्टि कहते हैं। अर्थात् उषा के अन्युष्ट होने का अर्थ है कि अभी अँघेरा है। अतः यदि तिलक का अर्थ ठीक है तो ऋषि इस लंबे प्रातःकाल में जीवित और सम्पन्न</p>
+<p>( 888 ) रहने की प्रार्थना कर रहा है। सायग्र यह अर्थ नहीं करते। वह कहते हें ‘ अभी बहुत से प्रभात नहीं खिले हैं। ' अर्थात् अभी बहुत से दिन आने वाले हैं। उनके अनुसार ऋषि अपनी भविष्यत् लंबी आयु की वात सोच रहा है और उसी के लक्स करके सुख सम्पत्ति मांग रहा है। यह अर्थ इतना सरल और खामाविक है कि यहाँ दूसरी व्याख्या करना कोरी कष्ट कल्पना है।</p>
+<p>वेद में उषा के लिये कई स्थलों में वहुवचन का प्रयोग हुआ है। कहीं उनको यूच्यातः (योद्धाओ) [ ऋक् १-९२,१ ], कहीं नारीः [ ऋकू १-९२,३ ], कही अपां न जर्मयः ( जल की लहरें ) [ ऋक् ६४,१ ], कहीं अध्वरेषु स्वरंव: ( यज्ञ में खम्मे ) [ ऋक् ४-५१,२ ], कहीं मिथो न' यतन्ते ( एक दूसरे से लड्तीं नहीं ) [ ऋकृ ७-७६,५ ] कहा गया है। उपसः ( डपायें), ऐसा प्रयोग तो वहुत आया है। निरुक्त के अनुसार बहुवचन का प्रयोग आदरार्थक है, सायग कहते हैं कि वहवचन से उषा काल अधिकारी अनेक देवताओं से तालण्ये है। तिज्ञक कहते हैं कि यह प्रयोग और यह उपमायें निःस्स- देह उस लंबे धुवप्रमात के आधार पर हैं जिसकी स्मृति आय्यों को अभी भूली न थी। हम इस तर्फ से सहसत नहीं हैं। कहीं कही वहुव- चन आदरार्थक होगा, कहीं उसमें अनेक देवताओं की ओर इशारा होगा, कहीं प्रति दिन आने वाली उपाओं की ओर लक्ष्य होगा । यह जितनी भी उपमायें हैं वह अलग अलग प्रति दिन आने वाले प्रभावों के लिये लागू हो सकती हैं। ध्रुव प्रदेश में जहाँ सव मिल कर एक प्रभात बन जाता है पार्थक्य का ठीक-ठीक अनुभव भी नहीं होता, यहाँ अर्मयः ( लहरो ) की उपमा तो दी भी नहीं जा सकती । लहर तो ऐसे आती है कि एक लहर उठी, फिर पानी दव जाता है, फिर दूसरी लहर उठती है। जहाँ उपा, फिर दिन-रात, फिर उपा हो नहाँ तो यह उपमा दी जा सकती है, घ्रव प्रदेश में तो अमिं नहीं, प्रवाह होता है। जिस संत्र में ऊर्मि से उपमा दी गयी है उसी के पॉन मंत्र आगे कहा है कि उषा के व्युष्ट होने पर चिड़ियाँ उठ जाती हैं और मनुष्य जाग पड़ते हैं। यह वात धुव प्रदेश को प्रमात के लिये नहीं कही जा सकती। इसी प्रकार जिस संत्र में घृल्एवः (योद्धाओं) से उपमादी गयी है उसी में कहा है कि पूर्व अर्धे रजसो मानुमक्षते--- उपाएं पूर्व दिशा में सूर्य्य को व्यक्त करती हैं। तथा इसी साथ के नवें मंत्र में उपा को प्रतीचीचतुः, पश्चिम की श्रोर मुख किये, कहा गया है। यह दोनों वातें ध्रुत्र प्रदेश में, जहाँ उपा दक्तिए में रहती है, लागू नहीं होतीं ।</p>
+<p>तिलक का सव से पुष्ट प्रमाण तैत्तिरीय संहिता के चौथे काएड के तीसरे प्रपाठक के ग्यारहवें अनुवाक में मिलता है ! यज्ञ की वेदी पर १६ ईटें रक्खी जाती हैं। इन सब को रखते समय मंत्र पढ़े जाते हैं। सव मंत्र उपः सम्वन्धी हैं, इन ईंटों को भी व्युष्टि इष्टक कहते हैं। इस अनुवाक् में १५ मंत्र दिये हैं। हम इनमे से कुछ को उद्धत किये देते हैं :--- इयमेव सा या प्रथमा व्यौच्छदन्तरस्यां चरति प्रविष्टा । वधूर्जजान नवगज्जनित्री त्रय एनां महिमानः सचन्ते ॥ १ छन्दत्वती उपसा पेपिशाने समानं योनिमनुसञ्चरन्ती । सूर्य्यपत्नी विचरतः प्रजानती केतुं कृगवाने यजरे भूरिरेतसा ॥ २</p>
+<p>भ्रतस्य पन्थानमनुतिस्न यागुस्नये। धर्मासो यनुज्योतिषाऽऽ गुः ।</p>
+<p>प्रजामेका रत्तत्यूर्जसेका व्रतमेका रत्तति देवयूनाम् ॥ ३</p>
+<p>चतुष्टोमेा व्यनवद्या तुरीया यज्ञस्य पद्मा वृपयो भवन्ती।</p>
+<p>गायत्रीं त्रिन्दुसं जगतीमनुन्दुमं वृहदर्कं युञ्जानाः सुवरामरनिदम् ॥ ४</p>
+<p>पञ्चमिर्वाता विदधाविदं यत्तासाँ स्वसरजनयत् पञ्चपत्र ।</p>
+<p>तासामुयन्ति प्रयवेगा पत्र नाना रूपार्थेंग कतवो वसानाः ॥ ४</p>
+<p>त्रिशत्स्वसार उपयन्ति निक्कतं समानं केतं प्रतिमुख्यमानाः ।</p>
+<p>ऋतू× स्तन्वते कवयः प्रजानतीर्मध्ये छन्दसः परियन्ति भास्वतीः ॥ ई ञ्चतस्य गर्भः प्रथमां व्यूपुष्यपामेका महिमानं विभर्ति सूर्यस्येका चरति निष्कृतेषु धर्मस्यैका सवितैकां नियच्छति ॥ १२ ऋतूनां परनी प्रथनेयमागादह्नां नैली जनित्री प्रजानाम् । एका सती वहुचोपो व्युच्छस्यजीर्गा त्वं जरयसि सर्वमन्यत् ॥ १५</p>
+<p>इसी से सम्वन्ध रखने वाला यह मंत्र भी है :-- न वा इदं दिना न नक्तमासीदव्यावृत्तं ते देवा एता व्युप्टीरपश्यन् ता उपादधत ततो वा इद व्यौच्छ्यस्येता उपधीयन्ते व्येवारमा उच्छात्यये। तम एवाप हते । (काराड ५,प्रपाः ३, श्रानुः ४, वर्ग ७)</p>
+<p>इन मंत्रों का भावार्थ इस प्रकार है :---</p>
+<p>यही वह है जा पहले चमकी; इसमें प्रविष्ट होकर भीतर चलती है (पृथ्वी में प्रविष्ट होकर अर्थात् क्षितिज के ऊरर अथवा दूसरी उपात्रों में प्रविष्ट हांकर अर्थात् उनसे मिल कर ) । दुलहिन, नवागत माता, ने जन्म लिया है । तीनों वड़े ( अग्नि, वायु, सूर्यं या तीनां वैदिक अग्नियां ) इसके पीछे चलते हैं। १</p>
+<p>छन्दों से ( गायत्री आदि छन्द या सगीत ) युक्त, श्टझार करके, एक ही घर में चजती हुई, जरा रहित, दोनों उपायें, सूर्य की पत्निया, रेतस से परि- पूर्यं ( सन्तति उत्पन्न करने वाले द्रव्य से परिपूर्य), अपनी पताका दिखलाती हुई श्रोर अच्छी तरह ( याने मार्ग के। ) जानती हुई चलती हैं । २</p>
+<p>तीनो ( कुमारिया ) ऋत ( जगत् का शाश्यत् नियम ) के मार्ग से आयी हें। तीनों धर्म (गाईपत्यादि तीनों वेदिक यज्ञाग्नि) उनके पीछे आये हैं। एक (कुमारी) सन्तते की रक्षा करती है, एक ऊर्ज की (वल की) और एक धर्मात्माओं के वत की । ३</p>
+<p>वह जेा चौथी थी यत्त के दोनो पक्ष हुई, ऋषिगण हुई, वही चतुष्टोम् ( यज्ञ के समय पढ़े जाने वाले चार विशेप स्तोम-स्तव ) हो गयी । गायत्री, त्रिष्टुप्, जगती, अनुष्टुन ( चतुष्टोम के छन्द ) से काम लेकर वह इस प्रकाश के लायीं। ४</p>
+<p>विधाता ने पाँचों के साथ यह किया कि उनमे से प्रत्येक को पाँच-पाँच बहिने उत्पन्न कर दीं, इनके पाँचों कतु, (पय या यज्ञ), विभिन्न रूप धारण करके, एक साथ चलते हैं। ५</p>
+<p>द्या० १६</p>
+<p>तीसों वहिनें, एक ही कराडा लिये, निष्कृत ( नियुक्त स्थान ) को जाती हैं। वह ज्ञानयुक्त हैं, ऋतुओं का जन्म देती है। प्रकाशयुक्त, वह छन्दों के वीच ( गायत्री आदि छन्दों के साथ, इन छन्दों में कहे गये मंत्रों के बीच ) परिंगमन करती हैं ( चारों ओर जाती हैं, घूमती हैं ) । उनको अपना मार्ग विदित है। ६</p>
+<p>पहिली उपा ऋत की सन्तति है, एक जलों की महिमा का भरण करती है। एक स्पर्य के लोकों में रहती है, एक धर्म के लोकों में, एक पर सविता का अधिकार है। १२</p>
+<p>ऋतुओं की पत्नी, दिनों की नैत्री प्रजाओं की ( या चन्तानों की ) माता, यह पहिले आयी है। एक होते हुए भी, हे उपा, तू बहुधा ( अनेक होकर ) चमकती है, अजरा होते हुए भी खब दूसरी बस्तुओं को बुद्ध कर देती है। १५</p>
+<p>संहिता मंत्र का यह अर्थ है।</p>
+<p>वह अव्यावृत्त था ( उसमें मेद की प्रतीति न होती थी ) न दिन था, न 'रात थी। देवों ने इन न्युष्टिंचो को ( शन्दतः, इन खिले हुए प्रभातों को; भावतः, इन न्युष्टि ईंटों को ) देखा । उन्होंने इनको रक्खा । तव वह ( उपा ) चमक पड़ी। अतः जिस किसी के लिए यह (ई टे ) रक्ली जाती है, उसके लिये वह ( उपा ) चमक पड़ती है, अन्धकार को दूर कर देती है।</p>
+<p>इन मंत्रों को वार वार पढिये और इनमें से चाहे जैसा अर्थ निकालने का प्रयत्न कीजिये पर यह तो निश्चय रूप से समभा में आ जायगा कि इनमें उपा के विषय को लेकर, उषा की उपमा देकर, कुछ ऐसी बातें भी कही गयी हैं जो भौतिक नहीं हैं, जिनका कुछ आध्यासिक अर्थ है। कितना भौतिक है, कितना आध्यात्मिक है इसका नियाँय करना कठिन होता है, इसी से ठीक व्याख्या करने में कठिनाई होती है। एक और वात ध्यान में रखने योग्य है। उपा के साथ ३० की संख्या दूसरे स्थलों में भी व्यवहृत हुई है, जैसे ( त्रिश्त्ं पदान्यक्रमीत् (ऋक् ६-५९, ६)-उपा ३० पद् चली। तथा त्रिशतं योजनान्येकेका कतुं परियन्ति ( ऋक् १-१२३, ८)। इसके अनुसार उषायें ३०-३० योजन घूमती हैं।</p>
+<p>पहिले व्युष्टि-इष्टक संबंधी मंत्रों को लीजिये । अवश्य ही ऋषि का ध्यान सृष्टि के आदिकाल की अवस्था की ओर है। उस अवस्था में रात दिन का सेद नही था। यह बात वर्तमान विज्ञान सो कहता है और अपने ढंग पर श्रुति भी कहती है। आरम्भ में पृथिवी वाष्पपिएड थी। जब धीरे धीरे ठंडी हुई तो ऊपर की भाप जल के रूप में गिरने लगी । गिर कर नीचे की तपन के कारण फिर भाप बन कर उठ जाती थी। धोरे घीरे इतनी ठंडक हुई कि जो भाप जल बन कर नीचे गिरी वह जल रूप में रह गयी । तव जाकर अन्तरित्त साफ हुआ, अंधेरा दूर हुआ, चन्द्रसूर्य्य देख पड़े, दिन रात का जन्म हुआ। यह तो विज्ञान की वात हुई। वेदों ने अपने ज्ञान को इस प्रकार जगह जगह व्यक्त किया है</p>
+<p>नासदासीचो सदासीत्तदानीं नासीद्रजो नो व्योमापरो यत्</p>
+<p>(短雨 १०--१२९, १)</p>
+<p>उस समय न असत् था न सत् था, न भूतादि थे, न अन्तरिक्ष था ।</p>
+<p>न राज्या यहू आसीत्मकेतः ( ऋक् १०-१२९, २)</p>
+<p>रात और दिन का मजान नहीं था।</p>
+<p>तम ज्यासीत्तमसागूह्रममेऽप्रकेतं सलिलं सर्वमाइदम्</p>
+<p>( 現時 १०--१२९, ३)</p>
+<p>अन्यकार से दका हुआ अन्यकार पहिले था। यह सारा जगत अपने कारण में विलीन, अय च, अविभक्त था।</p>
+<p>इसी भाव को मनुस्ट्रति में यों दिखलाया है</p>
+<p>त्रासीदिदं तमोमूतम्, श्रप्रज्ञातमलच्चग्रम ।</p>
+<p>त्रप्रतर्श्यमनिर्देश्यम्, प्रसुप्तमिव सर्वतः ॥</p>
+<p>यह सव जगत् तमोभूत, श्रप्रजात, अलक्षण, अप्रतर्क्य, अनिर्देश्य, सोया हुआ सा था। ऋतञ्च सत्यन्चामीद्धात्तपसोध्यनायत । ततोराञ्यनायत ततः समुद्रोत्रर्यानः समुद्रादर्ग्यवादवि संवत्सरो ऋजायत । ऋहोरात्राणि विदघद्विश्वस्यमिगतोवशी</p>
+<p>( ऋक् १०--१९१, २)</p>
+<p>सृष्टि के आदि में ब्रह्मा के तप से कृत और सत्य उत्पन हुए, तव रात्रि ( अन्धकार ) उत्पन्न हुई, उसके पीछे समुद्र हुआ, समुद्र से संवत्सर ( सवत्सर बताने वाले स्यर चन्द्रादि ) हुआ तब इस विश्व के स्वामी ने दिन रात की स्रष्टि की।</p>
+<p>इन वाक्यों से मिलता जुलता ही तैत्तिरीय संहिता का वह मंत्र है जिसमें कहा गया है कि वह अव्यावृत्त या, न दिन था न रात थी। वह घ्राटल नियम जिसके अनुसार यह विश्व चल रहा है ऋत कहलाता है। इसी लिये सृष्टि के आदि में नहा के तप से पहिले ऋत की उत्पत्ति कही गयी है। इसी लिये तैत्तिरीय संहिता के जो मंत्र उद्धृत किये गये हैं उनमें पहिली उपा को ऋत की सन्तति कहा है और उपाओं को ऋत के मार्ग से चजने वाली, अर्थान् विश्व के अटज नियमों की अनुसरण करने वाली, कहा है। उस समय देवों ने यज्ञ किया। कोई वाहा सामग्री न थी इस लिये उन्होंने त्रिराट् पुरुष से ही मानस यज्ञ किया। पुरुष सूक्त ( ऋक् १०--९० ) का यही भाव है। पुरुष सूक्त किष्धित् पाठान्तर के साथ अन्य वेदों में भी आया है। इसी द्शम मएडल के १३० वें सूक्त के २ रे मंत्र में पूछा है</p>
+<p>कासीरप्रमा प्रतिमा किं निदानमाज्यं किमासीत्परिधिः क आसीत ।</p>
+<p>छन्दः किमासीत्प्रउगं किमुक्थं यहेवा देवमयजन्त विश्वे ॥</p>
+<p>जब राष्ट्रि के आदि में देवों ने प्रजापति का यज्ञ किया उस समय प्रजा क्या थी, प्रतिमा क्या थी, निदान क्या था, घी क्या था, परिधि क्या थी, छन्द कौन सा था, प्रउग क्या था, उकथ क्या था ?</p>
+<p>यही सृष्टि के पूर्व यज्ञ करने की बात की ओर तैत्तिरीय संहिता से उद्धत मंत्रों में भी संकेत है। देवों ने सृष्टि के आदि में यज्ञ किया। वह यज्ञ मानस था। उस यज्ञ के बाद् उनको पहिली उषा के, जो ऋत की कन्या थी, दर्शन हुए अर्थात् जो अन्य कार से ढॅका अन्यकार था वह कम हुआ, प्रकाश की चीए मलक देख पड़ी। इसी प्रकार जो मनुष्य उनका अनुकरण करके अब इस यज्ञ को करेगा, जो मंत्रों को पढ़कर ईंटों को सजायेगा, उसके लिए उपा चमकेगी, उसका अन्धकार दूर होगा। अन्धकार दो प्रकार दूर होगा। एक तो हृदय के दोप दूर होंगे, हृदय शुद्ध होगा ; दूसरे, चॅंकि यज्ञ सूर्य्योदय के पहिले किया जाता था ईंटो को रखते रखते उपा देख पड़ने लगेगी, अंधेरा दूर हो चलेगा। यही इन मंत्रों का तात्पर्य विदित होता है।</p>
+<p>यह तो इन मंत्रों का उपासना या यज्ञपरक भाग हुआ परन्तु इसके साथ ही कुन्न सौतिक अर्थ भी है। तिलक को इनमें यह वात स्पष्ट ही देख पड़ती है कि यहाँ धूत्र प्रदेश के किसी ऐसे भाग का वर्णन है जहां एक महीने ( २० दिन ) का सत्रेरा होता था। वही इन मंत्रो के द्रष्टा रहते होंगे। ३० दिन का सवेरा था इसो लिये उपा ३० वहिनें वतलायी गयी हैं। इसी लिये कहा है कि उपाये घूमती हैं और नियुक्त स्थान पर फिर चा जाती हैं। यह वातें ध्रवप्रदेश में प्रत्यच्च देखी जा सकती हैं। ए० सी० दास इस मत का खाउन करते हैं। वह कहते है कि यह प्रति दिन को उपा है। एक ही प्रसात के तीस भाग किये गये है. पर तीस भाग क्यों किये गये यह उन्होने नहीं वतलाया। सायण कहते हैं कि पहिलो उपा तो सृष्टि के आदि काल को उपा है पर शेप उन्तीस के लिये कोई ऐसी व्याख्या वह नहीं कर सके । अतः उन्होंने यह कहा कि यह महीने के ३० दिनों की तीस उपायें हैं। इस पर तिलक को यह आपत्ति है कि एक ही महीने की उपाओं का वर्णन क्यों हुआ, शेप ग्यारह महीने क्यों छोड़ दिये गये ?</p>
+<p>मेरा भी खयाल है कि यहाँ ध्रुव प्रदेश का नहीं, साधारए प्रभातों का, चान्द्र महीने की २० उपाओं का, वर्णन है। सूर्य्योदय होने के वाद ही सब यज्ञ होते है, उपा काल मे तथा उसके वाद यज्ञ के समय अनेक छंदों में अनेक मंत्र पढ़े जाते हैं। इस लिये उपाओं का छन्दों से युक्त होना तथा यहाँ का उनके पीछे चलना सार्थक है। कतुका अर्थ सायग ने यज्ञ ही किया है। तीसों उपायें घूम कर नियुक्त स्थान पर आ जाती हैं, ऐसा कहना भी ठीक है। वारह महीने वाद सूर्य्य और धृथिवी फिर उसी स्थान पर आ जाते हैं। यही निश्चित विन्दु है जहां पर डपायें अपने परिभ्रमण के बाद पहुँचती हैं। एक बात याद रखने की है। यह वार्षिक सत्र वर्ष के प्रथम दिन, एकाष्टक के दिन, आरम्भ होता था। एकाष्टक का जिक ८ वें संत्र में है। इससे भी यह वात निकलती है कि उषायें घूमती घूमती फिर एकाष्टक पर पहुँच जाती हैं। यह प्रश्न हो सकता है कि बारह महीने या एक वर्ष का नाम कहीं मूल में नहीं आया है, फिर मैंने यह वात कहाँ से निकाली ? यह बात ठीक है कि स्पष्ट रूप से एक वर्ष का कहीं उल्लेख नहीं है पर घ्यानपूर्वक देखने से इसके कई संकेत मिलते हैं। दूसरे मंत्र में उषात्रों को सूर्य्यपत्नी-सूर्य की ख़ियाँ - कहा है। उपा सूर्य की कैसी खी है, इसका एक और मंत्र में, जो इसी अध्याय में आ जुका है, वर्णन है। वह यति-पति से पराङ्मुख-नहीं वरन् पति से स्तेह करने वाली, उससे अभिमुख, पती है। अतः उपा बराबर पति के साथ रहती ही होगी। जब सम्र्य बारह महीने में घूमकर अपने पूर्व स्थान पर पहुंचता है तो उषा भी ऐसा ही करती होगी। फिर छठें मंत्र में उषाओं को ऋतूंस्तन्वते ( ऋतुओं को जन्म देने वाली) और पन्द्रहवें में अतूनां पत्नी ( ऋतुओं की पत्नी ) कहा है। अब ऋतुओं के साथ पत्नी या माता जैसा घनिष्ट सम्बन्ध किसी एक दिन की उषा का तो है ही नहीं, ध्रुवप्रदेश की एक मास की वषा का भी नहीं है। उस उषा का केवल उस ऋतु से संबंध है जो उस महीने में वहाँ होता है । परन्तु ऋतुपरिवर्तन तो प्रथ्वी के सूर्य्य की परि- क्रमा करने, या जैसा कि छापने यहाँ कहने का व्यवहार है सूर्य्य का प्रथिवी की परिक्रमा करने से होता है। अतः यह तो कह सकते हैं कि उपामात्र का संबंध ऋतुओं से है। यों तो ऋतुपरिवर्तन थोड़ा थोड़ा प्रतिदिन ही होता रहता है और जब सुरुर्य एक नचन्न से दूसरे नचत्र में जाता है तो और भी साफ प्रतीत होने लगता है, परन्तु उसकी सरल- गएना महीनों से ही होती है। अमुक अमुक महीने में अमुक ऋतु रहता है, ऐसा कहने की प्रथा आजकल भी है और वेदों में भी मिलती है। इयतः मास का सम्बन्ध ऋतु से है। मास के लिये ही तीस उषाओं का जिक किया है। उपा शब्द दिन का उपलत्त्रण है। यदि हमने चैत्र मास की प्रतिपत् से आरम्भ किया था तो सब ऋतुओं में धूमते हुए तीस उषात्रों का यह समूह फिर चैत्र की प्रतिपत् पर पहुँच जायगा ।</p>
+<p>तिलक ने ‘ परियन्ति '- घूमती हैं-पर वहुत जोर दिया है । उनका कहना है कि यह ध्रुवप्रदेश की चितिज पर घूमने वाली उषात्र्यो की श्रोर साफ इशारा है। अतः यह देखना होगा कि दूसरे स्थलो पर कोई ऐसी वात मिलती है या नहीं जिससे ‘परियन्ति’ की व्याख्या हो सके और यह निश्चय हो सके कि यह चितिज पर का घूमना है या वारह महीनों मे आकाश के सत्ताइसों नत्त्रजो मे घूमना है या किसी अन्य प्रकार का घूमना है।</p>
+<p>इम इसके पहिले ऐसे मंत्र उद्धत कर चुके हैं जिनमें कहा गया है कि ज्या का मुंह पश्चिम को छोर है। यह वात भूवप्रदेश की ज्या के लिये नहीं कही जा सकती । फिर ऋकू ३-६१, ३ मे उपा को कहा ‘ऊर्षा तिष्ठति'--तुम आकाश में ऊँचे पर रहती हो। यह वात चितिजवर्तिनी उपा के लिये नहीं कही जा सकती। एक और मंत्र मे छपा के पूर्व मे उदय होने की बात कही गयी है जब कि ध्रवप्रदेश में उपा दक्तिए में रहती है। फिर ऋक् १-१२३, ८ में कहा है ‘सहशीरद्य सहीरिद्श्या '-जैसी आज वैसी ही कल ( उपाये होती हैं )। यह यात कदापि ध्रवप्रदेश के किसी भाग की उपा के लिये नहीं कही जा सकती। पहिले दिन उपा घुँघली, दूसरे दिन उससे तेज, तीसरे दिन और तेज, यहाँ तक कि तीसवें दिन तक बहुत तेज हो जाती है। उपःकाल समाप्त होने पर सूर्य्य निकल आता है । अतः वहाँ की उषाये एक दूसरे के सहशा नहीं कही जा सकतीं। हम ‘ अचेति केतुरुपसः पुरस्ताच्छ्रये दिवो दुहितुर्जायमानः ? ( ऋष् ७-६७, २) पहिले उद्धुत कर चुके है जिसमे सूर्य्य के पूर्व दिशा मे देख पड़ने की वात है, अतः उपा भी उसी दिशा मे होगी। ऋक् ७-७६, २ भी उद्धत हो चुका है जो उषा को पूर्व से उद्य होना वतलाता है। अतः यह प्रमाए तो यही संकेत करते हैं कि वेद में इमारे देश के साधारण उपःकाल का वर्णन है तिलक ने ‘ परियन्ति ’ की व्याख्या में ऋग्वेद के तृतीय मगडल के ६१ वें सूक्त के ३ रे मंत्र का हवाला दिया है। उसमें</p>
+<p>‘ समानमर्थे चरणीयमाना चक्रमिव नव्यस्याववत्स्व ’</p>
+<p>हे नव्यसि, एक ही मार्ग पर चलने की इच्छा रखने वाली, तुम चक्र ( पहिये ) की भाँति ( उसी मार्ग में ) आवृत्त हो ।</p>
+<p>कुछ सहायता तो ‘ नव्यति ’ से भी मिलती है। नव्यसी का अर्थ है नयी पैदा हुई । नित्य उदय होने वाली उपा को नयी उत्पन्न होने वाली, नव्यसी, कह सकते हैं परन्तु तिलक कहते हैं कि ध्रुवप्रदेश की उपा एक होते हुए भी प्रत्येक दिन की दृष्टि से नव्यसी कहो गयी है। तथास्तु। समानमर्थम्-समान मार्ग, एक ही मार्ग-के दो अर्थ हो सकते हैं। नित्य उदय होने वाली उपा सूर्य के आगे आगे चजती है, यही सव उपाओं का समान मार्ग है। तिलक कहते हैं कि धुवप्रदेश की उपायें चि्तिज पर घूमती रहती हैं, यह उनका खमान मार्ग है। इसे भी छोड़िये। मंत्र उवा से फहता है कि तुम पहिये की सांति अपने मार्ग पर आरूढ़ हो, अर्थात् घूमतो हुई चलो। पहिये का घूमना दो प्रकार से होता है : एक तो कुन्हार को चाक की मांति, दूसरे गाड़ी के पहिये की मांति। तिलक कहते हैं कि प्रथिवी पर कहां भी उषा गाड़ी की पहिया की भाति घूमती नहीं देख पड़ती परन्तु घुवप्रदेश में कुम्हार की चाक की भांति चितिज पर घूमती है। अतः यही अर्थ होगा। परन्तु उनका ध्यान एक बात की ओर नही गया। इसी मंत्र के पूर्वार्ध में कहा है: उद्यांतिष्ठलि-तुम ऊँचे पर रहती हो । ध्रुव प्रदेश की उपा ऊँचे पर नहीं चितिज पर रहती है। इसके विरुद्ध दराम मण्डल के ९९वें सूक का २ रा मंत्र सूच्ये रूपी इन्द्र के पराकम के विषय में कहा है कि उन्होंने तारों को ‘ वयृत्याइथ्येवचक ’ रथ की पहियों की भांति घुमाया । अवश्य ही यहाँ तारों के घूमने की वात है, पर जहाँ तारे इस प्रकार घूमते हैं, वहाँ सूर्य्य भो घूमता है और सूर्य्य के साथ-साथ डपा भो घूमती है। तिलक की आपत्ति यह है कि उपा का घूमना देख नहीं पड़ता। जहाँ उपा निकलो थोड़ी देर के वाद सूर्य्य का प्रकाश उसे दवा देता है। पर उषा का घूमना भी प्रत्यत्त है। सब जगह एक साथ सूर्य्योदय नहीं होता। पूर्व से पश्चिम चलते हुए देशान्तर रेखा के एक-एक अंश पर चार मिनट का अन्तर पड़ता है। यदि काशों में सूर्य्योदय ठीक ६ बजे हो तो जो जगह काशी से ५° पश्चिम होगी वहाँ सूर्य्योदय ६ बज कर २० मिनिट पर होगा और काशी से ५° पूर्व के स्थान पर काशी के सूर्य्योदय के जमय सूर्य्योदय के वाद २० मिनिट हो चुके होगे। इस प्रकार सूर्य्य ज्येां-ज्येां पूर्व से पश्चिम चलता है, त्येंात्त्यों सूर्ग्योंदय भी चलता है श्रीर उसके आगे- आगे उपा भी चलती है। कोई भी स्थान हो, वहाँ पहिले उपा के दर्शन होगे तब सूर्य्य के। अतः सूर्य्य की भांति उपा भी २४ घंटे में समूची प्रथिवी की परिक्रमा, करती है। उसको यह चाल सूर्य्य की चाल के सहश गाड़ी की पहिया की शांति है। अतः उपा का घूमना उतना ही प्रत्यन्त है जितना कि सूर्य्य का घूमना।</p>
+<p>इस सारे विचार के वाद में तो इसी परिणाम पर पहुँचा हूँ कि तैत्तिरीय संहिता में महीने की ३० सामान्य उपाओं का ही वर्णन है।</p>
+<p>ख्यवजो त्रिशत् पदान्चकभीत ( ऋक् ६ - ५९, ६ ) उषा के तीस पद चलने की बात है वह भी इसी प्रकार समझनी चाहिये। उसी मंत्र में लिखा है कि उषा अपात् - वे पॉन की -- है, फिर भी इन्द्र और अग्नि को छपा से इतना चलती है। यहाँ तीस दिन की छंबी उपा मानने की आवश्यकता नहीं है। एक अहोरात्र (दिन-रात ) में ३० सहर्त होते हैं। उषा के तीस पद चलने का जार्थ है तीस मुहूर्त जार्थात् दिनन्रात चलना । वह दिन रात किस प्रकार सूर्य्य के आगे-आगे चलती रहती है यह हम अभी ऊपर दिखला आये है । इसी प्रकार त्रिशतंयोजनान्मेकेका कतु परि- यन्ति ( ऋक् १-१२३,८)-एक एक उपा ३०-३० योजन घूमती है-की भी व्याख्या करनी होगी । सायरा ने अपने भाष्य में लिखा है कि सूर्य्य मेरु की परिक्रमा मे ५,०५९ योजन प्रति दिन चलता और उपा उससे २० योजन आगे रहती है। जहाँ जहाँ सूर्य्योदय होता है, वहाँ वहाँ</p>
+<p>স্থা০ १৩ पहिले डपा देख पड़ती है। इसी लिये सव स्थानों का खियाल करके बहुवचन का प्रयोग हुआ है और उपाओं का घूमना कहा गया है। इस पर तिलक की आपत्ति यह है कि मेरु की प्रदत्तिएग करने का अर्थ ष्ट्रथिवी का धुरी पर घूम जाना । प्रुध्चि की परिधि २४,८०० माइल है । ञ्चतः ५,०५९ योजन=२४,८०० माइल । इससे एक योजन ४९ माइल के बरावर हुआ। अतः उपा सूर्य्य से ३० योजन अर्थात् ३०×४९=१४७ माइल आगे रहती है। परन्तु होता यह है कि जब सूर्य्य जितिज से १६° नीचे रहता है तभी उपा देख पड़ती है। जब ३६०°=२४ ८७७ माइल तो १६०=११०५ साइल । इसका अर्थ यह हुआ कि उपा सूर्य्य से ११०५ माइल, अर्थात् लगभग १००० माइल, आगे रहती है। इसमें और सायगोक १४७ माइल में तो वड़ा अन्तर है, अतः सायग की गणना अवैज्ञानिक, अथच, निराधार है और उनकी व्याख्या असाध है। तिलक की अपनी व्याख्या तो यह है कि जहाँ धून प्रदेश के हग्विपय का वर्शन है वहाँ ३० दिन का सवेरा होता है । वह कहते हैं कि योजन का अर्थ रथ, उतनी दूरी जितनी एक वार के जुते घोड़े चल सकें, प्रतिदिन का निश्चित मार्ग छादि होता है। वह कहते हैं कि यहाँ यह कहा गया है कि उषायें ३० दैनिक चक्कर पूरा करती हैं। सेरो समम में सायग ने व्यर्थ लंबी चौड़ी गएना दी । इस मंत्र का इतना ही आर्थ पर्य्याप्त है कि प्रत्येक उपा अपनी निश्चित यात्रा पूरी करती है जो ३० योजन की होती है और योजन का ऋर्थ मुहूर्त ही करना चाहिये। उपा की यात्रा के ३० नियत द्रकड़े है, जिनमें से एक एक उस मार्ग के नापने के लिये योजन है।</p>
+<p>यह अध्याय काफी लंबा हो गया है पर में सममता हूँ कि यह बात भी स्पष्ट हो गयी होगी कि ऋग्वेद में जिस प्रभाव का वर्णन है वह सप्तसिन्धव का प्रमात है, ध्रुव प्रदेश के किसी विशेष टुकड़े का प्रभात नहीं ।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0130.jpg" alt="Page 130 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="857">
+<figcaption><strong>Scan page 130.</strong> Page 130 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 128–149 of the <a href="https://archive.org/details/wg175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p133-1">
+<p>में कहा है : अप कृष्णां निर्गिजं देव्यान: देवी ( उषा ) ने रात्रिकृत कुष्णुरूप का परित्याग किया। इस प्रकार रात्रि के अन्धकार से ढंका&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-15.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. ग्यारहवां ऋध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. ग्यारहवां ऋध्याय
+</div>
+</div>
+</a>
+<a href="chapter-17.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. तेरहवां ऋष्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. तेरहवां ऋष्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

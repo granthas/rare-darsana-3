@@ -1,0 +1,531 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-20170-text/third-part-the-system-of-the-particular-arts.html">
+<link rel="prev" href="contents-of-vol-iii.html">
+<link rel="next" href="first-subsection-architecture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-third-part-the-system-of-the-particular-arts" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophy of fine art (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-vol-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF VOL. III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-part-the-system-of-the-particular-arts.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-third-part-the-system-of-the-particular-arts" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="first-subsection-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST SUBSECTION / ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-independent-symbolical-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER I / INDEPENDENT SYMBOLICAL ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-classical-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER II / CLASSICAL ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-romantic-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER III / ROMANTIC ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subsection-ii-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SUBSECTION II / SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-principle-of-genuine-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER I / THE PRINCIPLE OF GENUINE SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-ideal-of-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER II / THE IDEAL OF SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-different-types-of-presentment-material.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER III / DIFFERENT TYPES OF PRESENTMENT, MATERIAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subsection-iii-the-romantic-arts.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SUBSECTION III / THE ROMANTIC ARTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-art-of-painting.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER I / THE ART OF PAINTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-music.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER II / MUSIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-third-part-the-system-of-the-particular-arts" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-third-part-the-system-of-the-particular-arts">Chapter 1: THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS<a class="headerlink" href="#chapter-1-third-part-the-system-of-the-particular-arts" title="Permanent link">&para;</a></h1>
+<h2 id="11-third-part-the-system-of-the-particular-arts">1.1 THIRD PART / THE SYSTEM OF THE PARTICULAR ARTS<a class="headerlink" href="#11-third-part-the-system-of-the-particular-arts" title="Permanent link">&para;</a></h2>
+<p>THIRD PART THE SYSTEM OF THE PARTICULAR ARTS Ir B</p>
+<p>THE</p>
+<p>INTRODUCTION</p>
+<p>HE objects treated by our science in the frsf part were the general notion and the reality of beauty in Nature and art, in other words beauty in its truth, and art in its truth, the Ideal in the as yet undeveloped unity of its fundamental principles, independent of its specific content and its distinguishing modes of envisagement.</p>
+<p>This essentially genuine’ unity of the beautiful in art, in the second place, unfolded itself within its own resources in a totality of art-forms, whose determinate structure defined at the same time the content which the art-spirit was impelled to fashion from itself in an essentially articulate tem of manifestations of beauty under which the Divine and human is envisaged to the world,</p>
+<p>What still is absent from both these spheres is the reality that is present within the elementary substance of the external phenomenon itself. For although both in our examination of the Ideal as such, and in that of the specific modes of symbolic, classical, and romantic art, we throughout referred to the relation or complete mediation which obtains between the significance conceived as an ideal prin: ciple gnd its embodiment in the external or phenomenal materia, yet this realization merely retained its validity as that which was still exclusively the f#za/ art-activity in the sphere of genetal world-impressions® of beauty, inand through 3 7 here seems to mean that the unity is a real one thrangh-<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">1</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">2</a></sup> which it is diffused. Inasmuch, however, as the fundamental conception of beautiful implies, that it make itself obje-tive for the immediate vision, that is to say for the senses and sensuous perception as an external work of art, so that what is beautiful becomes only then itself through such a definite form appropriate to itself explicitly united with the beautiful anc the Ideal, we have in the férrd place to review this territory of the art-product as actually self-realized in the entirely sensuous medium. For it is only through thisefinal configuration that the work of art is truly concrete, an individual entity which is at once real, self-contained, and singular. The Ideal can only constitute the conten of this third sphere of our aesthetic philosophy for the reason that itis the idea of the beautiful, in the collective totality of all its world presentments, which is thus self-realized in objective form.' For this reason the art-product is still, even up to etween the theoretic apprehension of such an evolution of art asa series, held in ite broad generic outlines by mind, and its practical realization as differentioted in the actual ucts of different arts is sufficiently clear. The difficulty remains, ever, 26 to how far Hegel reparded these (Feltasctenwngen in their universality to have themselves an eljectite significance no less than a swiyectree one—how far, in other words, are they merely abstract concepts of the observer, the schemata of scientific generalization, or do actually unfold an objective, if ideal ocess—how far is the thought one with the revelation of the Absolute</p>
+<p>If. It is, of course, a difficulty not unknown to the student of Hegel in other directions. Atleast, as translator, T musi content myself, aa an excuse for obscurity in this antl other passages, with drawing attention (a) To the main contrast which is quite clear, and (4) To the fundamental difficulty which remains. a rule the wond MWeltenichounny is generally usec rather in the sense of a world-outlook as from the point of view of an observer, In this passage, and still more obviously a little lower down, the sense appears to be rather world-presentment or manifestation—and the em is certainly on the objective aspect. Thus the Ideal of Beauty is d as. the collective totality of its Weryng ai ow far within such, which have previously been called exclusively faeaf (nesters) can be incorporated the postive concrete embodiments of definite works of art is for myself the difficulty, which I do not profess myself to be able to solve, “I am in fact not entirely clear as to the entire meaning of Hegel ‘The mere statement that the one is made objective by the other does not appear to me to remove the difficulty; for, to mention no ether objection, a particular work of art is not exclusively either concrete or objective in the sense that on ideal process is 50, or an Ideal which combines the ideal stages or moments in such a process. V WPelche rich obfectrvirt,, Soe note above. this point, to be conceived as a totality articulated in itself, nevertheless a5 an onanism, whose organic paris, whichwhile in the second part of our inquiry they were differ- éntiated under a collective concept of essentially disparate world-aspects—now fall asunder as isolated members, every one of which becomes independently a self-subsistent whole, and in this singularity is capable of bringing into display the totality of the different art-types. Essentially and in accordance with its notion it is quite trie that the collective result of this new reality of art belongs to one single totality. Inasmuch, however, as it is a portion of the realm of the sensuous ' present, in which the same is made real to itself, the Ideal is now resolved into its phasal states as a process,* and confers on them an independent and sell-subsistent stability, albeit they are capable of coming into juxtaposition, essenti] relation, and reciprocal reintegration with one another. And this real world of art is the system of the separaée arts. Justas then the particular types of art, regarded throughout as totality, ex intrinsically a process, an evolution, that is, of the symbolical to the classical and romantic types, we find also, on the one hand, a similar advance in the particular arts, in so far as it is the very art-types themselves which receive their determinate existence through these specific arts. From another point of view, however, the particular arts have also themselves within them-a process, a progression, independently of the art-types to which they attach an objective reality, a process which in this its more abstract relation is common fo ail. Every art possesses its spring-time of perfected elaboration as art, and on the one side or the other a history that pre-cedes or follows this period of full-bloom. For the products of the arts collectively are spiritual products, and consequently are not at once to hand in their own specialized province respectively, as are the forms of Nature, but are subject to a beginning, progression, completion, and termination, a grdwth, a blooming, and a decay.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">3</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">4</a></sup> These more abstract differences, whose devolution we Propose at the very commencement of our inquiry brefly to indicate, since it asserts itself equally in all the arts, are identical with that which it is usual to define under the name of riverews, ideal, and approved style, when indicating the specific styles of art in each case, which are mainly related to the general mode of embodiment and representation, partly as consideréd in its external shape, and its possession or lack of spontaneity, its simplicity, its sarfeit of detail, briefly in all its various aspects, according to which the definition of the content emerges in the external appearance; partly no less in its aspect of the technical elaboration of its sensuous material, in which the art in question gives determinate existence to its content. It is a common assumption that art finds its beginnings in what is devoid of complexity and is wafwra/. In a certain sense, no doubt, we may accept this as true. In other words. what is rude and barbarous is without question, when contrasted with the genuine spirit of art, something both nearer to Nature and less complex, What is, however, natural, vital, and simple in art, regarded as fine art, is something quite different to this, All beginnings which are merely simple and natural, in the sense of uncouthness, do not as yet belong to the province of art and the beautiful at all as, for example, in the case where children scrawl simple figures, and with a few formless strokes would indicate thereby a human form,a horse, and so forth, Beauty, considered gs a spiritual product, demands even from the start an elaborate technique, implies a long series of experiment and practice. Simplicity, when we refer to it as the simplicity of the beautiful, its ideal proportions, is rather a result, which only succeeds in overcoming the variety, medley, confusion, excess and incumbrince of its matter, and in c ling and effacing its preparatory studies, after much m i work, so that at last Beauty, with all its unfettered spontaneity, appears to us as though liberated In one cast,' What we find here is very analogous to the behaviour of a man of education, who, in all that he says and does, moves<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">5</a></sup> simply, spontaneously, and with ease, albeit he did not by any means start in the possession of such simple spontaneity, but rather has only secured such as the result of a thorough self-training. For this reason it is no less_in accordance with the nature of the fact than it is with the actual course of history that art in its beginnings rather presents us the appearance of artificiality and clumsiness, running largely into incidental detgil, and generally overloaded with the elaboration of drapery and the environment of its subject-matter; and precisely in the degree that this external material 1s more compact and multifarious, to that extent that which is really expressive is reduced to its baldest terms; in other words what is truly the free and vital expression of Spirit in its forms and motion is that which is here least in evidence.</p>
+<p>In this respect consequently the primitive and most ancient art-products in all the particular arts are the vehicle of a content that is essentially most abstract, such as simple tales in poetry, theogonies effervescent with abstract thoughts and their incomplete elaboration, single objects of sacred association in stone and wood and so forth, and the representation remains unaccommodating, monotonous or confused, stiff and dry. More especially in plastic art the facial expression is insipid with a repose which does not so much express spirituality in its essential penetration as a purely animal emptiness, or conversely is remorseless and exaggerated in its emphasis on characteristic traits. In the same way the bodily forms and their motion are devoid of life, the arms, for example, are glued to the body, the legs are not divided, or are clumsily moved, or in angular and constrained modes; and in other respects such figures are ill-shaped, suffer from narrow compression, or are excessively lank and extended. On the other hand we find that much more devotion and industry is spent upon necessories such as drapery, hair, weapons, and ornaments: of a similag nature; the folds of the drapery remain and independent, without being able to accommodate themselves to the limbs, just as we may often see for ourselves in images of the Virgin and saints of early times, where they are in part run together in monotonous regularity, and in part are continually broken up in harsh corners, not flowing freely in their lines, but scattered about with diffuseness over too wide a surface. And in the same way the §rst attempts at poetry are full of breaks, devoid of connection, monotonous, dominated in an abstract way by one idea or emotion, or elsewhere wild, violent, the particular being obscurely assimilated, and the whole as yet not bound together in a secure and ideal organic unity,</p>
+<p>It is only, however, after such preparatory work as the above that the style which is the main subject of our pregent inquiry commences with what is truly genuine fine art. In this it is no doubt in the first instance at the same time still austere, but already moderated with more beauty in its severity. This severe style is the more lofty abstraction of the beautiful, which comes to a stop with that which is of real importance, expresses and reproduces the same in its broad outlines, still disdains all amiability and grace, suffers the main subject-matter alone to assert itself, and preeminently expends very little industry and elaboration on what is incidental. And in doing so, this severe style also still adheres to the imitation of that which is immediately given to sense, In other words, just as, in regard to content, it takes its stand, so far as ideas and representation are concerned, in what is given it, in the tradition, for example, of a revered religion, so also, to take the opposite point of view, namely, that of external form, it will merely render assured the fact itself, and not its own invention. It is, in short, satisfied with the general broad effect that is educed from the fact, and follows in expression closely upon the growth and definite existence of this, In the Same way everything that is accidental is held aloof from this type of style, in order that the caprice and Spontancity of the individual mind' may not a pear to be involved in it. The motives are simple, the objects of representation few;* and for this reason no considerable Variety in*the detail of configuration, muscles and motion, is apparent. Secondly, the ideal, purely beautiful style hovers between the simply substantive expression of fact and the fullest exposition of all that immediately pleases. We may define the character of this style as the highest degree of vitality<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">6</a></sup> compatible with a beautiful and reposeful greatness, such as we admire in the works of Pheidias or Homer. It is a living presentment of all traits, shapes, modifications of such, motions, limbs, in which there is nothing without significance and expression, but everything is instinct with life and action, and testifies to the breath, or very pulse of free life itself on the merest glance at the work of art in question; a vitality, however, which essentially makes visible one tality, and only one, is the expression of one content, of one individuality of action.</p>
+<p>It is in such a truly vital atmosphere that we find moreover the breath of grace poured forth over the entire work. Grace is indeed a concession to the hearer and spectator, which the severe style despises. At the same time, whenever Charis, that is Grace, is asserted in the presence of an onlooker, if only as an acknowledgement, a means of conveying pleasure, yet in the ideal style we find that such a presence appears entirely divested of any craving to confer merely pleasure. We may perhaps explain our meaning in more technical language. The fact or subject-matter is here the substantive in its concentration and self-absorption, During the process, however, that it is manifested through the medium of art, and is, so to speak, concerned to actually exist for others, to pass over, that ts, from its simplicity and essential solidarity to particularization, articulation, and individualization, we may regard this development to an existent form for others as at the same time a kind of complaisance on the part of the predominant matter, in so far, that is, as it does not appear to require this more concrete mode of existence, and yet is wholly poured forth into it for us, Such a charm as this is only entitled to assert itself in such a style so long as what 1s really substantive also persists in undisturbed self-possession, as we may call it, ove® against the grace of its manifestation, which blooms forth entirely in outward guise as an original type of superfluity. This indifference of the ideal or inner self-assurance * for its existence, this repose of itself on itself is precisely that which constitutes the beautiful negligence of the grace, which attributes no immediate value to this, its mode of manifestation, And it is just in this that we must look for<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">7</a></sup> the loftiness of the beautiful style. Beautiful free art is careless in its attitude to the external form, in whigh it refuses to let us see any peculiar movement of the mind, or any end or intention. Rather in every expression, every modification, it points to one thing only, and that is the idea and vital principle of the whole. It is only by this means that the Ideal of the beautiful style asserts itself, which is neither harsh nor severe, but already shows the softening influence of the cheerful notes of the beatiful. Though no violence is done either to any feature of expression, any part of the whole, and every member appears in its independence, and rejoices in its own existence, yet each and all is content at the same time to be only an aspect in the total evolved presentment. ‘This it is which alone displays, alongside of the depth and determinacy of individuality and character, the grace of Life itself, On the one side we have indeed merely the substantial subject-matter predominant, but in the detailed exposition, in the lucid and at the same time exhaustive variety of traits, which complete the definition of the appearance, and place it before us in its transparent vitality, the spectator is at the same time freed from the thing in its baldness, in so far as he possesses and is wholly face to face with its concrete life. By virtue, however, of the last mentioned fact, this ideal style, S0 s00n as it Fitinae this modification in its external aspect to yet further hs, passes over into the so-called agreeable or pleasing ait Here we have the assertion of another intent than the mere yitality of the fact.’ ‘The giving of pleasure, the active elaboration in the direction of externality is asserted as itself an object, and is a matter of independent concer. As an example we miay take the famous Belvedere Apollo, not indeed as ji belonging to this latter style, but at least marking the transition from the lofty style to that of sensuous attraction. And ingsmuch as in an art of this kind it is no longer the single actuality itself to which the entire embodiment is reteratiie the particular details become under this mode, even though in the first instance still deducible from the central object itself and rendered necessary by means of it, more and more for al] that independent. We feel that they are introduced, or<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">8</a></sup> interpolated, as ornaments, intentional additions of episodal import. And yet for the very reason that they are only related to the object accidentally and only receive their essential definition in a personal relation to the spectator or reader, they flatter the individual taste’ of such, to which their workmanship is primarily directed. Virgil and Horace, for example, delight us in this respect by an educated style, in which we can trace a variety of things aimed at, and an effow deliberately made to give pleasure. In architecture, sculpture, and painting, owing to this spirit of complaisance, simple and imposing effects of size disappear, and we find on every side small pictures standing by themselves, ornamentation, fineries, dimples on cheeks, elegant hair-dress, smiles, all the varied folding of draperies, enchanting colours and shapes, exceptional, difficult, but for all that uncon- . Strained movements in the pose of the figure.” In the so-called Gothic or German art of building, where the same is carried in the direction of this spirit, we find decoration elaborated without limit, 50 that the whole appears to be little more than a collection of lithe columns with all the uimost variety of ornamentations, diminutive Lowers, spires, and so forth, which, in their isolation, please us, without, however, destroying the impression of the larger connections of the whole and the still insistent masses of the same, In so far, however, as the province of art we have been discussing in its entirety gives way to this activity of externalization, this presentment of what is purely exterior, we may emphasize it in its further generalization as the «feet, which a use of a5 a means of expression what is unpleasing, strained, and colossal, the type of uncouth contrasts such as the prodigious genius of Michael Angelo often exploits to excess. The effect may be generally indicated as the excessive leanipg towards an ulterior public, which results in the form no longer being asserted in its independent, self-sufficient and buoyant repose. Rather it turns round, as<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">9</a></sup> it were, and makes an appeal at the same time to the onlooker, and strives to place itself in a relation to hine by means of this manner of presentment. Both aspects, namely essential repose and the address to the spectator, must no doubt be present in a work of art; but these aspects should fall together in complete equilibrium. If the work of art in the severe style is wholly without qualification self-contained, without any appeal to the spectator, it leaves him cold. If, on the other hand, the appeal is made too directly to ‘im, it creates indeed a sensuous pleasure, but loses to that extent its substantive thoroughness,’ or it does so without this thoroughness of content and the simple character of the conception and delineation therein contained. This passage from itself then merges in the accidental char acterization of the appearance; as a result the image itself shares this accidental character, in which we no lon recognize the actual subject-matter and the form which is imperatively rooted in itself, but rather the poet and artist with his own onal designs, his peculiar type of production and skill. And for this reason the public is entirely released from the essential content of the work, finding itself by means of it placed in a personal relation * to the artist, inasmuch as everything now wholly depends on its seeing that which the artist through his art intended, that is, the cunning and personal skill which is embodied in his grasp of his subject and its execution. To be thus brought into personal community of insight and critical acumen with the artist is for most people a flattering. concession ; and our reader or audience, and very possibly the (ese of plastic art, with even more readiness wonder at cir poet, musician, or painter or sculptor respectively: and the vanity of such is all the better satisfied in proportion as the work invites them to this personal criticism,. and supplies them openly with hints of such designs and points of view. In the severe style, on the contrary, no such eon: fidences are made over to the spectator at all+ What we<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">10</a></sup> have is just the substantive nature of the content, which in its presentation austerely, and even harshly, repulses the urely personal quest. &lt;A repulse of this kind will often be no doubt merely indicative of the spleen of the artist, who, after entrusting a profound significance to his work, instead of making the exposition of the same free, transparent, and buoyant, deliberately makes it hard to follow. A trade in mysteries of this kind is also nothing but another form of affectation, and a spurious alternative to the complaisance we have criticized. It is pre-eminently in the work of the French school that we find this tendency to flatter, attract, and create effect, and they have in this way elaborated this easy-going and complaisant attitude to the public as the main object of their efforts. They seek to find the real importance of their artistic work in the satisfaction such affords others, whose interest they would arouse and whom they would duly impress. This tendency is particularly marked in their dramatic poetry. Marmontel, for example, gives us the following anecdote in connection with the performance of his drama “Denis, the Tyrant." The crisis culminated in a question asked the Tyrant. Clairon, in whose mouth this question was put, when the moment for asking it had arrived, and when actually in conversation. with Dionysius, made a forward step in front of the audience and dramatically addressed them instead. By this rhetorical effect the enthusiastic support of the entire piece was assured,</p>
+<p>We Germans, on the other hand, require too much a content in our works of art, in the depths of which the artist finds a deliverance from himself, without troubling himself about the public, who is just left to look at it, take trouble over it, and help himself out with it, as he pleases or is able.</p>
+<p>DIVISION OF SUBJECT</p>
+<p>Approaching now, after these general observations we have made with reference to the distinctions of style common to all the arts, the division of the third fundamental "section of our inquiry we may observe that the one-si understanding has looked about in many directions for various principles of differentiation in its classification of the specific arts severally. The true division can, however, only be deduced from the nature of the work of art, which in the entire complexus of its forms! explicitly unfolds the totality of the aspects and phases which are referable to its own notion, And the first thing which asserts itself in this connection as important is the consideration that art, in accordance with the fact that its presentments now have definitely to pass into sensuous reality, becomes on account of this also art for the sewses, so that the definition of this sense and the material medium which is applicable to it, and in which the work of art is made objective, must necessarily furnish us with the principles of subdivision in the several arts. Now the senses, for the reason that they are senses, orin other words, are related toa given material, a disparate exterior medium * and an essential multiplicity, are themstlves different, namely, feeling, smell, taste, hearing, and sight. It is not our business in this place to demonstrate the ideal necessity of this totality and its disparate parts; that is the function of the philosophy of Nature, Our problem is limited to the inquiry whether all these senses, or if not, which of them are capable, by virtue of their notional significance, of being organs for the reception of works of art, We have already at a previous stage excluded feeling, taste, and smell. Hotticher's mere feeling with the hand of the effeminately smooth portions of statues of Soddesses is not a part of artistic contemplation or enjoyment at all, By the sense of touch the individual merely comes, a5 an individual endowed with sense, into contact with the purely<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">11</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">12</a></sup> sensuous particular thing and its gravity, hardness, softness, and gnaterial resistance. A work of art is, however, not merely @ sensuous thing, but Spirit manifested through a sensuous medium. As little can we exercise our sense of fase on a work of art as such, because taste is unable to leave the object in its free independence, but is concerned with it in a wholly active way, resolves it, in fact, and consumes it. A cultivation and refinement of taste is only 5 possible and desirable in connection with dishes of food and their preparation, or the chemical qualities of objects. An object of art, however, should be contemplated in its independent and self-contained objective presence, which no doubt is there for the mind that perceives it, but only as an appeal to soul and intelligence, not in some active relation, and with none whatever to the appetites and volition. As for the sense of smed/ it is just as little able to become an organ of artistic enjoyment, inasmuch as things are only presented to this sense in so far as they are themselves in a condition of process, and are dissolved through the -air and its direct influence. _ Sight, on the other hand, possesses a purely ideal relation to objects by means of light, a material, which is at the same time immaterial, and which suffers on its part the objects to continue in their free self-subsistence, making them ‘appear and re-appear, but which ddes not, as the atmosphere or fire does, consume them actively either by imperceptible degrees or patently. Everything, then, is-an object of the appetiteless vision, which materially exists in Space a5 a disparate aggregate, which, however, in so far as it remains unimpaired in its integrity, merely is disclosed in its form and colour, The remaining ideal sense is Aearing. This is in signal contrast to the one just described. Hearing is concerned with the tone, rather than the form and colour of an object, with the vibration of what is corporeal; it requires no process of dissolution, as the sense of smell requires, but merely a trembling of the object, by which the same is in no wise impoverished, This ideal motion, in which th its sound what is as it were the simple individuality,' the ebrecanearirad the ideal unity that is—not so much as soul or persoul of the material thing expresses itself, the ear receives also in an ideal way, just as the eye shape and colour, and suffers thereby what is ideal or not external in the object to appeal to what is spiritual or non-corporeal. As a third accretion to these two senses we have the sensuous conception, memory, the retention of images, which appear in consciousness by means of the isolated perception, in this way subsumed under wniversals, and become related and united to the same by means of the imaginatign, so that now in one particular aspect the external reality itself exists both as ideal and spiritual, while that which is spiritual from another point of view accepts under the imaginative conception the form of what is external, and is brought to consciousness as a disparate and correlated aggregate. This triple mode of seizing on reality offers art the well-known division into jirsi, the plastic arts, which elaborate their content for vision in the external form and colour of objects, sewndiy, in the art of sownd, mustc, and thirdly, into poetry, which as the art of speck uses tone merely as a symbol, in order, by means of it, to address itself directly to what is ideal in the contemplation, emotion, and imagination of our spiritual life. If we rest satisfied with this sensuous aspect of our subject-matter, as the final principle of its differentiation, we shall, in respect to our first principles, find ourselves in a difficulty, because the grounds of this division, instead of being deduced from the concrete notion of our subject-matter, are merely borrowed from the most abstract features of it, We have consequently to look about us once more for a principle of division that has deeper roots, which has, in fact, already been put forward in the introduction of this work as the truly systematic mode of dividing this third section of it. The function of art is just this and only this, namely, to bring before the grasp of the senses truth, as it is in the world of*spirit, reconciled, that is, in its unity as a whole with objectivity and the sensuous material. In so far, then, as this is possible at this stage in the element of the external reality of the art-product to that extent the totality, which the Absolute is in its very truth, breaks apart into the various modes that differentiate it as a process.</p>
+<p>The middle point, the truly substantive centrum, is given us here in the representation of the Adsolute, God Himself as,God, in His independent selfoudststence, not as yet seat pa to the point of motion and difference, or advanced to the active operation of and separation from what is His, but presented essentially self-absorbed in supreme divine repose and stillness, briefly the Ideal embodied ina form essentially adequate to itself, which persists in its determinate existence in correspondent identity with itself, Ang in order that it may appear in infinite self-subsistency the Absolute must be conceived as Spirit, as conscious Subject, but as Subject which possesses essentially itself its own adequate mode of external appearance.</p>
+<p>As divine subject, however, which passes forth into actual reality, it has confronting it an exterma/ world for environment, which, in conformity with the Absolute, must be built up to an appearance harmonious with the same, an appear. ance permeated with the Absolute, This environing world is then on one side the odyective as such, the basis, the embrace of external Nature, which, taken by itself, possesses no absolute significance for Spirit, nor any ideality such ag is present to individual consciousness," and consequently is only able to express by Suggestion the spiritual Ideal which its appearance must seek to secure by embodying its embraced content in a world of Beauty. In opposition to external Nature we find the sgea/ realm of consciousness,’ the human soul as the medium” for the existence and manifestation of the Absolute. Together with this subjectivity is conjoined the multiplicity and differentiation of individuality, particularization, distinction, action, and development, that is, in general terms the full. and varied world of the reality of Spirit,‘ in which the Absolute is known, willed, experienced, and actively present, We may already infer from what we have indicated above that the differences under which the total content of art is differentiated are in essential consonance, both for our and presentagion of them, with what we have previously in ) Kein sudjektives Jnnerat. No ideal content that implies a unifying subject.</p>
+<p>Same jon as last mote, ‘An ideal renin in its aspect of rel3tion to an indi soul. * Als Element, * On reason (Geist). Th c the second portion of our inquiry examined as the symbolical, classical, and romantic types of art. In other werds symbolic art only carries the art-process to the point of marking an affinity between content and form, instead of their identity, of only suggesting the ideal significance in itself and the content which that suggestion purports to express, in other words the external appearance.’ It furnishes consequently the fundamental type to that specific art, whose function it is to elaborate the objective womd as such, Nature's environment in the beautiful conclusion given by Art to Spirit (mind), and to image by suggestion the ideal significance of what is spiritual in this external medium. ‘The classical Ideal, on the contrary, meets the case of the presentation of the Absolute as such, in its self-subsistent external reality, its essential self-repose, while the romantic Spirit (mind) type of artis, both in content and form, identical with the internal life of the soul, and the emotional life both in its infinite aspect and its finite particularity.</p>
+<p>It is, then, on a principle such as the above that the system of the particular arts is differentiated as follows:</p>
+<p>First, we have architecture, the beginning of all, whose foundation reposes in the very nature of its subject-matter. It is the commencement of art for this reason, that art at the start has in general terms neither discovered for the presentation of its spiritual content the adequate material, nor the forms that fully express it, and is consequently compelled to rest content in the mere search after such true satisfaction, and to do so in the externality of its content and its mode of presentation. The medium of this primary art is that which is essentially unspiritual, gross matter, that is, only capable of configuration according to physical laws of gravity. Its form is the image of external Nature, united by tts regularity and symmetry in the whole of a work of art to express merely an external reflection of Spirit. *</p>
+<p>The second art is sew/pfure. Both for its principle and content it possesses spiritual individuality under the mode of the ae Ideal in the sense, namely, that the ideal and spiritual finds its ression in the corporeal appearance<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">13</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">14</a></sup> still accepts for its material gross matter in its spatial extensiom without, however, shaping the same in conformity to rule merely in respect to its ravity and its natural conditions according to the forms of the organic or inorganic, or in relation to its visibility in bringing it down to, and in all essential respects particularizing it in, a simple repetition of the external appearance. The form which is here, however, determined by virtue of the content itself is the actual life of Spirit, human form, and its objective organism permeated with Spirit’s own breath, whose function it is to embody in adequate shape the self-subsistence of the Divine in its supreme repose and unperturbed greatness, unaffected by the divisions and limitations of human affairs, their conflicts and endurances,</p>
+<p>Thirdly, we have to render intelligible in one final whole these arts whose province it is to give form to the ideal content of the individual soul-life.</p>
+<p>The art of safnting marks the deginning of this final totality. It converts the external form itself entirely into an expression of what is ideal,' which within the limits of the environing world not merely reproduces the ideal self.containedness of the Absolute, but also brings to the vision the Same as essentially a personal possession? in its spiritual existence, volition, feeling, action, in its activity and relation to another, and consequently also in its sufferings, pain, death, in the entire series of passions and satisfaction. Its object is for this reason no longer Ged simply, that is, as object of the human consciousness, but this consciousness itself, God, that is, either in His reality present in the action and suffering of individual life, or as spirit of the community, a5 the spiritual related through feeling to itself, soullife in its resignation, its sacrifice of, or joy and blessedness in, life and action within the limits of the natural world. As 4 means to the presentation of this conven the art of painting is bound to utilize the external phenomenon in to its form, nét merely the human organism, but also Nature in its simplicity in so far as the same suffers what is of Spirit to shine through with clarity. It is, however, unable tc As oa sano ich span frher on ' This be to. qualifications which further on, utilize a3 material physical matter and its spatial existence just as it is; it is compelled, in working it up into its terms, essentially to idealize the same. The first step by means of which the sensuous material is raised in this respect to confront mind,' consists, on the one hand, in the uplifting of the actual sensuous appearance, whose visibility is converted into the mere stew by art, and on the other in co/ewr by means of the distinctions, transitions, and modulations of which this transformation is effected. The art of painting,. consequently, in order to express the soul in its ideality;—-*-- resolves the three dimensions of space into that of super-ficics as that which most intimately asserts the ideality of what is external, and represents spatial distance and foym by means of the phenomena of colour. For painting ts not concerned with producing mere visibility in its general significance, but with that form of visibility which, if it as ideally produced, is also quite as much essentially particularized. In sculpture and the art of building forms are visible by means of external light. In the art of painting, on the contrary, the material which is itself essentially obscure Prossesses intrinsically within itself its inward or ideal, light in short. It is itself transfused in its own medium, and mere light is to that extent essentially obscured. The unity, however, and blending of light and dark is colour." Second/y, the art of swste offers a contrast to that of painting in one and the same sphere as the latter. Its real element is the ideal realm as such, emotion in its formless independence, capable of asserting itself not in externality and its reality, but purely through the external medium which disappears immediately when it is expressed and thereby cancels itself. [ts conten! consequently consists of the internal life of Spirit in its immediate, essential subjective unity, emotion simply; its sateria! is musical tone, its form and configuration, the concord, discord, harmony, contrast, opposition, and resolution of such tones accordin to the laws of their quantitative intervals réspectively aKa<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">15</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">16</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">17</a></sup></p>
+<p>Finally, in the ¢&amp;ird place, after painting and music we get the art of speech, poetry in its general terms, the absolutely genuine art of Spirit and its expression as such. For everything which the human consciousness conceives and spiritually embodies in the chamber of spirit speech is able to accept, express, and bring imaginatively before us, and only speech is thus able, In respect to its content, therefore, poetry is the richest and its boundaries are the widest. But in prgportion as it gains as the vehicle of Spirit it loses on the side of the material object. In other words, for the reason that it neither works for the perception of the sense as the plastic arts, nor merely for the ideal emotion, as music does, but is concerned to create its spiritual significances under the form of its own spiritual Bie merely for the conception and contemplation of mind, the material through which its constructive activity is asserted only retains for it the value of a means, however much it may be elaborated in an artistic sense, by which Spirit is expressed - for Spirit, and no longer counts as a sensuous mode of existence, in which the spiritual content is capable of finding a reality adequate to it. Such a means can in the light of our previous consideration only be tone regarded as the still relatively most adequate material of spiritual expression. Tone here, however, does not in the present case preserve, as was the case with music, an independent validity of its own for which the unique and essential aim of art could be exhausted in finding an artistic form, but conversely is entirely steeped in the world of Spirit and the definite content of conception and contemplation, and appears simply as the external symbol of this content. So far as the enshodiment which the poetry receives is concerned, in this respect poetry may claim to include the whole field of art in the sense, that is, that it repeats in its own province the modes of presentation atlopted by the other arts, which is only in a qualified degree the case with painting and music. In other words poetry gives, on the one hand, as epic pong the form of odyectrevty to its content, which no doubt does not, as in the plastic arts, attain to an external existence. It is none the less a world conceived by the mind in the form of the objective world and represented as objective for the individual imagination. This it is which ‘constitutes human speech as such, which finds satisfaction in its own content and its expression by means of s sh. On the other hand, however, poetry is Converse an equal degree speech of the soul, the a#ea/ medium, which, as that inward content returns to itself, is /yrizal poetry, which invokes the aid of music in order to penetrate yet more deeply the world of souls and emotion. Finally, to take the ‘Aird example, poetry proceeds through speech within the limits of a self-contained agion, which it at the same time makes an object of its presentment, and consequently is able to ally itself closely to music, gesture, mimicry, and the dance. This is ¢ramavic art, in which man, in all that the term implies,' creatively presents the work of art which is the product of human life. These five arts form the system of realized and actual art, essentially determined by itself and differentiated as such. In addition to them there are no doubt other incomplete arts, for example, the arts of gardening and dance. These we shall only refer to incidentally as the opportunity recurs. A philosophical investigation must perforce restrict itself entirely to distinctions referable to the notion, and devela and grasp these adequate and veritable modes of embodiment. Nature and reality is not, it is true, confined to these circumscribed limits, but is more liberal in its movement, and we not unfrequently hear it made a matter of praise that in this respect the products of genius are perforce compelled to expand themselves beyond just such limitations, In Nature, however, transitional organisms of either hybrid or amphibian type, instead of emphasizing the spontaneity and excellence of Nature, merely demonstrate its inability to hold fast to the essential differentiations of species which are rooted in that process, or to prevent their deterioration before external conditions and influences. The same thing may be affirmed in art with regard to these intermediate forms, although thesame are capable of producing much, too, that delights us, is full of charm and utility, albeit not in the highest class of perfection. If we tum our attention now after these introductory remarks and considerations to the more specific examination of the separate arts, we shall find ourselves from<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">18</a></sup> another pant of view in some difficulty. For inasmuch as we have hitherto concerned ourselves with art as such, the Tdé@al and the general types, under which its evolution according to its #efion proceeds, it is imperative to pass over into the concrete existence of art, and by doing so into the world of experience. Here we find a condition very analogous to that we observe in Nature, the provinces of which are readily grasped in their generality and the necessary laws which distinguish them, in whose actual material exiftence, however, the individual objects and their species, not merely in the aspects which they present to observation, but also in the form under which they exist, are of sucha wealth of variety that, asa part of the difficulty, they offer as feasible every conceivable way of approaching them; and in addition to this the philosophical notion, when we are desirous of applying the standard of its simple lines of distinction, appears as insufficient for this purpose and the mere grasp of thought incapable of taking in the breath of such fulness. If, however, we merely rest satisfied with mere description and superficial reflections we fall short ne less of the object we have set before us, that is, a development which is both scientific and systematic. Added to which difficulties we have the further one that nowadays every particular art makes the independent demand for a raul sence inasmuch as with the continuous growth of connoisseurship in art the range of such special knowledge has become ever more rich and extensive, This science of the connoisseur, or dilettante, has, however, in our own times become fashionable under the direct teaching of philosophy itself. It has, in short, been maintained that it is in art we must look for real religion, the discovery of truth and the Absolute, that, in short, it stands on a loftier pedestal than philosophy for the reason that it is not abstract, but receives at the same time the Idea in reality and for a contemplation and emotion which are concrete.’ And on the other hand it is regarded nowadays" as of august importance in art* to occupy one’s attention with an infinite superfiuity of detail of<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">19</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">20</a></sup> this kind, in the interests of which the demand is made from everyone that he should have observed some novelty or other, Such critical labour is a kind of learned trifliig which may very readily be overdone. It causes, no doubt, considerable pleasure to examine works of art, to grasp the thoughts and reflections which such may suggest, to give currency to the points of view, which others have pointed out, and by this means to become judges and critics. The more rich, however, by this means, namely, that everybody is intent on having discovered on his own account soriething uniquely his own, a learning and process of reflection has become, the more every particular art, nay, every branch of the same, now renders necessary the completeness of o treatment of it from the individual's standpoint. Asa corollary the historical aspect of such a survey and the criticism of works of art, which becomes inevitable, only add yet further to the learning and range of the subject. It is, moreover, essential before we take part in any discussion over the details of matters of artistic import that we should already have seen much and many times, Personally I have no doubt seen a considerable amount, but by no means all that is necessary to enable me to discuss the material of art exhaustively. All such difficulties, however, we may meet with the simple response that it does not lie within the aim of the present work to teach art-criticism, or to bring forward an historical review of such learning, or only to the extent such is necessary to apprehend on. philosophical principles the essential and universal aspects of our subject, and their relation to the idea of the beautiful in its realization within the sensuous medium of art. If we keep this aim before us the variety of artistic effects we above indicated need cause us no embarrassment; for despite this complexity the essential character of the subject-matter according to its notional idea is the controlling factor; and although this is frequently lost in accidental matter by virtue of the medium in which it is realized, points of view are none the less in evidence, in which it is as clearly proclaimed. To grasp these aspects, and to develop them in &amp; scientific way, is the very problem which it is the function of philosophy to elucidate,</p>
+<p>FIRST SUBSECTION</p>
+<p>. ARCHITECTURE ASS , by enabling its content to attain a realized existence under a definite form, becomes a particular art. We may therefore now for the first time refer to it as an</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0020.jpg" alt="Page 20 of the scan: a picture, a plate or a page with little text." loading="lazy" width="471" height="764">
+<figcaption><strong>Scan page 20.</strong> Page 20 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0021.jpg" alt="Page 21 of the scan: a picture, a plate or a page with little text." loading="lazy" width="489" height="766">
+<figcaption><strong>Scan page 21.</strong> Page 21 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 20–43 of the <a href="https://archive.org/details/in.gov.ignca.20170">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p22-1">
+<p>out all its manifestations—it is one of sterling 5&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>By the wonds aie inners Prouudtion der A'unsi is meant 2 “the creative activity of art-production as ideally conceived in a series of general world-impressione { Weltanwkaunages)," The main contrast&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>The present, that is, which is objective to sense.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>So lint atch dar Joea! in setne Momente anf. According to thia it would appear that the process is wholly identified with the system of the particular arts. But the universal workd-presentments are surely equally a pce he. onet te Abetine of tick. proces Acul this is in fact</p>
+<p>er fh&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>A favourite metaphor of H The'idea is that the meial is all one infusion weing a result that is like the appearance of Ath Prather tall oso, ar&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Der Subjedtivitét. The mind of the artist, \: a niiaton Der should be die,&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Zeversiché. Confidence in itself.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Die Secke, The fact, the ariistic object primarily treated, Dis Subjebiivitat. What is personal ln the perception of judgment. ‘&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>A fine lustration of this passage is to be found in Miss Harrison's description of the Praaiteles ecu in her silniirable ** Int Studies in Greek Art” (see chap. vi), a work every sindent of Art should peruse,&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>GedtegemAett. Sterling solidity. To understand all that in pear cited Wolke of Miss Harrison is the clearest and ola pan a fm Unierkaltung, Finds himseli, so to speak, directly conversing with him.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Der Galle i. ifie t&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>Dat Aussercinander, A diferomiaied exterioity&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>pertinent to spiritual life, which it is tha function here of Art to present in existent artistic actuality. It consequently&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>As soch content.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>their artistically elaborated time measure.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Sick entgegenbeit dem Geist, i.t., raises j sédiuin coppoted to—or, as we should say, subservient to, etna&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>This is obviously a reference to the falee theory of light advanced by Goethe and accepted by Hegel. Hight&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Dar ganze Afensch. The entire man with all his faculties.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>This isa reference, of course, to the Art Philosophy of Schelling,&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Zum wornchewn FPeen. Uronieal, of course. It is part of the aristocratic pretensions of the connoisseur.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents-of-vol-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS OF VOL. III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS OF VOL. III
+</div>
+</div>
+</a>
+<a href="first-subsection-architecture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. FIRST SUBSECTION / ARCHITECTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. FIRST SUBSECTION / ARCHITECTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

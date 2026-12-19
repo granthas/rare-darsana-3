@@ -1,0 +1,980 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-in-gov-ignca-34301-text/the-distribution-of-electricity-on-two-cylinders.html">
+<link rel="prev" href="a-biological-study-of-the-sub-arctic-mollusca.html">
+<link rel="next" href="electrostatic-problems-connected-with-thick-cylindrical.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-the-distribution-of-electricity-on-two-cylinders" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings of the American Philosophical Society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brain-and-skull-of-a-paleoniscid-fish-from-the-early.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BRAIN AND SKULL OF A PALEONISCID FISH FROM THE EARLY PALEOZOIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quantum-counter-amplifiers-for-gamma-ray-detection-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. QUANTUM-COUNTER AMPLIFIERS FOR GAMMA RAY DETECTION, AND APPLICATIONS TO ROUTING EXAMINATION OF RADIOACTIVE PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-chytridiaceous-inhabitants-of-submerged-insect-exuviae.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SOME CHYTRIDIACEOUS INHABITANTS OF SUBMERGED INSECT EXUVIAE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="postnatal-growth-of-the-external-nose.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. POSTNATAL GROWTH OF THE EXTERNAL NOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="human-typogeny.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. HUMAN TYPOGENY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-mexican-puzzle-yucca-howard-smithii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A MEXICAN PUZZLE (YUCCA HOWARD SMITHII)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="race-a-factor-in-human-metabolism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. RACE: A FACTOR IN HUMAN METABOLISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-significance-of-certain-oriental-plant-names-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ON THE SIGNIFICANCE OF CERTAIN ORIENTAL PLANT NAMES IN RELATION TO THEIR GEOGRAPHIC DISTRIBUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-biological-study-of-the-sub-arctic-mollusca.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A BIOLOGICAL STUDY OF THE SUB-ARCTIC MOLLUSCA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-distribution-of-electricity-on-two-cylinders.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-the-distribution-of-electricity-on-two-cylinders" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="electrostatic-problems-connected-with-thick-cylindrical.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-resistance-of-cylindrical-conductors-at-high-frequencies.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE RESISTANCE OF CYLINDRICAL CONDUCTORS AT HIGH FREQUENCIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illusions.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ILLUSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-paleocene-rodent-paramys-atavus.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. A PALEOCENE RODENT, PARAMYS ATAVUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-some-species-of-marine-mollusks-occurring-in-both.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. A NOTE ON SOME SPECIES OF MARINE MOLLUSKS OCCURRING IN BOTH POLYNESIA AND THE AMERICAN PACIFIC COAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="francois-andre-michaux-the-botanist-and-explorer.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FRANCOIS ANDRE MICHAUX, THE BOTANIST AND EXPLORER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="neolithic-sites-in-the-yugoslavian-portion-of-the-lower.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. NEOLITHIC SITES IN THE YUGOSLAVIAN PORTION OF THE LOWER DANUBIAN VALLEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-study-of-the-electrical-responses-of-the-ear.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. A COMPARATIVE STUDY OF THE ELECTRICAL RESPONSES OF THE EAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correlation-of-frequencies-of-seismic-disturbances-with-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CORRELATION OF FREQUENCIES OF SEISMIC DISTURBANCES WITH THE HOUR ANGLE OF THE MOON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war-complex-of-the-plains-indians.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE WAR COMPLEX OF THE PLAINS INDIANS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-the-distribution-of-electricity-on-two-cylinders" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-the-distribution-of-electricity-on-two-cylinders">Chapter 10: THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS<a class="headerlink" href="#chapter-10-the-distribution-of-electricity-on-two-cylinders" title="Permanent link">&para;</a></h1>
+<h2 id="101-the-distribution-of-electricity-on-two-cylinders">10.1 THE DISTRIBUTION OF ELECTRICITY ON TWO CYLINDERS<a class="headerlink" href="#101-the-distribution-of-electricity-on-two-cylinders" title="Permanent link">&para;</a></h2>
+<p>parallel planes at a finite distance apart when there is symmetry about the plane perpendicular to and bisecting them, is determined in this paper. The strips may be of equal or unequal breadths. They may be insulated with any assigned charges on unit lengths and their difference of potential is determined, or they may be at the same potential and the ratio in which a given charge divides between them is found. For strips of equal breadths the force between unit lengths is found when the strips have any charges. The distribution of electricity on the strips when they are placed in a uniform electric field is also determined.</p>
+<p>If the two strips have equal and opposite charges the equipotential surfaces will consist of two systems of cylinders, one system surrounding each of the strips. If any pair of these cylinders is taken, one from each of the two systems, they may be considered as conducting cylinders and the distribution of electricity is found on them when they are charged in any manner. There is one system of pairs of cylinders that is of special interest as it iz a fair approximation to the pairs of cylinders obtained by dividing a circular cylinder by any plane parallel to the axis and separating the two portions a short distance. The force between two such equal cylinders when they have any charges is found. Finally it i= shown how the distribution of electricity on any such pair of cylinders when placed in a uniform electric field may be determined.</p>
+<p>1. THE capacity of unit length of a condenser consisting of two infinitely long strips of equal breadths in the same plane was found by J. J. Thomson in his Recent Researches. The corresponding problem for two infinitely long strips of the same or different breadths lying in parallel planes at a finite distance apart was solved by Love.! The present paper deals with the more general problem when the two strips have any charges; the condenser problem is then a special case where the two charges are equal and opposite. The distribution of the charges when the strips are placed in a uniform electric field is also determined. Finally, a method is given by means<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">1</a></sup> of which the distribution of electricity on a wide variety of pairs of cylinders may be found. The method here employed is one that was described by Richmond,' and which has recently been applied to a number of problems.?</p>
+<p>2. Let there be two infinitely long plane conducting strips in the same plane with their sides parallel to each other. These strips intersect a z-plane, perpendicular to their lengths, in the lines AB and DC (Fig. 1). The breadths of the strips</p>
+<p>D CO A PB</p>
+<p>Fig. 1 are AB = a;, DC = a,. 0 is the origin of coérdinates in the z-plane. Let CA = d. On account of symmetry we need consider only the upper half of the z-plane. In order to solve the electrical problems connected with these conductors we shall need to make use of the Schwarz-Christoffel transformation by means of which the interior of any polygon in the plane of a complex variable is transformed to the upper half of a {-plane so that the contour of the polygon transforms into the real axis of the {-plane. In the present case it is evident that the relation between the z- and t-planes is z = ft, where f is a constant giving the scale of the diagram.</p>
+<p>The solution of our problems requires the use of elliptic functions. We shall make use of the substitution of the first order, sn A</p>
+<p>El ey ny ee (1)<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">2</a></sup><sup id="fnref:p225-2"><a class="footnote-ref" href="#fn:p225-2">3</a></sup> where k is the modulus of the elliptic functions and § a real constant lying between — K and + K, K being the complete elliptic integral of the first kind. We can now write</p>
+<p>EES } 2 f= 1 —ksndsn) (2) Lett = —r, — p, 0, n, m correspond to the points D, C, 0, A, Bin Fig. 1. With the corresponding values, t =m n 0 —-p a</p>
+<p>A= K + iK’ K 0 — K —-K +iK’ we find 08 fiidhodr 7; mag 0C = 7p 1+ksnd’ 3) 04 =In=—tr, OD'= 1 k(1 + sn 3) The infinitely distant point of the z-plane corresponds to t= oo, =iK'+ 4, and the origin tot = A = 0. We find at once a: 1 —sndl —ksni a, 1+sndl+ksns’</p>
+<p>d 2k 1 —sné a 1—Fk1+Fkens' (4)</p>
+<p>d_ 2k 14sné a&amp;: 1—Fk1-—Femé and</p>
+<p>DB-CA 4k</p>
+<p>DA-CB (1 + k)* If 6 = 0, the two strips have equal breadths.</p>
+<p>3. Let ©, and Q. be the charges on unit lengths of the strips AB and CD and V the difference of potential between them. If the complex potential be with ¢ as the real potential, the x-plane is shown in Fig. 2, where we assume that AB is at the higher potential. t = — corresponds to the point of equilibrium. It is shown as being on CD, but of course its position depends upon the relative</p>
+<p>Vd m<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">4</a></sup><sup id="fnref:p227-2"><a class="footnote-ref" href="#fn:p227-2">5</a></sup> The solution of (5) satisfying the conditions A= EK+ik K ~K =RiiK x=V+2xi( + Q) V+2%iQ. 2riQ. 0 x = 2(Q: + Q) ma, 8) = Z@)N = gion — 28</p>
+<p>- — Z(5) A — 0 5 _ 7b</p>
+<p>¥ Sin [om = aT (8)</p>
+<p>fot dn § dn</p>
+<p>+ 27 (@ — QA +1i7(3Q: + Q) += id ra ~ The difference of potential between the two strips is given v-2Kq —q)- 20 + Q)7- ©) The point of equilibrium, ¢ = — s, is given by</p>
+<p>1 (Qi —Q) I.;</p>
+<p>Fensdns 2K (@ + @) _ 2® ~agpe|- (10)</p>
+<p>If the two strips are at the same potential, ¥ = 0, and we get from (9), or the charges are in the ratio,</p>
+<p>14-2 eke (11) If the two strips form a condenser so that Q, = — Q, = Q, the difference of potential is</p>
+<p>V= Re and so the capacity of unit length of the condenser is</p>
+<p>No 4rK’ (12) In this case the complex potential (8) becomes x = 224 +278 q — rig. (13)</p>
+<p>4. In order to find the surface density of the distribution of electricity on the conductors we need to evaluate dx _ dx dt _.</p>
+<p>An X + iY, (14) X, Y being the components of the lecirfe intensity. Now we have dx _ _2(Q + @Q) t+s dz Tf t+rid+pt—nit— mj</p>
+<p>A (1 —ksn an) (k end dn sn + (1 SLE] PCR —Z(3) —s: (15) On the strip AB, A = K + iv, where v varies from O at A to K’ at B, and</p>
+<p>1 edn’ 1p ken’ v BRA = —— CRA = —gh = a LL dn’ v’ dn’ v’ dn dn’ pv The accents on the elliptic functions mean that the complementary modulus, ¥’, is to be used. So we get X = 0, and as the surface density, , is given by ¥ = 40, we find on AB, ken ddné</p>
+<p>2xfk"” sn’ ven’ v</p>
+<p>+ (dn’v — k sn 8) ahr OF ot:</p>
+<p>pf — fe 7(Q Be Q:) If Qi + Q: = 0, so that the two strips form a condenser, the surface density on AB is given by</p>
+<p>Se Q(dn’ v — kn 8)*</p>
+<p>2fk"K’ sn’ ven’ v The relation between v and z, the abscissa of any point on the strip, is given by</p>
+<p>= f _kai(1 — sn 8)(1 — k sn 8)</p>
+<p>dn’ v — kan (1 —=Fkdn'v —ksns)</p>
+<p>When &amp; = 0, so that the two strips have equal breadths, we find</p>
+<p>\~ 34kK'(CP-AP-BP-DP)}’ This agrees with the result given in the Recent Researches.</p>
+<p>5. We shall next find the force between unit lengths of the two strips in the same plane. We see that by symmetry this force is along the z-axis. If we regard this force as resulting from the stress, 2x¢?% integrated over one of the strips, it is evident that the only contribution comes from the edges where the surface density is infinite. But we can get over this difficulty by calculating the surface integral of the Maxwellian stress (X* — ¥?)/8r, taken over unit length of the plane of which the y-axis is the trace in the z-plane. For strips of equal breadths, § = 0, and the calculation is Very simple. Writing A = u + 4», we have, when z = 0, y Sow t andv =0tory =0,v = K'tory = =. Further, so “db. Now from (14) and (15) we find for 8 = 0, A = in, re, (Q — Qu)= en’ v x= K'f dn" v ’</p>
+<p>Pie 2(Q + Qk sn’ ven’ v</p>
+<p>¥F dn’ v. The force between the two equal strips in the same plane is therefore. R= (Qi — Q:)* (=X en” Vly — (+ he Sh</p>
+<p>4K" op dn’ wv xf dn’ v Now</p>
+<p>0 dn’ v 20 +k)</p>
+<p>o dn uv 2k(1 +k)’ and so</p>
+<p>SK*1 +k 2fQ+4k If a is the breadth of each strip and d the distance between their adjacent edges, we have from (3)</p>
+<p>ond d=2f Fk</p>
+<p>“og 4d’ so that</p>
+<p>8K* dla+d) 2(a-+d)</p>
+<p>If a is very small compared with d, the two strips approximate to parallel line charges, , and @. per unit length, at a distance d apart. In this case k approaches unity and K’ approaches =/2. Therefore R approaches the value</p>
+<p>= 20.0</p>
+<p>R= i 2 a known result.</p>
+<p>6. Let now the two unequal strips in the same plane be placed in a uniform electric field along the z-axis: we shall find the charges induced on them, and their difference of potential, when they are insulated. The y-plane is shown in Fig. 3, and the differential equation for transforming to the t-plane is dx Cit + s")(t — 8")</p>
+<p>t [t+rt+pt—mnt— mp (16) In order to integrate this equation we use the substitution (1), and we have, in addition to the integrals (6) and (7),</p>
+<p>-All-F njlm</p>
+<p>Fiz. 3 i: di t+rt+p-t—mn-t— mp iy 1 ee E</p>
+<p>=~ “kensdn Farias (8 - 2)</p>
+<p>sn é;</p>
+<p>\~ Fens dni; Fo i + dn? b)</p>
+<p>p 4 ma, 8) — isin B= sn? 5 sme W)</p>
+<p>dn &amp; dn:</p>
+<p>— 1 8ip1</p>
+<p>+ roi ans [ZO Friel. an The solution of (16) satisfying the conditions,</p>
+<p>A=K + iK’ K — K — K + iK’</p>
+<p>x = V V 0 0</p>
+<p>C (K+N)+Z0) — ksndenXdn) (18) X= kenodno SKE 1—ksndsn The two points of equilibrium, one on each conductor, correspond to t = s" and t = — §”, and s’, 8" are determined by the two equations,</p>
+<p>Pg = SR 8(k* cn® &amp; + dn? 3)</p>
+<p>ken*éddn®é E goo Em PK mts</p>
+<p>BK’ en® 6 dn® § If &amp; = 0 the two strips are of equal breadth and</p>
+<p>§ =3s -H(E (20)</p>
+<p>ma md =)"</p>
+<p>The difference of potential between the two strips is determined by y= EK enbddné</p>
+<p>7. The constant C must be determined so as to make the potential at infinity, ¢ = Fz + const., where F is the intensity of the uniform field. At the pointz = =, A = iK’ + 5. Put</p>
+<p>A=1K"+5+ e Then we find from (18) that x/C approaches the value, when e approaches zero, zo a</p>
+<p>+ const.</p>
+<p>C kecnddné From (2) we find that when e approaches zero,</p>
+<p>7 AES 15</p>
+<p>T= kecnodns Hence it follows that</p>
+<p>C=Ff for a field in the direction of the negative z-axis. The difference of potential between the two strips may now be put in the form porPddnd_ _ «F</p>
+<p>= SEK ons = KT =F (#2 where d is the distance between the adjacent edges of the two strips of breadths a; and a..</p>
+<p>8. If the two strips are at the same potential in the field along the z-axis the charges induced on them will be equal and opposite. Let these be 4 Q per unit length. The x-plane is now different from that shown in Fig. 3, but the differential equation for transforming it to the f-plane is the same as (16), with of course different values for s' and s”. The solution of (16) subject to the conditions</p>
+<p>A= K + iK' K —- K — K + iK'</p>
+<p>X="C0 iQ 27iQ 0</p>
+<p>= C _ksndenXdn) .</p>
+<p>X= Fenodns 20) I — Ln tan M + 2rig, (21) with</p>
+<p>Q = REenTdnd’ and r " snd ; r g —2 = Fonts dni hen’ + dn? §),</p>
+<p>53 - mera ( : £)-</p>
+<p>Taft 1 a ne The constant C, found in the same way as before, is C = FY. The equal and opposite charges induced on unit lengths of the two strips are now given by = Q, where</p>
+<p>Q = Ff Fd dné _ F (aya)!</p>
+<p>4kKenddné SkKend 4K (1 — k)</p>
+<p>The electric intensity at any point of the z-plane and the surface density of the distribution of the induced charges on the conductors are found just as in Art. 4. We now have</p>
+<p>X (1 —FksndsnXsnd — s's8"(1 — ksndsni)?. If the two strips are insulated the values of s’, 5s” given by (19) are to be used, while if the two strips are at the same potential we use (22). If the breadths of the two strips are equal we find for the surface density on AB, in the case of the insulated strips,</p>
+<p>Fi a</p>
+<p>=a Ei If the two strips are at the same potential we find ge Lite-on” f-</p>
+<p>F B.A »</p>
+<p>¢ 4xkk” sn’ ven v| K i nr The codrdinate x of any point on the strip is given by es I i Keer dn’v (1 — k)dn'v</p>
+<p>9. In the second problem we shall take the two unequal, infinitely long parallel strips in planes at a distance d apart. The z-plane is shown in Fig. 4. Let OE = d,, OF = d,, wl TA</p>
+<p>FIF o lc x</p>
+<p>Fig. 4 FE=d=d +d, EA=EB=a, FC=FD =a, The upper half of the z-plane is transformed to the {-plane by means of the differential equation, dz _ A(t + 8")(t — 8)</p>
+<p>dt [t+rt+pt—nit—mp (23) This equation is of the same form as (16), and its solution satisfying the conditions</p>
+<p>A=K +iK' K — K — K + iK'</p>
+<p>z= dy dy — da — is 5 d K'd k peed K'd can den dn) dy — da z=prA tt; 20) ~ Twin Cole ma (24) with</p>
+<p>_K'kdensdns s" and s" are again given by (19).</p>
+<p>On EA, =K +1, z=4d, +1iy, and on FC, = — K +iv,z2 = — dy + iy. We therefore get from (24)</p>
+<p>Kd| EF sn' ven v n= ros — 26,1),</p>
+<p>K'd| k*sn' ven v;</p>
+<p>T fro s— 2,1) Let v; and », be the values of v corresponding to the edges A and C respectively. » and 1: may be determined by the conditions that y, and y,, given by (25), be maxima. Or we may use the values of 3" and 5” given by (19). Putting</p>
+<p>= Fog ans (ond + dn 9), po EB —FK sn?</p>
+<p>\~ KK’ cn® 8 dn 5’ we find</p>
+<p>1 (A*4+4B-—- A s 2B !</p>
+<p>8’ 2B; The signs of the radicals are chosen so as to make, as they must be, s" and s'' positive. Since s’ and — 5" are the values of i at A and C, we get from (1), dn’, =e¢,=ksnd + dn’ = =kmst +35) a,</p>
+<p>If 8 = 0, the two strips have equal breadths, a. Then we have A = 0, B=FE'/F*K',t, = 1; = a, wommr(5Y a and</p>
+<p>BE sn’ a cn’ @ For large values of a/d the modular angle is very small and rapidly converging series may be used. We may write (29).</p>
+<p>Pad= SRR tZ(K + ia). Using the Fourier expansion for the Zeta function, this gives aK’ = q"</p>
+<p>a a EC ZL sink FF. (30) Similarly, (28) gives</p>
+<p>4 tx - ng</p>
+<p>Le T ¥ (= 1 I cosh “2 - (31) For very small modular angles, with k = 10~* and less, we may put log K' = log (0x7) + 0.3622157 . -- (the logarithms are to the base 10), and</p>
+<p>916 For these small modular angles it will be found that 2« is so large that we may put cosh 2a = sinh 2a = Jes, Assuming this for the present, and since ¢** is negligible in comparison with unity, we have as the equation, for determining «,</p>
+<p>1 gets</p>
+<p>4K’ (1 + ge) Solving this quadratic equation, remembering that « must be less than K’, we get get = 2K’ — 1 — [4K'(K’' — 1). (32) Equation (30) may now be written</p>
+<p>2K’. get</p>
+<p>Li 3</p>
+<p>* 1+ gets (33) The following table gives the results of the calculation for values of k ranging from 10 to 107% k log K* Get a afd 102 J 0.9187667 0.321054 6.574670 1.9285 0... 1.0251680 0.0247732 8.747522 2.6213 0s, eee 11105635 0.0201665 10.947360 3.5223 111 il ci 11818052 0.0170127 13.164909 4.0286 WET ell 12431470 0.0147035 15.304557 4.7387 11 SR 1.2068152 0.0129542 17.633309 5.4518 1 SE 1.3445801 001156380 19.879803 6.1670 W020, 13876060 0.0104570 22131808 6.8840 ran 1. 4267508 0.0095325 24.388208 7.6024 1072, .........] 14626573 0.0087584 26.648442 8.3221</p>
+<p>Returning to the general case when &amp; is not zero and so the two strips have unequal breadths, we may assume values for é and the modular angle and so calculate A and B by means of the equations (26). The equations (27) then give the values of dn’ v, and dn’ 1, and so v, and » may be found. The values of the ratios a,/d and a./d are now given by using (25). For very small modular angles the Fourier expansions of the elliptic functions lead to comparatively simple results.</p>
+<p>Since nym sn(K + iv) we get, from the known expansion of ns u, sech —~L dn’ v =</p>
+<p>2K &gt;¢ 2B</p>
+<p>=. 27 4 . nl! fe Tn</p>
+<p>7 bl 1) I—&amp;-1 cosh (2n — 1) 5K Assuming that » and v, are so large that we may write cosh v = le, we get, with K =</p>
+<p>6 =dn' vn = 2 + Now v; and t, are each less than K’ so that g%® and g%™: are negligible compared with unity. So we find In equations (25) for very small modular angles we may put dn’ vn, = q, snp = 1, en’ vy = «(1 2 The Fourier expansion for Z(v, k') is Z(v, k) = gp tanh 72 — 2</p>
+<p>. 1 MEY</p>
+<p>5; sinh =.</p>
+<p>i 12(- D"+ For very small modular angles, and for large values of », this reduces to</p>
+<p>Zio, BF) =1 ~~. So we have</p>
+<p>AHA Ea</p>
+<p>If values of k and &amp; are assumed, (26) and (27) determine ¢; and ¢. and u are then determined by (34), after which (35) gives the ratios a,/d and a./d.</p>
+<p>As an example, take sn § = 1/72, or, practically, § = K/2, with k = 107. We find log K’' = 1.4626573 log er = 12.1434500 log ez = 11.3406371 logy, = 1.4496194 log v. = 1.4020502 and ay/d = 12.786 afd = T.726, and therefore, aa; = 1.658. Larger values of &amp; increase this ratio while smaller values bring it closer to unity.</p>
+<p>10. When the two strips in parallel planes have charges Q, and Q. on unit lengths, at a difference of potential V, the X-plane is the same as in Art. 3, and all of the results given in that article are valid in this case. The electric intensity is given by (14). We now get, combining (5) and (16), i] 2(Q) + Qu)7 i+ 8</p>
+<p>Kkdenddné tt — (s' —s")t — 8's"<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">6</a></sup> denser, we find on E’AE (Fig. 4) where A = K + iv,</p>
+<p>_ 20° dn” v</p>
+<p>§ x dn” v The surface density on this strip is given by The capacity of unit length of a condenser consisting of two strips in parallel planes is given by (12) and depends therefore only upon the modular angle. (12) may be written</p>
+<p>S = g2lo8 and for very small modular angles, when the ratio of the breadths to the distance apart is large, this is</p>
+<p>7 1 4</p>
+<p>S = Foe]; where the logarithm is to the base e. We observe from the table given in Art. 9, and from the calculation at the end of that article, that the capacity of a condenser consisting of two equal strips such that the ratio of their breadths to the distance apart is 16.323 is the same as that of a condenser consisting of two unequal strips such that these ratios are</p>
+<p>= 25572, = 15452. This capacity is</p>
+<p>5 = 51108 4-10° = 1.470.</p>
+<p>When the two equal strips are at the same potential, so that @, = @Q. = Q, we find on EAE,</p>
+<p>_ 40r dn’ v</p>
+<p>\~ K'lkd gt</p>
+<p>I= EK dn” v It follows that the surface densities at the points E’ and FE are in the ratio, which is very small for strips near together in comparison with their breadths. In the case of the condenser the corresponding ratio is</p>
+<p>11. The force between unit lengths of two strips in parallel planes with any charges may be found by the same method as that used in the case of two strips in the same plane (Art. 5). When the two strips have equal breadths, § = 0, and we get from (36) for the components of the electric intensity in the plane x = 0, where A = iy,</p>
+<p>&gt; = red €Q.) en” v</p>
+<p>KK?d sn”v + ¢ten™v’</p>
+<p>Y= 2r(Q + Q) sn'ven'v</p>
+<p>EK'd an’ ov + ot en” r with From (24) when A = iv, y =X sn vdn v_ Z(v, ¥)</p>
+<p>T cn ov and</p>
+<p>_kK'dsn"v+ cen” v,</p>
+<p>T env Then the force between the two strips is</p>
+<p>1= os</p>
+<p>R= [ (X — Y)dy, rth Goa</p>
+<p>4kK"d e — (¢*— sn" v</p>
+<p>_ (+ Qe rE sn’ v dv</p>
+<p>K'd et — (c® — 1)sn"” v We find [* cn” ov : du Joe — (et — sn” v</p>
+<p>= K’ an? a1 —- sn’ aon’ a2);</p>
+<p>. dn' a; K' snp K dn' a J et — (ct — sn 0 Ek? sn’ aen' (e, ¥)</p>
+<p>de=z—tC2 gr. 1 By (28) we have Accordingly, the force between unit lengths of the two strips is _ TQ — Qu)?</p>
+<p>&#36;2 re fy Wf dan’ « B= 4k2K"d dn [i 4 kr? sn’ a rl or (ex, )</p>
+<p>Ps (th + Q.)* dn’ a</p>
+<p>Ed sn'acn’ a</p>
+<p>For large modular angles the ratio a/d is very small so that in the limit when k approaches unity the two strips approach two parallel line charges, , and @., per unit length, at a distance d apart. Now we have When k approaches unity, ¢" approaches zero and K' approaches =/2. So keeping terms in ¢’ only we get</p>
+<p>Zia, k') = 8¢' sin a cos a. We can put in this case, dn'a=1, sn’a=sina, cna =cosa, and ¢ = k"/16. So we get dn’ a na E) =</p>
+<p>Ek? sn’ aen’ a Za, £7) and therefore, This is the known attraction between two line charges @, and Q. at a distance d apart as we found from the case of going to the limit from two strips in the same plane.</p>
+<p>For very small modular angles the ratio a/d is large. If we have a parallel plate condenser and neglect end effects, assuming that the charges are uniformly distributed over the adjacent surfaces of the plates, the attraction between two plates of breadth 2a is, per unit length, Q being the charge on a unit length of the positive plate. For very small modular angles we may put</p>
+<p>Z(a, k') = tanh a — # and as we have seen in Art. 6 that « approaches K' as k is diminished, it follows that Z(a, k’) approaches zero. And as a/d approaches the value «/= we see that the force between the two equal strips when @, = — @. = @ tends to the limit,</p>
+<p>12. In a uniform electric field along the z-axis all planes perpendicular to this axis are equipotential surfaces, and so any portions of them may be made conducting surfaces. Therefore the difference of potential between the two uncharged strips will be V = Fd, where F is the constant intensity of the electric field; the surface density of the charges induced on the strips is ¢ = + F/4r, being equal and opposite on the two sides of each strip.</p>
+<p>But if the two strips are at the same potential, the complex potential is given by (21) but of course with a different value for the constant C than in Art. 8. We now have, combining (16) and (23), dx _ Cr t+ 8 — 8 dz Kkden bdn dt + s'-t — 5" where 3, and s. are written for the &amp;’, s” of (22); 5’ and 5s" are given by (19). Whenz = «=,t = =,anddx/dz = F. Hence</p>
+<p>FK'kd ensdn és Accordingly we have in this case,</p>
+<p>FK'd ksn den hdn. with</p>
+<p>FK'd The charges induced on the two strips are = @, the whole induced charge being zero.</p>
+<p>If the breadths of the two strips be equal, we find rues —(1-£)</p>
+<p>—X+4+i¥Y =F klsn®h — id Along the y-axis, and This gives a measure of the shielding effect produced by the two equal strips at the same potential.</p>
+<p>On the strip E'AE, where A = K = iv, we find for the surface density,</p>
+<p>F ( 1 — #2) an" — k*</p>
+<p>4x 2 an” — 2 v=0at E',andv = K’ at E.</p>
+<p>When the two uncharged strips at the same potential are placed in a uniform electric field along the y-axis, the x-plane is the {-plane turned through a right angle. So we have,</p>
+<p>SMA x = 10t = iC’</p>
+<p>1—ksnésnh We now have ay. . _ dt fii X +iY =iC' Since ¥ = F when t = «=, we get from (23)</p>
+<p>g FK'kd en 8 dn 8 hid The charge induced on the upper half of the strip AB is and the charge induced on the upper half of the strip CD is</p>
+<p>Q: = ir (r — p). We therefore get, using (3),</p>
+<p>_ FK'd(1 — k)en 8 dn 5</p>
+<p>G =a mad —Esmd)’</p>
+<p>__FK'd(1 — Ken ddns</p>
+<p>Q=1T +m 0) + ksnd) Accordingly, 0</p>
+<p>Qs ag When the strips have equal breadths, § = 0, and the surface density of the charge induced on E‘AE, where A = K + iv, is</p>
+<p>Fk® sn'ven'v</p>
+<p>4k FE , "</p>
+<p>1 — En v</p>
+<p>13. We shall now show how the results that have been obtained may be applied to get the distribution of electricity on pairs of cylinders, with any charges, of a wide variety of form of cross-section. From Equation (13) we see that the potential, the real part of x, has a constant value for constant values of the real part of A. Put</p>
+<p>A=w=u+1n (37) If we take u = aK, where « is a positive constant, less than unity, we shall get an equipotential surface which, for a = 1, becomes one of the two strips that we have considered. Similarly, if we take u = — gK, where 3 is a positive constant less than unity, we get another equipotential surface. For g = 1 we get the other one of our pair of strips. If we now substitute (37) in (2) or in (24) we shall get equations of the form z = Fw). (38) Separating the real and the imaginary parts of (38) we get x= Jalu, v), y = flu, v). These are the equations in the parametric form of the cylinders u = const. The variable », lying between 0 and K’ determines the position of a point on one of the cylinders. We shall consider only the case § = 0, which means that the two strips from which we begin have equal breadths.</p>
+<p>. Taking first equation (2), we find snudnv</p>
+<p>1 —dntusn”v’</p>
+<p>enudnusn’ ven v</p>
+<p>1 —dntusn”v We see that y vanishes for » = 0 and for v = K’, and has a maximum for a value of » determined by the equation</p>
+<p>2 ud 1</p>
+<p>“14 ksnfu This maximum value of y is at a distance from the origin</p>
+<p>To (1 + en w)}(1 + k?sn?u)!,</p>
+<p>\~ 2%ksnu and its value is</p>
+<p>JF enudn u The breadth of the cylinder is given by the difference between the values of z for v = K’ and v = 0. Itis</p>
+<p>“=% smu and the distance of the nearer vertex of the cylinder to the origin is</p>
+<p>= fsnu.</p>
+<p>Let us now consider the cylinder for which We have nu = eK _ksnek LA</p>
+<p>T dneK’ RU = nek ’ Y= Tek: Let e be so small that we keep only first powers of e. Then we have to a first approximation snu=1, enu = ek'K, dnu =k, and (39) gives oni</p>
+<p>T= dn v’ (40)</p>
+<p>a-Sn ven’ v y =I Rr The cylinder represented by (4) has a breadth along the z-axis The maximum value of y is at a distance from the origin oi La + EO, and the distance of the nearer vertx to the origin is dy = 1.</p>
+<p>In order to show the nature of the cylinders obtained in this way Fig. 5 has been plotted to scale. The cylinder on</p>
+<p>Fig. 5 the right is that for which ¥ = K/2, and is plotted from (39). The cylinder on the left is that for which u = — (1 — e)K, with e = 1/20, and is plotted from (40). The modular angle is 5°. The Smithsonian Tables of Elliptic Functions were used in plotting these curves.</p>
+<p>The area of the cross-section of any of these cylinders is given by a= [ld (a1) where From (39) we find dr ay , env —ksntusn™ op ou = gp —Jenudnudn'y (1 — dn? u sn” v)* 1 (43) az ay k2en®u + dnu dn” v a — Fu = fsnusn gone (1 — dn®u sn” pv)? For the cylinder defined by u = + (1 — ¢)K, if we neglect powers of e higher than the second, we get</p>
+<p>A= PK + BE’ — 2kK'}.</p>
+<p>14. We next consider equation (24) for the two strips in parallel planes; with § = 0, we have d K'd Separating the real and the imaginary parts we get su Ksnuenudnusnv he LH I XY</p>
+<p>=2w TREK T 1 —dnusn™v dntu sn’ ven’ vdn’v</p>
+<p>1 —dnfusn™v where we have put From (44) we find</p>
+<p>1d: 1 [ay 2) = gr age tHE = 5 k? sn® w. (46) From this, or by differentiating the equations (45), we have loy loz FE fov fou K’</p>
+<p>k2(sn?u dn’ v — en wdn® u sn” ven” v) fi</p>
+<p>(1 — dn? u sn" v)? (47) loz _ lay _ Ur snucnudnusn ven vdn'v for- “fou (1 — dn*u sn’ v)? It is seen that y vanishes for » = 0 and for v = K'; it has a maximum for a value of v given by equating the first of (47) to zero. If vs be the value of » corresponding to the maximum of y, and we put sn’ vy, = &amp; £ is given as the smaller of the two roots of the equation (rm — enu)dntu-g ~ (goin u — kant u</p>
+<p>. 2K a If u= + K, so that the cylinders reduce to two equal parallel strips in planes at a distance d apart, this equation is equivalent to (28).</p>
+<p>The maximum thickness of these cylinders along the z-axis is given by the difference between the values of z for p = K’ and v = 0. So, calling this thickness b, we get from the first of (45)</p>
+<p>b enudnu f= sau (48)</p>
+<p>Let now u = (1 — ¢)K. Then keeping only first powers of we find keK</p>
+<p>— Z(eK) +55 (1 — 6 + iE ey dn” v’</p>
+<p>E* sn’ ven'v (49)</p>
+<p>dn’ v; To this approximation the maximum value of y, denoted by a, is the same as in the case of the two equal parallel strips, determined by (28) and (29). The maximum thickness of the cylinder u = (1 — ¢)K is given by</p>
+<p>7 ek" K.</p>
+<p>Figure 6 shows the cross-sections of two of these cylinders for a modular angle of 5°. For the cylinder on the right, u = K/2, and for the cylinder on the left « = — K so that it reduces to a strip. In plotting the cylinder u = K/2 equations (45) were used. These are now, z— 0 Kk sn” v fT 14+k1—Fkssm"e where and y k'sn'ven’vdn'v r</p>
+<p>J EE El 20,5). The Smithsonian Tables of Elliptic Functions were used in plotting Fig. 6.</p>
+<p>For very small modular angles we may use the Fourier expansions of the elliptic functions. The expansion of the Zeta function in (44) leads to</p>
+<p>7 e” RR &gt; Lz sin "F cosh "2°, nTu _. . nav.</p>
+<p>0% i sinh K For modular angles for which k = 10~° or less we can take with sufficient approximation, q = k16, K ==/2.</p>
+<p>Fig. 6 The infinite series will begin to contribute appreciably only for values of v that are large enough so that we can put cosh 2v = sinh 2v = Je. Now ¢° is negligible compared with unity. Therefore if we put</p>
+<p>V = ge*, we shall have ny . hmu</p>
+<p>= 2] Ls Stolle<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">7</a></sup><sup id="fnref:p253-2"><a class="footnote-ref" href="#fn:p253-2">8</a></sup></p>
+<p>rein</p>
+<p>Tre sin nz =</p>
+<p>1—2rcosz + sro reoszr —r’</p>
+<p>r* cos nr = rn 1—2rcosx + r*’ we get</p>
+<p>Ere 2V sin Jz, fv 2V cos 4 pan 2v (7 - cos 7)</p>
+<p>FR 1+ Vt — 2V cos Tz If u = (1 — ¢K, with e small, we may write</p>
+<p>I — Xo _ 2xeV</p>
+<p>FA ES y v ay</p>
+<p>FT 1ry with</p>
+<p>Zo_w(1 —e)</p>
+<p>FF 2K</p>
+<p>The expressions that we have obtained are not quite accurate for small values of v. For v = 0 the true values are r—x2o=y=0. Now for » = 0, V = gq, and since for small modular angles gq = k*/16 it is obvious that the error made is insignificant. Even for values of v as large as K'/2, V = ¢}, so that if k is less than 10° the expressions that have been derived will lead to results of sufficient accuracy.</p>
+<p>Figure 7 shows the cross-sections of two cylinders, plotted to scale. The cylinder on the right is given by u = aK, with a = 1/2; that on the left by u = — BK, with 8 = (1 — ¢). The modulus is # = 107%, and e has been taken as 1/20.</p>
+<p>Figures 8-10 show the cross-sections of three pairs of cylinders for which « + 8 = 1. The modulus is £ = 107, In Fig. 8 the two cylinders are equal, witha = 8 = 1/2. In Fig. 9, « = 1/3 and 8 = 2/3, while in Fig. 10, « = 1/4 and g = 3/4. It will be observed from Fig. 8 that we have here an approximation to two equal semi-circular cylinders separated by a small distance. And it also appears from Figs. 9 and 10 that all pairs of cylinders for which « + 8 = 1 approximate to what we should get if a solid circular cylinder were cut by a plane parallel to its axis and the two portions separated by a distance which decreases as the modulus is</p>
+<p>Equation (46) may be developed into the Fourier series,</p>
+<p>1d: «= 2x ng® nw jw EKER TRIT-&amp; SK From this, or by differentiating (50), with the same approximations that we have used, we get</p>
+<p>Zan =m =a</p>
+<p>CE EL +72 eos I d dv K - nar lax _ lay _ 4V (1 St 1?) 8in-7=</p>
+<p>J ou [14 v= 2v cos dv ou :"</p>
+<p>For the special case u = K/2, as in Fig. 8, we find that y is a maximum for a value v, of ¢v determined by</p>
+<p>Vao= geo = (2K'}} -_ (2K’ — 14, The maximum value of y, as well as the corresponding value of z, may therefore be determined from (50).</p>
+<p>The area of the cross-section of any of these cylinders is given by (41) and h® is determined by (42). From (51) we find p 1 syVE -D+ +P) eosE</p>
+<p>SVK con</p>
+<p>FRTETE</p>
+<p>[Lt ve — 2 cos For the cylinder defined by © = K/2, the limits of integration for u are K/2 and K ; for v they are 0 and K’ and the result must be doubled to take in the lower half of the cylinder. The result of the integrations gives with K = =/2 for small modular angles. Thus we see that the cylinders illustrated in Fig. 8 have a cross-sectional area,</p>
+<p>4 = Lo.65. This shows how closely they approach to semi-circular cylinders of radius f. For infinitely small modular angles K' approaches infinity and the area therefore approaches the value =f*/2.</p>
+<p>15. Equations (39) and (45) are derived from transformations of the form of (38) such that if constant values, 4 = aK and u = — 8K, be given to u, where « and § lie between 0 and 1, we obtain a pair of cylinders of the types illustrated in Figs. 58. The upper halves of the z-planes, external to the cylinders, correspond to the interior of a rectangle in the w-plane which is formed of the u-axis, a line parallel to the u-axis at a distance K’ from it, and two lines parallel to the v-axis, one at a distance aK to the right and the other at a distance 8K to the left of the origin. The infinitely distant point of the z-plane corresponds to u = 0, v = K’; the origin of the z-plane corresponds to u = v = 0. The interior of this rectangle may be transformed to the upper half of a {,-plane by means of elliptic functions to a different modulus from that which has been used in defining the cylinders. We shall distinguish the new elliptic functions by the subscript 1. Thus, ky, ky" are the two complementary moduli used in the transformation to the t-plane; K,, E, are the complete elliptic integrals of the first and second kinds to the modulus #,, and K/', E’ to the complementary modulus k,’.</p>
+<p>The Schwarz-Christoffel differential equation for transforming from the w- to the #,-plane is dw _ 4.</p>
+<p>dh hr + poh — nels — my As we pass along the z-axis in the z-plane in the positive direction from — =, the points at which the axis meets the cylinders correspond to &amp;; = — r,, — py, ny, m, in order. We use the substitution obtained from (1) by changing to the modulus k; and writing &amp; for 3; with the aid of (6) we get for the solution of (58) that satisfies the conditions, th = Ty LT 0 - th -n oe Ay = K, + 1K, K, 0 op S—— K, re K, + ik, ik, he dy w=aK+1iK' aK 0 —-8K - 8K + iK' iK'</p>
+<p>w= EK; (A — 8&amp;1), (59) where b= KGS, (60)</p>
+<p>Ak, en 6; dn a; = x and</p>
+<p>K 2K,</p>
+<p>K~Kla +8) a A given pair of cylinders is completely defined when a, 8 and the modulus k are given. Then equation (62) determines the ratio K,/K,’, and therefore the modulus k, may be found. Equation (60) then determines 3,.</p>
+<p>16. If the cylinder u = «K has a charge Q, per unit length, at potential V, and the cylinder u = — 8K has a charge @Q, per unit length at potential 0, the x-plane is the same as in Art. 3, and we can use all of the results obtained there if the modulus of the elliptic functions be taken as k, instead of k, and &amp;, given by (60), be written for 4. In particular, the capacity of a condenser formed of unit lengths of the two cylinders is given by irk; Using (62) this may be written</p>
+<p>8 = (63)</p>
+<p>2x(a + BK It follows that all pairs of cylinders for which « + 3 = 1 have a capacity which is just twice that of the pair of strips from which they were derived. Thus the cylinders illustrated in Figs. 8-10 all have the same capacity per unit length. This capacity is, with £ = 107%,</p>
+<p>S = 2.9401.</p>
+<p>When the cylinders have any charges, @, and @Q, the difference of potential between them is given by (9) in which the modulus k,; instead of k, and §, instead of 3, is to be used. Thus we find for the difference of potential, The point of equilibrium, {, = — 8, is determined by (10) which now becomes</p>
+<p>1 (Qn — Q) Si = ron dn 5 2K (QF Q)</p>
+<p>(mod. ky).</p>
+<p>2K.K' The electric intensity at any point of the z-plane is given by - . 2(Q, : Q)K ky en 8, dn 8; sn(y, ky) X+i¥= 3 1 —kisnd snk</p>
+<p>— Q. wi; dw.</p>
+<p>TORQ + 5 - Z(%) — SRK &amp;z: © For the elliptic functions inside the brackets the modulus is ky, while in dw/dz the modulus is &amp;. Now dw _ (2 UY pe dz du du where</p>
+<p>1 _ (oY, (ud) _ (oz)? ZY and a. (65) We can therefore determine dw/dz for pairs of cylinders derived from equal strips in the same plane (Fig. 5) by means of the equations (43), and for pairs of cylinders derived from equal strips in parallel planes (Figs. 7-10) from the equations (47). For very small modular angles we may use (51) in place of (47).</p>
+<p>In the condenser problem 1 + @: = 0, and the surface density at any point of the cylinders is given by g = 2st, (66) ) being the charge on unit length of the positive cylinder and k is to be evaluated for the given point. Thus the surface density at any point of the conductors may readily be found.</p>
+<p>But in the general case when the cylinders have any charges, @, and (., we must evaluate sn(y, ky) in (64). By</p>
+<p>Mo=Trw +g and on the cylinder definied by #u = aK we have</p>
+<p>A = K, -1- igo. Therefore en (7)</p>
+<p>sn, k) = (mod. ky).</p>
+<p>dn in (Kv) fr</p>
+<p>The case « + 8 = 1, illustrated in Figs. 8-10, is of special interest. By (62) we have</p>
+<p>2K’ Ky</p>
+<p>K kK and it follows from this that We therefore have an application of Landen's quadratic transformation with the results, hi 1-8 kt</p>
+<p>Sa Oy al 1</p>
+<p>’ orn k= pd and</p>
+<p>14k sn en[(1 + kin, k,] = en’ vdn'v</p>
+<p>1 — km dn[(1 + Kir, ky] = en’ vdn’ vp and therefore,</p>
+<p>1+ k sn”</p>
+<p>1 — kan” m od)</p>
+<p>sn, ky) = on the cylinder u = aK. On the cylinder u = — BK we merely change the sign of this expression.</p>
+<p>The surface density on the cylinder u = aK, in the case a + 8 = 1, may now be expressed in the form,</p>
+<p>_@+QA+F)[ kendidns(l +k suv) og 27 1 —Fkisnd, — (1 +Fkisné)k sn v</p>
+<p>(Qh — Qs)</p>
+<p>THF REQ Fe) ~ Zn kb)</p>
+<p>=3 TF BE (67)</p>
+<p>Tr f—a where / is to be evaluated at the given point by means of (43) or (47). In this expression for the surface density the elliptic functions sn 6, en 8, dn §, and Z(,) are to be formed with the modulus k;. As they are constants for any given pair of cylinders it is more convenient to leave them in this form than to transform them to the modulus k.</p>
+<p>If the two cylinders are at the same potential we have</p>
+<p>= al), Q: = pe, where @Q is the sum of the charges on unit lengths of the two cylinders. We then find for the surface density, _- Q(1 +k" kien 8, dn 8:(1 +’ sn'® v)</p>
+<p>2x 1 —ksnd — (1 + kysnd)k' snp and for equal cylinders, as in Fig, 8,</p>
+<p>Ql —k)1 4k snp</p>
+<p>2r 1 — kno</p>
+<p>17. The force between unit lengths of the cylinders « = § = 1/2 when they have any charges, Q, and Q:, may easily be found. In the plane z = 0, w = iv, and by (59)</p>
+<p>A = i? = (1 + kip. Then by Landen’s transformation mh, bs) = i(1 +) SL in the plane x = 0. Furthermore, by (46) we find</p>
+<p>7 en v dz = fer — (c? — 1)sn” v = where</p>
+<p>Aral as in (28). Then we get from (64)</p>
+<p>Yo _T@=Q) at</p>
+<p>FE a= (c= Des’</p>
+<p>Y _2(@ + Q.) sn’ ven v</p>
+<p>J dn'v[e* — (et — 1)sn” v] By integrating the Maxwellian stress over the plane z = 0 we get for the force between unit lengths of the two cylinders, Now dy = kj"</p>
+<p>enw so that we can write i 42K" /] e* — (¢* — Dsn" v = (Qh — Qu)? [&amp; en’ v dy</p>
+<p>_ B+ a sn” v dy</p>
+<p>=f dn” ofc? — (¢* — sn” v] The first integral we have already had in Art. 11. For the second integral we find i sn” v dy o dn” fe? — (ct — 1)sn” v]</p>
+<p>K' sn adn’ a [k” sn’ a sn’ a je ken” a dn’ a ~ Ze, ©) Therefore, ir dn’ a (Gh — )* ,e</p>
+<p>TK en aon’ Al WwE</p>
+<p>_k(Q + Q)*K' sn” a Jx [© sn’ acen’ a ren” a dn’ a If @ + Q. =0, the force between the two cylinders is of course the same as the force between the two equal strips at a distance apart given by For the two cylinders are equipotential surfaces, one surrounding each of the strips when they have equal and opposite charges.</p>
+<p>For modular angles that are so small that we ean put</p>
+<p>E=1L,K=z2¥=1, we have sn" a = 1,</p>
+<p>Ze k) = 1-55 Then we find eS EE) +2] K' and « are given in the table on page 205. The ratio of the repulsion between the two cylinders when they have equal charges to their attraction when they have opposite charges is therefore and for very small modular angles this is simply 4/72, In the limit when k approaches 0, the two cylinders merge into a complete circular cylinder. The force tending to separate the two halves is then, since o/ K’ approaches unity, 2() is now the charge on the complete cylinder and f its radius, and so our results agree with this known value.</p>
+<p>18. If any pair of cylinders of the types illustrated in Figs. 5-10 be placed in a uniform electric field along the z-axis, the complex potential when the cylinders are insulated and uncharged is given by an equation derived from (18) by changing to the modulus k;. The constant C in this equation must be determined so that at infinity the potential shall be ¢ = Fz + const., where F is the intensity of the uniform field. Now when z = =, , = iK," + §. Put Then we get from (18)</p>
+<p>Fp EH o ke cn dy dn dy eo ty in the limit when ¢ approaches zero. By (59) when X; has the value given by (70) w has the value given by w=1iK" 4 ¢ (71) where</p>
+<p>EE = T= 1 El. For the cylinders derived from two equal strips in the same plane, we find by using (71) in z = f sn w, Hence it follows that the constant € for pairs of cylinders derived from two equal strips in the same plane is given by</p>
+<p>, _ Fk Ky’</p>
+<p>on dy dn ay.</p>
+<p>Similarly, if we substitute (71) in (44), we find z= Ke So it follows that for pairs of cylinders derived from two equal strips in parallel planes the constant C is given by</p>
+<p>C= Eb sans,</p>
+<p>The difference of potential between the two uncharged insulated cylinders in a field F along the z-axis is given by</p>
+<p>= kK, cn &amp; dn dy It therefore follows that the difference of potential between any two cylinders that are derived from two equal strips in the same plane is y = TF Since f = 2d, where d is the distance apart between the adjacent edges of the two strips, the difference of potential between the two cylinders in a field along the z-axis is the same as that between the two strips placed in the same field.</p>
+<p>The difference of potential between any two cylinders derived from equal strips in parallel planes is</p>
+<p>V="45 = Fa, where d is now the distance between the two strips. So it follows that the difference of potential between the cylinders is the same as that between the strips in the same field. Thus all the pairs of cylinders shown in Figs. 8-10 will have the same difference of potential when placed in a uniform electric field along the x-axis provided the scale constant f is the same for all.</p>
+<p>If the two cylinders are at the same potential in the field along the z-axis, equal and opposite charges, + @Q, will be induced upon them. The complex potential is given by changing to the modulus k, in equation (21) and Q is given by</p>
+<p>Q = Trea</p>
+<p>Es 4K, k, cn 8 dn fy The constant C is found to have the same values for the two types of cylinders as when the cylinders were insulated and uncharged. Thus we find for all pairs of cylinders derived from two equal strips in the same plane, ir A</p>
+<p>Q = 35K +5)’ using (62). For all pairs of cylinders derived from equal strips in parallel planes, we have ono a</p>
+<p>\~ 2K(a + 8) The ratio Q/V in both cases gives the capacity S determined by (63).</p>
+<p>19. In a uniform field along the y-axis the complex potential is</p>
+<p>" — Fi10 Ar,</p>
+<p>X= iCh = iC “kan snM (mod. ki). The constant C, determined so that at infinity</p>
+<p>¢ = Fy + const., has the same values as in the preceding article. We can therefore determine at once the charges induced on the upper and lower halves of the two cylinders. For pairs of cylinders derived from two equal strips in the same plane, the charge induced on the upper half of the cylinder u = aK is</p>
+<p>Q oot FfK,'(1 — ken dy dn dy;</p>
+<p>= IEK(1 — sn 61)(1 — ki sn 6) For the charge Q. induced on the upper half of the cylinder u = — BK we merely need to change the sign of sn &amp;.</p>
+<p>For pairs of cylinders derived from equal strips in parallel planes we find for the charge induced on the upper half of the cylinder u = aK,</p>
+<p>_ FFKy'(1 = Een 6 dn 5,</p>
+<p>Q= LK ~ m5) = Fron 5) and by changing the sign of 4, we get the charge induced on the upper half of the cylinder u = — gK.</p>
+<p>The expressions for the surface density of the induced charges when these cylinders are placed in a uniform electric field may easily be found by the same methods that have previously been used and the details of the calculation will not be given.</p>
+<p>20. The referee to whom this paper was sent asked that a final section be added to give practical details for carrying out the computations in order to get numerical results. As the problem of the two half-cylinders, illustrated in section in Fig. 8, is one that may have some applications, and as one can show the methods better by applying them to a definite case, this problem will be taken to show how numerical results may be obtained.</p>
+<p>It is only for very small modular angles that our transformations give even approximate semi-circular cylinders. For these small modular angles we can take, with sufficient approximation,</p>
+<p>K = z/2,</p>
+<p>Log K’ = Log Log} + Log 3 (72) Logarithms to the base 10 are denoted by Log. Fk is the sine of the modular angle, and</p>
+<p>Log 57 = 0.3622157 --., Tables of elliptic functions are not available for the small modular angles we shall use. The smallest modular angle in Legendre’s Tables is # = 0°.1. For this angle, k = sin 8 = 1.74533 - .. 10-3, Our approximations give</p>
+<p>Log K = 0.1961199,</p>
+<p>Log K' = 0.8885786. Legendre's Tables, which are to at least twelve places of decimals, give</p>
+<p>Log K = 0.1961202 ---,</p>
+<p>Log K' = 0.8885789 ---. If we take values of the modulus, k = 10~* and less, our approximations are sufficient if we work with seven-place logarithms. We shall also require the quantity, q= eg rRINKE = pgT2K', (73) To a sufficient approximation this is</p>
+<p>= 16’ (74)</p>
+<p>If the two equal cylinders be obtained by dividing a circular cylinder of radius f by a plane through its axis, and then separating the two halves a short distance, 2z,, this distance is given by</p>
+<p>“Hd T or i</p>
+<p>TF =x (73) For the largest modulus we can use, that is, k = 107% this gives</p>
+<p>! = 0.18939. For smaller distances than this we get better approximations to semi-circular cylinders. So if the ratio 2z,/f be given, K’ is known by (75); (73) then gives ¢, and (74) gets the value of k.</p>
+<p>In order to plot the sections of these cylinders so as to show how much the edges are rounded off, we use the equations,</p>
+<p>*—xo _ 2V</p>
+<p>Ff “14+ y_ov 21 (70)</p>
+<p>fj K 147 where 1 is defined by</p>
+<p>V = ge*. (77) v is the parameter that defines the position of a point on the cylinder and varies from 0 at the point nearest the origin to K’ at the most distant point. Equations (76) are valid only when v is large enough so that we can put sinh 2v = cosh 20 = le*. (78) For small values of v we have</p>
+<p>“t= 4g cosh 2 — cee</p>
+<p>F=f — sinh dv + » But since the largest value of ¢, that for &amp; = 10-2, is 6 10-3, the error made in using (76) for all values of » is insignificant. The maximum value of y corresponds to a value v, of v given</p>
+<p>Vo = ges = (2K)! — 2K’ — 1)A. (79)</p>
+<p>In order to compute the components of the electric intensity at any point in the plane we need the relations between the rectangular codrdinates, x, y, and the curvilinear coirdinates, u, v. These relations are given by u 2V sin 2u le el</p>
+<p>KEtT—2Vcos2u + 77 r 2V(V — cos 2u)</p>
+<p>K' 1 —2V cos 2u + V2* where V is given by (77). For all points in the first quadrant outside the cylinder u lies between 0 and =/4 and v lies between 0 and K”. For values of v that are too small for (78) to be valid we should take</p>
+<p>7= To + 44 sin 2u cosh 2,</p>
+<p>=o + 44 cos 2u sinh 20. But here again the error made by using (80) for all values of v is insignificant because g, and therefore V for small values of v, is negligible. The origin of coérdinates is givenbyu = v = 0, and the infinite point by u = 0,2 = K'or V = 1. Along the z-axis from the origin to where it meets the cylinder, v = 0, and u increases from 0 to »/4. Along the z-axis from where it cuts out of the cylinder, v = K', V = 1, and u diminishes from «/4 to 0 at infinity. Along the y-axis, u = 0 and v increases from 0 at the origin to K’ at infinity.</p>
+<p>If the two cylinders are freely charged, with equal and opposite charges, @ being the charge on unit length of the cylinder on the right, the components of the electric intensity at any point are given by ie za 81)</p>
+<p>2g A yo. 2</p>
+<p>CT KA" + BY where</p>
+<p>Sea LL</p>
+<p>4=0=% B=" du and A and B are given by</p>
+<p>A 1 4V{(1 + V3 cos 2u — 2V} fF KT (—-2Vcos2u+ V9: °* (82)</p>
+<p>B 4V(1 — V2) sin 2u</p>
+<p>F- (0 =2Vecos2u+ Vr For values of v that are too small for the relations (78) to be valid we should use</p>
+<p>Git 8q cos 2u cosh 2,</p>
+<p>7 8¢ sin 2u sinh 2v. The surface density at any point on the cylinder with a charge + Q is given by a = 55h, (84) where h may be computed from</p>
+<p>} 1 16(K’ — 1)V?</p>
+<p>mgr EaF Vv 5) For small values of v we should use or = or + 644* sinh? 2v. (86) The capacity of the condenser formed of unit lengths of the two cylinders is simply</p>
+<p>Ss on FYI</p>
+<p>When the two cylinders are at the same potential their charges are equal. The components of the electric intensity at any point in the plane are now given by</p>
+<p>16QV A(1 + V¥) sin 2u — B(1 — V2) cos 2u —X=5 +B (1+ V3 — 4V?cos' 2u : 7)</p>
+<p>y — 16QV A(1 — V?) cos 2u + B(1 + V?) sin 2u</p>
+<p>CT A'+ Bt (14+ V2 — 472 cos? 2u ? where the values of A and B given by (82) are to be used. For small values of v we may compute the components of the electric intensity from the equations, -X= ea {A sin 2u cosh 20 — B cos 2u sinh 20},</p>
+<p>320Qq (88)</p>
+<p>Y =i sr pid cos 2u sinh 2v + B sin 2u cosh 2v}. In (88) the values of A and B given by (83) are to be used. The surface density of the distribution on each cylinder is given by</p>
+<p>_4Qv og = a+ 79 h, (89) with the value of &amp; given by (85). For small values of v the surface density is given by v= oe cosh 2v-h, with h determined by (86).</p>
+<p>If the two equal, nearly semi-circular cylinders are placed in a uniform electric field along the z-axis the surface density of the charge induced on them when they are insulated from each other may be computed from</p>
+<p>_ Fr SKY?</p>
+<p>— 1h (90)</p>
+<p>CT 2K + VR where F is the intensity of the uniform field and k is given by (86). The point of equilibrium where ¢ changes in sign is thus given for a value of v determined by (79) and it therefore coincides with the maximum value of y on the cylinder. It may be shown that this result does not depend upon the approximations we have used, but is a perfectly general one. The hydrodynamical interpretation is that if two equal cylinders of the type we are considering be placed in a stream of fluid flowing at infinity along the y-axis, the stream will divide on each cylinder at the point where y is a maximum. For values of v too small for (78) to hold the surface density may be computed from</p>
+<p>16K'q® cosh 4v}h, (91) with kh given by (86).</p>
+<p>If the two cylinders are at the same potential in a field along the z-axis the surface density may be computed from</p>
+<p>4Ff y?</p>
+<p>=r (1 T yah (92) with i determined by (85). For small values of v we should use c= 3 cosh 4v-h, (93) with h given by (86). -</p>
+<p>In a field along the y-axis the surface density of the charge induced on each cylinder may be computed from</p>
+<p>_2FV(L— VY</p>
+<p>CTE avert with k given by (85). For small values of » we should use og = Hy sinh 2v-h, with kh given by (86).</p>
+<p>The expressions for the components of the electric intensity at any point in the plane when the cylinders are placed in a uniform field are a little more complicated. When the two cylinders are insulated from each other and in a field along the z-axis, the components of the electric intensity may be computed from X- EE 4% + 8V[(1 + V4) cos du — 2721]</p>
+<p>+ 8BV3(1 — Vy) sin du |,</p>
+<p>2F, jo ray 2o Y = ag Ara = J sin du</p>
+<p>=p = + SVIL(1 + V*) cos 4u — 277} where</p>
+<p>C=1+V*— 2¥* cos 4u, and the values of 4 and B given by (82) are to be used. For small values of » we should use the equations X = TE 4 lo + 164° cos 4u cosh 41</p>
+<p>2F 1</p>
+<p>+ 168¢* sin 4u sinh w), V's pri 164g sin 4u sinh 4»</p>
+<p>\~ Big + 16" cos du cosh 40 with A and B given by (83). When the two cylinders are at the same potential in a field along the z-axis the components of the electric intensity may be computed from X = Faregs [aa + V4) cos 4u — 27?) £ 16FV*.</p>
+<p>+ B(1 — V*) sin 4u], y = pt ant — V4) sin 4u</p>
+<p>— B{(1 + V4) cos 4u — 2V2}]. For small values of v we use the equations</p>
+<p>X = 32Ffq* A cosh 4v cos 4u + B sinh 4v sin 4u</p>
+<p>Y = A*+B*| A sinh 4v sin 4u — B cosh 4v cos 4u|’ with A and B given by (83). At infinity, where u = 0, v = K’, both solutions give X = F, ¥ = 0.</p>
+<p>When the two equal cylinders are placed in a uniform field along the y-axis the components of the electric intensity at any point in the plane may be computed from SX SY</p>
+<p>= CHA: + BY</p>
+<p>[Al — VO) {(1 + V2) + 4V? cos? 2u} sin 2u</p>
+<p>— B(1 + V3{(1 — V¥? — 4V* sin? 2u} cos 2u],</p>
+<p>Vie 300</p>
+<p>CA + BY)</p>
+<p>[AQ + V3){(1 — V¥* — 4V*sin® 2u} cos 2u</p>
+<p>+ B(1 — V3){(1 + VV? + 4V* cos? 2u} sin 2u]. At infinity, these give X = 0, ¥ = F. For small values of v we may compute the components of the electric intensity from the equations</p>
+<p>— X = 16Ffq [: cos 2u cosh 2% + B sin 2u sinh 2</p>
+<p>Y = A*+4B?| A sin 2u sinh 2v — B cos 2u cosh 2v)’ with 4 and B given by (83).</p>
+<p>Apt hha</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0255.jpg" alt="Page 255 of the scan: a picture, a plate or a page with little text." loading="lazy" width="662" height="1019">
+<figcaption><strong>Scan page 255.</strong> Page 255 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0257.jpg" alt="Page 257 of the scan: a picture, a plate or a page with little text." loading="lazy" width="665" height="1009">
+<figcaption><strong>Scan page 257.</strong> Page 257 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0277.jpg" alt="Page 277 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="1022">
+<figcaption><strong>Scan page 277.</strong> Page 277 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 224–277 of the <a href="https://archive.org/details/in.gov.ignca.34301">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p224-1">
+<p>t Proceedings London Mathematical Society, 22, p. 337, 1923. [Skt.] OF THE AMERICAN PHILOSOPHICAL SOCIETY, - VoL. 78, No. 1, ocroner, 1937 + 19&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>Proceedings London Mathematical Society, 22, p- 483, 1923.&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-2">
+<p>Proceedings American Philosophical Society, LXXV, pp. 11, 540, 1035; LXXVI, pp. 125, 251, 260, 1936,&#160;<a class="footnote-backref" href="#fnref:p225-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>Cc A</p>
+<p>Fig. 2 charges on the two conductors. The differential equation for transforming from the x- to the t-plane is</p>
+<p>dx _ Ct + 3)</p>
+<p>di [t+r-t+pt—n-t—m (5) There is a jump of — 2xi(Q, + Q.) in passing from = + = tol = — oo, and so we get</p>
+<p>C= —2(0 + Qu). Using the substitution (1), we find the indefinite integrals,</p>
+<p>Voerrrr= nl=nll- _ Femsduin i (o)</p>
+<p>tlt</p>
+<p>it+rt+p-t — nt — mj</p>
+<p>[Skt.] a) + 1 s1n Gri — BE snissnt 7) Ld (7)</p>
+<p>bel dn &amp; dn A where II(}, 8) is Jacobi’s form of the third elliptic integral,</p>
+<p>[Skt.] 8) = Bendonsdns [5</p>
+<p>[Skt.] Ad)</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-2">
+<p>a Ea&#160;<a class="footnote-backref" href="#fnref:p227-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>is given by (10) and 8’, 8” by (19).</p>
+<p>In the particular case [Skt.] = 0, the breadths of the two strips are equal; and if @, + @: = 0, so that the strips form a con-&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>rv sin —p=,</p>
+<p>jE EVE with</p>
+<p>To [Skt.]</p>
+<p>f 2KK’ Making use of the two known series !&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-2">
+<p>Bromwich, Infinite Series, second edition, p. 186.&#160;<a class="footnote-backref" href="#fnref:p253-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-biological-study-of-the-sub-arctic-mollusca.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. A BIOLOGICAL STUDY OF THE SUB-ARCTIC MOLLUSCA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. A BIOLOGICAL STUDY OF THE SUB-ARCTIC MOLLUSCA
+</div>
+</div>
+</a>
+<a href="electrostatic-problems-connected-with-thick-cylindrical.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. ELECTROSTATIC PROBLEMS CONNECTED WITH THICK CYLINDRICAL SHELLS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,522 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg688-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>सूररामायण की समालोचना - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+सूररामायण की समालोचना
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1925-05-05 -Soor Ramayan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीः सूर रामायण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+'सूर-रामायण' महात्मा सूरदास के रामचरित्र विषयक पदों का संग्रह है। महात्मा सूरदास का नाम 'सूरसागर
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+सूररामायण की समालोचना
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+सूररामायण की समालोचना
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+सूररामायण की समालोचना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. रामायण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. बालकाण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अयोध्याकाण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. आरण्यकाण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. किष्किन्धा काण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सुन्दर काण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. लंका काण्ड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. उत्तर काण्ड
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+सूररामायण की समालोचना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">सूररामायण की समालोचना<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">सूररामायण की समालोचना<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>सूररामायण की समालोचना</p>
+<p>जहां अन्य स्कंधों में सूरदास ने कृष्ण चरित्र संबंधी पद लिखे हैं वहां नवम स्कंध में आप ने रामचन्द्र चरित्र संबंधी पद छिखे हैं। तुलसी और सुर भिन्न २ वैष्णव सम्प्रदाय के थे और उनकी भक्ति के भिन्न २ ब्यक्ति आधार थे पर उपाख की अनन्यता का भावरक्षण करने के लिये एक ने दूसरे के आराध्यदेव का यश गान किया है। तुलसी ने कृष्णगीता- वली में ऋष्ण के चरित पर लिखा, सुरदात ने सूर रामायण में राम के चरित पर लिखा। पर यहां एक बात स्पष्ट दिखाई पडती है। यद्यपि सूर और तुलसी ने रामकृष्ण म मेदबुद्धि न रख कर सूररामायण और इष्णगीतावली लिखी पर उन की रचनाओं में उपासना-भेद का अच्छा पता चलता है। सुरदास ने यद्यपि राम-चरित गान करने में कम भक्ति नहीं दिखाई है पर उसमें वह माधुर्य्य नहीं ढासके जो वे कृष्ण लीला गाने में ठा सके हैं। यहो हाल तुलसी दास का भी है। उनकी रूष्ण गीतावली उतनी भावपूर्ण नहीं हो सकी है जितनी उनकी रामगीतावली हुई है। कारण इसका यह था कि एक बाल कृष्ण की छीछाओं से भली भांति परिचित था, दूसरा पुरुषोत्तम रामचन्द्र के चीर छत्यों से । इसी से न सूरदास राम के वीर कृत्यों के विषय में उतना अच्छा लिख सके और न तुलसी कृष्ण की वाल लीलाओं के विषय में। पर इससे यह न समझना चाहिये कि सूर का 'रामायण' और तुलसी की गीतावली किसी काम की ही नहीं हैं। संक्षेप में दोनों कवियों ने एक दूसरे के उपास्य देवों पर अच्छा लिखा है। तारतम्यात्मक दूष्टि से अध्यन करने के लिये दोनों प्रंथों को पढ़ना उचित है।</p>
+<p>रामचरित को जिसके छिये तुल्सीदास ने सम्पूर्ण 'मानस' की रचना करडाली है सुरदास ने केवल' १४६ पदों में कहा है। पर संक्षेप में होने पर भी कथा सुचार रूप से कही गई है। पात्रों के शीलगुण का निर्वाह भी हुआ है। उत्तमोत्तम रसे का संचार भी हुआ है। अलंकारों की छटा भी यत्र तत्र दिखाई पड़ती है। भाषा का माधुर्या तो मोनों पद पद पर टपका पड़ता है। 'स्ररामायण' का एक बार दिग्दर्शन नरछेना इचिता होगा। । के कि कि कि कि कि कि कि कि कि कि कि कि कि बाल-लेला लिखने में सिद्धहस्त महात्मा सुरदास जी रामचन्द्र की बाल लीला कैसी सुन्दता से लिखते हैं। महा- राज देशरथ के चारों पुत्र छोटी २ 'घनुहियां' हाथ में लिये हुए शरकीड़ा करते समय कैसे शोभित होते हैं। इस पर सूर दास जी लिखते हैं। करतल सोहत बान धनुहियां।</p>
+<p>खेळत फिरत कनक-मय आँगन पहिरे छाल पनहियां ॥</p>
+<p>दशरथ के। तल्या के आगे लसत सुमन की छहियां।</p>
+<p>मानो चारि हंस सरवर से बैठे आइ सुठहियां॥<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup> राम लक्षमण विश्वामित्र के यहां हो कर जनकषुर जाते हैं। उनकी अनुपम सुन्दरता देखने के लिये वहां- की स्त्रियां कैसी उत्सुकता और प्रेम दिखाती हैं। ‘सूर’ का यह पद उन की दशा का पूर्ण परिचय देता है।</p>
+<p>देखन मन्दिर आन चढ़ी। रघुपति पूरन चन्द विलोकत मानो उद्धि तरंग बढ़ी। 🖉 👘 पिय दरसन प्यासी अति आतुर निसिवासर गुनगान रही ॥ तजि कुलकानि पीय मुख निरखत, सीस नाइ, असीस पढ़ी। भई देह जो खेह करम बस, ज्यों तर गंगा अनल दही। सरदाल प्रभु दृष्टि सुधानिधि, मानो फेरि बनाय गदी ॥ े सीस का नवाना, आशीर्वाद का पढ़ना कितना स्वामा- विक है। जो देह ईश्वर को पाकर अपने कमों के कारण निर्र- थक थी वह पुनः ‘प्रभु दृष्टि सुधानिधि’ के कारण सार्थक हो गई। यहां पर एक बात ध्यान देने की यह है कि सूर- दास ने रामचन्द्र को 'पीय' कहा है और उनके दरशन के निमित्त स्त्रियां 'प्यासी' हैं। ईश्वर के अवतार रामचन्द्र के प्रति 'प्रिय' का भाव रखना सूफी मंत के 'ईश्वरोन्मुख प्रेम' की भांति जान पड़ता है। सूरदास के समय में 'मारतवर्ष' में सूफी मत का भी प्रचार था। इस मत के माननेवालों में से कुछ ने तो सुन्दर काव्य छिखे हैं। सुफ़ी मत में ईश्वर की भावना प्रियतम के रूप में को जाती है। सूरदास के राम वन्द् के लिये 'पीय' शब्द प्रयोग करने में यही आव लक्षित होता है। क्या उसे सूही मत के प्रमाव के कारण कह सकते हैं? को को दिने १४ वर्ष के लिये उसा के बनवासूत का बर मांग लिया । राम बन-गमन के निमित्त तृष्यार हुए । जानकी भी साथ जाना चाहती है। उस पर रामचन्द्र उन्हें समझाते हैं कि हे जानकी तुम अपने पिता के घर चली जाओ । इस पर स्रदास का यह पद कितना सुन्दर और स्वाभाविक है। तुम जानकी जनकपुर जाहु । कहां जाइ हम संग भरमिहौ, बन दुख सिंधु अथाहु॥ तजि वह जनकराज भूषण सुख कत तृण तलय विपिन फल खैहौ मीषम कमल बदन कुम्हिलैहैं, तजि सर निपट दूर कित न्हेहौ। जिन कुछु वृथा साच मन करिहो मातुणिता सुख दैहौ। तुम फिरि रहो संग जो मेरे तो बन वसि पछितैहौ ॥</p>
+<p>यहां कवि अपनी कुशलता से सीता की भावी विपद की व्यंजना पहले ही कर देता है। सीता राम की बात मान कर जनकपुर नहीं जाती। अन्त में रावण के कारण उसे दुःख सहना पड़ता है। इस पर सीता के सिर पति की आज्ञा उल्लं- घन करने का दोष मढ़ना ठीक नहीं। एक सती स्त्री का पति को छोड़ कर अन्यत्र कहां आश्रय है ?। राम के उक्त वचन पर सीता का उत्तर सुनने योग्य है---- येसी जिय जिनि घरो रघुराई। तुम सें तजि प्रभु मोसें दासी, अनत न कहूं समाई ॥ तुमरो रूप अनूप भानु ज्यों जब नैननि भरि देखों । ता दिन हृदय कमल परिफुछित, जनम सफल करि लेखों। तुमरे चरन कमल सुखसागर यह वत हों प्रतिपलिहों। 'स्र' सकल सुख छाँड़ि आपुनो बन विपदा संग चलिहों।। पति के सुख दुःख में स्त्री का सहगामिनी होना स्त्रियों था परम कर्तव्य होना ही चाहिये।</p>
+<p>दशरथ की आज्ञा सिरोधार्य्य कर राम, सीता और लक्ष्मण सहित बन जाने को उद्यत होते हैं। पिता दशरथ के मानो प्राण पखेरू उड़ना चाहते हैं। पर वचनवद्ध होने के कारण बेचारे दशरथ उन्हें रोकने में असमर्थ हैं। केवल उन से एक दिन और ठहर जाने की प्रार्थना करते हैं। दीनता से वे कहते हैं। रघुनाथ पियारे आजु रहो हो। चारि योम विसराय हमारे छिन छिन मीठे बचन कहो हो 18 ब्धा होइ बरु बचन हमारो बरु कैकयी जिय क्लेस सहो हो। आतुर ह्वै अब छाँड़ि कोमलपुर प्राणजिवन कित चलन चहो हो॥ विछुरत प्रान पयान करेंगे, रहो आजु पुनि पन्थ गहो हो। अब सुरज दिन दरसन दुर्लभ भेपटि कमल कर कंठ गहो हो ॥</p>
+<p>कैसी करुणाजनक स्थिति है। प्रेम के वश हो कर सत्य- वादी दशरथ अपना वचन भी त्यागने को तत्पर हो जाते हैं। उन्हें पूरा विश्वास है कि राम के जाते ही उनके आण रहने वाले नहीं। ऐसा ही हुआ भी।</p>
+<p>वन मागे में राम लक्ष्मण के साथ सीता जी चली जाती हैं पुरवासी स्त्रियां उनसे पूछती हैं “इनमें को पति त्रिया तुम्हारो"। हिन्दू महिलाएं अपने पति का नाम तो ले नहीं सकतीं। स्पष्ट रूप से उनकी ओर संकेत करने में भी लजाती हैं। स्त्रिरत जानकी अपने प्राणपति की ओर आँखों से इशारा करती है ।</p>
+<p>राजिव नैन मैन की मूरत सैनन माहि बताई।</p>
+<p>इस प्रसंग पर तुलसी दास जी ने बड़ी सुन्दरता से गीता- बली में कहा है। पूछति ग्राम बधू सिय सें। 'कहो साँवरे से,सखि ! रावरे को हैं?" सुनि सुन्दर बैन सुधार साने, सयानी ह्रै जानकी जानी भली। तिरछे करि नैन है सैन तिन्हें समुभाइ कछू मुसुकाइ चली।</p>
+<p>एक कुलवधू के कोमल आचरण का कैसा सुन्दर चित्र है। रामचरित्र मानस में तो यह भी चित्र-चित्रण और भी कुश- लता से किया गया है। देखिए— कोटिमनोज नसावनि हारे। सुमुखि कहहु को आहिं तुम्हारे॥ सुनि सनेहमय मंजुल बानी। सकुचि सिय मन महुँ मुसुकानी॥ तिनहिं बिलोकि विलोकत घरनी। दुहूं सकोच सकुचि बरबरनी॥ सकुचि सप्रेम वाल मृगनैनी। बोली मधुर वचन पिक वयनी॥ सहज सुभाय सुभग तनु गोरे। नाम लषन लघु देवर मोरे॥ बहुरि वदन बिधु अंचल ढांकी। पियतनु चितै भौंह करि बांकी॥ खंजन मंजु तिरेछे नैननि निज पति कहेउ तिनहि निज सेननि॥ भई मुद्ति सब प्राम बधूटी। रंकन राय रास जनु ऌूरी॥</p>
+<p>अलौकिक सुन्दरता में एक अपूर्व आर्कषण शक्ति होती है। उससे आकृष्ट हो कर मनुप्य अपने को भूल जाता है। सुन्दर रूप को बार बार देखने पर भी मन को तुझि नहीं होती। राम लक्ष्मग और सीता की अनुपम सुन्दरता देख कर पुरवासी स्त्री पुरुष मुग्ध हो जाते हैं। उनकी सुन्दरता बार बार देख कर सी वे नहीं अघाते, यहां तक कि उनके साथ लगे हुए दूर तक चले जाते हैं। सूरदास इसी पर कहते हैं गये सकल मिलि संग दूरि छों मन न फिरत पुरवासी। स्रदास स्वामी के विछुरत भरि भरि छेत उसासी॥</p>
+<p>राम को छौटा लाने के छिये भरत उनके पास जाते हैं पर पिता का बचन सत्य करने के लिये राम अयोध्या लौटना उचित नहीं समझते और भरत को समुफा बुफा कर अयोध्या लौटा देते हैं। चलते समय वे भरत को कैता सुन्दर उपदेश देते हैं।</p>
+<p>बंधू करियो रोज सँभारे ।</p>
+<p>राजनीति ओर गुरु की सेवा गऊ विप्र प्रतिगरे॥</p>
+<p>कौसल्या कैकई सुमित्रा दरसन साँक सकारे।</p>
+<p>गुरु वसिष्ट अरु मिलि सुमंत सेां परजा हित् विचारे ॥</p>
+<p>सीताइरण के पश्चात् राम की दशा बहुत ही करुणा जनक है। उन्हें चेतन और अचेतन का कुछ भी ज्ञान ही नहीं रह जाता। विरह से संतप्त वे उन्मत्त की भांति बन में पशु पच्छियों से अपनी प्रियतमा के विषय में पूछते किरते हैं। इस प्रेम-पराकाष्ठा की व्यंजना कवि ने कैती सुन्द्रता से की है। देखिये</p>
+<p>किरत प्रभु पूछत बन द्रम बेली ।</p>
+<p>अहो बन्धु काहू अवलोकी इह मग बधू अकेली ॥</p>
+<p>अहो विहंग ! अहो पन्नग, मृग, या कन्दर के राई ।</p>
+<p>अब की बोर मम विपति मिटाओ जानकि देहु बताई ॥</p>
+<p>प्राबः सभी भारतीय कवि वियोग दशा में विरही द्वारा ऐसी ही बातें कराते हैं। तुलसी के राम भी सीता-हरण के पश्चात् बन में पशु-पक्षियों से ऐसे ही पूछते फिरते हैं।</p>
+<p>हे खग, मृग, हे मधुकर स्रोनी।</p>
+<p>तुम देखी सीता मृगनैनी ?॥</p>
+<p>सीता के लुप्त हो जाने का कारण राम को अभी ज्ञात नहीं है। वे समफते हैं कि इस बन की ही वस्तुओं ने सीता को चुरा लिया है। वे लक्ष्मण से वहते हैं---</p>
+<p>सुनो अनुज यहि वन इतननि मिलि जानकी प्रिया हरी।</p>
+<p>अंगनि की सहिदानी मेरी दूष्टि परी॥</p>
+<p>कछु इक</p>
+<p>कटि केहरि, कोक्टिल वाणी, अरु शशि मुख प्रभा खरी। मृग मस्ती नैननि की शोभा जाय न गुप्त करी॥ चंपक वग्न वरन कमलनि, दाड्मि दसन लरी। गति मराल अरु विंव अधर छबि अहि अनूप कवरी॥</p>
+<p>प्रेम के आधिक्य के कारण विरहावस्था में राम को सर्वत्र सीता ही का रूप दिखाई पड़ता है। तुलसी दास ने इस प्रसंग पर और भी विषद रूप से छिखा है। खंजन सुक कपोत मृग मीना । मधुप निकर कोकिला प्रवीना ।। कुन्द कली दाड़िम दामिनी। सरद कमल सलि अहि भामिनी॥ वरुन पास मनोज धनु हंसा । गज केहरी निज सुनत प्रसंसा ॥ श्रीफल कनक कदलि हर्षाहीं। नेकुन संकुसक मन माहीं॥ सुन जानकी, तोहि बिन आजू। हरखे सकल पाइ जनु राजू ॥</p>
+<p>सीता के विरह में राम कितने अधीर थे यह हम ऊपर देख ही चुके हैं पर इस विपत्ति की अवस्था में भी • दीनन दुख हरन' श्रीरामचन्द्र अपने स्वभाव को भूलनेवाले नहीं। सीता की रक्षा करने में जटायु रावण की तलवार से घायल हुआ और अपने अन्तिम समय की प्रतीक्षा करता हुआ वह पक कुंज में पड़ा हुआ है। राम का विलाप सुन कर वह ‘राम .’ ‘राम !’ पुकारता है। एक आर्त प्राणी का आर्तनाद सुन कर राम अपना दुख भूल जाते हैं और अपने पुरुषत्व से प्रेरित हो कर वे उसकी रक्षा करने पर तत्पर हो जाते हैं। रघुकुल-शिरोमणि दीनों की रक्षा करनेवाले राम, के चरित्र का कितना सुन्दर और स्वाभाविक चित्र है।</p>
+<p>तुम ललिमन या कुंज कुटी में देखो नैकु निहारी।</p>
+<p>कोउ एक जीव नाम मम छ छै उठत पुकार पुकारी॥</p>
+<p>इतनी कहत कंठ ते कर गहि लीनों घंचुष सँभारी।</p>
+<p>कृपानिधान नाम हित धाये अपनी विपति विसारी॥</p>
+<p>सीता को रात्रण छे गया। राम उसको वन वन दूँ ढुते फिरते हैं। जामवंत अंगद इत्यादि सभी पता लगा रहे हैं। इसी बीच में 'संपाति' सीता की अवस्था वर्णन करता है। सती सीता की राम से अलग हो कर कैसी करुणाजनक अवस्था है। संपाति की आँखों-देखी सुनिये। बिछुरी मनो संग ते हरिनी। चितवति रहति चकित चारों दिसि उपजी विरह तनु जरनी ॥ तरुघर-मूल अकेली ठाँडी दुखित राम की घरनी। बसन कुचील चिहुर छाटाने देह पितांबर बरनी॥ लेत उसास नयन जल भरि भरि कुकि जु परी धरि धरनी। 'सूर' से च जिय पोच निसाचर, राम नाम की सरनी ॥</p>
+<p>कै जासाक्षात् वर्णन है। अंधें सूरदा तकी कल्पना शक्ति सराहनीय है।</p>
+<p>राम की आज्ञा से हनुमान सीता का पता लेने लेका जाते हैं। इधर उधर ढूँढ़ने पर सीता को वे अशोक बन में देखते हैं। अकेली पाकर सीता के सामने उपस्थित होते हैं। निशाचर- त्रस्ता सीता उन्हें भी अचिश्वसनीय सम फती है। वह कहती है</p>
+<p>“अरे निशाचर चोर!</p>
+<p>काहे को छल करि करि आवत धर्म नसावन मोर।</p>
+<p>पावक परौं सिंधु मंह बूड़ों नहिं मुख देखों तोर ॥"</p>
+<p>इसी प्रसंग पर सूरदास का यह पद कितन। छछित है-</p>
+<p>तुमहि पहिचानति नाहीं वीर !</p>
+<p>यहि नैना कबहुं नहिं देख्या रामचन्द्र के तीर ॥</p>
+<p>लंका बसत दैत्य अह दानत्र उनके अगम सरीर।</p>
+<p>तोहि देखि मेरेा जिय डरपत नैनन आवत नीर ॥</p>
+<p>जब कर काढ़ि अगू ठी दीनी तब जिय उपजी धीर।</p>
+<p>‘सूरदास’ प्रभु लंका कारन आये सागर तोर॥ ta i se 👎 si je je</p>
+<p>सीता को क्या पता था कि राम और इंनुमान से मैत्री हुई है। एक अज्ञात कुल शील वानर पर उसका सहसा अविश्वास करना उचित ही था। हनुमान द्वारा जगत जन्नी जानकी अपना संदेश भेजती हैं। यह सँदेश सुनने योग्य हैला. में का का माल माल का लाग े देखे यह गति जात मंदे से कैसे के जु कहेंगे 🕬 🐄 🗄 सुनि कपि इन प्राणन का पहरो कव लों देति रहें। ॥ ये अति चपल चल्यो चाहत हैं, करत न कछू विचार 👘 कहि धैां प्राण कहां छैं। राखैां, रोकि रोकि मुख द्वार 🚛</p>
+<p>14 1 m + कितना सारगर्मित संदेश है। रोवण से अनादूत हो कर विभीषण राम की शरण में आता है। राम उसे देखते ही लंकापति कह कर संबोधन करते हैं। इस पर सूरदास जी कहते हैं- 🐇 🦾 ंदेखत ही रघुबीर धीर कहि लंकपती तिंहि नाम बुलायो । कह्यो सुबहुरि कह्यो नहि रघुबर यहै विरद चलि आयी॥</p>
+<p>- i in 🙀</p>
+<p>+ + न जो एक बार कह दिया बस कह दिया। कवि केशव दास जी राम की महिमा इस प्रकार वर्णन करते हैं।</p>
+<p>बोलि न बोल्यो; बोल दयो फिर ताहि न दीन्हों।</p>
+<p>मारिन मारधो शत्रु, कोध मन वृथान कीन्हों।।</p>
+<p>रावण के दूत राम की सेना में वेश बदल कर भेद लेने श्राए हैं। विभीषण ने उनको पकडुवा दिया। फिर क्या था, लगी उन पर मार पड़ने। बानर शैतान तो होते ही हैं। मार पीट कर उन्हें राम के सामने ले जाते हैं। दीनदयालु राम को उनकी दशा पर दया आ गई, उन्होंने अपने हाथ से उनका बंधन छोड़ उन्हें मुक्त कर दिया। सुनिये- शुक सारन है दूत पठाये। बानर वेश फिरत सेना में सुनत विभीषण तुरत बँघाये॥ बीचही मार परी अति भारी राम लघण जब दर्शन पाये। दीनदयाल विहाल देखि के छोरी भुजा “कहां ते आये”॥ हम तादू लंकेश प्रतिहारी समुद तीर को जात अन्हाये सूर होपालु भये करुणामय आपुन हाथ सेां दूत रिहाये॥</p>
+<p>इन्द्रजित की शक्ति से लक्ष्मग आहत हुए। राम के दुख का अब अन्त नहीं है । पिता मरे, सीता हरी गई,अकेले लदमण बिपद के साथी थे वे भी चलते बने। इस पर सूरदृग्स कहते हैं दशारथ मरन, हरन सीता को, रन वीरन की भीर।</p>
+<p>दूजो सूर सुमित्रा सुत बिनु कौन घरावे घीर ॥</p>
+<p>इसी पर तुलसी दात जी गीतावली में राम के मुख से कहलाते हैं –</p>
+<p>मो पै तौ न कछू हैं आई ।</p>
+<p>तात मरन, तिय हरन, गौध बध, भुज दाहिनो गवाई।</p>
+<p>‘तुल्ली’ मैं सब भांति आपने कुलहि कालिमा लाई।।</p>
+<p>राम के जिर पर विपत्ति का पहाड़ आ गिरा है। तो भी शरण में आये हुए जनों की रक्षा करनेवाले राम को सब से अधिक चिंता विमीषण की है , अपने छिये तो वे निश्चित हैं। सुनिये राम क्या कहते हैं--- “मैं निज प्राण तजोंगा, सुन कपि, तजिहै जानकि सुनिकै। हैं है कहा बिभीषन की गति यहै सोच जिय गुनिकै॥"</p>
+<p>इसी प्रसंग पर तुलसी के राम का भी कथन सुनने थोग्थ गिरि कानन जैहें शाखा मृग, हों पुनि अनुज सँघाती। है है कहा विभीषण की गति, रही सोच भरि छाती॥”</p>
+<p>लक्ष्मण की माता सुमित्रा एक वीर माता है। लक्ष्मण के आहत होने का समाचार जब उसे सजीवन बूरी लेका लौटते हुए हनुमान से मिलता है तत्र वह दुखी नहीं होती “राम के हित के लिये मेरा पुत्र काम आया "इस पर उसे प्रसन्नता होती है। वह दुःखी कौशल्या को यह कह कर समभाती है-</p>
+<p>"लक्ष्मण जनि, होंं भई सपूती, राम काज जो आवे।</p>
+<p>जिये तो सुख विलसै या जग में कीरति लोगन गावै॥</p>
+<p>मरें तु मंडल भेदि भाव को सुरपुर जाइ बसावै।</p>
+<p>एक वीर-प्रतवनी क्षत्राणी के मुख से ऐसी ही बातें निक- लनी चाहियें ?</p>
+<p>कौशल्या को लक्तमण के लिये बड़ा दुःख है, वह राम से कहने के लिये हनुमान से कहती हैं---</p>
+<p>‘या पुर जिनि आवहु बिनु लक्ष्मण जननी लाज न लागे”</p>
+<p>पर काशल्या की बात काट कर सुमित्रा देवी कहती हैं—</p>
+<p>मारुत सुत ! संदेस हमारो," सुमित्रा कहि समभावै।</p>
+<p>“सेवक जूमि परै रन विग्रह ठाकुर तौ घर आवै।”</p>
+<p>सकुल रावग मारा गया। लंका नष्ट की गई। युद्ध समाप्त हुआ। लक्ष्मग सीता को देखने जाते हैं। वहां जा कर सीता को बड़ी शोचनीय दशा में देखते हैं।</p>
+<p>अति कृष दीन छीन तन प्रभु बिन नैननि नीर बहाई ॥</p>
+<p>सीता को लेकर लक्ष्मण राम के पास आते हैं। लोक मर्यादा की रक्षा करनेवाले राम सीता को देख कर मुख मोड़ लेते हैं। यद्यपि सीता के प्रति उनका अगाध प्रेम और विश्वास है, पर राम विवश हैं, उनकी विवशता पर 'सूर' कहते हैं---</p>
+<p>सूरदास स्वामी तिहुं पुर के जग उपहास डराई ॥</p>
+<p>सीता, लक्ष्मण, हनुमान, विभीषण, सुशीव इत्यादि को ले कर पुष्वक विमान पर चढ राम अयोध्या के निकट पहुँचते हैं । सुग्रीव विभीषण आदि से राम अपनी जन्मभूमि की प्रशंसा करते हैं।</p>
+<p>हमारेा जन्म भूमि यह गाऊँ।</p>
+<p>सुनहु सखा सुग्रीव विभीषण अवनि अयोध्या नाऊं ॥</p>
+<p>देखत वन उपबन सरिता सर परम मनोहर ठाऊं।</p>
+<p>अपनी प्रकृति लिये बोलत हैं। सुरपुर में न रहाऊं ।।</p>
+<p>ह्यां के बासी अवछोकत हैं। आनन्द उर न समाऊं।</p>
+<p>सूरदास जो विधि न सकोचे तो बैकुंठ न जाऊं।</p>
+<p>धन्य है वह भूमि ( अयोध्या ) जिसे छोड़ कर स्वयं श्री ाम स्वर्गभी नहीं जाना चाहते और धन्य हैं वे राम जिन्हें इस भूमि ने जन्म दिया और अपनी गोद में खेलाया और जिसके प्रति उनका इतना प्रेम है। ठीक ही है---</p>
+<p>“जननी जन्मभूमिश्च स्वर्गादपि गरीयसी”</p>
+<p>“कुछ आवश्यक बातें”</p>
+<p>क. सूर रामायण की कथा और तुलली रामायण की कथा में अन्तर है। तुलती ने कथा में कुछ परिवर्तन किये हैं पर ‘सूर’ ने नहीं। तुलसी रामायण के विरुद्ध सूर रामायण में निम्न लिखित अन्तर है।</p>
+<p>(१) राम और परशुराम की भेंट विवाहोपरान्त अयोध्या लौटते समय माग में होती है।</p>
+<p>(२) बनवात की आज्ञा के पश्चात् गंगा तर पर पहुँचने पर राम अहिल्या का उद्धार करते हैं।</p>
+<p>( ३ ) जव सजीवन बूटी लेने हनुमान गये तब लौटते समय उनसे भरत ही से केवल भेंट नहीं हुई वरन कौशल्याः और सुमित्रा से भी हुई।</p>
+<p>ख. सूर दास ने प्रबंध काव्य तो रचा नहीं वरन उन्हें।ने एक एक प्रसंग पर एक वा अनेक पद कहे हैं जिन के एकत्र कर देने पर रामचरित्र की कथा पूरी हो जाता है। यही कारण है कि हम एक ही प्रसंग पर एक या अनेक पद पाते हैं जिनकी शैली कभी कभी भिन्न भी होती है। इसे दोष न समफना चांहिये।</p>
+<p>ग. (१) मात्रा पूर्ति के लिये कहीं २ 'सूर' को शब्दों को हस्व वा दीर्घ करना पड़ा है जैसे पृ०५ अन्तिम पंक्ति में ‘अधीर का ‘आधीर’।</p>
+<p>(२) कहीं कहीं अन्त्यानुप्रास के लिये शब्दों को विकृत भी करना पड़ा है। जैसे 'रटी' का रठी (पृ० ४ अन्तिम पंकि) पोठक इन बातों को ध्यान में रखते हुए ग्रंथ का अध्ययन करें।</p>
+<p>'सूररामायण' पर संक्षेप रूप से जो कथनीय था लिखा गया। आशा है इससे पाठकगण लोभ उठावेंगे।इस भूमिका के लिखने में मेरे गुरुवर पूजनीय बा० श्यामसुन् रदास जी ने मुझे अमृल्य परामर्श दिया है जिसके लिये में उनका सादर कृतज्ञ ई।</p>
+<p>सत्यजीवन वम्मी</p>
+<p>काशी</p>
+<p>22-4-24</p>
+<p><em>Scan pages 14–28 of the <a href="https://archive.org/details/wg688">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>इसी प्रसंग पर ‘तुलसीदास’ जी गीतावली में लिखते हैं- ललित ललित लघु लघु घनु सर कर,तैसी तरकसी कटि कसे पट पियरे। ललित पनही पांय पैजनी-किंकिन-धुनि, सुनि सुख छहै मनु रहै नित नियरे॥&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: &#39;सूर-रामायण&#39; महात्मा सूरदास के रामचरित्र विषयक पदों का संग्रह है। महात्मा सूरदास का नाम &#39;सूरसागर">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+'सूर-रामायण' महात्मा सूरदास के रामचरित्र विषयक पदों का संग्रह है। महात्मा सूरदास का नाम 'सूरसागर
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. रामायण">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. रामायण
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

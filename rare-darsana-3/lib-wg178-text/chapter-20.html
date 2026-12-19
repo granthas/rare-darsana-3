@@ -1,0 +1,746 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-darsana-3/rare-darsana-3/lib-wg178-text/chapter-20.html">
+<link rel="prev" href="chapter-19.html">
+<link rel="next" href="chapter-21.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c6d9df2b7b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1892 Around (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+भामिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+धन्यवाद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारतवर्षीय संक्षिप्त विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त-प्राचीन कथा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+संक्षिप्त ऐतिहासिक विवरण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. भारतभ्रमण-प्रथमखण्ड, एकादशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+भारत अमण-प्रथम खंडका सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. भारतभ्रमण-प्रथमखण्ड. प्रथमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भारतभ्रमण-प्रथमखण्ड, द्वितीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भारतभ्रमण-प्रथमखण्ड, तृतीयअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चौथा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भारतभ्रमण-प्रथमखण्ड, चतुंर्थअभ्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. भारतभ्रमण-प्रथमखण्ड, पंचमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. भारतभ्रमण-प्रथमखण्ड, पष्टअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. भारतभ्रमण-प्रथमखण्ड, सप्तमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भारतभ्रमण-प्रथमखण्ड, अष्टमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. भारतभ्रमण-प्रथमखण्ड, नवमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-20.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भारतभ्रमण-प्रथमसण्ड, द्वादशभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तेरहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. भारतंभ्रमण-प्रथमखण्ड, त्रयाद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. भारतभ्रमण-प्रथमखण्ड, चतुर्द्रजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. भारतभ्रमण-प्रथमखण्ड, चतुर्द्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. भारतभ्रमण-प्रथमखण्ड, पंचद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. भारतभ्रमण-प्रथमखण्ड, पंचद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. सोलहवाँ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. भारतभ्रमण-प्रथमखण्ड, पोडशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. भारतभ्रमण-प्रथमखण्ड, सप्तद्शभध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. भारतभ्रमण-प्रथमखण्ड, संप्रद्राअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. भारतञ्रमण-प्रथमखण्ड, अष्टाद्राअध्याथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. भारतभ्रमण-प्रथमखण्ड, अष्टाद्शअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. भारतभ्रमण–प्रथमखण्ड एकोनविंजअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. भारतभ्रमण-प्रथमखण्ड, एकोनविंशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. भारतभ्रमण-प्रथमखण्ड, विशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. भारतभ्रमण-प्रथमखण्ड, एकविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. भारतभ्रमण-प्रथमखण्ड, एकाविशअध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. भारतभ्रमण-प्रथमखण्ड, एकविंशअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-">Chapter 13: भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय<a class="headerlink" href="#chapter-13-" title="Permanent link">&para;</a></h1>
+<h2 id="131-">13.1 भारतभ्रमण-प्रथमखण्ड. दश्वासअध्याय<a class="headerlink" href="#131-" title="Permanent link">&para;</a></h2>
+<p>फव्वारे हैं। दक्षिण ओर आगे बढ़ने पर ३ सुन्दर कमरे मिलते हे जो शाहजहांके खानगी कमर थे। दहिने एक घेरेमें २५ फीट ऊंचा देवदार लकड़ीका बनाहुआ उत्तम नकाशी किया हुआ सोमनाथका फाटक है, जिसको महमूद गजनवी सन १०२४ ई० में सोमनाथ पट्टनसे छे गया था, और सन १८४२ ई० में अंगरेजी गवर्नमेटने गजनीसे लाकर यहां रक्खा । यमुनाके समीप सन्दर अठपहला एक दालान है, जिसमें शाहजहांका देहांत हुआ।</p>
+<p>( १० ) जहांगीर महल-किलेके दक्षिण-पूर्व भागमें, शाहजहांके महल और वंगाली बुर्जके बीचमें लाल पत्थरसे बनाहुआ जहांगीर महल है, जिसको जहांगीरने अकवरके मरनेके थोड़ेही पीछे बनवाया । महलके कई हिस्से दो मंजिले हैं । नीचेके दरवाजेके रास्तेसे सीधे महलमें जाना होता है नीचेके हौजोंमें पानी पहुँचानेको २१ नल हैं । द्रवाजेसे एक देवढी होकर १८ फीट छंबे और इतनेही चौंडे गुंबजदार कमरेमें जाना होता है। एक रास्तेसे ७२ फीट लंबे और इतनेही चौड़े ओगनमे पहुँचते हैं, जिसके उत्तर ६२ फीट लम्वा और ३७ फीट चौड़ा खुला हुआ बड़ा कमरा है । आंगनके दक्षिण बगलमे भी इसीके समान खंभोंपर वना हुआ इससे छोटा कमरा है। आंगनके पूर्वके एक बड़े कमरेमें होकर जानेसे चौकोने स्थानके मध्यमें एक मेहरावदार राह मिलती है, जो ४ स्तंभोपर है। कई कमरोंमें रंगाहुआ गचका काम है। यमुनाकी ओर महलकी दीवार और कोनोंके पास अनेक गुम्बजदार टावर हैं। महलके नोचे मेहरावदार बहुत कमरे हैं, जिनमें हवा बहुत कम जाती है और सर्प बहुत रहते हें, इस- लिये इसको कमलोग देखते हैं। जहांगीरके महल और शाहजहांके रहलके मध्यमें स्नानके हौज और नलोंका एक सिलसिला है।</p>
+<p>नकंशा.</p>
+<p>ताजमहल.</p>
+<p>ताजमहल-ताजमहल मकवरेको ताजवीवीका रोजाभी कहते है। यह किलेसे १ मोलने कुछ अधिक पूर्व यमुनाके दहिने किनारेपर है। एक अच्छी सड़क उसके पास गई है, जो सन १८३८ ई० के अकालमें वनी।</p>
+<p>ताजमहल, आगरा।</p>
+<p>ताजमहलके समान खूवसूरत कोई दूसरी इमारत नहीं है। यह पूर्व समयकी हिन्द्रस्तानी कारीगरीकी छज्जत और हुनरकी उत्तमता या ऊंचे खयालको दिखलाती है। नफीस सगतराशी इसके संपूर्ण भागोंमे पाई जाती है इसमे लाल मणि, व क्रांति, होरे, जईद पन्ना, मूंगा, फिरोजा संग सुलेमानी, लाजवर्द, एशव, और अकोक आदि इजारो मन जवाहिरात लगे हैं। वादशाह शाहजहांते सन १०४०हिजरी (१६३० ई०) अपनी प्रिय स्त्री ममताज महल वान् वेगमकी क़बरके लिये इसका काम आरंभ किया । १७ वर्षसे अधिक इसके वननेमें लगे । चन्द हिसा- बोंसे ताजमहलमे १८४६५१८६ रुपये और दूसरे हिसावोंसे ३१७४८०२६ रुपये खर्च पड़े। वहुतसे असवाबोका और वहुतसी मेहनतका दाम नहीं दिया गया । शाहजहांके याददाइतके अनुसार संगतराज्ञके खर्च ३०००००० रुपये पड़े थे। इसमें चांदीके दो किवाड़ थे, जिनको भरतपुरके राजा सूर्य्यमलने लेकर गलवा डाला ।</p>
+<p>ममताज महल प्रसिद्ध नूरजहांके भाई आसफखांकी लड़की थी। नूरजहांका पिता मिर्जा गयास एक परशियन था। वह जीविकाके लिये तेहरानसे हिन्दुस्तानमे आया, जो पीछे इतमादुई।- लाके नामसे विख्यात हुआ । सन १६१५ ई० ममताज महलके साथ शाहजहांका विवाह हुआ, जिससे ७ संतान हुई । ८ वीं संतान होनेके समय सन १६२९ ई० में ममताज महल मध्य भारतके घुरह्।नपुरमे मरगई । उसकी लाज आगरेमें लाकर ताजमहुलके स्थानपर गाड़ी गई ।</p>
+<p>ताजगंज फाटकसे ताजमहलके वाहरीके घेरेमें, ( जिसमें वाग़के घेरेका निझान अर्थान बडा फाटक है) प्रवेश करना होता है। इस घेरेके भीतर ८८० फीट ख्वी और ४४० फीट चौड़ी भूमि है। वडा फाटक लाल पत्थरकी आलीशान दो मंजिली इमारत है। इसमें एजले मार्चुलमें बहुमूल्य काले पत्थर जड़कर कोरानकी एवारत वनाई नई है और इनके ऊपर उजले मार्वेटके २६ गुंवज है। फाटकके वाहरी एक वगडमे उत्तम कारवान सराय और दूसरे वगल्मे इसीके समान उत्तम इमारत देख पटती है। और विविध प्रकारके उत्तम वृक्ष, मोलायम झाड़ वूटे लगे हैं । त्रागकी मरम्मतके लिये युरो- पियन माली रहता है। बड़े फाटकसे उत्तर ताजमहलके समीप तक करीव ३०० गज लंबी पत्थरसे बनीहुई ४ सड़के हैं, जिनके वीचकी भूमिपर प्रत्येक रंगके फूछ लगे हैं और स्थान स्थानपर बिगड़े हुए बहुतेरे फव्वारे हैं । मध्यमें पानीके हौजमें लाल रंगकी बहुत मछलियां हैं ।</p>
+<p>ताजमहल ३१२ फीट लंबे और इतने ही चौड़े और १८ फीट ऊंचे चवूतरेपर खड़ा है, जिसके पासही उत्तर यमुना नदी और दक्षिण बड़ा बाग है। चबूतरे पर मार्बुलका फर्श है और इसके प्रत्येक कोनेके पास १३३ फीट ऊचे तीन मंजिले मार्चुलके मीनार हैं; जिनके ऊपर चढ़नेके लिये भीतर सीढ़ियां बनी हैं।</p>
+<p>चबूतरेके मध्यमें बाहरसे १८६ फीट लंबा और इतनाही चौड़ा दक्षिण राखका उजला मार्बुलका ताजमहल है, जिसके चारों कोने तेतीस तेतीस फीट कटे हैं । इसके प्रधान गुंवजका च्यास ५८ फीट और ऊंचाई ८० फीट है, जिसके चारोंओर ४ गुंबज और १६ स्तंभ बने हैं । बाहर चारों तरफकी खड़ी दीवारोंके मध्यमें एक एक बहुत ऊंचे मेहराव हैं, जिनके दोनों बगलोंमें और कटेहुए कोनोंमें एक एक छोटे मेहराव हैं। सब मेहरावोंमे मार्वुल्की जालीदार टट्टियां हैं, जिनसे भीतरके कमरोमें रोशनी जाती है । मेहरावोंमे वहुमूल्य नीले रंगके पत्थरके अरबी अक्षर जड़कर बड़ी इबारत बनी हैं।</p>
+<p>ताजमहल बाहरसे एकही जान पड़ता है, परन्तु इसके भीतर पहलदार ९ कमरे है । अर्थात् मध्यमें एक प्रधान कमरा और चारों दिशाओंमें ४ और चारों कोनोंमें ४ दक्षिण वाले कमरेसे प्रधान कमरेमें, तथा दूसरे सातों कमरोंमें जाना होता है। प्रधान कमरेके दर- वाजेके ऊपर काले मार्वुलके अरबी अक्षर बैठाकर इवारत वनी हैं । जूतेको वाहर छोड़कर भीतर प्रवेश करना होता है।</p>
+<p>प्रधान कमरेके मध्यस्थानमें उजले मार्चुलकी जालीदार टट्टियोंके भीतर ममताज महल और बादग्राह शाहजहांकी नकली कवरें हैं। कबरोंपर और उनको घेरनेवाली टट्टियोंपर प्रस्येक रंगके बहुमूल्य पत्थरके दुकड़ोंकी पचीकारी करके फूल और लत्तर वनी हैं । जैसे बहुमूल्य पत्थर जड़े गए हैं, वैसे ही पत्थरोंके मुनासिब जगहोंपरके वैठाव भी अच्छी तरहके हें। टट्टियोके भीतर पूर्व ममताज महलकी और पश्चिम शाहजहांकी कवरें हैं, जिनपर मूल्यवान पुत्थर बैठाकर अरवीकी इवारत वनी हैं । ममताज महल्की कवरकी इवारतमें सन १०४० हिजरी ( १६३० ई० ) और शाहजहांकी कवरपर सन १०७६ हिजरी ( १६६६ ई० ) है चारों दिशाओंके चारों कमरोंमें मध्यवाले प्रधान कमरेकी तरफ और वाहरीकी तरफ उजले मार्वुलकी जालींदार टट्टियां हैं जिनसे मध्यवाले कमरेमे रोशनी जाती है ।</p>
+<p>प्रधान कमरेके ठीक नीचे तहखानेमे जमीनकी सतहपर ममताज महल और शाहजहां की असली कवरें हैं । नीचेवाला कमरा और दोनो कवरें सादी हैं ।</p>
+<p>ताजमहलके दहिने और वांए लाल पत्थरकी दो इमारते हैं, जो किसी दूसरे स्थानपर होतीं तो उत्तम इमारत ख्याल की जातीं । यहां ३ गिलालेख हें, जिनमें सन १०४६ हिजरी ( १६३६ ई॰) सन १०४८ हिजरी ( सन १६३८ ई॰) और सन १०५७ हिजरी ( १६४७ ई०) लिखा है। पश्चिमकी इमारत मसाजिद है, जिसमें कई रंगके पत्थरके टकडं वटाकर निमाज पढनेके लिये ५०० से अधिक जा निमाज ( क्यारिया ) वनी हैं।</p>
+<p>एतमाटुद्दौलाका मकवरा-यह किलेसे करीव १ रै मील यमुनाके वाएं किनारेपर इष्ट इंडियन रेलवेके माल स्टेशनके पास है। नावका पुल लांघकर बाएं फिरना होता है, जहांसे करीब २०० गजके अंतर पर मकवरेका बाग है ।</p>
+<p>गयासंबग नामक एक परशियन, जो नूरजहां और आसफलांका पिता और वादशाह' जहांगीरका खजान्ची था और पीछे एतमादुद्दौळा करके प्रसिद्ध हुआ, उसीका यह मकवरा है।</p>
+<p>मकवरेमें हिन्दुस्तानी शिल्पविद्याका वहुत अधिक काम है । मकवरा वाहरसे करीब ९० फीट लम्वा और इतना ही चौड़ा है, जिसके वाहर तमाम और भीतरी हिस्सोमे मार्घुल ठगा है। उसके स्थान स्थानपर बहुरंग और बहुमूल्य पत्थरके टुकडोंके जड़ावका काम है। मकवरेके चारो कोनोंपर अठपहले ४ बुर्ज हैं, जिनके चेहरे और वालकानियां मार्बुलकी हैं। प्रत्येक बुर्जपर चढ़नेके लिये बारहदरीके पाससे १३ सीढ़ियां हैं और मध्यके प्रधान कमरेके चारोंओर जालीदार टट्टियोंके ४ कमरे और चारो कोनोंके पास ४ कोठरियां हैं। वाहरके कमरों और कोठरियोंमें प्रधान कमरेके चारोंओर घूमनेके द्वार है । मध्यके कमरेमें तीन ओर मार्चुलकी जालीदार टट्टियां और दक्षिण द्रवाजा है। मध्य कमरेमे चारों वगलोंकी मार्चुलकी दोहरी जालीदार बड़ी बड़ी टट्टियोंसे पूरा प्रकाश रहता है। इसमे एतमादुद्दीला और उसकी स्त्रीकी पीले मार्बुछसे बनीहुई २ कवरे है । दीवार बहुमूल्य पत्थरकी जड़ाईसे संवारी हुई है । वगल के कमरोकी दीवोरोके नीचेके भाग मार्बुछके और ऊपरके गचके हैं । कोनोकी कोठरियोंमेंसे ३ म ३ और एकमें दो कबरे हैं, जिनमें एक आसफखांकी, एक एतमादुद्दीलाकी कन्याकी और तीन दूसरों की ।</p>
+<p>दक्षिण कमरेकी वाहरी दीवारोंकी मोटाईमें दो जगह सोलह सोलह सीढ़ियां दो मंजिले को गई हैं। ऊपर छतके मध्यमें मार्चुलकी उत्तम वारहदरी मकान है, जिसकी छत चौड़ी ढालुआं ओरियानियोंके साथ मार्वुलके तख्तोसे वना है और वगलेंमिं उत्तम मार्वुलकी जालीदार टट्टियां हैं । वारहद्रीके भीतर एतमादुहौला और उसकी खीकी नकली दो कवरे हैं ।</p>
+<p>मकवरेके चारों तरफ वड़ा वाग है, जिसके चारो किनारोंपर मकवरेके सामने ४ फाटक हैं। वड़ा फाटक उजला मार्चुल जड़ाहुआ लाल पत्थरसे वना है।</p>
+<p>रामवाग-एतमादुद्दीलाके मकवरेसे उत्तर यमुनाके तीर रामवाग है, जो वाद्शाही समय मे देखने योग्य था; पर इस समय साधारण वागोंके समान है। यहां पृथ्वीके भीतर यमुना- स्नानके लिये एक मार्ग है। जुमामसजिद-यह रेलवे स्टेशनके पास ऊचे चवूतरे पर खडी है । दक्षिण और पूर्ववगलमें सीढियां है । प्रधान मेहरावीके ऊपर शिलालेख है, जिससे ज्ञात होता है कि शाहजहां ने सन १६४४ ई॰ मे अपनी छड़की जहानआराके स्मरणार्ध इसको चनवाया । इसके ३ गुम्यज लाल पत्थरके हैं, जिनमें मार्वुलकी पट्टी लगी हैं । मसजिद्के वड़े फाटकको अंगरेजॉने वलवेके समय गिरादियां ।</p>
+<p>सिकंद्रा-आगरेकी छावनसि ५ १ मील पश्चिमोत्तर सिकंदरेके एक बड़े वागमें दि गरेके वादशाह अकवरका चोमजिला मकवरा है। सिकंटर लोदोंके नाममे, जिसने सन १४८९ ई० से १५१७ तक राज्य किया था, इस खानका नाम सिकंट्रा हुआ ।</p>
+<p>वागका वड़ा फाटक उजले मार्चुल जड़े हुए लाल पत्यरका है, जिसकी मंहरावीमें नीले मार्चुलके अरवी अक्षर वठा कर इवारत वनी हैं । पाटकके ऊपर चारों कोनांपर दें। मजिले<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">1</a></sup> चौथी मंजिल उजले मार्बुलकी हैं । अकबरके राज्यमे १४ सूवे थे, इसके स्मरणार्थ सकबरेके 'ऊपर १४ गुम्वज बने हैं ।</p>
+<p>नीचेकी मंजिलके चारोंओर मेहरावदार दालान हैं। दक्षिण द्रवाजा है। देवढ़ीकी मह- राबी छतमे सुनहरा और नीला रंग रँगाहुआ है, जिसका एक हिस्सा मरम्मत किया गया है। वहांका अधिकारी मुसलमान देवढ़ीसे महरावदार कमरेमे मशालके साथ मुझको ले गया, जहाँ अंधेरेमें अकबरकी कबर है। भीतरकी दीवारे अब मैळी हो गई है। वाएं सुक्र उन्निसाकी कबर पर सुन्दर अरबी लेख है। दूसरी कवर दिलीके पिछले बादशाह बहादुर शाहके चचाकी है। वाद् उसके औरज्ञ जेवकी लड़की जेव उन्निसाकी कवरहै और दरवाजेके पूर्व आराम बानूकी कवर है।</p>
+<p>उस स्थानके ठीक ऊपर, जहां नीचे अधेरे कमरेमे अकवर गाड़े गए थे चौथी मंजिलमें चमकीले उजले मार्बुलसे बनीहुई उनकी नकली कवर है। कबरपर कई एक रंगके बहुमूल्य पत्थरोंके टुकड़े जड़ कर फूल बूटे आदि बने हैं। कबरके पास ४ फीट ऊंचा उजले मार्चुलका सन्दर सांभ है, जो एक समय सोनेसे छिपाहुआ था और उसपर कोहनूर हीरा जडा था। कवरके चारोंओर मेहराबी इमारत है, जिसके बाहरकी दीवारोंकी सार्वुलकी टट्टियोंमें उत्तम जालीदार काम है।</p>
+<p>वाद्शाह अकवर सन १६०५ ई० में आगरेमें मरा और यहां गाड़ा गया।</p>
+<p>कैलास-शहरसे ६ मील यमुनाके तटपर कैलास नामक मनोहर स्थान बना हुआ है। वहां शिवमन्दिर, बडे दालान, घाट, चुर्ज, वाग इत्यादि वने है। स्थानके चारोओर झाड़ी, जंगल और नाले उपस्थित हैं। मार्गमे रईसोके सुन्दर बाग हैं। आवण मासके अन्तमें जो सोमचार पडता है, उससे पहिलेके सोमवारके दिन केलासका मेला होता है । दूर दूरके मनुष्य मेलेकी शोभा देखने आते हैं और शिवका दर्शन करते हैं।</p>
+<p>फतहपुर सिकरी-आगरेसे २२ मील, अछनेरा रेलवे स्टेशनसे १२ मील और भरतपुरसे ११ मोल फतहपुर सिकरी है, जिसमे सन १८८१ की मनुष्य-गणनाके समय ६२४३ मनुष्य थे । आगरेसे सायेदार अच्छी सड़क गई है ।</p>
+<p>नीची पहाड़ियोके सिलसिलेपर फतहपुर सिकरी है। अकवरने गुजरातके फतहके स्मरणके निमित्त सिकरी वस्तीके नामके पहिले फतहपुर जोड़दिया। यहांका काम अकवरके राज्यके समय आरंभ और समाप्त हुआ।</p>
+<p>आगरा नामक फाटकसे प्रवेश करनेपर एक पुरानी इमारतकी निशानी देख पड़ती है, जिसमें सौदागर रहते थे। सड़क होकर आगे जानेपर नौवतखाना मिलता है जिसपर अकवरके आनेपर वाजा वजता था। आगे वाएं तरफ खजानेकी इमारतकी निशानी देख पड़ती हैं, जिसके सामने चौकोनी एक वडी इमारत है, जो टकसाल घर थी। इसके ठीक आगे दीवान आम है।</p>
+<p>उत्तरसे दक्षिण करीव ३६६ फीट लम्वा और पूर्वसे पश्चिम १८१ फीट चाँडा मेहराव दार ओसारोसे घेराहुआ दीवान आम है जिसके आगे चौडा वरंडा है । वादशाह अकवर प्रधान कमरेमे वैठकर न्याय करते थे।</p>
+<p>सडक आंगनसे होकर दफ्तर खानेको गई है, जो अव डांक वगलेके काममें आता है। भीछेसे सीढ़ियां छत्तको गई है, जहासे फतहपुर सिकरीका उत्तम टदय देखनेमे आता है। आगे द्रवाजा है, जिससे दुफ्तर खानेमे जाना होता था और इससे अफुसर लोग और दूसरे लोग ख्वावगाहमें प्रवेश करसकते थे। उत्तरका स्थान ख्वावमहल वनता था।</p>
+<p>ऑंगनके पूर्वोत्तर कोनेके एास तुर्की रानीका मकान है जिसको वहुत लोग सवसे दिल चस्प वतलाते हैं। यह अब १५ फीट लम्बा और इतनाही चौडा है। इसके प्रत्येक मुरव्वा इंच जगहोपर नकाशी हुई है। बरंडेके सतून ओर छत बहुत उत्तम हैं।</p>
+<p>पश्चिम लडकियोंका स्कूल सादी इमारत है। आगे एक खुलाहुआ चौक है, जिसके पत्थरके तख्तपर अक्तवरकी पचीसी है, जिसके पासही चौकके मध्यमें अकवरका पत्थरका बैठक है।</p>
+<p>चौकके समीपही उत्तर दीवान खास है, जो वाहरी तरफसे दो मंजिला जान पड़ता है, पर भीतर एक मंजिला है। इसमे वाद्शाहके बैठनेका उत्तम स्थान वना है। पूर्व और पश्चिमके मकानोंकी छतोपर चढनेके लिये सीढ़ियां है। कई एक फीट पाश्चिम ३ कमरे है, जिनमे टट्टा- दार खिडकियां वनी है। इसके वाद पांच मंजिल वाला पंचमहला मिलता है, जिसमे संभो का कतार ऊपर एक दूसरेसे छोटा होता गया है प्रथम पांची मंजिलेकि वगलेमे पत्थरकी टट्टियां थीं, जो हालकी मरम्मतके समय हटाकर उनकी जगह पत्थरके कॅंगूरे वनाये गए हे। सबसे नीचेकी मंजिलमे ५६ स्तंभ लगे है।</p>
+<p>पंचमहलेके दक्षिण थोड़ा पश्चिम अकवरकी एक छी। मिरियमका गृह है, जो एक समय भीतर और बाहर सर्वत्र रंगाहुआ था। इसकी दीवारोंमे वहुत जगह सोनेका मुलम्मा किया हुआ था, इसलिये इसको सुनहरा मकान कहते थे। पश्चिमोत्तर सिरियमका वाग और पश्चि- मोत्तरके कोनेके समीप उसका स्नानगृह था । पश्चिम वगल नगीना वा जनाना मसजिद है । वागके दक्षिण अन्तमे एक छोटा तालाव है।</p>
+<p>एक सड़क पश्चिमोत्तर अर्थात् फतहपुर सिकरीके उत्तर हाथी पोल ( हाथी फाटक ) को गई है; जहां जीवित हाथींके समान टूटेहुए २ वड़े हाथी हैं, । वांए संगीन युर्ज है । नीचे पत्थरकी सड़क वांए कारवान सरायको गई है, जिसका चौक २७२ फीट लंबा और २४६ फीट चौड़ा है। इसके चारे। तरफके मकानोमे सौदागर टिकते थे। पहिले दक्षिण और पूर्व वगलोंके मकान तीन मंजिले थे। उत्तर अखीरके पास सरायके वाद गोलाकार ७० फीट ऊंचा हिरन मीनार खड़ा है, जिसके ऊपरकी लालटेनके प्रकाशसे वादशाह हार्रन आदि शिकारको मारते थे।</p>
+<p>हाथी पोलकी ओर लौटनेके समय सड़कके वांए पत्थरका एक उत्तम कुआ मिलता है, जिसके चारोंओर सीढिंयां और कमरे हैं।</p>
+<p>मिरियमके चागके दक्षिण-पश्चिम वीरवलका 'महल है, यह फतहपुर सिकरीमे सबमे उत्तम रहनेकी जगह है। उसको राजा वीरवलने अपनी पुत्रीके लिये वनवाया जो ऊंचे चयूनरे पर लाल पत्थरका दो मंजिला वना है। इसमे पंद्रह फीट लवे और इतने ही चौढे ४ कमर हैं । ट्रवाजेके दो पेशगाह जमीनकी सतहपर हैं । नीचेके महलमें भीतरी और वाहरी नकाशीका बहुत काम है। राजा वीरवल अपनी चुद्धि और विद्याके लिये प्रनिद्ध था। उसने अफ़्यरके नवीन मतको प्रहण किया । वह उसका प्रिय मुसाहिव था, जो नन १५८६ ई० में पेशावरके पुर्वेत्तिर अपनी सेनाके सहित मारा नया । वीरवलके महल्के दक्षिंग १०२ घोडे और उतने ही ऊंद रहने योग्व अस्तवल हैं। चौडा जोधवाईका महल है। पूर्वके अतिरिक्त आंगनके तीनों वगलोमें सायवानोंके साथ कमरे हे। उत्तर और दक्षिणके कमरे दो मंजिले है। कोनोके पास कमरोंके ऊपर गुम्वज है। मिरियम बागकी ओर मुख किएहुए एक छोटा कमरा है, जिसकी संपूर्ण दीवारोंमें पत्थरके सुंदर जालीदार काम हैं।</p>
+<p>दफ्तरखानेके दक्षिण-पश्चिम द्रगाह और मसजिद हैं। पूर्व फाटक-बाद्शाही फाटक कहलाता है, जिससे चौकमे जाना होता है। दहिने उजले मार्बुलकी जालीदार टट्टियोंसे घेरा हुआ शेख सलीम चिस्तीकी दूरगाह हैं। दुरवाजेमें पीतलकां काम है । भीतरी इमारतमे केवल४ फीट सार्बुल लगा है। कबरकी चांद्नीमें सीप जड़ी हुई हैं। कबरपर चिस्तीके मरनेकी और दरगाहकी तय्यारीकी तारीख है, जो सन १५८० ई० के मुताबिक होती है। हिन्दू और मुसलमान दोनोंकी स्त्रियां लडका पानेके लिये दरगाहमे आकर अरज करती हैं। चौकके उत्तर इसलामखांका गुम्वजदार मकवरा है। यह चिस्तीका पोता और वंगालका गवर्नर था ।</p>
+<p>पश्चिम करीव ७० फीट ऊंची खास ससजिद है। कहा जाता है कि, यह मकेकी मसजिदकी नकलकी बनी है। इसके भीतर ऊंचे स्तंभोंसे घेरेहुए ३ मोरब्बे कमरे हैं।</p>
+<p>उत्तर और दक्षिण अखीरके पास जनाने कमरे हैं।</p>
+<p>चौकके दक्षिण १३० फीट ऊंचा, जो नीचेसे देखनेपर बहुत सुन्दर है, विजय फाटक वा चुछंद द्रवाजा है। इसके नीचेसे सिरेतक वाहर सीढियां है। मेहरावीके शिलालेखमें छिखा है कि, शाहनशाह ईश्वरका साया जलालुद्दीन महम्मद अकवर दक्षिणकी वादशाहत और खानदेशको जीतकर अपने राज्यके ४६ वें वर्ष ( सन १६०१ ई० ) फतहपुर सिकरीमें आया और यहांसे आगरा गया।</p>
+<p>सीढ़ीके आगे कई एक स्नान घर हैं। दरगाहके उत्तर और मसाजिदके बाहर अकबरके प्रिय आंबुल फजल और फैजी दोनों भाइयोंके मकान है । अब इनमे लड़कोंके स्कूल है । एकमें हिंदी और उर्दू, दूसरेमें अंगरेजी और तीसरेमें फारसी और अरवी विद्या पढ़ाई जाती हैं।</p>
+<p>बुलंद द्रवाजेके पश्चिम एक वड़ा कूप है, जिसमें लड़के और सयाने ३० फीटसे ८० फाट तक ऊंची दीवारोंसे कूदते हैं। तारीख २० रमजान को, जो चिस्तीके मरनेकी तिथि है, एक मेला आरम्भ होता है और आठ दिनतक रहता है।</p>
+<p>द्फतरखानेके कुछ पूर्वोत्तर हकीमका मकान और एक वड़ा हम्मास है । हम्मामकी दीवारों और भीतरकी छतमे गचका काम है। जान पड़ता है कि पानीकी कमीके वायस फतहपुर सिकरी उजड़गई। सन १८५०ई० तक यहां एक तहसीली थी। सन १८५७ ई० के वलवेके समय जुलाई और अक्टूवरके वीचमे नीमच और नसीरावादके वागी यहां दो वार रहे थे।</p>
+<p>आगरा जिला-पश्चिमोत्तर देशके आगरा डिवीजनमे ६ जिले हैं,-मैनपुरी, इंटावा, एटा, फर्रुखाबाद, मथुरा और आगरा।</p>
+<p>आगरा जिलेके उत्तर मधुरा और एटा जिले; पूर्व मैनपुरी और इंटावा जिले, वक्षिण धोलपुर और ग्वालियर राज्य, और पश्चिम भरतपुर राज्य है। जिलेका क्षेत्रफल १८५० वर्गमील ह</p>
+<p>जिलेके करीव मध्यमें यमुनाके पश्चिम किनारे पर आगरा शहर है। जिलेके दक्षिण- पश्चिमकी खानेसि नहुत पत्थर निकलता है। आगरेमे उसका असवात्र वनाकर यगुना द्वारा लियर, करोली, फतहपुर-सिकरी और भरतपुरको गई है। आगरे जिलेमें एक नहर है, जिसमे नाव चलती है।</p>
+<p>यामीण लोग मट्टीके मकानोंमें रहते हैं। जिलेके दक्षिण-पश्चिम भागमें पत्थरकी खानेंकि पास साधारण तरहसे पत्थरके मकान है। गरीवलोग भी नादुरुस्त पत्थरके झोपड़ोंमे रहते है।</p>
+<p>इस वर्षकी मनुष्य-गणनाके समय आगरा जिलेमें ९९८३२८ मनुष्य थे अर्थात् ५३७१९२ पुरुष और ४६११३६ स्त्रियां । निवासी हिंदू है । मनुष्य-संख्यामे द्शवां भाग मुसलमान और १० हजारसे अधिक जैन हैं। सव जातियोंसे चमार अधिक है। इनके पश्चात् नाहाण, राज- पुत, तब जाट, बनियां, काछी इलादि जातियोके कमसे नंबर है । आगरा जिलेमे ४ कसवे है । आगरा शहर ( जन-संख्या सन १८९१ मे १६८६६२ फिरोंजावाद ( १५२७८ ), फतहपुर सिकरी और पिनाहट।</p>
+<p>बटेश्वर-आगरा शहरसे ३५ मील दक्षिण-पूर्व आगरा जिलेमे यमुनाके दहिने किनारे पर कार्तिक पूर्णिमाको वटेश्वरका प्रसिद्ध मेला होता है और दो सप्ताहके लगभग रहता है। भदावर के राजा बद्नसिंहने वहां १०० से अधिक शिवमन्दिर बनवाए, तभीसे वहां मेठा लगता है।</p>
+<p>कार्तिक पूर्णिमाको यमुनामें स्नान और द्वितीयाको शिवका श्रंगार होता है। मेलेमे लगभग १५०००० सनुष्य, ४००० से ७०००० तक घोड़े, लगभग ३००० ऊंट और १०००० दूसरे चौपाए आते हैं। घोड़े खासकर पंजाव और अपर दो आवेसे लाए जाते है।</p>
+<p>इतिहास-लोदी खांदान हिंदुस्तानके मुखलमानोंका पहला खांदान है। उस खांदानके लोग कभी कभी आगरेमे रहते थे। उससे पहले आगरा वियनाका एक जिला था। सिकंदर विन वहलोल लोदी सन १५१७ ई० में आगरेमे मरा, परन्तु दिलीमे दफन किया गया।सिंकंदर लोदीने सिकंदराके पास वारहदरी महल वनवाया, इसीसे उस शहरतलीका नाम सिकंद्रा पड़ा । लोदी खांदानके टीलेपर नए मकान वने है । लोग कहते हैं कि लोदियोंक वाद्लगढ़ नामक महलकी वह जगह है।</p>
+<p>यमुनाके पूर्व किनारे ताजमहलके सामने वावरके वागका महल था, उसके पास एक मस जिदमें लेख है, जिससे जान पड़ता है कि वावरके लड़के हुमायूंने सन १५३० ई० मे उसको वनवाया।</p>
+<p>वारकके पास कमालखांके स्थानके पीछे २२० फीट घेरेका १६ पहलवाला एक कुँआ है, जिसमेसे एकही समयमे ५२ आदमी पानी खींच सकते हैं। ऐसे कामोसे जान पड़ता ह के बावर और हुमायूंके समय आगरा गवर्नमेंटका सटर स्थान था । यद्यपि हुमायूं दूसरी चार हिंदुस्तानमें लीटनेके पश्चात् दिलीमे रहता था, और उसी जगह मरा, शायद आगरा शहर तच यमनाके किनारे पर था।</p>
+<p>अकबरने आगरेका नाम अकवरावाद रक्खा था। उसने सन १५६६ ई० में आगरेका किला बनवाया और सन १५६८ ई० में फतहपुर सिकरांसे आगरेमे आया । किलेकी दीवार और पानकि फाटकके दक्षिणका मेगजीन, जो एक समय अकवरका द्वीर गृह था छेवल यही चीजें अकवरकी वनवाई हुई हैं। अकवर सन १६९५ में आगरे में मरा । जहांगीरने सन १६१८ में आगरेको परित्याग किया और नहीं होटा। शाह जहां सन १६३२ में १६३७ तक आगरेमे रहा। उसने मोती मसजिद जुमामसजिद और ताजमहरुका आगरेमें वनवाया। औरंगजेवने सन १६५८ ई० में शाहजहांकों गद्दीसे उतार दिया और उसकी सान वर्ष राजकैदीके समान आगरेमे रक्खा । वह सर्वदाके लिये गवनेमेंटके सटुरका ट्रिहीमे लगया । सन १७७४ में निजाफखांने उनको निकाल दिया । सन १०८४ मे जव महम्मद वेग आगरेका गवर्नर था, तब ग्वालियरके महादजी सिंधियाने आगरे पर कव्जा करालिया।</p>
+<p>सन १८०३ ई० की तारीख १७ वीं अकटूवरको अंगरेजोंने महाराष्ट्रोंसे आगरेको लेलिया । सन १८३५ ई० में पश्चिमोत्तर देशकी गवर्नमेंटका सदर मुकाम इलाहावादसे आगरेमें आया, जो सन १८५८ की जनवरी तक रहा ।</p>
+<p>सन १८५७ई० की ३० वीं मईको दो कम्पनी, जो आगरेसे खजाना लानेके लिये मथुरा भेजी गई थी, वागी होकर दिलीको चली। दूसरे दिन उनके साथियोंके हथियार लेलिए गए। उनमेंसे बहुतेरे अपने घर चले गए । तारीख चौथीको कोटा कंटिजेंट बागी हुई, और नीमचके वागियोंमे मिलनेके लिये गई । आगरा छावनसि २ मील उनका खीमा था । ता० ५ वी जुलाईको अंगरेजी अफसरने ८१६ सिपाहियोंके साथ उनपर आक्रमण किया । लड़ाई आरम्भ हुई, संध्याके ४ बजे युद्धका सरंजाम चुकजानेसे अंगरेजी सेना पीछे हटी । वागि- योंने उत्तका पीछा किया । २० अंगरेज मारे गए । छावनी जलाई गई । दुफ्तर नाश दिया गया । वहां ६००० पुरुष स्त्री और वालक थे, जिनमे केवल १५०० हिन्दू और मुसलमान किलेमें बंद थे, उनमें यूरोपके कई प्रदेशोंके कई आदमी शामिल थे । किला अच्छी तरहसे हिफाजतमें रक्खा गया। अंगरेजी सेना ता० २० अगस्टको आगरेसे चली और २४ को अलीगढ़मे बागियोंको परास्त कर उस जगहको ले लिया। तारीख ९ सितम्बरको पश्चिमोत्तर - देशके लेफ्टिनेट गवर्नर मिष्टर कालविन मर गए। वागीलोग दिझीको चले, परन्तु सितम्वर में दिर्झीके टूटनेपर बागियोंने मध्यभारतके बागियोके साथ तारीख ६ वी अक्टूबरको आगरेके विरुद्ध गमन किया, परन्तु उसी समय एक अंगरेजी पल्टन आगरेमें पहुँच गई, जिसको वागी लेग नहीं जानते थे। उन लोगोंने आगरेपर आक्रमण किया, लेकिन भगाए गए।</p>
+<p>रेलवे-रेलवे लाइन आगरेसे ३ ओर गई है । किलेके स्टेशनसे प्रसिद्ध स्टेशनोंके फासिले नीचे हैं- (१) पश्चिम ' वॉम्वे बड़ौदा और सेन्ट्रंल</p>
+<p>१५१ जयपुर ।</p>
+<p>१८६ फलेरा जंक्शन ।</p>
+<p>इंडियन रेल्रवे' का राजपुताना</p>
+<p>अछनेरासे उत्तर थोड़ा पश्चिम</p>
+<p>मालवा दिंच, जिसके तीसरे दुर्जें</p>
+<p>का महसूल प्रति मील २ पाई है ।</p>
+<p>२३ मील मथुरा छावनी ।</p>
+<p>मील प्रसिद्ध स्टेशन-</p>
+<p>मथुरा छावनी स्टेशनसे</p>
+<p>२ आगरा छावनी।</p>
+<p>पूर्व कुउ उत्तर २९ मील</p>
+<p>१७ अछेनरा जंकुशन ।</p>
+<p>हाथरस जंक्शन, और उत्तर</p>
+<p>वृन्दावन शाखा लाइन पर२</p>
+<p>३४ भरतपूर ।</p>
+<p>मील मधुरा शहरका स्टेशन</p>
+<p>७५ हिन्डउन रोड ।</p>
+<p>और ८ मील वृन्दावन है।</p>
+<p>९५ वादीकुई जंकुशन । ( २ ) पूर्व ‘ईस्ट इंडियन रेळवे, जिसके</p>
+<p>मील-प्रसिद्ध स्टेशन।</p>
+<p>वीसरे दर्जेका महसूल फी मील</p>
+<p>३० हाथरस जंकुशन ।</p>
+<p>२ रे पाइ है।</p>
+<p>४८ अलीगढ़ जंकुशन ।</p>
+<p>मील प्रसिद्ध स्टेशन ।</p>
+<p>७५ खुर्जा।</p>
+<p>८४ वुलन्दशहर रोड ।</p>
+<p>१६ तुण्डला जंक्शन ।</p>
+<p>तुण्डलासे पूर्व-दक्षिण ।</p>
+<p>९२ सिकन्दरावाद ।</p>
+<p>११४ गाजियाबाद जंक्शन ।</p>
+<p>मील प्रसिद्ध स्टेशन।</p>
+<p>१२७ दिही जंक्शन ।</p>
+<p>१० फिरोजाबाद।</p>
+<p>( ३ ) दक्षिण कुछ पूर्व ‘इंडियन</p>
+<p>५७ इटावा।</p>
+<p>मिडलेड रेलवे'</p>
+<p>१४३ कानपुर जंकुशन।</p>
+<p>मील-प्रसिद्ध स्टेशन ।</p>
+<p>१९० फतहपुर ।</p>
+<p>३६ धौलपुर ।</p>
+<p>२६३ इछाहाबाद ।</p>
+<p>२६७ नयनी जंक्शन ।</p>
+<p>७७ ग्वालियर ।</p>
+<p>१२२ दतिया ।</p>
+<p>तुण्डलासे पश्चिमोत्तर ।</p>
+<p>१३७ झांसी जंकुशन।</p>
+<p>ग्यारहवाँ अध्याय ।</p>
+<p>DON</p>
+<p>मथुरा, चुन्दावन, नन्दगांव, वरसाना, गोवर्छन,</p>
+<p>और गोकुल ।</p>
+<p>मथुरा ।</p>
+<p>आगरेसे १७ मील पश्चिम, अछनेरा जंक्शन सुटेशन है, जहांसे सीधे रास्तेसे १० मील और केरावली और आगरा सड़क होकर १२ मीटु फतंडुगुर सिकरी है । अछनेरासे २३- मोल उत्तर, कुछ पूर्व, मथुरामे छावनीका स्टेशन हैं। तथुरी आगरेसे रेल्वे सड़कसे ४० मील है, परन्तु सीधे रास्तेसे केवल ३० मील है।</p>
+<p>मथुरा पश्चिमोत्तर प्रदेशके आगरा विभागमे जिलेका सट्र स्थान यमुनाके दृहिने किनारे पर अर्थात् पश्चिम एक छोटा शहर और प्रसिद्ध तीर्थ है। शहर १ के मील फैला है यह २७ अंश ३० कला १३ विकला अक्षांश और ७७ अंश ४३ कला ४५ विकला पूर्व देगा- न्तरमें स्थित है।</p>
+<p>इस सालकी जन-संख्याके समय मथुरामे ६११९५ मनुष्य थे, अर्थान् ३३२८४ पुरुप और २७९११ स्तियां। जिनमे ४८७९५ हिन्दू, १०६२२ गुसलमान, ८०६ हम्मान, ७३७ सिक्ख, २३४ जैन, और १ पारसी थे। मनुष्यसंख्याके अनुसार यह भारतवर्षने ६० वां और पश्चिमोत्तर देशमे १४ वां शहर है।</p>
+<p>शहरमे प्रवेश करनेके समय हाटिंग फाटक मिलता है। शहरसें प्रयान सहनें पन्धरमें</p>
+<p><em>Scan pages 233–242 of the <a href="https://archive.org/details/wg178">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p236-1">
+<p>चुर्भ हें। १०० नर्पसे अधिक हुए कि वुजीके जपरी भाग टूट गए।&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-19.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. भारतभ्रमण-प्रथमखण्ड, दुशमअध्याय
+</div>
+</div>
+</a>
+<a href="chapter-21.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. भारत्म्रमण-प्रथमखण्ड, एकाद्शअध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
